@@ -441,5 +441,92 @@
    "resumo_original": "Fazenda prorroga subvenção de R$ 2,12 ao diesel por mais 30 dias CNN Brasil",
    "data": "2026-11-28T10:05:03-03:00"
   }
- ]
+ ],
+ "selecao": {
+  "cabecalho": "Domingo. 21 matérias, com duplicadas agrupadas.",
+  "destaque": {
+   "ids": [
+    2
+   ],
+   "titulo": "Importação de gás argentino passa de 1 milhão de m³ por dia",
+   "texto": "Um mês após a reabertura da janela de importação, cerca de 1,4 milhão de m³ por dia de gás natural argentino entram no Brasil pela Bolívia, segundo a estatal boliviana que faz o trânsito. O volume está perto dos limites operacionais atuais e é quase três vezes a média da janela do verão passado. As operações ainda são interruptíveis e sazonais. Na mesma semana, a ANP autorizou duas comercializadoras a importar até 5 milhões de m³ por dia cada."
+  },
+  "itens": [
+   {
+    "ids": [
+     2
+    ],
+    "titulo": "Importação de gás argentino supera 1 milhão de m³/dia um mês após a reabertura da janela",
+    "resumo": "Cerca de 1,4 milhão de m³/dia entram via Bolívia, perto dos limites operacionais e quase três vezes a média do verão passado; operações ainda interruptíveis e sazonais."
+   },
+   {
+    "ids": [
+     7,
+     8,
+     11,
+     20
+    ],
+    "titulo": "Governo prorroga a subvenção de R$ 2,12 por litro do diesel por mais 30 dias, com custo de até R$ 10,5 bilhões",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     0,
+     1
+    ],
+    "titulo": "ANP criará norma para excedente de conteúdo local em FPSOs e aprova estudos do bloco Sudeste de Gato do Mato",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     10,
+     19
+    ],
+    "titulo": "Queda dos combustíveis alivia motoristas; tensão no Oriente Médio freia recuo do petróleo",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     12,
+     18
+    ],
+    "titulo": "Tribunal internacional rejeita pedido argentino para bloquear exploração de petróleo nas Malvinas",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     17
+    ],
+    "titulo": "Terminal de contêineres em Suape tem queda de 32% na movimentação e acusa concorrente de concorrência desleal",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     4
+    ],
+    "titulo": "Mais de 300 instituições protestam contra a flexibilização das regras das agências reguladoras no Senado",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5,
+     16,
+     3
+    ],
+    "titulo": "Outras do setor elétrico: IA na gestão de reservatórios, baterias nacionais em ônibus, carros elétricos",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     13,
+     14,
+     6,
+     9,
+     15
+    ],
+    "titulo": "Outras: mineração, economia, regulação digital",
+    "resumo": "Resumo indisponível; veja o link."
+   }
+  ]
+ }
 }
