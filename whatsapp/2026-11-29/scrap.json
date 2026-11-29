@@ -1,0 +1,445 @@
+{
+ "data": "2026-11-29",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 16,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 70,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 36,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 32,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "ANP criará norma para apurar excedente de conteúdo local em FPSO",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWk4Q29hRXR6OWFxZGRXeVVfeDJRRkZSMDdHQ2hFdUcxcWZTT090Zk5LQ2V2dDFuV0hxZDlROEpqb3pxNnl4NkFIQklTZzdfbnJKZUZ3WlJPMEtWSWN3MTVfeUZaSFBnejBXdXpJRXVNMEN3R29iS0lHdXRhUzZoN0R6UjlFOEJ2WHZPd3BJanA1T01uUkRfcTZEbVRuRU56cVZJSE9WWWJ1cEZtRTdHclNfb29FTms?oc=5",
+   "resumo_original": "ANP criará norma para apurar excedente de conteúdo local em FPSO Editora Brasil Energia",
+   "data": "2026-11-28T02:38:47-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Estudos do bloco Sudeste de Gato do Mato são aprovados pela ANP",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEQ5M1lRUGFsd2x2ZUxzLTI0U2hWVUxSLS1Sc0R6bm5SU3FOTUJGTUozRGd0TXk2RkNOQ1VwZkoySHhOeXVRTExsa2NkcTdZSkpkMUYtWHpDOU1FdmJpWE9UUkVOcE00cUZka3dwMDRldmk2YXpNWUhfWVpiNktMdjFIakUxZ1JWd2FjNlJZQkZaVEZyY3dUZVFhUXBtTmo4eHpLTGlBZUlvQVNN?oc=5",
+   "resumo_original": "Estudos do bloco Sudeste de Gato do Mato são aprovados pela ANP Editora Brasil Energia",
+   "data": "2026-11-28T02:38:46-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Importação de gás da Argentina supera 1 milhão de m³/dia; quais os passos seguintes?",
+   "link": "https://eixos.com.br/newsletters/newsletter-gas-week/importacao-de-gas-da-argentina-supera-1-milhao-de-m%c2%b3-dia-quais-os-passos-seguintes/",
+   "resumo_original": "Brasil sinaliza integração de tarifas de gasodutos; Bolívia promete rever custos do serviço de trânsito; Olacde recomenda tratado multilateral O post Importação de gás da Argentina supera 1 milhão de m³/dia; quais os passos seguintes? apareceu primeiro em eixos .",
+   "data": "2026-11-28T08:58:38-03:00",
+   "texto": "PIPELINE. Janela de importação do gás argentino reabre e fluxo já ultrapassa 1 milhão de m³/dia , próximo dos limites operacionais atuais. O que ainda falta para que essa integração regional ganhe escala?\nPetrobras mantém plataformas de SEAP em novo plano de negócios. ANP discute regra para autorização para gasodutos e controle sobre a queima de gás e mais. Confira:\nUm mês após a reabertura da janela de importação de gás natural da Argentina , cerca de 1,4 milhão de metros cúbicos estão entrando no Brasil diariamente, via Bolívia. De acordo com a YPFB, estatal boliviana que faz o trânsito internacional do gás argentino, os volumes já estão próximos dos limites operacionais atuais e são quase três vezes maiores que a média da janela de verão passada. Os números mostram que a entrada do shale gas de Vaca Muerta no Brasil já é uma realidade e que o interesse pela molécula argentina é crescente.\nUm ano e meio depois de as primeiras importações vingarem , no entanto, ainda há barreiras para que essa integração regional ganhe escala. Nesta primeira etapa da integração, a importação de gás argentino se resume, hoje, a operações interruptíveis e sazonais, concentradas nas janelas de verão – quando os hermanos têm excedentes para exportar. Essa realidade não vai mudar enquanto não forem criadas as condições para destravar investimentos pesados em novas infraestruturas – e que possibilitarão que a integração evolua para compromissos firmes de longo prazo, com volumes maiores. Esta semana, autoridades públicas e privadas dos países do Mercosul e Chile se reuniram, em Montevidéu (Uruguai), para tratar dos próximos passos da agenda de integração energética do Cone Sul. A recomendação da Organização Latino-Americana e Caribenha de Energia (Olacde) é que, para destravar investimentos, seja firmado um tratado multilateral — um marco institucional que dê segurança aos investidores. A eixos esteve presente no encontro e a seguir, apresenta os principais pontos levantados pelos agentes, tanto para ampliar os volumes flexíveis atualmente negociados, quanto para escalar o intercâmbio de forma perene.\nA percepção entre os agentes do mercado é de que há espaço para encher mais os gasodutos ociosos da Bolívia com gás argentino, em direção ao Brasil. O primeiro gargalo é operacional: o Gasoducto de Integración Juana Azurduy (Gija), originalmente projetado para enviar gás boliviano à Argentina, mas que agora também pode operar com o fluxo reverso, ainda não está apto a exportar gás ao Brasil via Bolívia. YPFB e a Enarsa, estatal argentina, iniciaram um diálogo para um acordo de interconexão e a expectativa é que a questão seja resolvida em breve. Enquanto isso, o gás argentino flui para a Bolívia a partir de um gasoduto da Refinor, refinaria que no passado importava gás boliviano. A rota alternativa, porém, limita o fluxo a 1,7 milhão de m³/dia. O Gija permitiria ampliar esse intercâmbio para entre 3 milhões e 4 milhões de m³/dia. Além desse fator, há outras questões operacionais que limitam a integração. As principais demandas relatadas pelos atores do mercado incluem três pontos principais:\nA integração tarifária é uma tarefa que carece de maiores coordenações regulatórias, enquanto as harmonizações das regras de nominação e qualidade são temas que envolvem aspectos mais operacionais que podem ser tratados diretamente entre transportadores, por exemplo. É uma agenda mais simples do que a criação de acordos internacionais de investimentos em novas infraestruturas, por exemplo, mas não menos importante, porque trata de aspectos que hoje dificultam uma integração mais fluida. Um exemplo: a falta de uniformidade nas especificações do gás pode limitar a chegada do gás argentino ao Brasil, via Bolívia. Brasil, Bolívia e Argentina não só têm exigências diferentes para o poder calorífico do gás. A gerente-geral da YPFB Transporte, Katya Diederich , relata que o sistema de gasodutos da Bolívia tem, hoje, uma ociosidade de 14 milhões de m³/dia, mas que a capacidade do sistema boliviano de absorver o gás argentino, com teor de CO² acima do permitido no Brasil, é limitada a cerca de 4 milhões de m³/dia. É o que a YPFB consegue misturar com seu gás próprio na rede e manter dentro das especificações requeridas pelo Brasil.\n“Hoje a Bolívia está, de alguma forma, no sistema de transporte, equalizando essas diferenças, mas isso poderia ser uma restrição de volume no futuro…”, disse, durante o encontro do Mercosul + Chile.\nA Bolívia, aliás, quer se posicionar como processadora do gás argentino . A ideia, segundo Diederich, é usar a capacidade ociosa de suas unidades de tratamento para ajustar o gás de Vaca Muerta às especificações do Brasil.\n“A Bolívia não tem infraestrutura [ociosa] apenas no nível de gasodutos, mas também de plantas que, com a declinação da produção, poderíamos avaliar algum tipo de mudança de local para poder prestar algum tipo de serviço”, comentou.\nUma outra alternativa, acrescentou ela, seria Brasil e Argentina chegarem a um acordo entre si para flexibilização dos parâmetros de qualidade.\nDo lado brasileiro, o diretor da Agência Nacional de Petróleo, Gás Natural e Biocombustíveis (ANP), Pietro Mendes , destacou que o regulador espera concluir em 2027 a nossa integração tarifária interna , entre as malhas de gasodutos da Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG), Nova Transportadora do Sudeste (NTS) e Transportadora Associada de Gás (TAG). A ideia é u niformizar as tarifas no Brasil – hoje, o gás que transita de uma malha para outra é onerado com custos de interconexão. A integração tarifária foi a principal sinalização dada pelo Brasil aos colegas sulamericanos, no encontro técnico desta semana com membros do Mercosul.\n“Com relação à revisão tarifária, o maior impacto que nós temos para viabilizar que o gás de Vaca Muerta chegue ao Brasil é a integração tarifária, reduzir os custos”, afirmou Mendes, no fórum.\nMas não é o único dever de casa . O diretor citou que a ANP aguardará, do Ministério de Minas e Energia (MME), uma lista de ações regulatórias necessárias para a integração gasífera regional, para serem priorizadas na agenda regulatória 2027-2028 da agência, atualmente em discussão. Ele também citou que a ANP “tem muito a contribuir” em discussões como as especificações do gás, “para favorecer essa intercambiabilidade”. O MME, aliás, aproveitou o encontro para promover o leilão estruturante de gás da União, planejado para 2027, e que permitirá que produtores argentinos também ofertem contratos de longo prazo no Brasil – um teste para medir o apetite do mercado brasileiro por compromissos de longo prazo, necessários para viabilizar novas infraestruturas para escalar a integração. Ele cobrou, no entanto, para o senso de urgência no avanço da agenda de integração regional, para criar as condições favoráveis ao leilão.\n“Precisamos identificar quais são os investimentos necessários, quais seriam essas novas tarifas [dos gasodutos dos países]… para que no dia do leilão nós tenhamos uma previsibilidade (…) Então pretendemos em 2027 estar com a agenda, que é desafiante, mas pronta para um leilão estruturante”, afirmou o diretor de Gás do MME, Marcello Weydt .\nJá os bolivianos sinalizaram a intenção de rever suas tarifas de trânsito. Para a janela de verão atual, o valor fixado foi de US$ 1,37 o milhão de BTU. Originalmente, a YPFB havia definido uma banda de US$ 1,4 e US$ 2 o milhão de BTU, dependendo do tipo do produto interruptível (diário, mensal, trimestral ou estacional). A exemplo dos primeiros testes de importação, no entanto, a estatal optou por cobrar o piso da cascata tarifária para todos os tipos de contratação. Ou seja, independente de contratar um transporte diário ou durante toda a janela de verão, a tarifa é de US$ 1,37 o milhão de BTU. Esse valor é a soma de:\nKatya Diederich conta que a intenção do regulador boliviano é iniciar em 2027 uma revisão tarifária dos gasodutos – cujas tarifas estão congeladas desde os anos 2000. Um processo que promete ser complexo.\n“O processo começou este ano e algumas análises já foram realizadas. Contudo, ainda há muito trabalho pela frente para definir o patamar em que nos encontramos, como um todo, no que diz respeito ao serviço de trânsito pela Bolívia”.\n“Ao observar esses números e discutir a questão da competitividade, fica claro que a Bolívia precisa ser competitiva para se consolidar como uma rota de trânsito”, disse.\nEm paralelo, a Agencia Nacional de Hidrocarburos (ANH) está revisando, neste momento, o valor cobrado pela YPFB pelo serviço de agregação. E o país rediscute, ao mesmo tempo, no âmbito das discussões do novo marco legal do setor na Bolívia, o futuro do papel do agregador no país. O Decreto Supremo 5.206/2024 atribuiu à YPFB o papel de agregadora de gás em trânsito . A estatal ficou, assim, responsável pela recepção, programação, transporte e entrega de gás argentino ao Brasil pelo sistema integrado de transporte da Bolívia.\n“Existe uma certa expectativa em relação à nova lei de hidrocarbonetos que deve ser lançada em breve na Bolívia — esperamos que antes do final deste ano — e que provavelmente levará a uma redefinição ou reconfiguração de certos papéis. Mas, no curto prazo e, sobretudo, nesta gestão em particular, o foco do trabalho está na tarifa”\nPara destravar investimentos em infraestrutura que permitam o envio de gás firme da Argentina ao Brasil, em volumes maiores, no entanto, será preciso avançar numa agenda mais estrutural – um marco institucional que dê segurança aos investidores. Essa é uma das conclusões de um estudo recém-concluído pela Olacde e cujos resultados foram apresentados formalmente esta semana ao Subgrupo de Trabalho 9 do Mercosul – responsável por coordenar políticas, negociações e projetos de integração energética do bloco. Dentre as recomendações da Olacde estão:\n“O consenso que emergiu do diálogo entre os países foi a necessidade de avançarmos em regras comuns. O trabalho de convergência regulatória precisa começar abordando problemas específicos, comerciais e operacionais”\n“São questões técnicas, para gerar acordos que possam resolver problemas específicos, mas avançando num processo para criar regras gerais e multilaterais para impulsionar mecanismos de mercado de escala regional”, disse o chefe de Assessoria Estratégica da Olacde, Guido Maiulini, à eixos .\nO projeto de integração regional é uma história de muitas idas e vindas, avanços e retrocessos – nos anos 2000, a Argentina interrompeu o fornecimento ao Chile e Brasil – e os novos capítulos do intercâmbio passam, portanto, pela reconstrução dos laços de confiança.\n“É uma equação um pouco mais complexa do que simplesmente mirarmos os objetivos de curtíssimo prazo”, opinou o presidente da Associação de Empresas de Transporte de Gás Natural por Gasoduto (ATGás), Rogério Manso, durante o encontro em Montevidéu.\nA gerente comercial da TotalEnergies Gas Cono Sur, Ana Testino , acrescentou que os acordos intergovernamentais, necessários para dar mais confiança aos agentes, serão essenciais para que a integração entre os países funcione.\n“Não apenas em um cenário favorável, mas também em situações em que os interesses possam não estar alinhados”, complementou.\nA Olacde mapeou, no estudo, uma carteira de onze projetos na região, da ordem de US$ 20 bilhões, para fazer essa integração acontecer em seu pleno potencial, como já mostramos por aqui na gas week . E concluiu que, nas condições atuais, o gás argentino não conseguirá entrar de forma competitiva nos principais centros de consumo do Brasil – e que será preciso, portanto, avançar numa agenda regulatória entre os países para reduzir os custos da cadeia. Segundo a Olacde, eliminar as taxas de exportação na Argentina; revisar as tarifas de agregação na Bolívia; e concluir a revisão tarifária do transporte e o gas release no Brasil são medidas que permitiriam, a curto prazo, reduzir o custo de chegada do gás argentino ao mercado brasileiro para menos de US$ 7 o milhão de BTU. O encontro desta semana em Montevidéu, na sede do Banco de Desenvolvimento da América Latina e do Caribe (CAF), reuniu autoridades de energia do Mercosul e do Chile, bem como representantes de empresas e organizações internacionais dos países, para discutir a continuidade da agenda. Confira a sessão pública O jornalista viajou a Montevidéu a convite e com despesas pagas pela Olacde.\nAutorização para gasodutos. A diretoria da ANP aprovou a abertura de consulta pública sobre a revisão das regras de autorização de terminais, oleodutos e gasodutos e mandou as áreas técnicas avaliarem a divisão da norma em duas: uma para gás e outra para combustíveis líquidos.\nControle sobre a queima de gás. A diretoria da ANP também aprovou nesta sexta (27/11) a abertura de consulta pública sobre a revisão das regras para controle da queima e perda de gás natural na produção de petróleo. Entre as principais mudanças está a eliminação da possibilidade de convalidação de volumes queimados acima dos limites ordinários ou previamente autorizados.\nSEAP mantido de pé. A Petrobras manteve as duas plataformas do projeto Sergipe Águas Profundas no novo plano de negócios 2027-2031: a P-87 (SEAP 2), que inicia a produção em 2030, e a P-81 (SEAP 1), em 2031. A estatal chegou a pôr o projeto em dúvida por causa do gas release da ANP.\nTarifas da TAG. A transportadora propôs à ANP cortar pela metade, a partir de 2027, a receita que serve de base para as tarifas de transporte de gás, e diz que o mercado economizaria R$ 5,5 bilhões em 30 anos. A planilha anexa à proposta deixa de somar, a partir de 2035, os custos de operação e manutenção do trecho sul do Gasene. Com esses custos de volta na conta, a economia cai para R$ 130 milhões .\nAinda sobre Argentina… O BTG Pactual Commodities fechou acordo com a Tecpetrol para importar até 500 mil m³/dia de gás de Vaca Muerta, interruptível, via Bolívia. LRCAP a gás. A Aneel homologou o resultado parcial do LRCAP 2026 e adjudicou nove térmicas a gás dos consórcios ION, com 1.685 MW e entrega em 2028 e 2029. Biometano. A Gás Verde recebeu certificação da ANP para emitir CGOBs na planta de Seropédica (RJ)."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "O elétrico mais vendido quase não perdeu valor na Fipe. O imposto ajudou mais que a confiança",
+   "link": "https://eixos.com.br/transicao-energetica/o-eletrico-mais-vendido-quase-nao-perdeu-valor-na-fipe-o-imposto-ajudou-mais-que-a-confianca/",
+   "resumo_original": "O BYD Dolphin Mini caiu 1% em um ano, contra 8,5% dos carros a combustão mais vendidos. Mas a média esconde modelos que perderam mais de 27%, e quem compra usado sabe disso, escreve Sidney Nakao Sato O post O elétrico mais vendido quase não perdeu valor na Fipe. O imposto ajudou mais que a confiança apareceu primeiro em eixos .",
+   "data": "2026-11-28T06:00:00-03:00",
+   "texto": "Durante uns três anos, a conversa sobre carro elétrico usado no Brasil foi uma só: “isso aí derrete”. Quem comprou ouviu de amigo, de cunhado, de vendedor de concessionária de carro a combustão. E havia motivo, houve modelo que perdeu metade do preço.\nAgora apareceu um número que contraria a conversa. O AutoPapo comparou a tabela Fipe de novembro de 2025 com a de novembro de 2026, versão por versão, nos 15 modelos mais vendidos do país na faixa de R$ 100 mil a R$ 210 mil. A queda típica dos carros a combustão foi de 8,5% em doze meses. A dos híbridos, 9,9%. Os dois elétricos da lista foram os que menos perderam: BYD Dolphin Mini, 1%, e BYD Dolphin, 1,8%.\nÉ uma boa notícia para quem tem um desses na garagem. Mas vale a pena ler a matéria até o fim, porque a explicação não é exatamente “o brasileiro passou a confiar no elétrico”.\nDesde 1º de julho, carro eletrificado importado paga 35% de imposto de importação . Quando a escada começou, em janeiro de 2024, o elétrico puro pagava 10%.\nResultado: segundo a mesma reportagem, o preço do elétrico zero quilômetro na Fipe subiu 2,1% em doze meses, enquanto o do carro a combustão caiu 0,4%. O texto resume numa frase que eu achei ótima: “usado não cai quando o carro novo equivalente encarece”.\nOu seja, boa parte da valorização veio de fora do carro. Veio da tarifa . E tarifa é decisão de governo, não característica do produto. Ela sobe, para de subir, um dia pode mudar de novo. Quem conta com isso para vender bem daqui a dois anos está apostando numa coisa que não controla .\nHá outros fatores, e a matéria cita um estudo da Bright: elétricos de até R$ 170 mil perderam 7,9% de valor real em um ano, contra 13,4% dos carros a combustão da mesma faixa, com oferta pequena de usados, rede de recarga maior e garantias de bateria mais longas ajudando.\nFaz sentido. Mas repare que nada disso é sobre o seu carro especificamente. É sobre o mercado.\nQuando o levantamento olha todas as 197 versões elétricas, e não só as mais vendidas, a queda típica sobe para 11,3%. Acima de R$ 250 mil, 12,5%.\nSob El Niño, só uma de cada quatro cidades do Brasil tem protocolo para desastre natural\nFalta dos planos de resposta imediata a eventos extremos eleva prejuízos e número de vitimas\nTCU fecha balanço do SIN com pendências em matriz de referência e risco hidrológico\nTCU reconhece avanços no SIN, mas aponta lacunas em recomendações sobre planejamento térmico e alocação de riscos, e arquiva monitoramento sobre segurança energética\nE aí aparecem os casos que alimentaram a fama ruim: Chevrolet Equinox EV 2024 caiu 27,3%, Nissan Leaf 2024 caiu 27,2%, um Porsche Taycan Turbo S 2023 perdeu 30,2%. A diferença entre o elétrico que segurou preço e o que despencou é enorme. A média esconde isso.\nNo outlet de vestido de festa, a gente vive uma versão pequena dessa lógica. Peça de coleção passada vende bem quando a cliente pega na mão, olha a costura, vê que está perfeita. A etiqueta de preço ajuda, mas quem fecha a venda é a peça.\nCarro elétrico usado tem um problema: o comprador não consegue “pegar na mão” a parte que mais importa. A bateria não aparece no test drive de quinze minutos.\nÉ aqui que o dono pode fazer a diferença . Quem vai vender nos próximos anos deveria começar a guardar, desde já, tudo o que mostra como o carro foi tratado: histórico de recarga, quanto da capacidade da bateria ainda está lá, códigos de falha que apareceram e foram resolvidos, revisões feitas. Não é para enfeitar anúncio.\nÉ para responder, com papel, a pergunta que todo comprador de usado vai fazer, mesmo que não diga em voz alta.\nE quem vai comprar deveria pedir isso. Garantia de fábrica é ótima, mas ela diz o que acontece se der problema. Não diz como o carro está hoje.\nEsse registro não exige nada sofisticado. A porta de diagnóstico do carro, a mesma que o mecânico usa para ligar o scanner, já entrega a maior parte dessas leituras, e uma oficina especializada em elétricos consegue medir o estado de saúde da bateria e emitir um laudo.\nO que falta, quase sempre, é o hábito de medir de tempos em tempos e guardar o resultado , em vez de procurar a informação só no dia em que o carro vai para o anúncio. O ponto é sair da conversa de média e chegar na conversa do carro.\nPor enquanto, o imposto está segurando o preço do usado. Quando ele parar de subir, o que vai sustentar o valor do seu elétrico na hora da troca?\nSidney Nakao Sato é empresário e fundador do Grupo SDNS, que reúne lojas de moda festa no Bom Retiro, em São Paulo, e uma software house que desenvolve sistemas de gestão e aplicativos, entre eles soluções de diagnóstico para donos de carros elétricos."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "SUBIU PARA MAIS DE 300 INSTITUIÇÕES PROTESTANDO CONTRA A FLEXIBILIZAÇÃO NO SENADO DAS REGRAS DE AÇÕES DAS AGÊNCIAS REGULADORAS",
+   "link": "https://petronoticias.com.br/subiu-para-mais-de-300-instituicoes-protestando-contra-a-flexibilizacao-no-senado-das-regras-de-acoes-das-agencias-reguladoras/",
+   "resumo_original": "Subiu para 300 o número de instituições que se mobilizaram para assinar uma manifestação contra o Projeto de Lei 2.896/2022. A manifestação ganha força ganha força no Senado com as posições dessas mais de 300 entidades de diferentes setores em defesa da autonomia das agências reguladoras. A ABDAN (Associação Brasileira para o Desenvolvimento de Atividades […]",
+   "data": "2026-11-29T04:00:58-03:00",
+   "texto": "Subiu para 300 o número de instituições que se mobilizaram para assinar uma manifestação contra  o Projeto de Lei 2.896/2022. A manifestação ganha força  ganha força no Senado com as posições dessas mais de 300 entidades de diferentes setores em defesa da autonomia das agências reguladoras. A ABDAN (Associação Brasileira para o Desenvolvimento de Atividades Nucleares) integra o movimento e alerta para os impactos que a flexibilização das regras pode trazer à segurança regulatória do setor nuclear brasileiro. O projeto, que teve requerimento de urgência aprovado pelo Senado em 25 de novembro, prevê mudanças nos critérios para indicação de dirigentes das agências, incluindo a redução de 36 meses para apenas 30 dias do período de quarentena para pessoas que tenham exercido mandato ou participado de campanhas eleitorais. A tramitação em regime de urgência pode dispensar a análise pelas comissões da Casa, e a votação está prevista para a próxima semana.\nPara a ABDAN, a independência técnica das agências não é uma questão meramente administrativa. No setor nuclear, a atuação de um regulador autônomo, especializado e protegido de interferências políticas é um princípio fundamental de segurança, além de condição para a credibilidade internacional do país. O Brasil acaba de consolidar esse modelo com a criação da Autoridade Nacional de Segurança Nuclear (ANSN), responsável pela regulação e fiscalização das atividades nucleares. “Regulação é função de Estado, não de governo. No setor nuclear, essa independência tem uma dimensão ainda mais importante: está diretamente relacionada à segurança das instalações, à proteção da sociedade e à confiança internacional no programa nuclear brasileiro. Não podemos fragilizar as instituições responsáveis por garantir que uma atividade tão estratégica seja conduzida sob critérios técnicos, transparência e rigor ”, afirma Celso Cunha, presidente da ABDAN.\nA entidade também ressalta que a autonomia regulatória é essencial para a previsibilidade dos investimentos em infraestrutura. Dados apresentados pela ABDIB apontam que o Brasil deve registrar cerca de R$ 300 bilhões em investimentos no setor em 2026, dos quais mais de R$ 240 bilhões — aproximadamente 80% — têm origem privada. A avaliação das entidades é que o enfraquecimento das agências pode comprometer a segurança jurídica e a confiança necessárias à continuidade desse ciclo. O manifesto em defesa da independência das agências pede ao Senado a rejeição do PL 2.896/2022 ou, alternativamente, a retirada do regime de urgência e o encaminhamento da matéria às comissões competentes, para permitir uma discussão aprofundada com a sociedade. A mobilização sustenta que a quarentena de 36 meses, prevista na Lei Geral das Agências Reguladoras (Lei 13.848/2019), é uma salvaguarda objetiva para preservar a independência decisória. O manifesto também destaca que a sabatina pelo Senado e as regras de impedimento são mecanismos complementares: um não substitui o outro.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A COPEL ESTÁ AMPLIANDO O USO DA INTELIGÊNCIA ARTIFICIAL PARA FORTALECER A GESTÃO DOS RESERVATÓRIOS DE SUAS USINAS HIDRELÉTRICAS",
+   "link": "https://petronoticias.com.br/a-copel-esta-ampliando-o-uso-da-inteligencia-artificial-para-fortalecer-a-gestao-dos-reservatorios-de-suas-usinas-hidreletricas/",
+   "resumo_original": "O uso de inteligência artificial e de novas tecnologias tem permitido à Copel fortalecer a gestão dos reservatórios de suas usinas hidrelétricas. As ferramentas apoiam a análise de cenários hidrológicos, auxiliam a tomada de decisão das equipes de operação e contribuem para aumentar a segurança dos reservatórios e das comunidades localizadas próximas às usinas. A […]",
+   "data": "2026-11-28T13:00:44-03:00",
+   "texto": "O uso de inteligência artificial e de novas tecnologias tem permitido à Copel fortalecer a gestão dos reservatórios de suas usinas hidrelétricas. As ferramentas apoiam a análise de cenários hidrológicos, auxiliam a tomada de decisão das equipes de operação e contribuem para aumentar a segurança dos reservatórios e das comunidades localizadas próximas às usinas. A iniciativa integra uma estratégia mais ampla de transformação digital da operação hidráulica da companhia. O objetivo é ampliar a capacidade de antecipar situações relacionadas a chuvas intensas, estiagens e mudanças nas vazões dos rios, permitindo respostas mais rápidas e assertivas diante de condições que afetam diretamente a gestão dos recursos hídricos e a operação das usinas. “Estamos investindo em ferramentas que aumentam a qualidade das análises e dão mais agilidade ao processo de tomada de decisão. Em um cenário de maior complexidade climática, a capacidade de antecipar eventos e avaliar diferentes possibilidades operacionais se torna cada vez mais importante para a gestão dos reservatórios”, afirma A copel,  Uma das bases dessa evolução é o GPH (Painel da Operação Hidráulica), ferramenta já utilizada pela companhia para reunir informações estratégicas relacionadas à operação dos reservatórios. A ferramenta permite consolidar dados operacionais, previsões hidrológicas e simulações, disponibilizando informações para equipes de programação energética, operação em tempo real, gerenciamento de recursos hídricos, manutenção, engenharia e comunicação.\nDesenvolvido para agilizar a circulação de informações dentro da empresa, o sistema contribui para a elaboração de análises mais completas sobre vazões, armazenamento dos reservatórios e projeções para diferentes horizontes de tempo. Entre os benefícios estão a otimização energética, o aperfeiçoamento do planejamento operacional e o fortalecimento da segurança em cenários de cheias. A próxima etapa desse processo é a criação da Plataforma de Operação Hidráulica (POH), ambiente que passará a concentrar os sistemas utilizados pela operação hidráulica da Copel. A proposta é integrar informações, modelos de simulação e ferramentas de análise e tomada de decisão em uma única plataforma, simplificando processos e ampliando a visão dos operadores sobre as condições hidrológicas das usinas.\nNesse ambiente também deverão ser incorporadas, futuramente, soluções de inteligência artificial desenvolvidas em parceria com o Senai. A tecnologia está sendo aplicada na criação de modelos capazes de processar grandes volumes de dados hidrológicos, identificar padrões e elaborar projeções que apoiem as avaliações realizadas pelos especialistas da companhia. “ A utilização desses recursos ganha relevância diante dos desafios impostos pelas mudanças climáticas. Fenômenos como o El Niño e eventos extremos de precipitação exigem monitoramento constante e capacidade de resposta cada vez mais rápida e precisa. Ao ampliar a antecipação destes cenários, a Copel reforça sua capacidade de planejar a operação dos reservatórios com mais precisão e segurança ”, reforça Marcos Paulo Rezende.\nO uso dessas novas tecnologias também poderá auxiliar a Copel a antecipar informações aos órgãos de Defesa Civil em situações de eventos extremos. Com maior capacidade de prever afluências, vazões e o comportamento dos reservatórios, a companhia ganha agilidade para compartilhar dados que apoiem o monitoramento de cenários críticos e a realização de medidas preventivas voltadas à proteção da população. A operação hidráulica da Copel prioriza a integridade das barragens, a prevenção de condições que possam agravar os efeitos naturais de eventos hidrológicos e a busca contínua por minimizar impactos para as comunidades localizadas próximas às usinas. Nesse contexto, o uso de inteligência artificial e de ferramentas avançadas de análise de dados representa um importante aliado para qualificar a tomada de decisão e fortalecer a gestão dos recursos hídricos.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "RAÍZEN E OUTRAS EMPRESAS OFERECEM VAGAS DE ESTÁGIO E EMPREGO EM DIVERSAS ÁREAS",
+   "link": "https://petronoticias.com.br/raizen-e-outras-empresas-oferecem-vagas-de-estagio-e-emprego-em-diversas-areas/",
+   "resumo_original": "A Raízen abriu processo seletivo para vagas de estágio voltadas à sua operação de combustíveis. As oportunidades estão divididas em duas frentes: o programa Acelerar, voltado ao desenvolvimento de talentos com perfil de liderança, e o programa Estágio Talentos, com abrangência nacional. As inscrições para o Acelerar têm início no dia 13 de outubro, enquanto […]",
+   "data": "2026-11-28T05:00:56-03:00",
+   "texto": "A Raízen abriu processo seletivo para vagas de estágio voltadas à sua operação de combustíveis. As oportunidades estão divididas em duas frentes: o programa Acelerar, voltado ao desenvolvimento de talentos com perfil de liderança, e o programa Estágio Talentos, com abrangência nacional. As inscrições para o Acelerar têm início no dia 13 de outubro, enquanto a campanha de Talentos começou no dia 26 de outubro, ambas por meio do site de Carreiras da companhia .\nO ciclo do programa Acelerar conta com oportunidades em São Paulo (SP), Piracicaba (SP) e Paulínia (SP). Já o programa Talentos tem vagas distribuídas nos estados de São Paulo, Rio de Janeiro, Minas Gerais, Paraná, Rio Grande do Sul, Mato Grosso, Mato Grosso do Sul, Bahia, Ceará, Pará, Rondônia e no Distrito Federal. As oportunidades estão distribuídas em diferentes frentes do negócio, abrangendo áreas como Comercial, Operações, Segurança, Saúde e Meio Ambiente, Supply Chain, Logística, Marketing, Finanças, Compliance, Tecnologia e Comunicação, proporcionando uma experiência ampla de aprendizado e desenvolvimento.\nPara se candidatar ao programa Talentos, é necessário estar matriculado no ensino superior no Brasil em qualquer modalidade, sendo bacharelado, técnico ou licenciatura. Já o programa Acelerar é voltado exclusivamente a estudantes de cursos de bacharelado e tem como requisito inglês em nível avançado e histórico de participação em iniciativas estudantis e/ou de liderança, como empresas juniores, ligas universitárias, centros acadêmicos ou programas de intercâmbio. Em ambos os programas, os candidatos devem ter previsão de formatura entre dezembro de 2027 e dezembro de 2028 e disponibilidade para estagiar seis horas diárias em horário comercial.\nOs estudantes contratados terão acesso a um pacote completo de benefícios, composto por planos de saúde e odontológico, seguro de vida, trilha de capacitação contínua e parceria com plataforma de saúde, bem-estar e atividades físicas. De acordo com a localidade da vaga, a empresa disponibiliza vale-refeição ou restaurante no local, além de auxílio-transporte ou transporte fretado.\n“ A Raízen busca estudantes motivados por desafios reais e com desejo de aprender com a prática do dia a dia. Nossos programas de estágio foram estruturados para oferecer autonomia, preparando jovens profissionais para assumirem papéis de protagonismo e liderança no futuro da companhia ”, afirma Carlos Alberto Griner (foto principal), vice-presidente de Gente da Raízen. A seleção dos candidatos será realizada em etapas consecutivas, que contemplam testes online, dinâmicas de grupo e entrevistas com lideranças da organização.\nA Bosch está com cerca de 120 oportunidades abertas na área de tecnologia em Campinas (SP). As vagas contemplam profissionais de diferentes especialidades, como: desenvolvimento de software, inteligência artificial, ciência de dados, soluções SAP, infraestrutura de TI, integração de sistemas e gestão de projetos. As posições são destinadas a candidatos de toda a Região Metropolitana de Campinas e cidades próximas.\nA maioria das vagas é direcionada a profissionais de nível pleno e sênior, com diferentes formações e experiências. O inglês é um requisito para grande parte das oportunidades, considerando a atuação global das equipes e a interação com outras unidades da empresa no mundo.\nUm dos destaques do trabalho a ser desenvolvido na empresa envolve soluções com inteligência artificial, comprovando que a IA vem transformando o mercado de trabalho e ampliando a importância de competências relacionadas ao desenvolvimento e à aplicação de novas tecnologias. De acordo com o Barômetro de Empregos de IA 2026 , da PwC, a participação de vagas que exigem conhecimentos em inteligência artificial no total de oportunidades anunciadas no Brasil superou 3.5% em 2025 e esse número deve ser ainda maior em 2026.\nA demanda do mercado não se limita ao desenvolvimento de ferramentas de IA, mas envolve também profissionais capazes de incorporar e aplicar essas tecnologias em diferentes atividades e soluções. Os interessados nas vagas de tecnologia da Bosch podem consultar os requisitos de cada posição e realizar a candidatura exclusivamente on-line pelo portal de carreiras da empresa. As oportunidades estão disponíveis em: https://careers.smartrecruiters.com/BoschGroup/brazil\nAs vagas são temporárias, têm duração estimada de quatro meses e estão distribuídas entre os municípios de Rio Brilhante e Nova Alvorada do Sul (MS), Mineiros (GO) e Alto Taquari (MT). Embora sejam presenciais, os candidatos não precisam residir nas localidades de atuação. A empresa oferece ajuda de custo para moradia, permitindo a candidatura de talentos de diferentes regiões do país.\nOs selecionados irão atuar em atividades relacionadas à fiscalização de obras, acompanhamento de contratadas, planejamento e controle de cronogramas, gestão da qualidade, monitoramento de indicadores, suporte ao comissionamento e operação assistida, além da coordenação de interfaces entre diferentes disciplinas envolvidas na execução dos projetos.\nOs interessados se candidatar diretamente por meio da plataforma de recrutamento da Timenow nos links a seguir ou consultar a área de carreiras no site da companhia: www.timenow.com.br .\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Governo prorroga subsídio ao diesel por mais 30 dias, com custo potencial de até R$ 10,5 bilhões",
+   "link": "https://valor.globo.com/brasil/noticia/2026/11/28/governo-prorroga-subsdio-ao-diesel-por-mais-30-dias-com-custo-potencial-de-r-105-bilhes.ghtml",
+   "resumo_original": "Prorrogação havia sido anunciada na quarta-feira (25) pelo ministro do Planejamento e Orçamento, Bruno Moretti",
+   "data": "2026-11-28T09:53:37-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Governo federal renova subvenção ao diesel por mais 30 dias com custo de até R$ 10,5 bi",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml",
+   "resumo_original": "O governo federal prorrogou por mais 30 dias a subvenção de R$ 2,12 paga por litro de diesel comercializado no país. Leia mais (11/28/2026 - 11h14)",
+   "data": "2026-11-28T11:14:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nO governo federal prorrogou por mais 30 dias a subvenção de R$ 2,12 paga por litro de diesel comercializado no país.\nA medida foi publicada em portaria pelo Ministério da Fazenda nesta sexta-feira (27) e deve ter um custo extra de R$ 8 bilhões a R$ 10,5 bilhões, como mostrou a Folha . O objetivo, segundo a pasta, é reduzir os impactos das oscilações do mercado internacional sobre os preços dos combustíveis no Brasil.\n\"A prorrogação é justificada pela persistência de restrições no mercado internacional de combustíveis e seus efeitos particularmente relevantes para o óleo diesel. No Brasil, mais de 25% do consumo doméstico de diesel é atendido por importações, o que eleva a exposição do país às condições externas\", afirma a Fazenda, em nota.\nA medida passa a valer a partir deste sábado (28), quando termina a vigência da MP (medida provisória) que estabeleceu parte do benefício.\nCom a subvenção prorrogada, o governo busca atenuar a volatilidade dos preços internacionais sobre os domésticos, evitando o repasse integral da alta.\nNo fim do mês passado, o Executivo já havia renovado por mais 30 dias a subvenção de R$ 2,12 paga por litro de diesel comercializado no país. Em meados deste mês, a Fazenda também prorrogou por mais 30 dias a desoneração de tributos federais sobre a gasolina e o etanol , bem como a subvenção adicional para os produtores de etanol.\nEm 13 de novembro, porém, o governo decidiu retirar a subvenção extra de R$ 1,40 por litro de diesel importado.\n\"A portaria que trata da subvenção de R$ 1,40 ao diesel importado venceu e não será renovada, sem prejuízos de reavaliações futuras conforme necessário, a partir da evolução dos preços de petróleo \", informou a Fazenda na ocasião.\nA desoneração foi anunciada pelo governo em 9 de outubro, a 16 dias do segundo turno das eleições, e representou uma correção de rota após o Executivo ensaiar a retirada gradual dos benefícios aos combustíveis. A decisão de retomar os incentivos foi tomada após novo aumento nos preços do petróleo.\nA medida mantém zerados os tributos federais sobre a gasolina (R$ 0,89 por litro) e sobre o etanol (R$ 0,19 por litro). Já a subvenção ao etanol está em R$ 0,428 por litro. Na época do anúncio, em outubro, o governo justificou a medida pela necessidade de manter o diferencial competitivo do etanol em relação à gasolina, vantagem assegurada pela aprovação da lei complementar 235 de 2016.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nAo todo, as políticas de contenção de preços dos combustíveis já geraram um impacto nas contas de aproximadamente R$ 75 bilhões neste ano. O valor ainda pode subir, pois não considera a nova prorrogação.\n\"O custo era estimado em R$ 10,5 bilhões [por mês], mas a gente tem verificado na execução que esses valores giram um pouco abaixo. Na prática, temos visto algo na faixa entre R$ 8 bilhões e R$ 10,5 bilhões\", afirmou o ministro Bruno Moretti (Planejamento e Orçamento) na última quarta-feira.\nSegundo ele, o governo já incorporou às projeções uma despesa de R$ 64 bilhões a R$ 65 bilhões em subvenções ao diesel , à gasolina e ao etanol implementadas ao longo do ano. Além disso, as desonerações de tributos subtraíram R$ 10 bilhões em receitas.\nA premissa do governo era compensar esses gastos com as receitas extras obtidas com a alta do petróleo, em decorrência do conflito no Oriente Médio. A arrecadação subiu com o incremento nos royalties, na tributação sobre as empresas do setor de óleo e gás e com a criação do Imposto de Exportação sobre a commodity, prorrogado até 31 de dezembro deste ano.\n\"Se não tivéssemos feito essa política, a gente teria superávit primário nesse exercício, mas teríamos superávit às custas de um processo de instabilidade de preços que eventualmente pioraria nosso resultado nominal [por causa do aumento da taxa de juros] e sacrificando o bem-estar da população\", afirmou Moretti. \"Consideramos importante converter essas receitas extraordinárias nessa política bem-sucedida.\"\nApesar disso, a equipe econômica reconheceu que houve um \"descasamento\" entre os ganhos com essas receitas em 2026 e as despesas contratadas por causa da subvenção, o que gerou pressão fiscal sobre o Orçamento e poderia levar a um novo congelamento de verbas.\nFoi esse descasamento que levou o governo a propor a exclusão de até R$ 10,5 bilhões em gastos com a subvenção da meta fiscal de 2026. A medida foi aprovada pelo Congresso, sancionada pelo presidente Lula na terça-feira e incorporada à revisão das estimativas, o que permitiu a liberação de R$ 3,4 bilhões. Sem isso, o resultado teria ido na direção oposta, com congelamento de mais R$ 7 bilhões em despesas.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "IA vira economista e produz profusão de estudos, mas erra e ainda não iguala humanos em boas ideias",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml",
+   "resumo_original": "Em 1930, John Maynard Keynes previu que o acúmulo de capital e o avanço tecnológico permitiriam que as gerações futuras levassem uma vida de conforto e lazer. Keynes talvez não tenha imaginado os efeitos que o capital acumulado e o progresso tecnológico teriam sobre seus descendentes intelectuais. Leia mais (11/28/2026 - 00h30)",
+   "data": "2026-11-28T00:30:00-03:00",
+   "texto": "The Economist Em 1930, John Maynard Keynes previu que o acúmulo de capital e o avanço tecnológico permitiriam que as gerações futuras levassem uma vida de conforto e lazer. Keynes talvez não tenha imaginado os efeitos que o capital acumulado e o progresso tecnológico teriam sobre seus descendentes intelectuais.\nDepois que modelos de IA ( inteligência artificial ) resolveram centenas de problemas matemáticos em aberto, a chamada ciência sombria se prepara para uma transformação pouco tranquila. A angústia talvez seja menor do que a sentida pelos matemáticos, afirma Ben Golub, teórico econômico da Universidade Northwestern.\nMas a IA começa a mudar a economia ao reduzir o custo de produção de pesquisas. Será que também começará a corroer a vantagem humana na criação de ideias?\nO uso de grandes modelos de linguagem já é generalizado. Stefanie Stantcheva, da Universidade Harvard, uma das editoras do prestigiado QJE (Quarterly Journal of Economics), observa mudanças nos artigos submetidos à publicação: \"o formato das figuras, parte das análises, o texto mais bem-acabado\".\nEm julho, cerca de um em cada quatro artigos de trabalho enviados ao Escritório Nacional de Pesquisa Econômica dos EUA, um repositório americano de pesquisas, continha textos produzidos com auxílio de IA, segundo uma análise de Paul Goldsmith-Pinkham, da Escola de Administração de Yale.\nÀ medida que escrever artigos fica mais fácil, algumas revistas temem ser inundadas por trabalhos de baixa qualidade. O JPE (Journal of Political Economy), outra publicação de primeira linha, elevará sua taxa de submissão para até US$ 500 (R$ 2.872) por artigo em 2027, numa tentativa de desestimular o envio de material sem qualidade.\nNão se trata apenas da redação. O núcleo analítico dos artigos de economia também pode ser cada vez mais produzido por agentes de IA. David Yanagizawa-Drott, da Universidade de Zurique, iniciou um programa de pesquisa chamado APE (Avaliação Autônoma de Políticas).\nAssim como fazem os economistas humanos, a IA de Yanagizawa-Drott usa dados disponíveis publicamente para avaliar os efeitos de políticas públicas. Entre outras conclusões, identificou que a proibição de segundas residências na Suíça reduziu significativamente os investimentos na construção residencial e comercial e que a forte desvalorização da moeda egípcia em 2016 afetou mais os fabricantes de bens de consumo do que os produtores de bens de capital.\nMas pesquisas conduzidas por agentes de IA são confiáveis? Yanagizawa-Drott e seu colega Olaf Willner usaram um sistema de IA para verificar mil artigos produzidos pelo APE. Nenhum estava livre de erros; 842 continham pelo menos um erro grave, inclusive falhas que invalidavam os principais resultados.\nPara ter uma ideia de como o APE se compara aos primatas humanos, a revista The Economist se associou à Refine, empresa de verificação de pesquisas fundada por Golub. A Refine selecionou aleatoriamente cem artigos aceitos para publicação nas cinco principais revistas acadêmicas da área — entre elas o QJE e o JPE— nos primeiros nove meses de 2026. Em seguida, submeteu os trabalhos a uma análise minuciosa com vários modelos avançados de IA, além de uma revisão humana para identificar erros graves. O exercício apontou 4.158 problemas nos cem artigos. Um em cada dez continha pelo menos um erro grave. Os demais problemas envolviam questões de interpretação ou inconsistências entre tabelas e texto.\nOs dois exercícios não são diretamente comparáveis, mas a menor taxa de erros dos economistas humanos pode lhes dar algum alento. Na criação de ideias, as pessoas também continuam em vantagem. Um experimento de Alexis Akira Toda, da Universidade Emory, constatou que, quando se trata apenas de artigos sobre teoria econômica, a IA reduz o custo de verificar a existência de uma possível falha, mas \"ainda não substitui de maneira confiável o julgamento humano necessário para identificar essa falha em primeiro lugar\". Outro estudo, que comparou artigos do APE com trabalhos publicados, concluiu que a principal diferença está nas ideias, não na execução.\nEm outra pesquisa, Michele Zampa, do Instituto de Pós-Graduação de Genebra, usou um sistema de IA para avaliar 981 artigos produzidos por inteligência artificial e 41 trabalhos humanos. Entre os critérios estavam a originalidade das perguntas de pesquisa e o reconhecimento das limitações metodológicas.\nA IA teve desempenho melhor em áreas já muito estudadas, com grande volume de pesquisas anteriores para analisar. Os humanos, por sua vez, mantiveram o mesmo nível de desempenho independentemente do tamanho da literatura disponível.\nOutra preocupação é que a IA produza resultados aparentemente plausíveis por meio da força bruta, dividindo e reorganizando dados de centenas de maneiras até encontrar algo estatisticamente significativo.\nEssa prática, conhecida como \"p-hacking\", pode ser contida por meio de testes que verificam se os resultados se mantêm quando os dados ou métodos são alterados. Nic Fishman, de Harvard, e Gabriel Sekeres, da Universidade Cornell, calculam que o número de testes de robustez necessários subiria de 50, no caso de um autor humano, para um número impraticável de 7.000 no caso de agentes de IA. Não é à toa que o projeto APE traz um aviso para que seus artigos não sejam usados como base para a formulação de políticas públicas.\nAs máquinas, porém, estão avançando. Benjamin Kohler, da ETH Zurique, outra universidade suíça, e seus colegas pediram a sistemas de IA que reproduzissem 48 artigos de ciências sociais usando apenas os dados brutos dos estudos e uma descrição da metodologia. As discrepâncias entre os trabalhos originais e as versões produzidas pela IA foram atribuídas, em proporções aproximadamente iguais, a problemas tanto da inteligência artificial quanto dos pesquisadores humanos. Mas, quanto melhor o modelo de IA, mais o equilíbrio se inclinava contra os humanos.\nÀ medida que se tornam menos sujeitas a erros e mais criativas, as ferramentas de IA eliminarão o trabalho repetitivo de analisar dados históricos, tornarão a modelagem complexa tão simples quanto programar por meio de comandos em linguagem natural, identificarão números escolhidos seletivamente para sustentar argumentos e melhorarão a economia de inúmeras outras maneiras. A tecnologia já é mais do que uma ferramenta.\n\"Precisamos pensar na IA como uma coautora\", afirma Dani Rodrik, de Harvard, embora ainda demore até que a economia possa dispensar completamente os coautores humanos. \"Ainda há muita incerteza sobre quais são os modelos corretos, como extrapolar a partir das evidências e qual é o enquadramento adequado para a pesquisa.\"\nKeynes concordaria. Um economista de primeira linha, observou ele, \"deve ser matemático, historiador, estadista, filósofo... Deve compreender símbolos e se expressar por palavras. Deve contemplar o particular em termos do geral e transitar entre o abstrato e o concreto no mesmo movimento do pensamento\". Talvez ainda demore até que a IA atenda aos critérios de Keynes. Mas, como o próprio economista também observou, poucos seres humanos conseguem fazê-lo."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Queda nos preços dos combustíveis traz alívio a motoristas e bancos centrais",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/11/28/queda-nos-precos-dos-combustiveis-traz-alivio-a-motoristas-e-bancos-centrais.ghtml",
+   "resumo_original": "Trânsito na Bush Street em São Francisco, às vésperas do Dia de Ação de Graças.",
+   "data": "2026-11-28T11:49:21-03:00",
+   "texto": "Os motoristas americanos escaparam dos preços recordes da gasolina ao pegar a estrada no feriado de Ação de Graças, na última quinta-feira, com o valor do galão recuando para perto de US$ 3,50. O cenário é semelhante em outras partes do mundo. Na Europa, os preços nos postos caíram 15% após nove semanas consecutivas de queda. Os preços também recuam em países da Tailândia à Malásia. Até o diesel reverte uma trajetória de alta quase ininterrupta desde o início da guerra no Irã.\nCom queda nos combustíveis: IPCA-15 fica em 0,22% em novembro, bem abaixo do previsto, apesar da alta dos alimentos No Brasil: Governo renova subsídio do diesel por mais um mês\nÉ mais uma guinada brusca no mercado de petróleo , abalado por interrupções no fornecimento do Oriente Médio e por ataques ucranianos a instalações russas de processamento. Juntas, as duas guerras elevaram o custo de vida no mundo e provocaram uma onda de altas de juros que ajudou a interromper a trajetória de valorização das bolsas.\nNas últimas semanas, porém, aumentou o fluxo de derivados de petróleo pelo Estreito de Ormuz, o que trouxe volumes adicionais importantes para o mercado. Refinarias de outras regiões têm operado em ritmo acelerado para compensar a escassez de oferta. Ao mesmo tempo, a demanda despencou. A Agência Internacional de Energia (AIE) estima que o consumo caia quase 3 milhões de barris por dia neste ano.\nNovas liberações de estoques de emergência pelos países membros da AIE também ajudam a aliviar a pressão sobre os preços dos combustíveis. Países europeus devem colocar no mercado pelo menos 15 milhões de barris de diesel entre o início de novembro e o fim de fevereiro, segundo a agência, que tem sede em Paris.\nEsses fatores, em conjunto, aliviaram a pressão dos custos que provocou protestos na França e na Itália e contribuiu para as pesadas perdas dos republicanos nas eleições legislativas de meio de mandato nos Estados Unidos. A economia global ganhou algum fôlego, mas as perspectivas seguem incertas diante das tensões provocadas pelas guerras.\n— O que determina, em última instância, esses movimentos são acontecimentos no mundo, que são imprevisíveis por natureza — disse o presidente do Banco da Inglaterra, Andrew Bailey, a parlamentares britânicos nesta semana. — Se os preços atuais se mantivessem onde estão, o pico da inflação seria, por efeito direto, mais baixo — acrescentou, referindo-se aos preços do petróleo e do gás natural.\nOs primeiros sinais desse alívio apareceram na sexta-feira, quando a inflação na França e na Espanha desacelerou bem mais do que o previsto, com a redução das pressões dos preços da energia. A inflação francesa ficou cerca de 0,4 ponto percentual abaixo da mediana das projeções de analistas consultados pela Bloomberg.\nUm modelo da Bloomberg Economics indica que uma queda de US$ 20 no preço do barril de petróleo bruto poderia reduzir o índice de preços ao consumidor dos Estados Unidos em cerca de 0,4 ponto percentual. Nos últimos meses, porém, os dirigentes dos bancos centrais têm se concentrado em outro indicador de pressão inflacionária, conhecido como crack spread.\nVeja também: Raízen avalia venda de sua divisão de distribuição de combustíveis, diz Rubens Ometto\nEsses indicadores medem a diferença entre o preço do petróleo bruto e o dos combustíveis e permaneceram elevados durante boa parte do ano. Nas últimas semanas, essa diferença diminuiu. Na Europa, a gasolina é negociada com o menor prêmio sobre o petróleo bruto desde 2023. Nos Estados Unidos e na Ásia, os prêmios equivalentes da gasolina e do diesel estão nos menores níveis em vários meses.\nOs preços estão recuando na reta final do ano, mas ainda há risco de novas altas em 2027. As margens elevadas incentivaram as refinarias a produzir o máximo possível de combustíveis, o que levou muitas a adiar manutenções programadas. Alguns analistas alertam que isso pode provocar interrupções na produção maiores que o habitual, aumentando o risco de novos picos de preços em períodos de demanda sazonalmente alta.\n— Os próximos 40 dias serão deflacionários, sobretudo para a gasolina — disse Tom Kloza, principal assessor de energia da Gulf Oil, em entrevista à Bloomberg TV. — Mas é preciso ficar de olho em 2027. As condições para a próxima alta da gasolina, e talvez também do diesel, começaram a se formar nas últimas semanas.\nBoa parte do que acontecerá depende da situação em Ormuz, onde os ataques se intensificaram neste mês, embora o fluxo de combustíveis continue. Nos primeiros 15 dias de novembro, cerca de 5,3 milhões de barris de combustíveis por dia saíram do Oriente Médio, tanto pelo estreito quanto por portos fora dessa passagem. O volume está cerca de 30% abaixo do nível anterior à guerra. Durante o verão no Hemisfério Norte, a queda era de aproximadamente 50%.\nRefinarias fora das zonas de conflito também ampliaram a produção. Na semana passada, as da costa americana do Golfo do México processaram um volume recorde de 9,8 milhões de barris de petróleo bruto por dia. Instalações em seis estados do sul dos Estados Unidos processaram aproximadamente o mesmo volume que todo o Oriente Médio processaria em condições normais.\nA demanda segue incerta, após registrar neste ano a maior queda desde a pandemia, em 2020. Os compradores passaram boa parte do ano sob pressão, e a recente baixa dos preços já dá sinais de reanimar o consumo.\nNa Europa, as negociações de óleo para aquecimento na Alemanha ganharam ritmo depois que consumidores adiaram as compras durante boa parte do ano por causa dos preços altos. À medida que o combustível fica mais barato, a retomada das compras pode limitar novas quedas nos preços.\n— Os motoristas vão ficar aliviados ao saber que o preço da gasolina caiu — disse Simon Williams, responsável por políticas públicas da associação britânica de motoristas RAC. Ele acrescentou que, no Reino Unido, abastecer um carro de passeio custa £ 9 a menos (US$ 11,82) do que no início de outubro.\nCom a queda recente do petróleo, disse Williams, a expectativa é de novas reduções nos preços dos postos do país."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo renova subsídio do diesel por mais um mês",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/11/28/governo-renova-subsidio-do-diesel-por-mais-um-mes.ghtml",
+   "resumo_original": "Caminhão abastece com diesel em posto no Rio de Janeiro",
+   "data": "2026-11-28T09:52:42-03:00",
+   "texto": "O governo renovou por mais um mês a subvenção do diesel de R$ 2,12 por litro. A portaria foi publicada pelo Ministério da Fazenda na sexta-feira. A política tem custo de até R$ 10,5 bilhões por mês.\nDurante a semana, o ministro do Planejamento, Bruno Moretti, havia afirmado que o custo do subsídio tem rodado entre R$ 8 bilhões e R$ 10 bilhões.\nA subvenção do combustível está em vigor desde o início do ano, com diferentes valores, devido ao salto do petróleo no mercado internacional por causa da guerra no Oriente Médio.\nMoretti disse ainda que o governo tem a perspectiva de rever aos poucos a política, considerando uma expectativa que os preços da commodity melhorem.\nAs políticas de mitigação dos preços de combustíveis já impactaram negativamente as contas públicas em cerca de R$ 75 bilhões este ano, dos quais R$ 65 bilhões referem-se às subvenções, principalmente do diesel, e o restante às desonerações de impostos.\nEm nota sobre a portaria, o Ministério da Fazenda disse que a prorrogação é justificada pelas restrições do mercado internacional.\n“A prorrogação é justificada pela persistência de restrições no mercado internacional de combustíveis e seus efeitos particularmente relevantes para o óleo diesel. No Brasil, mais de 25% do consumo doméstico de diesel é atendido por importações, o que eleva a exposição do país às condições externas. A manutenção da subvenção busca atenuar a transmissão dessas pressões aos preços domésticos e contribuir para a estabilidade do abastecimento e para a redução dos impactos sobre os custos de transporte e produção”, afirma."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Tribunal Internacional rejeita pedido argentino para bloquear exploração de petróleo nas Malvinas",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYnB0MnozOGswaWI3dXdrWXdPanQwcnRBci1mWTkzdTZidW5henZONG9Jb1MwOFlmN05vZzFtQnhfYkYzQkVFS202bVhDa3g5SDl2NHpSY0tESFpwd0JvYWZiRlJ0WnhQQU9Ic0Fmdk5kMF8xSzFTZnM3M0NiWldkUnMtcmt0ekF2czhhcXJMYUc5YkllQnBnYkFuSTJva3l1Ul9fd3dHWVM5TDdETlNzVXNTRUg5ZmpmajA0NzFwN3hzaGJFS1BFQWVpY1JhWUtITG5Ea1VR0gHbAUFVX3lxTE5BWkw0ZjVBZnJIUzVDTEZVNjB0TnJUOVdXc3BIUUh5UDNiUkZDR1FOSm5GY2RMMkUzaFE5Y2NxX0NWYU4xTmpvLTlaNjdCbDl2REVlS0V2VE9KQmVoUnFtS1F2VzVlYWlzREt1b3AwdGhxYmt5LVAwMTY5bFlXSGI1X09mV3RIRFVIYnBCeGlFZl84N3IwbHAyb2VHX2FpRklYZVFRLUNNc1d1OWR4T21tQlh3THpmLTY0NnZPemxmWDRIZ2dNdTU0NXk2Tk9VNHFfbjVnUHQtclhpMA?oc=5",
+   "resumo_original": "Tribunal Internacional rejeita pedido argentino para bloquear exploração de petróleo nas Malvinas Estadão",
+   "data": "2026-11-28T11:06:57-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "O SDLG Group realiza o lançamento de novos produtos de equipamentos de mineração em Xangai.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbHZsTXdoQnViZ0JoWlh6Q09oRE8zVTdsSGlGR0Z3MDVDaFhFdUdhU2NLYnlYT0U3bVNRZ3ltb3A4N2lGa0F5YU1LQWpiWHoyZlI1MnRFeXFIalBoTjRwOGFrNXhycDVwMEoyU0FCQTVaRGtFNW4wM2p6TzRaRU9QbE9Zd21kMmFqTFloNm9ZUHlqRXNZdnJXUjU2MWppamlweHNLeXJDN1FXeTZQZ0Jpc000anktVHBEQjNHUDlpSVA3cnlHWHMwcmtWeWNibXIxUWN4ZEQyS01odVluR1dJSGRpUUxkVThoa0JkT2I3Mkg?oc=5",
+   "resumo_original": "O SDLG Group realiza o lançamento de novos produtos de equipamentos de mineração em Xangai. Estadão Blue Studio",
+   "data": "2026-11-28T14:37:34-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Siderurgia, mineração e papel & celulose: o que esperar dos setores que movimentam a economia global",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaDFiSDJwS0Nac2oxSTdFZjgxTUJFbjZDdnhzaG82Y0FCR2o1WERYMFpveGlpWGFENjFUUGw2R1Y2ZG96aVVvak8xc2NmYU5HUUhxVllrc1NrclJZX19iZnFtazJwU3hhWFdlNWtBR1pvN29XVkdPSlQzZXpQUWVocWh1bHdrLTRFMVZjcDN4ZlB2bnJBSWFaU2JGQTZKdlBMNzZXVllRMVA4d0hmWlAzWlR5UGE0VXdYXy14cW5kcXBkQXJFbUxZdnIxYU1tZ08tcF8wMFBoRk5UVlR3cV95TkJrdk1rYVhtMFdhZlFYRQ?oc=5",
+   "resumo_original": "Siderurgia, mineração e papel & celulose: o que esperar dos setores que movimentam a economia global Estadão",
+   "data": "2026-11-28T19:35:13-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Opinião | Mais concorrência, menos conveniência? O consumidor negligenciado na regulação digital",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmxNM1BhTHhzb1AxbE5Jb21uRmxXajJ5M0JLb0tMRGhJRUY5aC01NU1WRm8xdmNWMlBJa3pfbWZELUVxN0R5X0gtS3pDZnJqb1ZXNTU4NnoxSVdaVVRoaGVnN0s2ZDZsV2FDSXU5YlY3b2VqSXBsZGY5UGk2dkVoMG4xdkN1QVBCeGlYRzBKWXVWMnRPUS01Y1dVcnZPaTB2UDMtWDRMRWVZR25NODZTSWtLdi00NVpHLXNyVTQtWG92aVdtR3dhNTM2dzU5OUU?oc=5",
+   "resumo_original": "Opinião | Mais concorrência, menos conveniência? O consumidor negligenciado na regulação digital Estadão",
+   "data": "2026-11-28T03:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Ônibus Mercedes-Benz poderão rodar com baterias blade da BYD fabricadas no Brasil em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVVKMzhleWpJamxTSkVKd09IbjFhOHNJZmVrb0c3UGpVSndhb2pRYnRWVXcyUE1LTDZud3lRemx0Wi1KUjNrazRwWTNLeC1kZmRGR1ctZ181bXQ5MnRiVjVETTEwOWNwVldEWkt4aENQX3E2cWdKQV9hRTBuYzFIOEFRTTJHZmt2RGM1VVNhQWNFSHoxUzE0dXZfTVpuZVR1VjlpLWVadmkwcl9oTG13cUltSXIwYXRhdjJaamt3V0JvMjRGazJoU1h6Q0lJcXUzZ2JvXzF3QThxd9IB3wFBVV95cUxONnRSNmJrS3VLVnp5VnlVNEtfT1FFSDZ0SUtVZ0lIWGZnQVA3Y2pJbXJqTjFPMF9QalY4bmJfZEdLQUttb29hcmVsNXdNejFuNlVKaXlDeXBJODhhaWxjaXU3bTZqcUpKckNGb0wtbGVoN1E5S2lqYmlWRGp1cl9iQnFCOWJxd3dENnl5VHZxTmxRaUx1Z3NaOFNrUjlBdF9XeWFHZG04QWl5TE1SMldNU3VUcy12cWUxN1dibXlCQVNVSlRmMzJCVkhZSUlrSXZidk1oOHZJTDJzQ0g2b2c4?oc=5",
+   "resumo_original": "Ônibus Mercedes-Benz poderão rodar com baterias blade da BYD fabricadas no Brasil em 2027 Estadão",
+   "data": "2026-11-28T11:30:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Tecon Suape tem queda de 32% na movimentação e acusa APM de concorrência desleal",
+   "link": "https://movimentoeconomico.com.br/geral/redacao/2026/11/28/tecon-suape-tem-queda-de-32-na-movimentacao-e-acusa-apm-de-concorrencia-desleal/",
+   "resumo_original": "Thomas Lima, presidente do Tecon Suape, gravou uma entrevista para o podcast Papo de Negócio do Movimento Econômico",
+   "data": "2026-11-28T08:18:31-03:00",
+   "texto": "A entrada em operação do Terminal de Uso Privativo (TUP), da APM Terminal, em Suape está provocando uma disputa acirrada por cargas que pode complicar a situação do terminal público de Suape. Quem afirma é o CEO do Tecom Suape, Thomas Lima. Ele calcula que essa disputa deve provocar uma redução expressiva na movimentação do Tecon. Lima estima fechar 2026 com cerca de 610 mil TEUs movimentados, ante 700 mil TEUs em 2025, sem considerar as remoções realizadas a bordo dos navios. Se o impacto registrado desde setembro for anualizado, o CEO calcula que o volume do Tecon poderá ficar entre 31% e 32% abaixo do registrado em 2025 no próximo ano.\nEm entrevista ao podcast Papo de Negócios, do Movimento Econômico , Thomas atribuiu a redução principalmente à transferência de cargas para o TUP, após a  Aliança Navegação e Logística trocar um terminal pelo outro. A Aliança pertence ao Grupo Maersk, o mesmo da APM Terminals. O executivo argumenta que o cenário de Suape é diferente de grandes complexos portuários, como Santos, por haver menos carga e menor oferta de armadores e serviços concorrentes.\n“Basicamente, eles estão transferindo cargas daqui para ali, porque são donos dos navios, donos das linhas”, afirmou. Segundo ele, o problema se agrava justamente porque o operador do terminal privado também integra a Maersk, grupo que atua na navegação. Na avaliação do CEO, não há atualmente demanda suficiente no complexo para sustentar a expansão dos dois terminais sem redistribuição das cargas existentes. “A gente não é contra o TUP; a gente é contra concorrência desleal”, disse.\nThomas sustenta que a análise da competitividade dos dois terminais não pode considerar apenas o THC, tarifa relacionada à movimentação dos contêineres. Ele reconhece que o Tecon possui o THC mais elevado, mas associa parte desse custo ao peso da outorga paga ao governo de Pernambuco e afirma que, quando armazenagem e outros serviços entram na conta, o terminal pode ser mais barato para determinados importadores.\nSegundo o executivo, a armazenagem praticada pelo Tecon é inferior à do TUP em algumas operações. Por isso, defende que a comparação seja feita pelo custo logístico total e não apenas por uma tarifa isolada.\nParte da pressão sobre os custos atuais, segundo Thomas, está relacionada à diferença entre a movimentação projetada quando o terminal foi licitado e o volume efetivamente alcançado por Suape.\nO contrato do Tecon é de 2001 e teve como referência um Estudo de Viabilidade Técnica, Econômica e Ambiental (EVTEA) elaborado para embasar a licitação. Thomas afirma que, nos primeiros anos, a movimentação ficou acima das projeções, acompanhando um período de forte crescimento da economia pernambucana. A trajetória mudou posteriormente, com a desaceleração econômica e os impactos sobre empresas instaladas no entorno do complexo.\n“Hoje o volume deveria ser, pelo EVTEA, três vezes maior do que o volume que a gente faz aqui no porto”, afirmou, esclarecendo que a comparação considera a movimentação de Suape como um todo, sem divisão entre os terminais.\nA perda de cargas de frutas do Vale do São Francisco para outros portos é usada por Thomas como exemplo das oportunidades perdidas por Suape. Thomas afirma que o exportador nem sempre consegue escolher livremente o terminal de embarque, porque precisa acompanhar as escalas oferecidas pelos armadores. “O exportador é obrigado a colocar o contêiner dele onde o navio vai atracar”, disse. Para o CEO, quando se considera o custo total da logística, o transporte terrestre adicional pode superar a diferença de tarifas portuárias.\nNa tentativa de recuperar essa carga, o Tecon zerou a cobrança de armazenagem para frutas destinadas à exportação. A medida surgiu de uma provocação do presidente do Porto de Suape, Armando Monteiro Bisneto, para que o terminal apresentasse uma ação capaz de estimular o retorno dos produtores.\n“Zeramos a armazenagem da fruta, independentemente do tempo. Fruta de exportação não paga armazenagem aqui dentro”, afirmou Thomas. Segundo ele, a medida começou a valer há cerca de três meses.\nOutro efeito apontado pelo CEO está na mão de obra. Thomas afirma que quase 100 profissionais do Tecon foram contratados pelo grupo concorrente, incluindo trabalhadores das áreas de planejamento e operação. Isso afetou bastante a operação.\nE, segundo ele, para complicar ainda mais o cenário, o processo de reposição é mais demorado no terminal público porque determinadas vagas precisam ser inicialmente disponibilizadas por meio do Órgão Gestor de Mão de Obra (OGMO), além da necessidade de treinamento e certificação dos novos funcionários. O custo desse processo é estimado pelo executivo em cerca de R$ 10 mil por trabalhador.\nThomas informou que o Tecon está trabalhando temporariamente com um quadro de pessoal acima do necessário para compensar a menor experiência de parte dos novos contratados. Mas admitiu que, se a perda de cargas continuar e a produtividade dos novos profissionais avançar, haverá necessidade de redução da equipe.\n“Se a gente continuar perdendo carga, certamente vai ter que ter corte”, afirmou. “O que nos deixa insatisfeitos é a concorrência desleal, o abuso de posição dominante, o self-preference”, completou."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Argentina perde tentativa de impedir exploração de petróleo nas Malvinas",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0dpam1qcWpjT3VaSnV2c29neXNIN0xqUWI0SHdPR2ItOTJZeE8zX1R1cGZ0WFFuOWVBc19pZDhneEJqOGJ0b3JvUlBOa3NTY281LXBXRWEwUnhjSENSYk1FQVBmNE1USVhGOUFiQnUweWVTbDNNc1M1QXZVT2poUzdGYnUwTWpGYmw3cVZybzlIcllIemtzN3lZS3dHNzJkWDhoZ0txUEJGWnY1UVpqT1JPaUEyZlE?oc=5",
+   "resumo_original": "Argentina perde tentativa de impedir exploração de petróleo nas Malvinas CNN Brasil",
+   "data": "2026-11-28T13:43:43-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Nova onda de tensão no Oriente Médio freia queda do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONE1wTmZINkZ6WV9jSkNmUk03alFPQUl6SzEydG1qNFVhS3U2aEs3YnJSUVpSTVFTdHVqOXJ6dWl5OE1WRTZ1a0gyWXlJd2llNllhVXp3RGRFb0NmMUtVVExnTDdSYlhhajE1NWpjN1I5OHp3dEFxYTA3czhtdWxwYXBZR2paVndfSENPb0ZIdThSX0pIdllzb2FFX19VNlFMcWM0QkNMVlV5c1lBaEVjQ1JLdw?oc=5",
+   "resumo_original": "Nova onda de tensão no Oriente Médio freia queda do petróleo CNN Brasil",
+   "data": "2026-11-28T01:15:40-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Fazenda prorroga subvenção de R$ 2,12 ao diesel por mais 30 dias",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQVZVekFHeC10dUo0N0w5LTlCQlJncTRxSXJnUERzdzk0N25uWUJzNEgxRm94Ym1qVkxxVEx6S3UwTGdKUGFaUnozcUFLNGs4ZHlsOHFNd1B0QnZ3Z0l2dUpyTDhmVGFKUXJxUzRUMjlyLU9ybjZwSU1SSTZZdlQzcVhQYmVQWktCWEZOT19hVmRBUnNJbVdPYmcwdGQ5b1dLNWlDYW1DaTlsR0tVUGhCMUxjSzBJQQ?oc=5",
+   "resumo_original": "Fazenda prorroga subvenção de R$ 2,12 ao diesel por mais 30 dias CNN Brasil",
+   "data": "2026-11-28T10:05:03-03:00"
+  }
+ ]
+}
