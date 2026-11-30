@@ -1,0 +1,69 @@
+{
+ "cabecalho": "Segunda-feira. 14 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   5,
+   11
+  ],
+  "titulo": "Leilões de baterias chegam à semana decisiva",
+  "texto": "Os primeiros leilões de reserva de capacidade para baterias do país estão marcados para 2 e 4 de dezembro. O de 2/12 é exclusivo para sistemas com conteúdo local nos critérios do BNDES; o de 4/12 não exige nacionalização. A Justiça Federal do DF negou, em 25/11, o pedido de suspensão, e o rateio do encargo entre geradores e consumidores segue em debate no Congresso e no STF. Na quinta (26/11), o CMN reduziu para 3% ao ano o custo do Fundo Clima para baterias nacionais."
+ },
+ "itens": [
+  {
+   "ids": [
+    5,
+    11
+   ],
+   "titulo": "Leilões de baterias de 2 e 4 de dezembro avançam, ainda com disputa sobre quem paga o custo",
+   "resumo": "Inédito no país, o certame chegou à Justiça e ao Congresso pela divisão do encargo; transmissoras se afastam pela regra de compartilhamento de receita."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Consultoria defende incluir mais setores industriais nos próximos leilões de gás da União",
+   "resumo": "Primeiro leilão da PPSA, em 22/10, negociou 1,1 milhão de m³/dia para entrega de março a dezembro do ano que vem; celulose, refino independente, automotivo e alimentos poderiam entrar."
+  },
+  {
+   "ids": [
+    4,
+    13
+   ],
+   "titulo": "Opep+ deve manter a produção inalterada no 1º trimestre; disputa por petróleo entre Iraque e Curdistão",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "Entidades manifestam apoio a nome para o comando da ANM",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3
+   ],
+   "titulo": "Mais de 300 instituições protestam contra a flexibilização das regras das agências reguladoras",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    2,
+    8,
+    9,
+    10,
+    12
+   ],
+   "titulo": "Mineração: balanço social, furtos de cobre no Japão, manganês no Amapá, perspectivas para siderurgia",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    6,
+    7
+   ],
+   "titulo": "Outras: uso do 13º salário; presidente da Petrobras na Bolsa de Nova York",
+   "resumo": "Resumo indisponível; veja o link."
+  }
+ ]
+}
