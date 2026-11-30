@@ -696,8 +696,8 @@
     "id": "2026-11-30-instagram-escritorio-reel-1",
     "rede": "instagram-escritorio",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/DgW-RqIq_6Y/",
     "erro": "",
     "quando": "2026-11-30T08:26:39.000Z"
   },
@@ -705,8 +705,8 @@
     "id": "2026-11-30-linkedin-escritorio-reel-1",
     "rede": "linkedin-escritorio",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533084354420465664",
     "erro": "",
     "quando": "2026-11-30T08:26:44.000Z"
   },
@@ -714,8 +714,8 @@
     "id": "2026-11-30-instagram-ronald-reel-1",
     "rede": "instagram-ronald",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/DgW-THphdXO/",
     "erro": "",
     "quando": "2026-11-30T08:26:50.000Z"
   }
