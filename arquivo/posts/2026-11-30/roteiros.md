@@ -12,5 +12,5 @@ Eu acompanho e conto aqui o resultado.
 Trocar informações sobre salários com o RH do concorrente pode virar caso no Cade.
 Na semana passada, a Superintendência-Geral do Cade recomendou condenar 25 empresas da área de saúde. Segundo a investigação, profissionais de RH trocavam dados de salários e benefícios em um grupo e chegaram a alinhar um teto para reajustes negociados com sindicatos.
 É o primeiro caso desse tipo concluído pela Superintendência. O Tribunal do Cade ainda vai julgar.
-O recado para as empresas: pesquisa salarial precisa de cuidados, como dados agregados, antigos e organizados por terceiros, sem identificar quem paga o quê.
+A investigação começou com um acordo de leniência em 2019. Sete empresas fecharam acordos com o Cade, com recolhimento de mais de 60 milhões de reais.
 Fonte: Cade, nota de 25/11.
