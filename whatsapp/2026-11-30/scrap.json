@@ -1,0 +1,373 @@
+{
+ "data": "2026-11-30",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 7,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 81,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 3,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Oito entidades manifestam apoio a Pedro Guerra para comando da ANM",
+   "link": "https://agenciainfra.com/blog/oito-entidades-manifestam-apoio-a-pedro-guerra-para-comando-da-anm/?utm_source=rss&utm_medium=rss&utm_campaign=oito-entidades-manifestam-apoio-a-pedro-guerra-para-comando-da-anm",
+   "resumo_original": "da Agência iNFRA Oito entidades ligadas ao setor de mineração enviaram ofícios ao presidente Luiz Inácio Lula da Silva manifestando apoio à eventual indicação de Pedro Guerra, atual chefe de gabinete da Vice-Presidência da República, para o cargo de diretor-geral da ANM (Agência Nacional de Mineração). As manifestações ocorrem em meio à intensificação das negociações […] O post Oito entidades manifestam apoio a Pedro Guerra para comando da ANM apareceu primeiro em Agência iNFRA .",
+   "data": "2026-11-29T14:42:54-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "THYMOS ENERGIA DEFENDE AMPLIAÇÃO DE SETORES INDUSTRIAIS NOS PRÓXIMOS LEILÕES DE GÁS DA UNIÃO",
+   "link": "https://petronoticias.com.br/thymos-energia-defende-ampliacao-de-setores-industriais-nos-proximos-leiloes-de-gas-da-uniao/",
+   "resumo_original": "A inclusão de novos segmentos industriais nos próximos leilões de gás natural da União pode ampliar o acesso das empresas a condições mais competitivas de fornecimento. Na avaliação da Thymos Energia, setores como celulose, refino independente, automotivo e alimentício poderiam ser contemplados em futuras edições. A consultoria também aponta a necessidade de rever a distribuição […]",
+   "data": "2026-11-30T04:00:05-03:00",
+   "texto": "A inclusão de novos segmentos industriais nos próximos leilões de gás natural da União pode ampliar o acesso das empresas a condições mais competitivas de fornecimento. Na avaliação da Thymos Energia, setores como celulose, refino independente, automotivo e alimentício poderiam ser contemplados em futuras edições. A consultoria também aponta a necessidade de rever a distribuição dos volumes disponibilizados para atender melhor à demanda dos diferentes grupos de consumidores.\n“ Um próximo leilão pode abrir espaço para mais setores. Há indústrias interessadas em comprar esse gás que ainda não puderam participar. Ampliar esse acesso é uma oportunidade para as próximas edições ”, afirma a gerente de Gestão e Consultoria em Gás e Biometano da Thymos Energia, Jamille Moreira.\nA análise considera os resultados da primeira edição do leilão promovido pela Pré-Sal Petróleo (PPSA), em 22 de outubro. O certame negociou 1,1 milhão de metros cúbicos diários de gás natural, com entrega prevista para o período entre março e dezembro de 2027. Participaram da disputa empresas dos setores ceramista, vidreiro, de fertilizantes, químico e petroquímico, além de siderurgia, metalurgia e mineração.\nSegundo a Thymos Energia, os clientes assessorados pela consultoria conseguiram adquirir as quantidades desejadas, com preços inferiores aos tetos estabelecidos previamente para cada companhia. Na definição desses limites, foram considerados os valores dos contratos vigentes, as projeções de preços e as despesas adicionais relacionadas ao fornecimento.\nOutro aspecto que, na visão de Jamille, merece atenção nas próximas rodadas é a distribuição da oferta entre os segmentos participantes. Para ela, conhecer previamente o número de empresas interessadas e suas respectivas necessidades de consumo pode contribuir para uma alocação mais equilibrada dos volumes. “ É importante avaliar quantas empresas pretendem comprar e de quanto gás elas precisam. Isso ajuda a definir a oferta de forma justa para cada grupo e a criar mais oportunidades de contratação ”, explica.\nEnquanto novas edições são discutidas, as companhias que participaram do primeiro leilão precisam avançar na etapa de formalização dos negócios e organizar suas estratégias de suprimento para 2027. A entrega da documentação deve ser concluída até 27 de novembro, enquanto a assinatura dos contratos está prevista para ocorrer até 4 de dezembro. Como o início do fornecimento está marcado para 1º de março, será necessário buscar alternativas para garantir o abastecimento durante janeiro e fevereiro.\nA avaliação econômica das propostas também deve considerar os encargos adicionais envolvidos na aquisição do combustível. No modelo de contratação indireta, o consumidor precisa selecionar um comercializador contraparte, responsável por viabilizar a movimentação do gás pela rede de transporte. A remuneração desse agente representa um custo que deve ser incorporado à análise antes da decisão de compra.\n“ O preço obtido no leilão é uma parte da conta. A empresa deve considerar quanto vai pagar para receber esse gás e comparar o custo total com suas alternativas de fornecimento. Esse cuidado orientou as estratégias dos clientes que assessoramos ”, diz Jamille.\nA indexação dos preços é mais um fator relevante para o planejamento das indústrias. O gás negociado no certame tem como referência o Henry Hub, indicador do mercado norte-americano de gás natural. Por outro lado, boa parte dos contratos praticados no Brasil utiliza o Brent, cotação internacional do petróleo. Como os dois referenciais podem apresentar comportamentos distintos, os compradores precisam avaliar os impactos dessas variações durante a vigência dos contratos e definir estratégias adequadas de proteção.\nA duração dos acordos também aparece entre os pontos que podem ser aprimorados nas próximas edições. Na avaliação da executiva, prazos mais extensos favoreceriam a previsibilidade para os consumidores industriais, contribuindo para o planejamento da produção e dos custos. A divulgação antecipada do calendário dos leilões também permitiria às empresas organizar documentos, garantias e estratégias comerciais com maior antecedência.\n“ Contratos mais longos dariam mais previsibilidade às indústrias e facilitariam o planejamento da produção e dos custos que é o que promete ser o leilão estruturante. Além disso, para o consumidor, conhecer com antecedência o calendário dos leilões também ajuda a preparar a documentação, as garantias e a estratégia de compra para o próximo ciclo ”, avalia Jamille.\nMesmo diante das oportunidades de melhoria, a gerente considera positiva a estreia do modelo de comercialização e acredita que a experiência poderá orientar o desenvolvimento dos próximos certames. “ A primeira edição mostrou que existe uma alternativa competitiva de compra. O próximo passo é ampliar o acesso e aproveitar essa experiência para aperfeiçoar os futuros leilões. Para as empresas, o ganho depende de uma contratação que considere suas necessidades e todos os custos do fornecimento ”, conclui.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O BALANÇO SOCIAL DO SETOR MINERAL NO BRASIL APONTA LUCROS SUPERIORES A R$ 4 BILHÕES E AINDA COM MUITO ESPAÇO PARA CRESCER",
+   "link": "https://petronoticias.com.br/o-balanco-social-do-setor-mineral-no-brasil-aponta-lucros-superiores-a-r-4-bilhoes-e-ainda-com-muito-espaco-para-crescer/",
+   "resumo_original": "A produção de dados por meio de levantamentos geológicos, geoquímicos e geofísicos, além de estudos sobre recursos minerais, contribuem para ampliar a atratividade de investimentos do setor mineral, gerando impacto econômico significativo. De acordo com dados do Balanço Social de 2025 do Serviço Geológico do Brasil (SGB), o conhecimento geológico e de recursos minerais gerou […]",
+   "data": "2026-11-29T13:00:26-03:00",
+   "texto": "A produção de dados por meio de levantamentos geológicos, geoquímicos e geofísicos, além de estudos sobre recursos minerais, contribuem para ampliar a atratividade de investimentos do setor mineral, gerando impacto econômico significativo. De acordo com dados do Balanço Social de 2025  do Serviço Geológico do Brasil (SGB), o conhecimento geológico e de recursos minerais gerou lucro social de cerca de R$ 4 bilhões. Esse valor inclui a arrecadação de tributos pela União por meio da Compensação Financeira pela Exploração Mineral (CFEM) e da Taxa Anual por Hectare (TAH), devidos por empresas de mineração, que se beneficiam de dados e produtos disponibilizados pelo SGB. O resultado revela a importância do trabalho do SGB na execução de levantamentos geológicos, geoquímicos e geofísicos, e na identificação de áreas com maior potencial para ocorrência de depósitos minerais, diminuindo o risco exploratório, fomentando novos investimentos, que impactam a arrecadação de tributos e impostos. Segundo dados do Instituto Brasileiro de Mineração (IBRAM), em 2025, o setor mineral brasileiro teve faturamento anual de cerca de R$ 299 bilhões, o que resultou na arrecadação de impostos e tributos na ordem de R$ 103 bilhões. Entre os impostos e tributos estão a CFEM, que somou cerca de R$ 8 bilhões e a Taxa Anual por Hectare (TAH) com arrecadação de R$ 169 milhões. Essa arrecadação se reverte em desenvolvimento econômico e social para o país. O SGB executou, em 2025, mapeamento geológico em uma área de 77 mil km², e levantamentos geoquímicos em 84 mil km² e aerogeofísicos em 12,4 mil km², superando as metas anuais previstas no Plano Plurianual 2024-2017 do Governo Federal, o que levou a estimativa de lucro social de mais de R$ 3 bilhões, calculado a partir do Índice de Atratividade de Investimento.\nA transferência para a iniciativa privada dos depósitos de fosfatos de Patos de Minas (MG) e de carvão de Grande Candiota (RS), que hoje encontram-se em fase de produção, resultou na geração de empregos, renda e arrecadação da CFEM. Em 2025 os repasses para os municípios, estados e união somaram quase R$ 5 milhões. A Declaração de Investimentos em Pesquisa Mineral (DIPEM) das empresas detentoras dos direitos minerários dos depósitos de Palmeirópolis (TO), Bom Jardim (GO), Agrominerais de Aveiro (PA) e Fosfato de Miriri (PB/PE), vinculados ao Programa de Parcerias de Investimentos (PPI) do Governo Federal, somaram mais de R$ 4 milhões, contribuindo para o fortalecimento da cadeia produtiva mineral e para o desenvolvimento local e regional.\nOs mapas de favorabilidade mineral constituem um produto do SGB voltado à avaliação do potencial mineral, sobretudo para minerais críticos e estratégicos para a transição energética. Esses mapas identificam e hierarquizam áreas com maior probabilidade de ocorrência de depósitos minerais, e são elaborados por meio da integração, processamento e modelagem de dados geológicos, geoquímicos e geofísicos. Os mapas de favorabilidade contribuem para a redução das incertezas, mitigação de riscos e redução de custos exploratórios das empresas de mineração, fomentando novos investimentos em pesquisas mineral. Em 2025 o SGB produziu oito mapas de favorabilidade:\nO retorno financeiro associado aos mapas foram estimados a partir da economia de custos exploratórios, e alcançaram o montante de mais de R$ 472 milhões. Disponibilização de dados geofísicos e geoquímicos. A cessão gratuita de dados aerogeofísicos para subsidiar pesquisas acadêmicas resultou na publicação de 50 trabalhos em 2025, em nível de graduação e pós-graduação, gerando lucro social de aproximadamente R$ 37 milhões. Já com a Base de Dados Geoquímica Exploratória, em que foram disponibilizados 113 mil amostras e 162 mil dados analíticos, o SGB estimou lucro social de R$ 144 milhões.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "SUBIU PARA MAIS DE 300 O NÚMERO DE INSTITUIÇÕES PROTESTANDO CONTRA A FLEXIBILIZAÇÃO NO SENADO DAS REGRAS DE AÇÕES DAS AGÊNCIAS E AUTORIDADES",
+   "link": "https://petronoticias.com.br/subiu-para-mais-de-300-instituicoes-protestando-contra-a-flexibilizacao-no-senado-das-regras-de-acoes-das-agencias-reguladoras/",
+   "resumo_original": "Subiu para 300 o número de instituições que se mobilizaram para assinar uma manifestação contra o Projeto de Lei 2.896/2022. A manifestação ganha força ganha força no Senado com as posições dessas mais de 300 entidades de diferentes setores em defesa da autonomia das agências e autoridades. A ABDAN (Associação Brasileira para o Desenvolvimento de […]",
+   "data": "2026-11-29T04:00:58-03:00",
+   "texto": "Subiu para 300 o número de instituições que se mobilizaram para assinar uma manifestação contra  o Projeto de Lei 2.896/2022. A manifestação ganha força  ganha força no Senado com as posições dessas mais de 300 entidades de diferentes setores em defesa da autonomia das agências e autoridades. A ABDAN (Associação Brasileira para o Desenvolvimento de Atividades Nucleares) integra o movimento e alerta para os impactos que a flexibilização das regras pode trazer à segurança regulatória do setor nuclear brasileiro. O projeto, que teve requerimento de urgência aprovado pelo Senado em 25 de novembro, prevê mudanças nos critérios para indicação de dirigentes das agências e autoridades, incluindo a redução de 36 meses para apenas 30 dias do período de quarentena para pessoas que tenham exercido mandato ou participado de campanhas eleitorais. A tramitação em regime de urgência pode dispensar a análise pelas comissões da Casa, e a votação está prevista para a próxima semana.\nPara a ABDAN, a independência técnica das agências e autoridades não é uma questão meramente administrativa. No setor nuclear, a atuação de um regulador autônomo, especializado e protegido de interferências políticas é um princípio fundamental de segurança, além de condição para a credibilidade internacional do país. O Brasil acaba de consolidar esse modelo com a criação da Autoridade Nacional de Segurança Nuclear (ANSN), responsável pela regulação e fiscalização das atividades nucleares. “Regulação é função de Estado, não de governo. No setor nuclear, essa independência tem uma dimensão ainda mais importante: está diretamente relacionada à segurança das instalações, à proteção da sociedade e à confiança internacional no programa nuclear brasileiro. Não podemos fragilizar as instituições responsáveis por garantir que uma atividade tão estratégica seja conduzida sob critérios técnicos, transparência e rigor ”, afirma Celso Cunha, presidente da ABDAN.\nA entidade também ressalta que a autonomia regulatória é essencial para a previsibilidade dos investimentos em infraestrutura. Dados apresentados pela ABDIB apontam que o Brasil deve registrar cerca de R$ 300 bilhões em investimentos no setor em 2026, dos quais mais de R$ 240 bilhões — aproximadamente 80% — têm origem privada. A avaliação das entidades é que o enfraquecimento das agências pode comprometer a segurança jurídica e a confiança necessárias à continuidade desse ciclo. O manifesto em defesa da independência das agências pede ao Senado a rejeição do PL 2.896/2022 ou, alternativamente, a retirada do regime de urgência e o encaminhamento da matéria às comissões competentes, para permitir uma discussão aprofundada com a sociedade. A mobilização sustenta que a quarentena de 36 meses, prevista na Lei Geral das Agências Reguladoras (Lei 13.848/2019), é uma salvaguarda objetiva para preservar a independência decisória. O manifesto também destaca que a sabatina pelo Senado e as regras de impedimento são mecanismos complementares: um não substitui o outro.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Opep+ deve manter produção de petróleo inalterada no 1º tri de 2027",
+   "link": "https://valor.globo.com/mundo/noticia/2026/11/29/opep-deve-manter-produo-de-petrleo-inalterada-no-1-tri-de-2027.ghtml",
+   "resumo_original": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-11-29T12:47:20-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Análise: Inédito, leilão de baterias avança mesmo marcado por incertezas",
+   "link": "https://valor.globo.com/empresas/noticia/2026/11/29/analise-inedito-leilao-de-baterias-avanca-mesmo-marcado-por-incertezas.ghtml",
+   "resumo_original": "A bola estava cantada: o primeiro leilão de baterias do país seria marcado por impasses até por seu ineditismo. Para ganhar escala e, principalmente, para ser incorporado no Sistema Interligado Nacional (SIN), a tecnologia exigia marco legal e regulamentação própria, além de cavar espaço na já habitual disputa entre fontes de energia. Não sem solavancos, esses temas avançaram, mas o certame foi parar na Justiça por um ponto sensível: quem paga a conta. A disputa também está sendo travada no Congresso Nacional. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéri",
+   "data": "2026-11-29T10:27:06-03:00",
+   "texto": "A bola estava cantada: o primeiro leilão de baterias do país seria marcado por impasses até por seu ineditismo. Para ganhar escala e, principalmente, para ser incorporado no Sistema Interligado Nacional (SIN), a tecnologia exigia marco legal e regulamentação própria, além de cavar espaço na já habitual disputa entre fontes de energia. Não sem solavancos, esses temas avançaram, mas o certame foi parar na Justiça por um ponto sensível: quem paga a conta. A disputa também está sendo travada no Congresso Nacional."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Com juros altos, veja quando vale a pena usar o 13º para amortizar financiamento da casa ou investir",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/com-juros-altos-veja-quando-vale-a-pena-usar-o-13o-para-amortizar-financiamento-da-casa-ou-investir.shtml",
+   "resumo_original": "O pagamento do 13º salário , cuja primeira parcela tem de ser depositada até esta segunda-feira (30), pode ajudar a reduzir a dívida da casa própria ou reforçar os investimentos. A escolha depende dos juros do contrato imobiliário. Leia mais (11/29/2026 - 23h00)",
+   "data": "2026-11-29T23:00:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nO pagamento do 13º salário , cuja primeira parcela tem de ser depositada até esta segunda-feira (30), pode ajudar a reduzir a dívida da casa própria ou reforçar os investimentos. A escolha depende dos juros do contrato imobiliário.\nPara quem financiou o imóvel recentemente, com taxas mais altas, amortizar pode representar uma economia significativa . Já quem contratou crédito em um período de juros menores pode ter vantagem em manter o dinheiro aplicado.\nA regra de ouro para saber qual o melhor uso para o abono de Natal deste ano é comparar o custo efetivo do financiamento —que inclui juros, correção monetária, seguros e tarifas— e o rendimento líquido da aplicação, descontados impostos e taxas.\nSegundo o Radar de Taxas do Financiamento Imobiliário , da MySide, as taxas médias praticadas pelos principais bancos nas modalidades mais acessíveis chegaram a 12,4% ao ano em 2026. Há cerca de cinco anos, estavam próximas de 7,5% ao ano mais a TR (Taxa Referencial, atualmente em 1,96% anual). Quando somados os seguros obrigatórios e as tarifas bancárias, o custo total dos contratos daquela época fica próximo de 9,7% ao ano.\nPor outro lado, aplicações simples de renda fixa, como um CDB (Certificado de Depósito Bancário) que paga 100% do CDI (Certificado de Depósito Interbancário), oferecem um retorno líquido de Imposto de Renda de aproximadamente 11,6% ao ano para prazos superiores a dois anos. No caso de uma LCI (Letra de Crédito Imobiliário) isenta de imposto pagando 90% do CDI, o rendimento salta para 12,3% ao ano.\nO economista Allan Gallo, professor de ciências econômicas da Universidade Presbiteriana Mackenzie, compara os dois caminhos a partir de um financiamento com saldo devedor de R$ 250 mil pela tabela SAC (Sistema de Amortização Constante), juros de 7,5% ao ano e 20 anos restantes —desconsiderando TR, seguros e tarifas, que encarecem a dívida. Nesse cenário, uma amortização de R$ 10 mil reduziria o prazo em cerca de nove meses e proporcionaria economia de aproximadamente R$ 14,2 mil em juros.\nNa simulação, porém, investir os mesmos R$ 10 mil em um CDB e aplicar também o valor das prestações que deixariam de ser pagas no cenário de amortização poderia resultar em um patrimônio maior. Considerando um CDI de 13,65% ao ano durante todo o período, o investimento chegaria a R$ 91,6 mil, ante R$ 63,1 mil no cenário de abatimento da dívida.\n\"Mas isso só acontece porque uma dívida de 7,5% ao ano é barata para esse nosso momento econômico. A amortização só passaria a compensar se o CDI ficasse abaixo de uns 8,8% ao ano durante duas décadas. Quem travou uma taxa assim tem nela um ativo, e não deve ter pressa de abrir mão dele\", afirma Gallo.\nA planejadora financeira Estela Borgheri, da Planejar, calcula que o ponto de equilíbrio gira em torno de 11,6% ao ano de custo total do contrato, o que equivale a uma taxa contratada próxima de TR + 9% ao ano.\n\"Abaixo desse patamar de custo, manter os recursos aplicados em renda fixa gera um ganho real de patrimônio. Mas, para justificar essa escolha, o investimento precisa render pelo menos um a dois pontos percentuais acima do custo do financiamento, garantindo uma margem de segurança caso a Selic caia no futuro\", afirma Estela.\nPara quem contratou crédito imobiliário recentemente ou está em vias de fechar o negócio , reduzir a dívida tende a ser uma alternativa mais competitiva. Com os principais bancos praticando taxas médias de 12% a 13,60% ao ano mais TR , o Custo Efetivo Total (CET) dos novos contratos oscila entre 14,2% e 14,81% ao ano —superando com folga o rendimento líquido da renda fixa.\nAo amortizar, o mutuário deixa de pagar juros sobre a parcela do saldo devedor abatida e pode diminuir o prazo do contrato ou o valor das prestações.\nReduzir o prazo economiza mais juros, porque elimina as últimas parcelas, que acumulariam juros por mais tempo. Reduzir a prestação economiza menos, mas alivia o orçamento já no mês seguinte. Eu escolheria reduzir o prazo quando a parcela atual coubesse com folga no orçamento, abaixo de uns 25% a 30% da renda, e a família tem reserva.\nSegundo dados da proptech MySide, os encargos acessórios, especialmente o seguro de Morte e Invalidez Permanente (MIP), pesam de forma significativa no custo final das parcelas . Como a alíquota do MIP incide sobre o saldo devedor, diminuir a dívida reduz também o custo mensal desse seguro ao longo de todo o contrato.\nEm uma simulação da MySide com um imóvel de R$ 500 mil, entrada de R$ 100 mil e seis meses de financiamento, o saldo devedor seria de R$ 394.285,72. Se o comprador usasse R$ 15 mil para amortizar a dívida, o saldo cairia para R$ 379.285,72.\nCaso optasse por reduzir o prazo do contrato, conseguiria eliminar aproximadamente 15 parcelas e economizar cerca de R$ 44 mil em juros futuros. Se preferisse manter o prazo original e reduzir o valor das prestações, teria uma diminuição inicial de aproximadamente R$ 144 na parcela e uma economia estimada em R$ 22,5 mil em juros.\nNo caso de quem está considerando a renda extra para a entrada no financiamento, Estela simulou a compra de um imóvel de R$ 600 mil financiado em 30 anos pela tabela SAC a TR + 12% ao ano. Ao usar R$ 15 mil do 13º salário para elevar a entrada de R$ 120 mil para R$ 135 mil, a parcela mensal cai cerca de R$ 190.\nCaso essa diferença seja reinvestida na renda fixa, o ganho patrimonial acumulado em dez anos é R$ 5.534 superior ao da opção de deixar os R$ 15 mil aplicados. Segundo a planejadora financeira, se a taxa Selic recuar para 11% ao ano nos próximos anos, a vantagem da entrada maior salta para R$ 9.646, pois a taxa cobrada pelo banco continua fixa no contrato.\n\"Amortizar é um 'retorno' garantido e livre de imposto, enquanto o investimento depende do rumo da Selic —porém, você pode 'travar' em um Tesouro prefixado, por exemplo, que está pagando 15% ao ano, sem risco\", diz Estela.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nAntes de destinar o 13º salário à amortização ou aos investimentos, é preciso avaliar a situação financeira na totalidade. Dívidas com juros elevados, como as do cartão de crédito e do cheque especial, costumam exigir prioridade, assim como a manutenção de uma reserva para despesas inesperadas.\nGallo recomenda que famílias com renda estável mantenham uma reserva equivalente a pelo menos seis meses de despesas. Para quem trabalha por conta própria ou tem rendimentos variáveis, a reserva pode chegar a nove ou 12 meses.\nTambém é importante reservar dinheiro para gastos previsíveis do início do ano , como IPVA, IPTU, matrícula e material escolar. \"Não adianta nada economizar juros no financiamento imobiliário e, seis meses depois, ter que pegar o cheque especial porque surgiu uma despesa fora do radar\", afirma o economista.\nO trabalhador também pode usar o FGTS (fundo de garantia) para amortizar o financiamento ou reduzir prestações, desde que cumpra as regras do fundo. Em geral, o intervalo mínimo para uma nova utilização com essa finalidade é de dois anos, observadas as condições do contrato e do imóvel.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Presidente da Petrobras tocará o sino da Bolsa de Nova York",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/presidente-da-petrobras-tocara-o-sino-da-bolsa-de-nova-york.shtml",
+   "resumo_original": "A presidente da Petrobras , Magda Chambriard, tocará nesta quarta (2) o sino que marca a abertura do pregão da NYSE (New York Stock Exchange, a Bolsa de Valores de Nova York ), em comemoração aos 25 anos da listagem das ADRs (American Depositary Receipts, na sigla em inglês) da petroleira. Leia mais (11/29/2026 - 10h00)",
+   "data": "2026-11-29T10:00:00-03:00",
+   "texto": "Editado por Stéfanie Rigamonti, espaço cobre os bastidores da economia e de negócios. Com Luana Franzão.\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nReceba no seu email as informações exclusivas da coluna Painel S.A.\nA presidente da Petrobras , Magda Chambriard, tocará nesta quarta (2) o sino que marca a abertura do pregão da NYSE (New York Stock Exchange, a Bolsa de Valores de Nova York ), em comemoração aos 25 anos da listagem das ADRs (American Depositary Receipts, na sigla em inglês) da petroleira.\nADRs são recibos de ações de empresas estrangeiras negociadas em dólares nos EUA. O processo de listagem dos papéis preferenciais da estatal no exterior foi finalizado em 2001.\nA companhia aproveitará a celebração para mostrar os resultados da empresa desde então. Segundo a Petrobras, desde 2001, a empresa dobrou a produção de petróleo .\nNo mercado de capitais, a estatal mostrará que as ADRs tiveram um retorno total ao acionista de 1.633% em dólares.\nNa última segunda-feira (23), a Petrobras anunciou que investirá US$ 122 bilhões (cerca de R$ 650 bilhões) nos próximos cinco anos, alta de 12% em relação à projeção do plano anterior, de 2025. A exploração e produção de petróleo segue como maior destino para os investimentos.\nAo mesmo tempo, a estatal anunciou a distribuição de R$ 15,6 bilhões em dividendos extraordinários sobre o lucro de 2026 a seus acionistas. Com isso, a empresa já aprovou cerca de R$ 58 bilhões a seus acionistas durante o ano.\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Furtos de cobre fazem templos do Japão substituir telhados tradicionais por aço",
+   "link": "https://oglobo.globo.com/economia/epoca/noticia/2026/11/29/furtos-de-cobre-fazem-templos-do-japao-substituir-telhados-tradicionais-por-aco.ghtml",
+   "resumo_original": "Santuário de Ise, no Japão",
+   "data": "2026-11-29T06:56:53-03:00",
+   "texto": "O avanço da inteligência artificial começa a provocar mudanças até na arquitetura de santuários tradicionais do Japão. Com a valorização do cobre, utilizado na construção de data centers e na fabricação de equipamentos elétricos, criminosos passaram a furtar telhas metálicas de construções religiosas para revendê-las como sucata. Diante da sequência de roubos, alguns santuários estão abandonando os tradicionais telhados de cobre e adotando aço inoxidável.\nUm dos casos mais recentes ocorreu no santuário Azuma, na província de Kanagawa. Segundo o Financial Times, cerca de 200 quilos de cobre foram retirados do telhado da construção neste ano. Aproximadamente 70 placas metálicas, instaladas em 1943 e que haviam adquirido uma tonalidade esverdeada com o passar das décadas, foram levadas pelos criminosos. O prejuízo estimado com o material furtado é de 400 mil ienes, cerca de US$ 2,5 mil.\nApós o episódio, a administração do santuário decidiu substituir o cobre por aço inoxidável, considerado menos atrativo para os ladrões. A mudança representa um afastamento de uma tradição arquitetônica japonesa, na qual o metal é utilizado há décadas na cobertura de construções religiosas.\nA escalada dos furtos acompanha a valorização da matéria-prima no mercado internacional. O preço do cobre subiu aproximadamente 50% nos últimos dois anos, impulsionado pela demanda relacionada à expansão da inteligência artificial, à construção de centros de processamento de dados, à fabricação de veículos elétricos e aos investimentos em redes de energia.\nO problema não se restringe aos santuários. Dados da Agência Nacional de Polícia do Japão mostram que os registros de roubos de metais no país passaram de aproximadamente 5,5 mil, em 2020, para quase 21 mil, em 2024. Criminosos também têm como alvo instalações de energia solar, sistemas de ar-condicionado de imóveis vazios e cabos utilizados em equipamentos agrícolas.\nA vulnerabilidade das construções religiosas ajuda a explicar a frequência dos crimes. O Japão tem cerca de 80 mil santuários xintoístas, muitos deles localizados em regiões rurais e afastadas, onde a redução da população dificulta a vigilância. Além disso, parte dessas instituições depende de doações e não dispõe de recursos para instalar câmeras de segurança ou contratar equipes de proteção.\nDiante do avanço dos furtos, autoridades japonesas intensificaram o patrulhamento em áreas afetadas e reforçaram a fiscalização sobre comerciantes de sucata. O governo também endureceu as regras para a comercialização de metais e estabeleceu punições para o porte injustificado de ferramentas utilizadas em cortes de cabos e estruturas metálicas."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Riqueza frustrada no ciclo do manganês traz fantasma da ‘maldição do petróleo’ ao Amapá",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1lKRk13MW1HWGRpdGZ2ODgzN2Z1Z3ZncVNoSDJncW9hc1dOOU1hZDAwelBnV3ZOdk1Oek52eDZJRmF0Z0phdUNRSld2aDA2MnNuZU41d1B6X2xYbjN6VlVQclctVzhHeUwxMFVFN0dWeDV6TkdCcVBsSGlQaEpIMTdkWF9CZGVqZFJBb2x5NG1fWENVY19CZXFiWUVJRDhOMm16dlVMbXBSTzFkbmJxejltQmxuQU4tVGRBa2twaHJTeGxqdkxGbXpn?oc=5",
+   "resumo_original": "Riqueza frustrada no ciclo do manganês traz fantasma da ‘maldição do petróleo’ ao Amapá Estadão",
+   "data": "2026-11-29T14:28:55-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Siderurgia, mineração e papel & celulose: o que esperar dos setores que movimentam a economia global",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaDFiSDJwS0Nac2oxSTdFZjgxTUJFbjZDdnhzaG82Y0FCR2o1WERYMFpveGlpWGFENjFUUGw2R1Y2ZG96aVVvak8xc2NmYU5HUUhxVllrc1NrclJZX19iZnFtazJwU3hhWFdlNWtBR1pvN29XVkdPSlQzZXpQUWVocWh1bHdrLTRFMVZjcDN4ZlB2bnJBSWFaU2JGQTZKdlBMNzZXVllRMVA4d0hmWlAzWlR5UGE0VXdYXy14cW5kcXBkQXJFbUxZdnIxYU1tZ08tcF8wMFBoRk5UVlR3cV95TkJrdk1rYVhtMFdhZlFYRQ?oc=5",
+   "resumo_original": "Siderurgia, mineração e papel & celulose: o que esperar dos setores que movimentam a economia global Estadão",
+   "data": "2026-11-29T22:58:03-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Transmissoras se afastam de leilão de baterias por compartilhamento de receita com consumidor",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWEdhWGxSUlF2VVlqMEdrMWE1VS1iQlNEQmpCeERLQ1lGcmJBVHZIUjFRQVBTcW9OLUZxY05GZ0VvN1JmN2JEamtjbHBBZGR0eWhTa3pTSGtoTjlJQ2ZtYm51YmpNdFNIRlBtMVViZkxHZFk0VGZmZ2QwZFdQWWdoQjdnaXJiUkNLQVF1Ry1qNjBRTy1JN1J0YXUzek1VM0VNT3ZSTlpjeHVJOXlqaWhEMmpVY2lKOXYtVnowaUhrX0VPS3BLQ1NnTWtsNmtGbkJaYTRlcUVaMkZVOHRZWk9LaUtWSUNrTzVXdFE?oc=5",
+   "resumo_original": "Transmissoras se afastam de leilão de baterias por compartilhamento de receita com consumidor Estadão",
+   "data": "2026-11-29T08:05:51-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Uva do Vale do São Francisco mira mercado chinês, mas logística desafia exportação",
+   "link": "https://movimentoeconomico.com.br/agronegocio/2026/11/30/uva-do-vale-do-sao-francisco-mira-mercado-chines-mas-logistica-desafia-exportacao/",
+   "resumo_original": "Exportação de uva para a China já está autorizada, mas custos logísticos e exigências sanitárias desafiam produtores brasileiros. Países da Ásia surgem como alternativas para diversificar exportações",
+   "data": "2026-11-30T04:42:00-03:00",
+   "texto": "A abertura do mercado chinês para a uva brasileira cria uma nova perspectiva para os produtores do Vale do São Francisco, no Nordeste. Com autorização já em vigor, a exportação para a China e outros países asiáticos representa uma oportunidade de diversificação dos destinos comerciais da fruticultura nacional.\nO avanço, porém, dependerá da capacidade de superar os elevados custos logísticos, atender às exigências fitossanitárias e conquistar consumidores dispostos a pagar mais por uma fruta premium. A avaliação é de Jorge de Souza, gerente técnico da Associação Brasileira dos Produtores e Exportadores de Frutas e Derivados (Abrafrutas).\nSegundo ele, o protocolo que estabelece as condições para a entrada da uva brasileira na China já está em vigor há aproximadamente dois anos. Portanto, os produtores interessados não precisam aguardar uma nova autorização, mas se adequar às exigências estabelecidas pelo país asiático.\nApesar da possibilidade comercial, ainda não há uma previsão sobre o volume de uva que poderá ser destinado à China. Isso porque a abertura sanitária não significa, necessariamente, que a operação seja economicamente viável para todos os exportadores. O interesse dependerá das negociações comerciais, dos custos envolvidos e da identificação de compradores dispostos a pagar pelo produto brasileiro.\n“É muito mais uma questão de identificar lá na China um parceiro que resolva trabalhar a nossa uva de forma posicionada comercialmente para que dê um retorno para o produtor”, explica Souza.\nNa avaliação do gerente técnico da Abrafrutas, a entrada da uva brasileira na Ásia deverá ocorrer principalmente por meio de produtos diferenciados, com maior valor agregado. A distância entre o Brasil e os mercados asiáticos torna o transporte mais caro, reduzindo a competitividade da fruta em relação à produção de países geograficamente mais próximos, como Austrália e África do Sul.\nAtualmente, o transporte aéreo é a alternativa considerada para viabilizar o envio da uva brasileira à China. De acordo com Souza, o frete pode custar aproximadamente US$ 2,50 por quilo. Pelo transporte marítimo, o valor poderia corresponder a apenas 30% ou 40% desse custo. Entretanto, a duração da viagem e as necessidades de conservação da fruta dificultam essa alternativa.\nDiante desse cenário, a estratégia seria posicionar a uva brasileira como um produto gourmet, capaz de justificar o preço mais elevado no mercado consumidor asiático. O executivo cita como referência a variedade japonesa Sunshine Muscat, comercializada na China por valores que podem chegar a R$ 100 ou R$ 120 por quilo.\n“Tem que ser uma uva gourmet para justificar o preço mais alto. Ela vai custar para o consumidor asiático mais caro do que outras que estão ali da própria China, da Austrália ou até de outros mercados. Acho que não temos chance nenhuma com uma uva que não seja gourmet lá”, afirma.\nSouza destaca que os produtores brasileiros já contam com condições tecnológicas para atender a esse perfil de consumo. O país utiliza genética avançada e mantém parcerias com empresas internacionais especializadas no desenvolvimento de novas variedades, o que permite produzir frutas com características diferenciadas de sabor e qualidade.\nAlém do custo do transporte, a exportação de uva para a China envolve exigências fitossanitárias que acrescentam etapas à operação. Um dos requisitos é o tratamento a frio para combater a mosca-das-frutas, praga presente no território brasileiro e cuja entrada os países importadores procuram evitar.\nNo transporte marítimo, o procedimento pode ser realizado durante a viagem, em razão do tempo de deslocamento. Já no transporte aéreo, o tratamento precisa ocorrer antes do embarque, exigindo estrutura de câmaras frias e operações adicionais nos packing houses, unidades responsáveis pelo beneficiamento e pela preparação das frutas para exportação.\nPara Souza, a logística continua sendo o principal entrave à expansão das vendas brasileiras no continente asiático. Os custos adicionais precisam ser considerados na formação do preço final e podem comprometer a competitividade da fruta diante de fornecedores mais próximos.\nA possibilidade de alcançar novos compradores também está relacionada à necessidade de diminuir a concentração das exportações brasileiras. Segundo o gerente técnico da Abrafrutas, aproximadamente 80% das frutas exportadas pelo Brasil têm como destino a Europa. Os Estados Unidos representam cerca de 12% do volume exportado.\nA dependência de poucos mercados deixa os produtores mais expostos a mudanças comerciais e políticas. O tarifaço norte-americano, por exemplo, dificultou as operações brasileiras no mercado dos Estados Unidos e reforçou a importância de buscar alternativas.\n“A gente estimula o produtor rural a buscar vários mercados. Seria muito melhor se tivéssemos uma distribuição mais equilibrada entre os diferentes continentes e mercados. Isso é importante para a segurança dos negócios”, avalia.\nA Ásia aparece como uma alternativa de crescimento no médio e longo prazo. Souza observa que a região reúne mercados com expansão populacional e aumento da renda, fatores que favorecem o consumo de frutas. Enquanto a Europa já apresenta um mercado mais consolidado, o continente asiático oferece possibilidades de crescimento.\nUm exemplo citado pelo executivo é a manga brasileira na Coreia do Sul. Embora a abertura daquele mercado tenha ocorrido sob condições inicialmente desfavoráveis, com tarifas elevadas e exigência de tratamento hidrotérmico, algumas empresas conseguiram desenvolver um produto com boa aceitação entre os consumidores locais. Atualmente, a manga brasileira responde por aproximadamente 20% da participação nesse mercado.\nAlém da China, o Brasil já possui autorização para exportar uva para Singapura e trabalha na abertura de outros destinos. A Coreia do Sul também está no horizonte de oportunidades para a fruta brasileira.\nPara Souza, a experiência com a manga demonstra que mercados inicialmente considerados pouco atrativos podem se tornar relevantes quando os exportadores conseguem oferecer produtos diferenciados e encontrar compradores dispostos a pagar por eles.\nNo caso da uva do Vale do São Francisco, a perspectiva é positiva, mas a expansão não deve ocorrer de maneira imediata. Os primeiros movimentos dependem de projetos-piloto para calcular os custos de transporte, testar a operação e verificar se os preços negociados garantem rentabilidade aos envolvidos.\nO executivo considera que a entrada da uva brasileira na Ásia tende a acontecer gradualmente, acompanhando a capacidade de adaptação dos produtores e as condições do comércio internacional. A consolidação desse mercado dependerá não apenas da qualidade da fruta, mas também de investimentos em posicionamento comercial, logística e relacionamento com importadores.\n“Eu acho que vai ser inevitável, porque a fruticultura cresce, cada dia mais as pessoas querem produzir frutas, e vai ter que escoar essa produção. Acho que com o tempo vai acontecer. Só não consigo dizer se esse comércio será intenso ou mais discreto. A princípio, diria que são boas as perspectivas, mas é uma questão de médio e longo prazo”, conclui."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Entenda a disputa pelo petróleo entre o governo do Iraque e o Curdistão",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM18xQXRsTEx0b0V0b0V2SzByRkNsbkdjZ1phUlRKQUxIbmlSRVNSMnFZY052RlE1dHFaSDVGaDQ0Q1NWQlFoRmVzODcwb1JrNEROWm5rMXhkYTFVelpEM2V0aHRPTGt3VUVrTnV0a1RLT2VxNUh3Skx2VHBubFpKWmktNG82MmRlNjdUUk1ES2NjUmFha2hRXzBuSVNfQ2JvaHN0T0VBSVBLdFBBcXRGTERwUGVkZw?oc=5",
+   "resumo_original": "Entenda a disputa pelo petróleo entre o governo do Iraque e o Curdistão CNN Brasil",
+   "data": "2026-11-29T07:00:27-03:00"
+  }
+ ]
+}
