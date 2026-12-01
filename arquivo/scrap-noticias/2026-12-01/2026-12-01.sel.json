@@ -1,0 +1,482 @@
+{
+ "cabecalho": "Terça-feira. 229 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   33,
+   49
+  ],
+  "titulo": "Leilões de baterias começam amanhã sem definição do rateio do custo",
+  "texto": "Os primeiros leilões de reserva de capacidade para sistemas de armazenamento em baterias do Brasil acontecem nesta quarta-feira, 2 de dezembro, e na sexta-feira, 4 de dezembro, ainda sem a definição dos critérios de rateio do encargo entre os geradores. O STF negou liminar à Abeeólica e manteve a regra que atribui o custeio aos geradores, e projetos de 466 MW podem ficar fora da disputa. Também nesta terça (1º), a diretoria da ANEEL tem na pauta a Tarifa Hora Certa, que prevê a migração automática de 5,7 milhões de unidades de baixa tensão para a tarifa horária entre 2028 e 2031."
+ },
+ "itens": [
+  {
+   "ids": [
+    33,
+    49,
+    56,
+    84,
+    213,
+    182,
+    185,
+    188,
+    148,
+    121
+   ],
+   "titulo": "Leilões de baterias de 2 e 4 de dezembro ocorrem sem definição do rateio do custo entre geradores",
+   "resumo": "Primeiros leilões de reserva de capacidade para armazenamento em baterias; Aneel ainda não definiu os critérios de divisão do encargo."
+  },
+  {
+   "ids": [
+    38,
+    51,
+    76,
+    108,
+    137,
+    175
+   ],
+   "titulo": "STF nega liminar à Abeeólica e mantém a regra de custeio dos leilões de baterias pelos geradores",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    105,
+    107
+   ],
+   "titulo": "Projetos de 466 MW podem ficar fora dos leilões de baterias",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    103,
+    106,
+    97,
+    130,
+    74
+   ],
+   "titulo": "Crédito mais barato pode impulsionar a cadeia nacional de baterias; distribuidoras avançam em armazenamento",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    42,
+    47,
+    52,
+    61,
+    79,
+    183
+   ],
+   "titulo": "Tarifa Hora Certa: nota técnica da Aneel prevê migração automática de 5,7 milhões de unidades a partir de 2028",
+   "resumo": "Para quem tem GD solar, 68% das unidades pagariam mais (alta média de 4,5%); maioria sem GD teria queda média de 1,5%. Tema na pauta da diretoria em 1/12; RED pede adesão facultativa abaixo de 1.800 kWh."
+  },
+  {
+   "ids": [
+    41,
+    71,
+    75,
+    70
+   ],
+   "titulo": "MME abre consulta pública sobre metodologia para medir déficit de flexibilidade operativa do sistema",
+   "resumo": "Proposta da EPE cria dois indicadores (LOFP e EFS) para avaliar, em simulações horárias, a capacidade de acompanhar as variações de oferta e demanda."
+  },
+  {
+   "ids": [
+    46,
+    73,
+    113,
+    101,
+    100
+   ],
+   "titulo": "Bandeira tarifária segue verde em dezembro; ONS prevê alta da carga no fim do mês",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    91
+   ],
+   "titulo": "Consulta pública sobre o ERCap pode perder sentido se o PL 3716 for aprovado",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    93,
+    141
+   ],
+   "titulo": "Congresso deixa caducar MP de R$ 3,3 bilhões e prorroga MP de crédito de R$ 7,52 bilhões ao MME",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    45,
+    82,
+    98,
+    115
+   ],
+   "titulo": "Empresa vende ações de transmissora por R$ 2,1 bilhões",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    44,
+    88,
+    109,
+    218,
+    43
+   ],
+   "titulo": "Vendas de participações em eólicas e solares: negócio de R$ 622,4 milhões e venda de 150 MWp",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    50,
+    81
+   ],
+   "titulo": "Venda de participação em distribuidora de combustíveis no Paraguai por US$ 60 milhões",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    36,
+    40,
+    37,
+    64,
+    142
+   ],
+   "titulo": "Aneel: multas por falha de medição e apagão, recurso negado contra desligamento da CCEE e reorganização interna",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    58,
+    68,
+    62,
+    163
+   ],
+   "titulo": "Senado adia para quarta (2) votação do PL sobre quarentena em agências reguladoras; entidades alertam",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    35
+   ],
+   "titulo": "Tribunal do Piauí derruba cobrança de ICMS sobre excedente de energia solar compensado",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    96
+   ],
+   "titulo": "Ministério Público apura apagão que afetou Manaus e mais sete municípios",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    48,
+    86
+   ],
+   "titulo": "Preços futuros de energia para 2027 sobem na BBCE",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    80,
+    149
+   ],
+   "titulo": "Itaipu supera a geração de 2025 e projeta mais de 80 milhões de MWh no ano",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    146,
+    89,
+    220
+   ],
+   "titulo": "Transmissão: PDE projeta R$ 127 bilhões até 2036; modernização da rede deve receber R$ 104 bilhões até 2030",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    83
+   ],
+   "titulo": "Entidades estimam custo de R$ 61,8 bilhões com subsídios ao carvão",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    67,
+    72,
+    77,
+    95,
+    87,
+    92,
+    94,
+    131,
+    78,
+    85,
+    120,
+    122,
+    123,
+    124,
+    125,
+    179,
+    180,
+    181,
+    184,
+    112,
+    222,
+    90,
+    203,
+    178
+   ],
+   "titulo": "Outras do setor elétrico: distribuidoras, PCHs, GD, eólica no mar, fundo de inovação",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    39,
+    191
+   ],
+   "titulo": "Governo estende subvenção de R$ 2,12 ao diesel por mais 30 dias; IFI estima custo quatro vezes maior que a arrecadação",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    126
+   ],
+   "titulo": "ANP abre consulta (até 15/12) sobre transferência de excedentes de conteúdo local de plataformas",
+   "resumo": "Minuta regulamenta a Lei 15.075/2024 para unidades de produção; audiência pública em 21/12. Proposta nasceu da nova plataforma de Tupi."
+  },
+  {
+   "ids": [
+    110,
+    114,
+    119,
+    111,
+    136
+   ],
+   "titulo": "ANP: estudos do bloco Sudeste de Gato do Mato, regras mais rígidas para queima de gás, PAD de poço pioneiro e reunião de diretoria",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    104,
+    116
+   ],
+   "titulo": "Petrobras negocia fatia em bloco da Bacia de Campos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    34,
+    118,
+    134
+   ],
+   "titulo": "Argentina toma decisão final de investimento em projeto de US$ 51 bilhões de exportação de GNL",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    69,
+    99
+   ],
+   "titulo": "Leilão para desmantelamento das plataformas P-19 e P-26 encerra lances em 7 de dezembro",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    172,
+    173,
+    198,
+    228
+   ],
+   "titulo": "Transpetro estuda escoamento na Margem Equatorial e novo terminal no Mato Grosso",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    127,
+    129,
+    140,
+    176,
+    177,
+    216,
+    206
+   ],
+   "titulo": "Petróleo tem primeira queda mensal desde junho; Opep+ adia decisões sobre produção",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    133,
+    194,
+    200
+   ],
+   "titulo": "Nova cesta do IPCA: plano de saúde passa a gasolina em peso",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    102,
+    117,
+    128,
+    132,
+    135,
+    138,
+    139,
+    143,
+    144,
+    147,
+    150,
+    158,
+    187,
+    192,
+    199,
+    201,
+    207,
+    209,
+    211,
+    212,
+    227,
+    151,
+    152
+   ],
+   "titulo": "Outras de óleo e gás: mercado de carbono, biodiesel, SAF, Suriname, receitas do petróleo",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    60,
+    145,
+    159,
+    170,
+    164
+   ],
+   "titulo": "Grafite em Minas Gerais: estimativa de recursos sobe 70%",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    59,
+    157,
+    215,
+    217,
+    214
+   ],
+   "titulo": "Minerais críticos: MP junto ao TCU pede auditoria; Petrobras avalia entrar no setor; tungstênio e terras raras",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    154,
+    167,
+    205,
+    189,
+    219
+   ],
+   "titulo": "Níquel: Bahia discute verticalização; Europa adia decisão sobre venda de ativos no Brasil",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    153,
+    155,
+    156,
+    161,
+    162,
+    165,
+    166,
+    168,
+    169,
+    171,
+    174,
+    186,
+    190,
+    195,
+    196,
+    197,
+    204,
+    208,
+    210,
+    221,
+    223,
+    224,
+    225,
+    226,
+    160
+   ],
+   "titulo": "Outras de mineração: Sumário Mineral 2026, ouro no Pará, municípios mineradores, rejeitos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    53,
+    54,
+    55,
+    57,
+    63,
+    66,
+    65
+   ],
+   "titulo": "Infraestrutura: consulta sobre aeroportos, terminais logísticos, PL dos Portos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "Lei de Defesa da Concorrência completa 15 anos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    0,
+    1
+   ],
+   "titulo": "Cade no Fórum Digital do BRICS+ e requisição de servidores",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    3,
+    5,
+    12,
+    23,
+    193,
+    202,
+    26
+   ],
+   "titulo": "Concorrência internacional: acusação de cartel de preços de combustível por IA nos EUA, acordo Google-Apple, FTC flexibiliza remédio em fusão",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ],
+   "titulo": "Outras de concorrência: patentes essenciais e FRAND, FCC, litígios nos EUA",
+   "resumo": "Resumo indisponível; veja o link."
+  }
+ ]
+}
