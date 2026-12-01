@@ -1,0 +1,4 @@
+# Revisão jurídica e regulatória, 01/12/2026
+- Reel escritório (MME, consulta sobre flexibilidade operativa): fatos conferidos na MegaWhat (consulta MME, proposta EPE, indicadores LOFP/EFS, critério de suprimento adiado). Sem nome de empresa, sem posição do escritório, sem pergunta, nada sobre térmicas. Aprovado.
+- Reel Ronald (Tarifa Hora Certa): números da nota técnica da ANEEL via Agência iNFRA (5,7 mi unidades, 68% das GD com alta média de 4,5%, sem GD -1,5%, pauta da diretoria 1/12) e MegaWhat (etapas 2028-2031). Ressalva de proposta ainda não decidida. Sem chamada para contratar, sem frase de IA. Aprovado.
+- LinkedIn Ronald (ANP, conteúdo local de plataformas): minuta em consulta (Lei 15.075/2024, prazo 15/12, audiência 21/12, R$ 1,5 bi e R$ 3,2 bi) conferidos na eixos. Ato regulatório, sem decisão judicial, sem multa a distribuidoras. Aprovado.
