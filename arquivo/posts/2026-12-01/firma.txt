@@ -1,0 +1,15 @@
+MME abre consulta pública sobre a flexibilidade operativa do sistema elétrico
+
+O Ministério de Minas e Energia colocou em consulta pública uma metodologia, elaborada pela EPE, para avaliar se o sistema elétrico dispõe de recursos capazes de acompanhar, hora a hora, as variações da oferta e da demanda de energia.
+
+▪️ Dois indicadores: um mede a probabilidade de ocorrência de déficits de flexibilidade (LOFP); o outro, a magnitude média dos déficits nos cenários mais críticos (EFS).
+▪️ A análise considera tanto a capacidade de elevar a geração quando a demanda sobe quanto a de reduzir a produção em momentos de excedente.
+▪️ Os déficits são avaliados por simulações horárias da operação, agrupadas por hora do dia e mês do ano.
+▪️ A avaliação deve ser incorporada aos estudos de planejamento da expansão, de forma complementar às análises de adequação de energia e potência.
+
+A proposta original da EPE previa a flexibilidade como terceiro critério de garantia de suprimento. O MME restringiu a consulta à metodologia e às métricas, e deixou essa discussão para uma etapa posterior.
+
+Fonte: MME e EPE, via MegaWhat e Cenário Energia (novembro de 2026).
+Vídeos: Mixkit (licença gratuita).
+
+#MarquesESerra #SetorElétrico #Regulação #MME #PlanejamentoEnergético
