@@ -1,0 +1,11 @@
+Glossário Regulatório: Curtailment
+
+Curtailment é a redução da geração de usinas, principalmente eólicas e solares, por determinação do ONS, mesmo com vento ou sol disponíveis. Os cortes podem ter razão energética (excedente de geração no sistema) ou de confiabilidade elétrica (limitações de escoamento entre regiões).
+
+Nesta semana, o ONS disponibilizou em código aberto uma ferramenta que simula os cortes por subsistema, fonte e hora do dia, passou a publicar projeções probabilísticas de médio prazo e revisou o histórico de curtailment em cumprimento ao Despacho Aneel nº 2.038/2026.
+
+No documento: o conceito, as duas categorias de corte, como funciona o simulador, as premissas que o usuário pode definir e o que mais muda.
+
+Fontes: ONS; Aneel; MegaWhat, PV Magazine Brasil e Agência iNFRA (1/12/2026).
+
+#MarquesESerra #GlossárioRegulatório #SetorElétrico #Curtailment #ONS
