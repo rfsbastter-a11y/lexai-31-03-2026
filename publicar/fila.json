@@ -655,5 +655,14 @@
   "titulo": "Glossário: Curtailment",
   "texto": "Glossário Regulatório: Curtailment\n\nCurtailment é a redução da geração de usinas, principalmente eólicas e solares, por determinação do ONS, mesmo com vento ou sol disponíveis. Os cortes podem ter razão energética (excedente de geração no sistema) ou de confiabilidade elétrica (limitações de escoamento entre regiões).\n\nNesta semana, o ONS disponibilizou em código aberto uma ferramenta que simula os cortes por subsistema, fonte e hora do dia, passou a publicar projeções probabilísticas de médio prazo e revisou o histórico de curtailment em cumprimento ao Despacho Aneel nº 2.038/2026.\n\nNo documento: o conceito, as duas categorias de corte, como funciona o simulador, as premissas que o usuário pode definir e o que mais muda.\n\nFontes: ONS; Aneel; MegaWhat, PV Magazine Brasil e Agência iNFRA (1/12/2026).\n\n#MarquesESerra #GlossárioRegulatório #SetorElétrico #Curtailment #ONS",
   "primeiro_comentario": ""
+ },
+ {
+  "id": "2026-12-02-linkedin-ronald-texto-1",
+  "rede": "linkedin-ronald",
+  "tipo": "texto",
+  "midia_url": null,
+  "titulo": "",
+  "texto": "A ANEEL aprovou nesta terça (1/12), por unanimidade, a regulamentação definitiva do rateio dos custos e da geração de Angra 1 e 2 entre os usuários finais do Sistema Interligado Nacional, mantendo o modelo que vigora provisoriamente desde janeiro.\n\nO que a decisão fixa:\n\n• A CCEE segue responsável pela liquidação financeira dos valores.\n• A CCEE tem até 90 dias para enviar à agência as regras de comercialização sobre o novo aporte de garantias financeiras e a operacionalização do alívio de exposição da energia das usinas.\n• Não foi acolhido o pedido da geradora para que o adicional tarifário fosse cobrado pelas distribuidoras e transmissoras às quais os consumidores estão conectados. A área técnica entendeu que isso transferiria custos e riscos operacionais a terceiros.\n• Os custos incrementais das novas atribuições da geradora poderão ser considerados na definição da sua receita, desde que demonstrados.\n\nO pano de fundo operacional: com a ampliação dos pagadores, o universo de contrapartes passou de cerca de 94 para mais de 16 mil agentes, enquanto o recolhimento de ICMS em diferentes estados continuou concentrado na geradora. A decisão também foi tomada em meio a questionamentos sobre a redução de descontos de consumidores do mercado livre.\n\nMatéria: https://eixos.com.br/politica/aneel-aprova-regra-definitiva-para-rateio-dos-custos-de-angra-1-e-2-entre-consumidores/\n\n#SetorElétrico #ANEEL #EnergiaNuclear #MercadoLivre #Regulação",
+  "primeiro_comentario": "Pergunta técnica: com mais de 16 mil contrapartes, o modelo de garantias financeiras que a CCEE vai propor deve seguir a lógica do mercado de curto prazo, ou o adicional de Angra pede um mecanismo próprio de inadimplência?"
  }
 ]
