@@ -637,5 +637,14 @@
   "titulo": "",
   "texto": "Sua conta de luz pode passar a ter preço diferente conforme a hora do dia ⏰\n\nA ANEEL discute a Tarifa Hora Certa, novo nome da antiga tarifa branca: energia mais cara no horário de pico, no começo da noite, e mais barata no resto do dia.\n\n📌 Pela proposta, cerca de 5,7 milhões de unidades que consomem a partir de 500 kWh por mês entrariam de forma automática, em etapas, a partir de abril de 2028, começando por quem consome mais.\n☀️ Para quem tem placa solar, a nota técnica da ANEEL estima que 68% dessas unidades pagariam mais, com alta média de 4,5%. A maioria de quem não tem placa teria redução média de 1,5%.\n\nA proposta ainda depende de decisão da diretoria da ANEEL.\n\nConhece alguém que tem placa solar em casa? Marca essa pessoa aqui! E me segue para entender energia sem complicação.\n\nFonte: nota técnica da ANEEL, via Agência iNFRA e MegaWhat (30/11/2026). Vídeos: Mixkit (licença gratuita).\n\n#EnergiaExplicada #ContaDeLuz #EnergiaSolar #TarifaHoraCerta #ANEEL",
   "primeiro_comentario": ""
+ },
+ {
+  "id": "2026-12-02-instagram-escritorio-documento-1",
+  "rede": "instagram-escritorio",
+  "tipo": "documento",
+  "midia_url": "https://raw.githubusercontent.com/rfsbastter-a11y/lexai-31-03-2026/f466fa5d1e88abe08cea38a2d4ccbf41a192ab03/midia/2026-12-02/glossario-curtailment.pdf",
+  "titulo": "Glossário: Curtailment",
+  "texto": "Glossário Regulatório: Curtailment\n\nCurtailment é a redução da geração de usinas, principalmente eólicas e solares, por determinação do ONS, mesmo com vento ou sol disponíveis. Os cortes podem ter razão energética (excedente de geração no sistema) ou de confiabilidade elétrica (limitações de escoamento entre regiões).\n\nNesta semana, o ONS disponibilizou em código aberto uma ferramenta que simula os cortes por subsistema, fonte e hora do dia, passou a publicar projeções probabilísticas de médio prazo e revisou o histórico de curtailment em cumprimento ao Despacho Aneel nº 2.038/2026.\n\nNo documento: o conceito, as duas categorias de corte, como funciona o simulador, as premissas que o usuário pode definir e o que mais muda.\n\nFontes: ONS; Aneel; MegaWhat, PV Magazine Brasil e Agência iNFRA (1/12/2026).\n\n#MarquesESerra #GlossárioRegulatório #SetorElétrico #Curtailment #ONS",
+  "primeiro_comentario": ""
  }
 ]
