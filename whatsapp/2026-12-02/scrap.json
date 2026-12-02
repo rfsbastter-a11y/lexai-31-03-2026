@@ -2913,5 +2913,504 @@
    "resumo_original": "UE anuncia recursos para lítio, cobre e setor florestal na Argentina BNamericas",
    "data": "2026-12-01T19:31:02-03:00"
   }
- ]
+ ],
+ "selecao": {
+  "cabecalho": "Quarta-feira. 258 matérias, com duplicadas agrupadas.",
+  "destaque": {
+   "ids": [
+    214,
+    244
+   ],
+   "titulo": "Primeiro leilão de baterias do país acontece hoje; Aneel adia a Tarifa Hora Certa",
+   "texto": "O Brasil realiza nesta quarta-feira (2/12) o primeiro leilão de reserva de capacidade para sistemas de armazenamento em baterias; o segundo certame é na sexta (4/12). A disputa ocorre com a regra de rateio do custo ainda contestada: o TRF-1 negou recurso da Abeeólica, e uma grande elétrica desistiu de participar. O Nordeste concentra 71,1% da potência inscrita. Na terça (1/12), a diretoria da ANEEL aprovou a regra definitiva de rateio dos custos de Angra 1 e 2 e as regras dos contratos para a reforma tributária, e adiou a decisão sobre a Tarifa Hora Certa."
+  },
+  "itens": [
+   {
+    "ids": [
+     214,
+     244,
+     245,
+     201,
+     106,
+     119,
+     150,
+     68,
+     64,
+     155,
+     232,
+     247,
+     38,
+     79,
+     144
+    ],
+    "titulo": "Brasil faz hoje o primeiro leilão de baterias; segundo certame é na sexta",
+    "resumo": "Leilões de reserva de capacidade de 2 e 4/12 ocorrem com a regra de rateio do custo ainda contestada; Nordeste concentra 71,1% da potência inscrita."
+   },
+   {
+    "ids": [
+     23,
+     49,
+     187,
+     196,
+     242
+    ],
+    "titulo": "Uma das grandes elétricas desiste do leilão de baterias por indefinição do custeio",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     44,
+     65,
+     86
+    ],
+    "titulo": "TRF-1 nega liminar da Abeeólica e mantém os leilões de baterias",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     27
+    ],
+    "titulo": "Fabricantes chinesas contestam juros do Fundo Clima para baterias",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     40
+    ],
+    "titulo": "Baterias terão regras específicas para acesso à transmissão no ano que vem",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     35,
+     63,
+     78,
+     104,
+     126,
+     147,
+     190,
+     98,
+     248
+    ],
+    "titulo": "Aneel adia decisão sobre a Tarifa Hora Certa após pedidos de distribuidoras e da GD",
+    "resumo": "Relatora retirou o processo de pauta em 1/12; proposta prevê migração automática de 5,7 milhões de unidades de baixa tensão a partir de 2028."
+   },
+   {
+    "ids": [
+     36,
+     62,
+     75,
+     84,
+     145,
+     243
+    ],
+    "titulo": "Aneel aprova regra definitiva para o rateio dos custos e da geração de Angra 1 e 2 entre os consumidores do SIN",
+    "resumo": "Modelo provisório desde janeiro é mantido, com a CCEE na liquidação; contrapartes passam de cerca de 94 para mais de 16 mil agentes."
+   },
+   {
+    "ids": [
+     61,
+     77,
+     178,
+     30
+    ],
+    "titulo": "Aneel aprova regras para adequar contratos do setor à reforma tributária e retirar PIS/Cofins a partir de 2027",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     28,
+     58,
+     83,
+     189,
+     240
+    ],
+    "titulo": "Aneel prorroga até abril o prazo para 2,7 milhões de famílias regularizarem o cadastro e manterem a Tarifa Social",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     81,
+     142
+    ],
+    "titulo": "Aneel fixa em R$ 5,07 bilhões as cotas do Proinfa para 2027",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     25,
+     110,
+     121,
+     139,
+     236
+    ],
+    "titulo": "Tributos e encargos somaram 47,4% da receita do setor elétrico em 2025",
+    "resumo": "Estudo com 43 empresas: 27,5% de tributos e 19,9% de encargos; CDE passou de 13,2% para 18% da receita."
+   },
+   {
+    "ids": [
+     45,
+     53,
+     89,
+     113,
+     124,
+     128,
+     80,
+     33,
+     249
+    ],
+    "titulo": "ONS lança ferramenta aberta para simular cortes de geração eólica e solar (curtailment)",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     37,
+     70,
+     97
+    ],
+    "titulo": "Aneel aprova reajuste médio de 6,7% para distribuidora do Piauí",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     46,
+     47,
+     29
+    ],
+    "titulo": "Aneel e CVM ampliam cooperação; monitoramento prudencial e ambiente de testes regulatórios em pauta",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     31,
+     74,
+     42
+    ],
+    "titulo": "Transmissão: banco de preços pode adotar custo real das obras; MME prorroga consulta do POTEE",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     34
+    ],
+    "titulo": "Comercializadora é autorizada a importar energia do Paraguai",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     111,
+     125
+    ],
+    "titulo": "MME cobra Aneel sobre descontos tarifários para criadores de camarão",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     26,
+     143,
+     210
+    ],
+    "titulo": "União abre crédito extraordinário de R$ 11 bilhões para subsídios a diesel e etanol",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     24,
+     50,
+     101,
+     120,
+     123,
+     146,
+     200,
+     235
+    ],
+    "titulo": "Petrobras lança novos produtos de gás natural, com teto de Brent e retiradas flexíveis; indústria vê entrave de preço",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     48,
+     140
+    ],
+    "titulo": "Entidades pedem ao CNPE manter em 0,5% a meta de biometano para 2027; MME propôs 1%",
+    "resumo": "Consulta pública 234/2026 terminou em 6/11; decisão pode sair na reunião do CNPE de dezembro."
+   },
+   {
+    "ids": [
+     105,
+     134,
+     154,
+     239
+    ],
+    "titulo": "Produção de petróleo cai 4,7% em outubro, mas cresce 11,4% em um ano",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     133,
+     185,
+     191,
+     192,
+     225,
+     220,
+     222,
+     188
+    ],
+    "titulo": "Petróleo sobe mais de 4% com tensões no Oriente Médio",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     132
+    ],
+    "titulo": "Justiça derruba liminar que impedia venda de fatia estadual em distribuidora de gás da Bahia",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     107,
+     212,
+     161
+    ],
+    "titulo": "Leilão das plataformas P-19 e P-26 para reciclagem termina em 7 de dezembro",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     39,
+     149,
+     206
+    ],
+    "titulo": "Preço do querosene de aviação sobe 0,8% em dezembro",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     148,
+     233,
+     238,
+     227,
+     199
+    ],
+    "titulo": "Combustíveis: gasolina e diesel recuam em novembro; diesel S-10 acumula alta de 18% no ano",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     135,
+     158
+    ],
+    "titulo": "Refinaria em São Paulo amplia capacidade para 270 mil barris por dia",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     43,
+     66,
+     71,
+     88,
+     114
+    ],
+    "titulo": "Distribuidora mineira elege novo presidente",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     32,
+     41,
+     59,
+     69,
+     72,
+     82,
+     85,
+     87,
+     90,
+     91,
+     92,
+     76,
+     93,
+     94,
+     95,
+     96,
+     99,
+     100,
+     108,
+     109,
+     112,
+     115,
+     116,
+     117,
+     118,
+     122,
+     127,
+     129,
+     130,
+     131,
+     141,
+     156,
+     157,
+     177,
+     181,
+     217,
+     219,
+     230,
+     254,
+     256,
+     102,
+     103
+    ],
+    "titulo": "Outras do setor elétrico: mercado de carbono, eólicas, Itaipu, armazenamento, consumo cresce pelo 6º mês",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     205,
+     218
+    ],
+    "titulo": "PL das big techs pode ir a votação e ampliar poderes do Cade",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     203,
+     207,
+     234,
+     0
+    ],
+    "titulo": "Concorrência no Brasil: aquisição no setor de cimento questionada no Cade; fusões têm melhor novembro desde 1999",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     1,
+     3,
+     4,
+     11,
+     12,
+     13,
+     14,
+     17,
+     18,
+     19,
+     20,
+     22,
+     9
+    ],
+    "titulo": "Concorrência internacional: manipulação de preços de gás na Califórnia, FTC, guias de fusões da UE",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     10,
+     15,
+     16,
+     21
+    ],
+    "titulo": "Outras de concorrência",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     56,
+     171,
+     176,
+     180,
+     182,
+     183,
+     184,
+     186,
+     193,
+     194,
+     204,
+     213,
+     229
+    ],
+    "titulo": "Mineradora aposta no cobre e reduz projeção de minério de ferro",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     51,
+     167,
+     195,
+     237
+    ],
+    "titulo": "Terras raras: venda de produção de MG para projeto nos EUA e debate sobre condições de exploração",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     162,
+     163,
+     164,
+     165,
+     166,
+     168,
+     169,
+     170,
+     172,
+     173,
+     174,
+     175,
+     198,
+     221,
+     224,
+     241,
+     250,
+     251,
+     253,
+     257,
+     179,
+     197,
+     202,
+     209
+    ],
+    "titulo": "Outras de mineração: investimentos para 2027, grafite, lítio, desempenho do setor",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     52,
+     54,
+     55,
+     57,
+     60,
+     67,
+     160,
+     73
+    ],
+    "titulo": "Infraestrutura: portos, pedágio, saneamento, estradas",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     228,
+     136,
+     137,
+     138,
+     151,
+     152,
+     153,
+     159,
+     208,
+     211,
+     215,
+     216,
+     223,
+     226,
+     231,
+     246,
+     252,
+     255
+    ],
+    "titulo": "Outras de óleo e gás: quarentena em agências, transporte marítimo, Suriname, ajuste fiscal",
+    "resumo": "Resumo indisponível; veja o link."
+   }
+  ]
+ }
 }
