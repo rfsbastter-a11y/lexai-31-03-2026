@@ -754,5 +754,32 @@
     "link": "https://www.instagram.com/reel/DgaU7uWgpvy/",
     "erro": "",
     "quando": "2026-12-01T15:42:19.000Z"
+  },
+  {
+    "id": "2026-12-02-instagram-escritorio-documento-1",
+    "rede": "instagram-escritorio",
+    "tipo": "documento",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-02T08:02:33.000Z"
+  },
+  {
+    "id": "2026-12-02-linkedin-escritorio-documento-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-02T08:02:59.000Z"
+  },
+  {
+    "id": "2026-12-02-linkedin-ronald-texto-1",
+    "rede": "linkedin-ronald",
+    "tipo": "texto",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-02T08:03:05.000Z"
   }
 ]
