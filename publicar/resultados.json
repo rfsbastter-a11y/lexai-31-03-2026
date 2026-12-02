@@ -781,5 +781,23 @@
     "link": "https://www.linkedin.com/feed/update/urn:li:share:7533803059513270272",
     "erro": "",
     "quando": "2026-12-02T08:03:05.000Z"
+  },
+  {
+    "id": "2026-12-02-instagram-escritorio-reel-1",
+    "rede": "instagram-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-02T08:31:40.000Z"
+  },
+  {
+    "id": "2026-12-02-linkedin-escritorio-reel-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-02T08:31:46.000Z"
   }
 ]
