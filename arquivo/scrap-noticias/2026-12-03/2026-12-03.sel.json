@@ -1,0 +1,410 @@
+{
+ "cabecalho": "Quinta-feira. 229 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   32,
+   190
+  ],
+  "titulo": "Primeiro leilão de baterias contrata 2,17 GW com deságio de 53,58%",
+  "texto": "O primeiro leilão de reserva de capacidade para baterias, realizado em 2/12, contratou 2.172,6 MW de disponibilidade de potência em 69 projetos de 24 vencedores, com investimento estimado em R$ 14,9 bilhões. O preço médio ficou em R$ 817 mil por MW/ano, deságio de 53,58% sobre o teto de R$ 1,76 milhão; a receita fixa soma R$ 1,94 bilhão por ano em contratos de 15 anos, com entrega a partir de agosto de 2028. O certame foi suspenso pela manhã por instabilidade no sistema, retomado às 12h15 e encerrado às 19h52. O Nordeste concentrou 62,3% da potência. A segunda etapa ocorre nesta sexta (4/12), enquanto o relatório do PL 3.716 propõe incluir consumidores no rateio do custo."
+ },
+ "itens": [
+  {
+   "ids": [
+    32,
+    53,
+    119,
+    135,
+    137,
+    147,
+    190,
+    195,
+    205,
+    206,
+    34,
+    40,
+    95,
+    100,
+    101,
+    33,
+    219,
+    145,
+    144,
+    189,
+    202,
+    211,
+    45,
+    68,
+    110,
+    31,
+    158,
+    201,
+    89,
+    71,
+    51,
+    50,
+    209,
+    170,
+    138
+   ],
+   "titulo": "Primeiro leilão de baterias contrata 2,17 GW, com deságio médio de 53,58% e R$ 14,9 bilhões em investimentos",
+   "resumo": "69 projetos em nove estados, disponíveis ao ONS a partir de agosto de 2028; preço médio de R$ 817 mil por MW/ano; Nordeste com 62,3% da potência. Segunda etapa na sexta (4/12)."
+  },
+  {
+   "ids": [
+    46,
+    98,
+    43,
+    67,
+    96,
+    207
+   ],
+   "titulo": "Leilão chegou a ser suspenso por instabilidade no sistema e foi retomado às 12h15, com os lances preservados",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    35,
+    58,
+    79,
+    90,
+    109,
+    123,
+    136,
+    149,
+    151,
+    191,
+    196,
+    52
+   ],
+   "titulo": "Relatório do PL 3.716 propõe incluir consumidores no rateio das baterias e amplia compensação por curtailment",
+   "resumo": "Substitutivo também exige adicionalidade no Redata e revê pontos da reforma do setor elétrico; MME prepara posicionamento."
+  },
+  {
+   "ids": [
+    55,
+    56
+   ],
+   "titulo": "TCU aponta fragilidades no LRCAP, mas diz que a decisão final cabe à ANEEL; abertura de mercado ferroviário segue suspensa",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    38,
+    54,
+    64,
+    86,
+    102,
+    148,
+    157
+   ],
+   "titulo": "Senado adia votação do PL sobre quarentena para indicações às agências; frentes parlamentares pedem rejeição",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    44,
+    65,
+    85,
+    130,
+    134
+   ],
+   "titulo": "Meta de biometano: associações dizem que 1% pode encarecer o gás em até 2,83%; associação do biogás sugere 1,5%",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    30,
+    194
+   ],
+   "titulo": "Relator muda texto do PL das big techs e endurece critérios para designação pelo Cade; Cade apoia o substitutivo",
+   "resumo": "Plataforma terá de cumprir os seis critérios qualitativos (antes, quatro de seis); faturamento acima de R$ 50 bi no mundo ou R$ 5 bi no Brasil."
+  },
+  {
+   "ids": [
+    0,
+    1,
+    188,
+    199
+   ],
+   "titulo": "Cade: área técnica recomenda condenação de bancos em caso de discriminação; política de proteção de dados",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    80,
+    128,
+    133,
+    159,
+    161,
+    126
+   ],
+   "titulo": "Novos contratos de gás da Petrobras: até 12 anos para novas indústrias; consumidores dizem que preço segue entrave",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    93,
+    116,
+    160
+   ],
+   "titulo": "Aneel regulamenta a transição da reforma tributária para contratos e tarifas",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    39
+   ],
+   "titulo": "Custo do Proinfa deve ter leve queda em 2027",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    106
+   ],
+   "titulo": "Tarifa Social: prazo de regularização cadastral vai até 30 de abril de 2027 para 2,7 milhões de famílias",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    81
+   ],
+   "titulo": "Mercado livre na baixa tensão dispensará a troca obrigatória de medidor",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    41,
+    36,
+    49,
+    47
+   ],
+   "titulo": "Aneel: desligamentos da CCEE, prazo de adequação negado e multas mantidas por apagão de 2023",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    42,
+    92
+   ],
+   "titulo": "Governo promete solução para a concessão de distribuidora do Rio antes do vencimento",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    37,
+    105,
+    57,
+    97
+   ],
+   "titulo": "Nordeste bate recorde de carga acima de 17 GW; consumo cresce 2,4% em outubro; ANA aponta seca no Norte",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    48,
+    139
+   ],
+   "titulo": "Estudo: Brasil pode gerar 92% da eletricidade com renováveis até 2050",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    221
+   ],
+   "titulo": "Área técnica da Aneel recomenda aprovar edital do primeiro leilão de transmissão de 2027",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    77,
+    78,
+    83,
+    88,
+    91,
+    94,
+    103,
+    104,
+    107,
+    108,
+    112,
+    113,
+    114,
+    117,
+    121,
+    127,
+    129,
+    132,
+    140,
+    141,
+    142,
+    220,
+    99,
+    60,
+    84,
+    75
+   ],
+   "titulo": "Outras do setor elétrico: Itaipu e certificados de energia, eólicas no RN, redes de distribuição, PIB do 3º trimestre",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    74,
+    120
+   ],
+   "titulo": "ANP prorroga até 11 de dezembro a consulta prévia da Agenda Regulatória 2027-2028",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    82,
+    63,
+    122,
+    124,
+    164,
+    76,
+    115,
+    118
+   ],
+   "titulo": "Produção de petróleo recua em outubro; perfuração na Bacia Potiguar; refinaria amplia capacidade",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    111,
+    125,
+    131,
+    143,
+    146,
+    150,
+    152,
+    153,
+    155,
+    156,
+    162,
+    163,
+    165,
+    166,
+    167,
+    168,
+    169,
+    171,
+    192,
+    193,
+    197,
+    200,
+    210,
+    212,
+    213,
+    215,
+    217,
+    223,
+    224,
+    225
+   ],
+   "titulo": "Outras de óleo e gás: mercado de carbono, indústria química, biodiesel, petróleo no Oriente Médio",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    72,
+    87,
+    180,
+    216
+   ],
+   "titulo": "ANM: diretores substitutos e ataque hacker deixa sistemas indisponíveis",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    154
+   ],
+   "titulo": "Comissão aprova projetos que abrem debêntures e FIPs à mineração",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    203,
+    204,
+    208,
+    214,
+    218,
+    222,
+    226,
+    227,
+    198
+   ],
+   "titulo": "Outras de mineração: cobre, terras raras, garimpo, Sumário Mineral",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    59,
+    61,
+    62,
+    66,
+    70,
+    73,
+    69
+   ],
+   "titulo": "Infraestrutura: rodovias, saneamento, portos, hidrovia do Paraguai",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    3,
+    20,
+    10,
+    11,
+    14,
+    21,
+    19,
+    28,
+    26,
+    24,
+    25,
+    23
+   ],
+   "titulo": "Concorrência internacional: FTC e Canadá contestam fusão de uniformes; juiz questiona acordo do DOJ; CMA",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    22,
+    27,
+    29,
+    228
+   ],
+   "titulo": "Outras de concorrência",
+   "resumo": "Resumo indisponível; veja o link."
+  }
+ ]
+}
