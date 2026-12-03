@@ -1,44 +1,50 @@
 [
-  {
-    "id": "Spotline News - Boletim - 03-12-2026.pdf",
-    "tipo": "documento",
-    "arquivo": "Spotline News - Boletim - 03-12-2026.pdf",
-    "legenda": "📰 *Spotline News | 03/12/2026*\nManchetes das capas dos jornais e as principais notícias de política e economia. Toque nas manchetes para ler.\n\n📲 Spotline News no seu WhatsApp\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  },
-  {
-    "id": "08h10.jpg",
-    "tipo": "imagem",
-    "arquivo": "08h10.jpg",
-    "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 08h10*\n\n• *Multa a postos e distribuidores de combustíveis trava votação do Desenrola 3.0*\n📰 Folha de S.Paulo · por Fernanda Brigatti\n🔗 https://spoo.me/CO3ucMZ\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  },
-  {
-    "id": "09h10.jpg",
-    "tipo": "imagem",
-    "arquivo": "09h10.jpg",
-    "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 09h10*\n\n• *CCJ do Senado aprova projeto que proíbe alterações na Bíblia*\n📰 Poder360\n🔗 https://spoo.me/re430DY\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  },
-  {
-    "id": "10h10.jpg",
-    "tipo": "imagem",
-    "arquivo": "10h10.jpg",
-    "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 10h10*\n\n• *Fachin arquiva investigação sobre Bolsonaro por associar vacina contra Covid com aids*\n📰 O Globo · por Sarah Teófilo e Mariana Muniz\n🔗 https://spoo.me/7PR2uVj\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  },
-  {
-    "id": "11h11.jpg",
-    "tipo": "imagem",
-    "arquivo": "11h11.jpg",
-    "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 11h11*\n\n• *Senado aprova Estatuto do Aprendiz, que estabelece regras para contratos e cotas de jovens nas empresas*\n📰 G1\n🔗 https://spoo.me/nzlTuxg\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  },
-  {
-    "id": "13h11.jpg",
-    "tipo": "imagem",
-    "arquivo": "13h11.jpg",
-    "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 13h11*\n\n• *Lula assina MP que cria Ministério da Segurança Pública*\n📰 Poder360 · por Lara Brito\n🔗 https://spoo.me/Tp2GVKb\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  },
-  {
-    "id": "14h10.jpg",
-    "tipo": "imagem",
-    "arquivo": "14h10.jpg",
-    "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 14h10*\n\n• *Mendonça mantém caso Lulinha no STF e prorroga inquéritos da Polícia Federal*\n📰 Folha de S.Paulo · por Aguirre Talento\n🔗 https://spoo.me/0XZiqUu\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
-  }
+ {
+  "id": "Spotline News - Boletim - 03-12-2026.pdf",
+  "tipo": "documento",
+  "arquivo": "Spotline News - Boletim - 03-12-2026.pdf",
+  "legenda": "📰 *Spotline News | 03/12/2026*\nManchetes das capas dos jornais e as principais notícias de política e economia. Toque nas manchetes para ler.\n\n📲 Spotline News no seu WhatsApp\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "08h10.jpg",
+  "tipo": "imagem",
+  "arquivo": "08h10.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 08h10*\n\n• *Multa a postos e distribuidores de combustíveis trava votação do Desenrola 3.0*\n📰 Folha de S.Paulo · por Fernanda Brigatti\n🔗 https://spoo.me/CO3ucMZ\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "09h10.jpg",
+  "tipo": "imagem",
+  "arquivo": "09h10.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 09h10*\n\n• *CCJ do Senado aprova projeto que proíbe alterações na Bíblia*\n📰 Poder360\n🔗 https://spoo.me/re430DY\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "10h10.jpg",
+  "tipo": "imagem",
+  "arquivo": "10h10.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 10h10*\n\n• *Fachin arquiva investigação sobre Bolsonaro por associar vacina contra Covid com aids*\n📰 O Globo · por Sarah Teófilo e Mariana Muniz\n🔗 https://spoo.me/7PR2uVj\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "11h11.jpg",
+  "tipo": "imagem",
+  "arquivo": "11h11.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 11h11*\n\n• *Senado aprova Estatuto do Aprendiz, que estabelece regras para contratos e cotas de jovens nas empresas*\n📰 G1\n🔗 https://spoo.me/nzlTuxg\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "13h11.jpg",
+  "tipo": "imagem",
+  "arquivo": "13h11.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 13h11*\n\n• *Lula assina MP que cria Ministério da Segurança Pública*\n📰 Poder360 · por Lara Brito\n🔗 https://spoo.me/Tp2GVKb\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "14h10.jpg",
+  "tipo": "imagem",
+  "arquivo": "14h10.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 14h10*\n\n• *Mendonça mantém caso Lulinha no STF e prorroga inquéritos da Polícia Federal*\n📰 Folha de S.Paulo · por Aguirre Talento\n🔗 https://spoo.me/0XZiqUu\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ },
+ {
+  "id": "15h10.jpg",
+  "tipo": "imagem",
+  "arquivo": "15h10.jpg",
+  "legenda": "📢 *SPOTLINE NEWS*\n📰 *Atualização das 15h10*\n\n• *Toffoli dá cinco dias para governo e Congresso se manifestarem sobre adiamento da reforma tributária*\n📰 Estadão · por Lavínia Kaucz\n🔗 https://spoo.me/iUfem4K\n\n• *Escândalo na Nvidia: secretário de Comércio dos EUA aceita depor em audiência pública no Senado*\n📰 O Globo · por Bloomberg\n🔗 https://spoo.me/JzQl5sI\n\n• *Lula transfere Polícia Federal e políticas penitenciárias para ministério de Alckmin*\n📰 Folha de S.Paulo · por Bruno Boghossian\n🔗 https://spoo.me/28mukyf\n\n━━━━━━━━━━━━\n📲 *Spotline News* | Notícias no seu WhatsApp\n👉 Clique no link e acompanhe as notícias do dia:\nhttps://chat.whatsapp.com/CHcnSUaAkQ0Fb2b7yyuFLY"
+ }
 ]
