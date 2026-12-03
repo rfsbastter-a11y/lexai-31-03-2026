@@ -813,8 +813,8 @@
     "id": "2026-12-03-linkedin-ronald-imagem-1",
     "rede": "linkedin-ronald",
     "tipo": "imagem",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:share:7534315006364893184",
     "erro": "",
     "quando": "2026-12-03T17:56:59.000Z"
   },
@@ -831,8 +831,8 @@
     "id": "2026-12-03-instagram-ronald-reel-1",
     "rede": "instagram-ronald",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/Dgft9W5SlyQ/",
     "erro": "",
     "quando": "2026-12-03T17:57:11.000Z"
   },
@@ -840,8 +840,8 @@
     "id": "2026-12-03-instagram-escritorio-reel-1",
     "rede": "instagram-escritorio",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/Dgft-LhBQCD/",
     "erro": "",
     "quando": "2026-12-03T17:57:16.000Z"
   },
@@ -849,8 +849,8 @@
     "id": "2026-12-03-linkedin-escritorio-reel-1",
     "rede": "linkedin-escritorio",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534315261227687938",
     "erro": "",
     "quando": "2026-12-03T17:57:21.000Z"
   }
