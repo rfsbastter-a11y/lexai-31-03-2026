@@ -1,0 +1,7 @@
+# Revisão jurídica e regulatória — 04/12/2026
+
+1. Reel do escritório, mineração no Nordeste (IG + LinkedIn do escritório). Fatos conferidos com a matéria da Cenário Energia (3/12): US$ 19,2 bi do levantamento do IBRAM para BA, CE, PI e MA; reforços da EPE para Pecém e Parnaíba a partir de 2032; rito de acesso pelo ONS; pedidos de hidrogênio verde negados no CE e PI. Narração sem nome de empresa; sem opinião do escritório; sem pergunta; sem térmicas; sem decisão judicial. OK.
+2. Reel do Ronald, solar em 2027. Projeções da Absolar (6,9 GW ante 10,4 GW, cerca de 34%; GD cerca de 85%; armazenamento +~70%, 3,8 GW), conferidas em pv magazine e MegaWhat. Apresentado como projeção. Narração sem nome de empresa. Whisper: "câmbio instável" saiu como "estável" na 1ª versão; cena regravada com "variação do dólar". OK.
+3. LinkedIn do Ronald, PL 4.012/2021 (CDE no Orçamento). Urgência aprovada em 2/12; texto não aprova o mérito; sem posição do escritório. Link da matéria no texto (dia par). OK.
+4. "O que muda": PL 4.675/2025 (mercados digitais). Votação 311 x 160 em 3/12; critérios, prazos (30 dias, 90 dias, seis anos), superintendência, Tribunal do Cade, comunicação informativa de operações, conferidos em Cade e Valor/Estadão. Sem conteúdo eleitoral ou político-partidário. OK.
+5. Newsletter, edição 4. Correção feita no scrap: a etapa com conteúdo local foi a de 2/12, e a de 4/12 não exige conteúdo local (EPE, via pv magazine); a menção foi retirada da seleção. Conflito de cliente (multas a distribuidoras) não abordado. OK.
