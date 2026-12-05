@@ -1,0 +1,435 @@
+{
+ "cabecalho": "Sábado. 236 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   30,
+   126
+  ],
+  "titulo": "Segundo leilão de baterias contrata 824 MW; semana fecha com cerca de 3 GW",
+  "texto": "O segundo leilão de reserva de capacidade para baterias, em 4/12, contratou 824,24 MW de disponibilidade de potência em 24 projetos, com investimento estimado de R$ 5,5 bilhões. O preço médio foi de R$ 738 mil por MW/ano, deságio de 53,28% sobre o teto de R$ 1,58 milhão; um projeto de 30 MW teve lance de R$ 1 por ano, atribuído a erro de digitação. Somadas, as duas etapas da semana contratam cerca de 3 GW em 93 projetos, com R$ 20,4 bilhões e preço médio de R$ 795 mil por MW/ano. Os contratos têm 15 anos e entrega a partir de 1º de agosto de 2028. Também na sexta, o governo publicou a lista de 27 minerais críticos e estratégicos."
+ },
+ "itens": [
+  {
+   "ids": [
+    30,
+    47,
+    56,
+    90,
+    108,
+    118,
+    126,
+    148,
+    154,
+    185,
+    194,
+    196,
+    217,
+    51,
+    33,
+    85,
+    81,
+    36,
+    175,
+    176,
+    177,
+    141,
+    208
+   ],
+   "titulo": "Segundo leilão de baterias contrata 824 MW com deságio de 53,28% e R$ 5,5 bilhões em investimentos",
+   "resumo": "24 projetos; preço médio de R$ 738 mil por MW/ano ante teto de R$ 1,58 milhão; Pernambuco e Paraíba lideram. Somadas, as duas etapas da semana contratam cerca de 3 GW e R$ 20,4 bilhões, com entrega a partir de agosto de 2028."
+  },
+  {
+   "ids": [
+    26,
+    43,
+    216
+   ],
+   "titulo": "Lance de R$ 1 por ano no leilão de baterias: empresa admite erro de digitação",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    125,
+    124,
+    131,
+    42,
+    137,
+    142,
+    127,
+    188,
+    200,
+    201,
+    212,
+    218,
+    226,
+    189,
+    192,
+    105,
+    82
+   ],
+   "titulo": "Balanço dos leilões de baterias: 3 GW a R$ 795 mil por MW/ano, 53,5% abaixo do teto; associação vê espaço para mais 3,5 GW em 2028",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    50,
+    99
+   ],
+   "titulo": "PL 3.716 (baterias) tem pedidos de retirada de pauta; relator admite mudar trecho sobre data centers",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    68,
+    93,
+    134
+   ],
+   "titulo": "PDE 2036 prevê expansão de 102 GW na matriz elétrica e 7,2 GW em baterias",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    27
+   ],
+   "titulo": "Teto da CDE e Encargo Complementar de Recursos: o que muda nos subsídios a partir de janeiro",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    31
+   ],
+   "titulo": "Distribuidora do Rio: o que acontece se o contrato não for renovado até 9 de dezembro",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    29,
+    88,
+    135
+   ],
+   "titulo": "Brasil e Paraguai marcam nova rodada de negociação sobre a tarifa de Itaipu",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    61,
+    77,
+    89,
+    70,
+    73,
+    78,
+    87,
+    76
+   ],
+   "titulo": "ONS reduz projeção de crescimento da carga em dezembro para 6,3%, com alta de 14% no Nordeste",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    58,
+    74,
+    57,
+    62,
+    64,
+    75,
+    79,
+    80,
+    83,
+    91,
+    92,
+    71,
+    72
+   ],
+   "titulo": "EPE avança em estudos do Bipolo Nordeste II; ONS abre consulta sobre a 1ª temporada de acesso de 2027",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    59
+   ],
+   "titulo": "ANEEL prorroga para janeiro de 2027 prazo do sandbox Energias da Floresta",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    60,
+    183
+   ],
+   "titulo": "Judiciário: STJ adia julgamento sobre fracking; transmissoras e tributos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    32,
+    34,
+    67,
+    97,
+    112,
+    122,
+    95,
+    123,
+    38
+   ],
+   "titulo": "Transmissão e distribuição: reforços antecipados, planos de verão",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    37,
+    63,
+    65,
+    84,
+    86,
+    96,
+    100,
+    104,
+    113,
+    114,
+    116,
+    129,
+    130,
+    128,
+    109,
+    224,
+    181,
+    211,
+    159,
+    144
+   ],
+   "titulo": "Outras do setor elétrico: derivativos de energia, carros elétricos, recarga, projeções solares",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    28,
+    103,
+    146,
+    187
+   ],
+   "titulo": "Entidades do biometano defendem meta de 1,5% para 2027; IBP e grandes consumidores querem 0,5%",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    52,
+    66,
+    143
+   ],
+   "titulo": "ANP abre consulta pública sobre o novo programa de monitoramento da qualidade dos combustíveis",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    101,
+    140
+   ],
+   "titulo": "ANP determina ressarcimento de R$ 24,8 milhões a distribuidora de gás",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    106,
+    138
+   ],
+   "titulo": "ANP rejeita recurso de transportadora sobre investimento no Gasbol",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    145
+   ],
+   "titulo": "ANP mantém metodologia do preço de referência da subvenção ao GLP importado",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    107,
+    110,
+    157,
+    94,
+    149,
+    133
+   ],
+   "titulo": "ANP aprova plano de desenvolvimento de Arapuçá; prêmio de inovação; gás da Argentina e da Bolívia",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    98,
+    102,
+    111,
+    115,
+    117,
+    119,
+    120,
+    121,
+    132,
+    136,
+    139,
+    152,
+    153,
+    156,
+    158,
+    178,
+    179,
+    180,
+    182,
+    184,
+    191,
+    197,
+    199,
+    202,
+    203,
+    207,
+    222,
+    227,
+    230,
+    233,
+    235,
+    150,
+    195,
+    44,
+    39,
+    151,
+    155
+   ],
+   "titulo": "Outras de óleo e gás: produção de novembro, descobertas no Suriname, petróleo em queda",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    35,
+    45,
+    69,
+    147,
+    220,
+    166,
+    165
+   ],
+   "titulo": "Governo publica lista de 27 minerais críticos e estratégicos; terras raras, lítio e grafita na classe 1",
+   "resumo": "Resolução do Cimce no DOU de 4/12 divide os minerais em três classes de prioridade. MDIC tem 15 dias para propor prioridades."
+  },
+  {
+   "ids": [
+    161
+   ],
+   "titulo": "ANM restabelece o SIGBM e promete ato para não punir mineradoras por prazos perdidos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    215
+   ],
+   "titulo": "Governo flexibiliza regras do fim da escala 6x1 para a mineração",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    213
+   ],
+   "titulo": "Mineração no Nordeste esbarra em gargalo de transmissão",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    162,
+    163,
+    164,
+    168,
+    170,
+    171,
+    172,
+    173,
+    205,
+    206,
+    219,
+    221,
+    223,
+    225,
+    228,
+    229,
+    231,
+    232,
+    234,
+    167,
+    169,
+    198
+   ],
+   "titulo": "Outras de mineração: terras raras na Bahia, investimentos, cobre e lítio na América do Sul",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    186,
+    204,
+    209,
+    210,
+    214,
+    190,
+    23,
+    25
+   ],
+   "titulo": "PL dos mercados digitais: presidente do Cade diz que o órgão atuará de forma preventiva",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    24
+   ],
+   "titulo": "Cade: área técnica recomenda condenar quatro bancos por conduta contra fintech",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    0,
+    20,
+    174,
+    160
+   ],
+   "titulo": "Dia Mundial da Concorrência; empresa pede ao Cade que amplie investigação",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    193
+   ],
+   "titulo": "Concorrência internacional: FTC x Amazon, fusão DoorDash-Instacart questionada, CMA",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    40,
+    41,
+    46,
+    48,
+    49,
+    53,
+    54,
+    55
+   ],
+   "titulo": "Infraestrutura e agências: manifesto em defesa das agências, reforma tributária, terminais da FNS",
+   "resumo": "Resumo indisponível; veja o link."
+  }
+ ]
+}
