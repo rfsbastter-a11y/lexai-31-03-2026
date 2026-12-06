@@ -1,0 +1,88 @@
+{
+ "cabecalho": "Domingo. 22 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   2
+  ],
+  "titulo": "Subvenções a combustíveis passam de R$ 20 bilhões até novembro",
+  "texto": "A ANP liberou R$ 20,8 bilhões em subvenções, com recursos da União, a produtores e importadores de diesel, gasolina e GLP até 30 de novembro, segundo a execução orçamentária da agência e o Portal da Transparência. Os pagamentos, feitos desde junho, cobrem quatro medidas provisórias editadas em 2026 para conter o preço dos combustíveis. Dezenove empresas de 16 grupos receberam os recursos. No setor elétrico, as análises do fim de semana repercutem os dois leilões de baterias, que contrataram cerca de 3 GW e R$ 20,4 bilhões em investimentos, com entrega a partir de agosto de 2028."
+ },
+ "itens": [
+  {
+   "ids": [
+    6,
+    12,
+    14,
+    18
+   ],
+   "titulo": "Análise: baterias estreiam com 93 projetos contratados nos dois leilões da semana, mas as próximas fases merecem atenção",
+   "resumo": "Quase 3 GW e R$ 20,4 bilhões em investimentos, com receita 53% abaixo da calculada pelo MME para 15 anos de contrato."
+  },
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "Subvenções a diesel, gasolina e GLP passam de R$ 20 bilhões até novembro",
+   "resumo": "Valores liberados pela ANP desde junho, com recursos da União, por quatro medidas provisórias de 2026; 19 empresas receberam."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Primeiras leituras sobre a nova política comercial de gás da maior produtora do país",
+   "resumo": "Novas opções de contrato chegam antes do gas release e do leilão do gás da União."
+  },
+  {
+   "ids": [
+    20
+   ],
+   "titulo": "Estatal avalia como tornar o Brasil autossuficiente em diesel e gasolina",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    11,
+    16
+   ],
+   "titulo": "Câmara aprova PL dos mercados digitais, que amplia os poderes do Cade sobre big techs",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    17
+   ],
+   "titulo": "Empresa de celulose conclui aquisição de 10% de projeto portuário no Espírito Santo",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    21
+   ],
+   "titulo": "Austrália e EUA reforçam apoio a minerais críticos com US$ 3,5 bilhões",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    0,
+    3,
+    4,
+    7,
+    10,
+    13,
+    15,
+    19
+   ],
+   "titulo": "Outras de energia, óleo e gás: transporte de pás eólicas, mercados internacionais, elétricos na UE",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    5,
+    8,
+    9
+   ],
+   "titulo": "Outras: vale-refeição e serviços",
+   "resumo": "Resumo indisponível; veja o link."
+  }
+ ]
+}
