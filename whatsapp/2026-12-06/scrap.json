@@ -1,0 +1,454 @@
+{
+ "data": "2026-12-06",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 14,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 63,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 30,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 8,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 42,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 5,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Yinson contesta recurso da Cooec em bid de Albacora",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHZNTlRlQTl1cXczUERsSjJOM016SzZYV21nUDhSV3JkNUhMa1hVZ3BHSGx0V1VOTXpIVl9VTEhDTWR0VUVROTVvaDRGRy04MnFfcWNjVmpSQVVFT3VFVjhqTnpCMXNlUWJCVlBSNzR5UGN6bzc3UlhSUU5OQUU4aS1YdVBFQkdWd2ZrZGt0TWwxZzB4LUFyZHlpOVZMTFlBSkpEVw?oc=5",
+   "resumo_original": "Yinson contesta recurso da Cooec em bid de Albacora Editora Brasil Energia",
+   "data": "2026-12-05T02:54:19-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "As primeiras leituras sobre a nova política comercial da Petrobras para o gás",
+   "link": "https://eixos.com.br/newsletters/newsletter-gas-week/as-primeiras-leituras-sobre-a-nova-politica-comercial-da-petrobras-para-o-gas/",
+   "resumo_original": "Nova política comercial de gás da Petrobras é resposta imediata aos concorrentes, mas também tentativa de se antecipar às mudanças no mercado a médio e longo prazos O post As primeiras leituras sobre a nova política comercial da Petrobras para o gás apareceu primeiro em agência eixos .",
+   "data": "2026-12-05T09:00:00-03:00",
+   "texto": "PIPELINE. Nova política comercial de gás da Petrobras é uma resposta imediata aos concorrentes , mas também uma tentativa de se antecipar às mudanças no tabuleiro e ser a “escolha número 1” do mercado.\nOs planos da Alpek no mercado livre . Contratos spot mais que dobram em 2026. A venda da Bahiagás nos tribunais. Argentina avança com mega projeto de GNL. O racha sobre o mandato do biometano e mais. Confira:\nA decisão da Petrobras de lançar novas opções de contratos de gás natural é, em parte, uma resposta imediata aos seus concorrentes. Mas é também uma tentativa de se antecipar a movimentos importantes previstos para os próximos anos — como o aumento da oferta de gás próprio, o programa de desconcentração ( gas release ) e o leilão do gás da União. A estatal anunciou esta semana a atualização de sua política comercial de gás. É um conjunto de ações que inclui:\nPano de fundo. Em seu plano de negócios 2027-2031, a Petrobras traça como meta ser a “escolha número 1” do mercado de gás e mantém, na carteira, os projetos para aumento da oferta de gás. A nova política comercial se dá num contexto de aumento da oferta de gás próprio a partir de 2027 e da necessidade, portanto, de assegurar mercado para sua molécula .\nA eixos apurou que as novas condições da Petrobras já começaram a chegar nas mesas de negociação com clientes. Para a estatal, a nova política comercial é uma resposta à desconcentração já em curso (a empresa alega que o gas release já aconteceu no mercado brasileiro, desde o TCC com o Cade em 2019). “Isso não é por benevolência, não. É porque faz sentido para a Petrobras organizar uma carteira de clientes cada vez maior, porque entendemos que o mercado já foi aberto, há um processo de desconcentração em curso, uma concorrência que está posta”, disse o diretor interino de Transição Energética e Sustentabilidade da Petrobras, William Nozaki, em entrevista à eixos. Pelas contas da própria Petrobras, com base em dados públicos de movimentação, a estatal fechou o 3º trimestre com market share de 46% em volume contratado no mercado não termelétrico. A empresa vem operando com contratação da ordem de 17 milhões de m³/dia no segmento, menos da metade dos níveis anteriores à abertura do mercado. Entre as indústrias, a nova posição comercial da Petrobras está sendo interpretada como a “cenoura para o cliente”: uma antecipação na captura de consumidores antes de os preços cederem mais acentuadamente com o aumento da oferta.\nPara a gerente de Gestão e Consultoria em Gás e Biometano na Thymos Energia, Jamille Moreira , o movimento da Petrobras é positivo, mas deve ser analisado com cautela pelos consumidores. “Na prática, a indústria ganha mais controle sobre o contrato [com as opções mais flexíveis da Petrobras]… Mas é um mercado de gás que está em plena expansão, tem o gas release sendo discutido, o biometano chegando. Será que fechar um contrato de 12 anos agora é o melhor momento?”, questiona. Contra-ataque. A oferta de condições ajustáveis de take or pay é lida como uma reação direta aos concorrentes, que já vinham praticando, antes da estatal, condições mais flexíveis. “O mercado já estava trazendo algumas ofertas de take or pay com faixas menores há mais tempo, chegamos a receber ofertas abaixo de 70%. A Petrobras está correndo atrás nesse quesito”, relata o diretor Comercial da Infinity Energias, Lucas Tocchetto .\nAo ofertar os novos contratos de até 12 anos, voltados para demandas incrementais do setor industrial, a Petrobras mira um espaço que o Ministério de Minas e Energia (MME) também espera ocupar com o leilão estruturante do gás da União em 2027. A ideia do governo é que o gás da União seja usado como âncora de um leilão mais amplo , que abra espaço para que outros vendedores ofertem seu gás (incluindo o gás argentino).\nO gas release também entra nessa conta. A busca por contratos mais longos pode ser encarada, por um lado, como forma de a Petrobras garantir mais previsibilidade para a monetização de seu gás próprio, num momento em que a empresa se vê diante do risco de uma perda forçada de market share e do consequente aumento de incertezas sobre o seu negócio. Mas a estratégia pode ter seus limites, já que, na formatação do gas release pela ANP, está em discussão a aplicação do mecanismo de customer release.\nA legalidade do dispositivo é contestada pela estatal. Segundo a Petrobras, o mecanismo extrapola os limites da competência regulatória e admite interferência em contratos privados vigentes sem autorização legal expressa na Lei do Gás. Do outro lado, entre os defensores do customer release , a J&F se ampara no Decreto 12.153/2024, que delega à ANP a competência de celebrar termos de ajustamento de conduta com os agentes do setor, caso identificadas medidas que tendam a dificultar ou impeçam a abertura do mercado ou a sua liquidez.\nO anúncio dos novos produtos da Petrobras também pode ter implicações para o processo de integração com o mercado argentino, na visão de Lucas Tocchetto, da Infinity. O movimento da estatal ocorre num momento em que a janela de importação do gás de oportunidade da Argentina começa a ganhar tração, com a entrada de 1,4 milhão de m³/dia pelo Gasbol.\nOs novos produtos também têm efeito de contra-ataque sobre os concorrentes. No curto prazo, na atual janela de recontratação no mercado livre, o impacto é limitado, porque a esta altura do campeonato a maioria das negociações para 2027 já está fechada. Com a realização do leilão de gás da União, em outubro, no entanto, alguns consumidores deixaram para fechar no fim do ano as suas recontratações para 2027 – o que deixa uma alguma fresta aberta para que a estatal aproveite, ainda que marginalmente. O efeito sobre a concorrência tende a ser maior na próxima janela de contratações , que usualmente começa a ser negociada no fim do 1º semestre, mirando o suprimento para o ano seguinte. A Petrobras anunciou que seus novos produtos terão contratos de um, dois, três ou quatro anos, com início de fornecimento previsto para 2027 ou 2028.\nFato é que os concorrentes terão que se mexer. Mesmo com a perda de market share nos últimos anos, a estatal ainda é price maker e a expectativa é que os demais comercializadores terão que ajustar suas abordagens comerciais. A introdução do mecanismo de pisos e tetos mexeu com o mercado este ano e a percepção, dentre gestores de consumidores livres ouvidos pela eixos , é de que a estatal foi bem-sucedida na estratégia de fidelização. O diretor-executivo da NewGas, Pedro Franklin, conta que o mercado livre introduziu uma nova dinâmica no setor industrial: a preocupação com os custos de aquisição de gás entre indústrias concorrentes. “No cativo, a indústria tinha uma isonomia de condições. Essa preocupação não existia e esse novo movimento da Petrobras reforça isso. O que a Petrobras está fazendo é fidelizar o cliente. Fica claro que eles continuam ditando o mercado e, no fim do dia, os demais comercializadores vão ter que se ajustar”, comentou. Teto prolongado. A Petrobras anunciou, aliás, que vai prorrogar, até julho de 2027, o mecanismo de pisos e tetos sobre os reajustes nos preços do gás, lançado pela estatal este ano para conter os impactos da guerra no Oriente Médio sobre o mercado doméstico. O teto originalmente oferecido às distribuidoras de gás canalizado vence em janeiro. A contrapartida é o compromisso de um piso para os reajustes por um prazo mais longo – possivelmente até 2029, segundo fontes. “A gente está prorrogando, estendendo essa política, considerando que o cenário de guerra, de volatilidade continua, para poder dar conforto aos clientes”, disse Nozaki à eixos . O mecanismo contou com ampla adesão das distribuidoras e também foi negociado com parte de seus clientes no mercado livre.\nANP nega repasse de custo do Gasbol. A agência negou recurso da TBG e a transportadora não poderá cobrar dos demais usuários a parte de uma obra que cabe à Petrobras . A parcela em jogo é de R$ 8,8 milhões, da troca de um trecho do gasoduto em Garuva (SC). A ANP deixou em aberto a cobrança entre TBG e Petrobras. O contrato entre as duas prevê negociação e arbitragem. Estreia no mercado livre. A Alpek Polyester, grupo mexicano que controla um complexo petroquímico no Porto de Suape (PE), tornou-se em novembro a primeira indústria de Pernambuco a migrar para o mercado livre de gás e, agora, começa a traçar os planos para 2027.\nMercado spot cresce. O número de contratos registrados na ANP mais que dobrou em 2026: 1.357 acordos de curto prazo foram assinados entre janeiro e setembro de 2026, de acordo com levantamento da GasHub – que ultrapassou a marca de 1 bilhão de m³ ofertados em sua plataforma de comercialização.\nVenda da Bahiagás nos tribunais. O TJ-BA derrubou a liminar que impedia o governo estadual de concluir a alienação de uma fatia minoritária da concessionária para a Mitsui, atual sócia do estado na distribuidora. PL das Agências em pauta. O Senado deve votar na terça (8/12) o PL 2896/2022 , que reduz a quarentena de políticos nas diretorias de agências reguladoras e estatais. As indicações do governo para essas cadeiras, por outro lado, ficam para depois do recesso. Argentina avança com GNL. YPF, Eni e XRG anunciaram esta semana a decisão final de investimento (FID) do projeto Argentina LNG. As empresas vão investir US$ 50,75 bilhões ao longo da vida útil do projeto, que terá capacidade para exportar 12 milhões de toneladas/ano de GNL a partir de 2030. Integração com o Brasil. As estatais YPFB, da Bolívia, e a Enarsa, da Argentina, definiram esta semana uma agenda de coordenação para mais que dobrar o trânsito de gás argentino ao Brasil, pela malha boliviana de gasodutos, durante a janela de verão.\nRacha sobre o mandato do biometano. Os produtores de gás (parte obrigada), representados pelo IBP e Abpip, e entidades ligadas aos grandes consumidores industriais (Abiquim, Abividro, Abrace e Aspacer) e às termelétricas (Abraget e Abiape) pediram ao CNPE que mantenha em 0,5% a meta de descarbonização do mercado de gás natural para 2027."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Subsídio pago aos combustíveis ultrapassa R$ 20 bilhões até novembro",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/subsidio-pago-aos-combustiveis-ultrapassa-r-20-bilhoes-ate-novembro/",
+   "resumo_original": "Petrobras ficou com 87%; a conta vai crescer com o subsídio de R$ 2,12 por litro ao diesel, em vigor desde setembro e ainda sem nenhum pagamento O post Subsídio pago aos combustíveis ultrapassa R$ 20 bilhões até novembro apareceu primeiro em agência eixos .",
+   "data": "2026-12-05T07:13:00-03:00",
+   "texto": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) liberou R$ 20,8 bilhões em subvenções , com recursos da União, a produtores e importadores de diesel , gasolina e gás de cozinha (GLP) até 30 de novembro, segundo a execução orçamentária da agência e o Portal da Transparência .\nO valor cobre os pagamentos liberados desde junho por quatro medidas provisórias editadas em 2026 para conter o preço dos combustíveis. Dezenove empresas receberam dinheiro.\nA Petrobras ficou com R$ 18 bilhões, 87% do total. Depois dela vêm a Refinaria da Amazônia ( Ream ), do grupo Atem , com R$ 601 milhões, o grupo Royal FIC, com R$ 482 milhões em duas empresas, e a Oil Trading, importadora da Ipiranga , do grupo Ultra, com R$ 420 milhões.\nAs 19 empresas que receberam subvenção pertencem a 16 grupos. Três grupos receberam por duas empresas cada: a Royal FIC, pela importadora e pela distribuidora; a Sul Plata, pela própria trading e pela On Petro Trading; e a Ciapetro, pela distribuidora e pela Sea Trading.\nTransportadora queria anular cláusula do contrato da Petrobras ou dividir a parte da estatal com os demais clientes; cobrança entre as duas fica em aberto\nDistribuidora do Ceará pagou duas vezes pelo transporte do gás que comprou de outros fornecedores em 2022, concluiu a área técnica da agência\nA Ipiranga e a Raízen receberam por suas importadoras, a Oil Trading e a Blueway Trading.\nNenhum pagamento da MP 1391/2026 , a subvenção ao diesel em vigor desde setembro, aparece nas despesas da ANP até 30 de novembro. A subvenção, fixada por portaria da Fazenda, é de R$ 2,12 por litro a produtores e importadores desde 27 de setembro. O primeiro período de apuração terminou em 11 de outubro, e o segundo, em 11 de novembro, segundo o calendário da ANP . Os importadores também não receberam o adicional de R$ 1,40 por litro do período de 13 de outubro a 12 de novembro.\nO relatório de avaliação fiscal do 5º bimestre prevê R$ 11,1 bilhões para a subvenção ao diesel , e a LCP 239/2026 tira da meta fiscal de 2026 até R$ 10,5 bilhões dessa despesa. No balanço do terceiro trimestre, a Petrobras registrou R$ 1,9 bilhão de receita líquida com a MP 1.391 até setembro.\nA subvenção ao etanol hidratado também não teve pagamento até 27 de novembro, data da última atualização do Portal da Transparência. O relatório do 5º bimestre reserva R$ 800 milhões para ela.\nNa MP 1363/2026 , que pagou R$ 1,12 por litro aos produtores e importadores de diesel que aderiram, de junho a setembro, a Petrobras recebeu 87% do valor dos períodos de junho e julho, ou R$ 8,5 bilhões de R$ 9,8 bilhões.\nNos mesmos dois meses, a estatal respondeu por 77% das entregas de diesel A às distribuidoras, segundo o painel do mercado de combustíveis líquidos da ANP.\nComo o valor por litro é igual para todos, o pagamento permite estimar o volume já pago. A Petrobras recebeu por cerca de 7,5 milhões de metros cúbicos (m³), quase tudo o que entregou. Refinarias privadas e importadoras receberam por menos da metade do que entregaram: parte não aderiu à subvenção, e parte ainda tem períodos sem pagamento.\nA Refinaria de Mataripe , na Bahia, não recebeu pelos períodos de 1º a 15 de junho e de 1º a 15 de julho. Em 25 de novembro, a ANP liberou R$ 151 milhões à refinaria pelo período de 1º a 15 de agosto. Os pagamentos da MP 1.363 cobrem até o período que terminou em 15 de agosto. Não há pagamento dos períodos de 16 de agosto a 26 de setembro, quando os R$ 1,12 passaram para a MP 1.391.\nA subvenção de R$ 0,44 por litro à gasolina, da MP 1358/2026 , somou R$ 2,3 bilhões pagos a 12 empresas, pelos períodos de 25 de maio a 31 de agosto. A Petrobras ficou com 80%. A mesma MP pagou R$ 1,4 bilhão pelo diesel de junho, 90% para a estatal.\nNa primeira subvenção ao diesel, da MP 1340/2026 , de março, a ANP liberou R$ 6,7 bilhões, 96% para a Petrobras. De 7 de abril a 31 de maio, os produtores tiveram R$ 0,80 por litro a mais.\nA MP 1349/2026 deu aos importadores de diesel um adicional exclusivo de R$ 1,20 por litro, de 7 de abril a 31 de maio. Quatro empresas receberam R$ 348 milhões: Royal FIC Comercial Importadora, Ream, Sul Plata Trading e Sea Trading. A mesma MP pagou R$ 58 milhões pelo GLP importado, todos à Petrobras.\nOs valores por empresa vêm das ordens bancárias da ANP no Portal da Transparência, nas cinco ações orçamentárias das subvenções, com dados até 27 de novembro. Cada ordem diz a medida provisória, o produto e o período pagos. A soma bate com a execução informada pela ANP até 30 de novembro. As entregas de diesel A vêm do painel de mercado da ANP e consideram as entregas de produtores e importadores às distribuidoras.\nEsta matéria foi produzida com auxílio de inteligência artificial e revisada por um editor da eixos. Conheça nossos princípios editoriais e nossa política de correções ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O PERIGO E OS RISCOS NO TRANSPORTE RODOVIÁRIO DE PÁS DE TORRES EÓLICAS CHAMAM ATENÇÃO DE EMPRESAS QUE SE ESPECIALIZARAM NESTE SEGMENTO",
+   "link": "https://petronoticias.com.br/o-perigo-e-os-riscos-no-transporte-rodoviario-de-pas-de-torres-eolicas-chamam-atencao-de-empresas-que-se-especializaram-neste-segmento/",
+   "resumo_original": "O tombamento de uma carreta que transportava uma pá eólica nas proximidades de Catolé do Rocha, no Sertão das Paraíba, expõe uma complexidade logística do setor elétrico no Brasil: transportar componentes sensíveis e de altíssimo valor agregado por milhares de quilômetros em estradas mal conservadas. Neste segmento, um acidente como esse desencadeia um efeito dominó […]",
+   "data": "2026-12-06T04:00:50-03:00",
+   "texto": "O tombamento de uma carreta que transportava uma pá eólica nas proximidades de Catolé do Rocha, no Sertão das Paraíba, expõe uma complexidade logística do setor elétrico no Brasil: transportar componentes sensíveis e de altíssimo valor agregado por milhares de quilômetros em estradas mal conservadas. Neste segmento, um acidente como esse desencadeia um efeito dominó que interrompe uma cadeia de valor e gera prejuízos milionários. Segundo estimativas do setor, o custo de fabricação e transporte especial de uma única pá eólica moderna — que pode ultrapassar 70 metros de comprimento — varia de R$ 1,5 milhão a R$ 3 milhões, dependendo da tecnologia e do porte do aerogerador. No entanto, a perda financeira pode ir muito além do equipamento danificado e do veículo avariado. Quem chamou a atenção para este detalhe, que quase ninguém se dá conta,  foi o CEO da AHM Solution, Afonso Moreira , empresa especializada em gestão de riscos na logística: “ Quando uma pá é perdida em trânsito, a reposição não é imediata: a fabricação sob encomenda e a nova operação logística — que exige escoltas, licenças especiais e planejamento viário — podem levar meses. Esse atraso compromete o cronograma de montagem das torres, posterga o início da geração de energia e pode acarretar multas contratuais severas aos empreendedores do setor .”\nEnquanto fabricantes de componentes eólicos estão concentrados no Sudeste, grande parte dos parques geradores está instalada no Nordeste, o que obriga essas cargas de alto valor a cruzarem o país por trajetos extensos. Trepidações excessivas, inclinações e curvas acentuadas submetem as estruturas de fibra de vidro e carbono a estresses mecânicos severos, elevando o risco de microfissuras invisíveis, que podem comprometer seu funcionamento. Para gerenciar esses riscos, empresas do setor recorrem a sistemas de monitoramento por telemetria em tempo real. “São registradores de impacto, vibração e tombamento acoplados diretamente à carga e que funcionam como uma ‘caixa-preta’ inteligente da operação “, relata Moreira.\nPor meio desses dispositivos, os gestores logísticos conseguem identificar com exatidão o local e o momento das ocorrências de trepidação, impactos ou inclinações perigosas. Além de gerar um histórico técnico para auditoria de integridade estrutural — garantindo que uma pá não seja instalada com danos internos causados por vibração excessiva na estrada —, esses sistemas enviam alertas em tempo real, que possibilitam intervenções imediatas e contribuem com o replanejamento de rotas futuras com base em dados sobre a real condição das rodovias. A visibilidade sobre o que acontece na estrada pode evitar prejuízos. “Ao mapear os pontos críticos, a gestão logística deixa de atuar apenas reativamente e passa a planejar rotas mais seguras, preservando a integridade do equipamento e a rentabilidade do projeto” , conclui o CEO da Companhia.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ZUPT LANÇOU NO MERCADO UM NOVO EQUIPAMENTO PARA ROVS COM MODELAGEM 3D COM TRANSMISSÃO EM TEMPO REAL",
+   "link": "https://petronoticias.com.br/a-zupt-lancou-no-mercado-um-novo-equipamento-para-rovs-com-modelagem-3d-com-transmissao-em-tempo-real/",
+   "resumo_original": "A Zupt está lançando o equipamento 3D Recon OC com controle de qualidade de levantamento em tempo real e modelagem 3D para ROVs de classe de observação. Com esta novidade, as equipes de levantamento podem verificar a cobertura do modelo 3D durante um mergulho e controlar a qualidade dos dados necessários para construir modelos subaquáticos […]",
+   "data": "2026-12-05T13:00:57-03:00",
+   "texto": "A Zupt está lançando o equipamento 3D Recon OC com controle de qualidade de levantamento em tempo real e modelagem 3D para ROVs de classe de observação. Com esta novidade, as  equipes de levantamento podem verificar a cobertura do modelo 3D durante um mergulho e controlar a qualidade dos dados necessários para construir modelos subaquáticos detalhados. O aparelho vem em versão compacta do seu sistema de imagem subaquática 3D Recon V2 para veículos operados remotamente (ROVs) de observação. Ele já está pronto para ser implantado. Cinco anos após o primeiro projeto comercial offshore da 3D Recon, a Zupt trouxe a tecnologia para uma classe menor de ROVs (Veículos Operados Remotamente). A 3D Recon combina imagens estéreo com navegação inercial para  modelar estruturas subaquáticas e rastrear a posição dos ROVs em relação a essas estruturas.\nO 3D Recon OC utiliza duas câmeras de visão artificial de alta resolução e uma unidade de medição inercial MEMS para gerar uma nuvem de pontos 3D densa em tempo real. As equipes usam a visualização ao vivo para auxiliar na navegação e verificar a cobertura do levantamento. Se detectarem uma lacuna ao redor de uma estrutura ou ao longo de um trecho de tubulação, podem realizar outra passagem antes de recolher o ROV. As equipes de levantamento podem usar os dados coletados para construir modelos 3D detalhados e em escala para inspeções de vãos livres de dutos, inspeções de correntes e amarras e documentação de obra concluída. Os dados também podem servir de suporte para gêmeos digitais e conjuntos de imagens para inspeção visual geral (IVG). As equipes podem importar modelos georreferenciados de obra concluída para o sistema de informações geográficas (SIG) da operadora.  O 3D Recon OC pesa 9,4 kg no ar e 4,5 kg na água. Ele se conecta através de três conectores Ethernet SubConn de baixo perfil e um cabo híbrido de fibra óptica.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FIM DE SEMANA DE MUITAS OPORTUNIDADES DE CURSOS, ESTÁGIOS E VAGAS DE EMPREGO PELO BRASIL. APROVEITE.",
+   "link": "https://petronoticias.com.br/fim-de-semana-de-muitas-oportunidades-de-cursos-estagios-e-vagas-de-emprego-pelo-brasail-aproveite/",
+   "resumo_original": "A Firjan está com 11.260 vagas gratuitas de qualificação profissional em todo o estado do Rio de Janeiro voltadas para quem busca ingressar ou se recolocar no mercado de trabalho no início do ano. As aulas terão início entre janeiro e abril de 2027 em 84 cursos em diferentes formatos (presencial, semipresencial e EAD). As […]",
+   "data": "2026-12-05T04:00:59-03:00",
+   "texto": "A Firjan está com 11.260 vagas gratuitas de qualificação profissional em todo o estado do Rio de Janeiro voltadas para quem busca ingressar ou se recolocar no mercado de trabalho no início do ano. As aulas terão início entre janeiro e abril de 2027 em 84 cursos em diferentes formatos (presencial, semipresencial e EAD). As inscrições podem ser realizadas presencialmente ou através do site. Os detalhes estão disponíveis no edital na página da Firjan SENAI neste link . As inscrições serão encerradas automaticamente para cada oferta assim que o número de inscritos atingir o limite de vagas. As oportunidades são nas áreas de Logística, Automação e Mecatrônica, Eletroeletrônica, Automação, Mecânica, Metalmecânica, Petróleo e Gás, Refrigeração e Climatização, Gráficas e Mídias Impressas e Digitais, Alimentos e Bebidas, Vestuário, Audiovisual e Animação Digital, Produção cultural e design, Gestão e negócios, Controle e processos industriais, Energias Renováveis, Construção Civil, Automotiva, TI, Manutenção e Operação, Energia Renovável, e Desenvolvimento de Sistemas. Na Região Metropolitana do Rio são oferecidas cerca de 7.028 vagas, distribuídas nas unidades Firjan SENAI Benfica, Itaguaí, Jacarepaguá, Laranjeiras, Maracanã, Niterói, Nova Iguaçu, Duque de Caxias, São Gonçalo, Tijuca, Vicente de Carvalho, Vila Isabel. As demais oportunidades são no interior nas unidades de Campos, Macaé, Pádua, Itaperuna, Angra dos Reis, Barra Mansa, Resende, Três Rios, Valença, Volta Redonda, Friburgo, Petrópolis e Região dos Lagos.\nA Foresea, uma das  empresas líderes da indústria de perfuração offshore no Brasil, inscrições para seus programas de entrada. Serão oferecidas 19 vagas para o Programa de Estágio e 30 para Jovem Aprendiz, contemplando oportunidades para nível médio e superior, com início previsto para fevereiro de 2027. “ Aqui na Foresea apostamos nos novos talentos e acreditamos que investir no desenvolvimento de uma base forte é fundamental para o futuro da nossa indústria. Nossos programas de entrada oferecem uma oportunidade única para estudantes que desejam acelerar seu desenvolvimento, atuando em uma empresa líder em seu segmento e aprendendo com profissionais que são referência em uma indústria extremamente aquecida “, ressalta Hygo Souza, Vice-Presidente de Pessoas e Gestão.\nAs vagas para estágio são para estudantes de nível superior em áreas como Administração, Ciências Contábeis, Direito, Comunicação, Engenharia, TI, Relações Internacionais, entre outras, para atuação nos municípios do Rio de Janeiro e em Macaé. Já o programa Jovem Aprendiz selecionará jovens entre 18 e 21 anos com Ensino Médio completo também no Rio e Macaé. Interessados devem fazer a inscrição no processo seletivo até o dia 13 de dezembro, exclusivamente pelo site de carreiras da Foresea . A empresa incentiva a candidatura de estudantes com diferentes perfis, experiências e trajetórias, reforçando seu compromisso com a diversidade, equidade e inclusão. Os benefícios oferecidos aos selecionados incluem bolsa-auxílio, vale-alimentação e vale-refeição, plano de saúde e odontológico, Wellhub dentre outros.\nEstão abertas as inscrições para o AFS Global STEM Academies 2027, programa de intercâmbio realizado pelo AFS Intercultural Programs com bolsas integrais financiadas pela bp. A previsão é de dez bolsas para estudantes brasileiros nesta edição. As candidaturas podem ser feitas até 10 de janeiro de 2027 pelo site da AFS Brasil . O programa combina 12 semanas de atividades, que abordam competências globais, impacto social e  sustentabilidade e temas relacionados a ciência, tecnologia, engenharia e matemática (STEM, na sigla em inglês) com quatro semanas de atividades no Egito ou na Índia. A bolsa cobre as duas etapas e inclui passagens aéreas, hospedagem, alimentação e seguro médico durante o intercâmbio.\nDesde 2012, mais de 150 brasileiros participaram do AFS Global STEM Academies. No mundo, o programa já concedeu bolsas a mais de mil estudantes. Em 2026, a China foi o destino de Pedro Henrique Bernardo Trindade, de Campo Grande (MS), que na edição anterior havia desistido da inscrição, por achar que não seria selecionado. Um ano depois, decidiu tentar e conquistou a vaga. Durante o intercâmbio, uma experiência especialmente marcante pra ele foi uma competição de engenharia em Ningbo. “ O aprendizado mais valioso foi compreender que a inovação também nasce da colaboração entre pessoas com histórias, culturas e perspectivas completamente diferentes. Isso mudou profundamente a minha forma de enxergar a educação, a tecnologia e as oportunidades que existem no mundo ”, conta.\nPara Simone Guimarães( direita) , diretora de Comunicação e Assuntos Externos da bp no Brasil, o que os jovens aprendem ao trabalhar juntos permanece com eles depois do intercâmbio. “ A convivência com jovens de outros países amplia a forma de enxergar o mundo. Ao reunir diferentes culturas, experiências e perspectivas para resolver um mesmo problema, os estudantes são desafiados a ir além das respostas mais óbvias e a construir soluções mais ousadas e abrangentes para questões complexas. É um aprendizado que eles levam para a vida ”, afirma. No portal de inscrição , o candidato preenche o formulário e indica sua preferência entre Egito e Índia. O AFS define o destino de cada bolsista. Os semifinalistas serão convidados para uma entrevista on-line que inclui a avaliação do inglês. A divulgação do resultado está prevista para 12 de fevereiro de 2027.\nO Entrepreneurship for Future and Sustainable Energy (Enfuse), projeto de pesquisa, desenvolvimento e inovação (PD&I) coordenado pela (Unicamp) em parceria com a Petrobrás prorrogou até o dia 18 de dezembro de 2026, às 23h59 (horário de Brasília), o prazo de inscrições para a chamada do seu programa gratuito de capacitação de empreendedores e empreendimentos científicos. A iniciativa busca impulsionar deep techs e pesquisas aplicadas com potencial para atender às demandas do mercado de óleo, gás e transição energética. A chamada contempla candidaturas tanto de pessoas físicas (empreendedores individuais ou em grupo, incluindo professores, pesquisadores, alunos de graduação e pós-graduação – mestrado e doutorado -, e pessoas em estágio de pós-doutorado) quanto de pessoas jurídicas (startups e outras empresas já constituídas). Os participantes selecionados vão receber suporte estratégico, mentorias, apoio na modelagem de negócios e conexões com o mercado, em atividades realizadas majoritariamente em formato virtual, com possibilidade de encontros híbridos ou presenciais em Campinas (SP).\nAs propostas submetidas devem estar alinhadas a pelo menos um dos três eixos temáticos do programa: Otimização de Ativos Legados (focado em integridade, confiabilidade, descomissionamento e eficiência em exploração, produção e refino), Óleo e Gás do Futuro (voltado à competitividade do gás, geofísica sustentável, segurança operacional e sistemas avançados de produção) ou Novos Negócios (abrangendo tecnologias de transição energética, como geração renovável, armazenamento, captura de carbono e hidrogênio de baixo carbono).\nPara submeter uma proposta, os interessados devem preencher o Formulário de Apresentação de Proposta (Anexo I) e o Termo de Adesão e Compromisso (Anexo II), assinado digitalmente com mecanismo de verificação (como a plataforma gov.br), e enviar a documentação pelo formulário eletrônico oficial até as 23h59 (horário de Brasília) do dia 18 de dezembro . Para facilitar o preenchimento e esclarecer dúvidas sobre cada etapa da submissão, os candidatos podem consultar o Guia do Candidato , disponível no portal do programa. Todos os documentos da chamada e o acesso ao formulário de inscrição estão reunidos na página oficial do programa de capacitação do Enfuse.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Análise: Baterias têm estreia contundente em leilão, mas próximas fases merecem atenção",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/05/anlise-baterias-tm-estreia-contundente-em-leilo-mas-prximas-fases-merecem-ateno.ghtml",
+   "resumo_original": "As baterias estrearam convincentes nos leilões do governo federal realizados nesta semana. Foram 93 projetos arrematados, pertencentes a 37 empresas ou consórcios, que toparam receber uma receita 53% menor que a calculada pelo Ministério de Minas e Energia (MME) para disponibilização dos sistemas ao longo de 15 anos, que serão operados conforme as necessidades do Operador Nacional do Sistema Elétrico (ONS), entidade responsável por orquestrar a rede de transmissão e as grandes usinas de eletricidade do país. Nas contas da consultoria Greener, se considerada só a primeira rodada, foram contrata",
+   "data": "2026-12-05T10:34:40-03:00",
+   "texto": "As baterias estrearam convincentes nos leilões do governo federal realizados nesta semana. Foram 93 projetos arrematados, pertencentes a 37 empresas ou consórcios, que toparam receber uma receita 53% menor que a calculada pelo Ministério de Minas e Energia (MME) para disponibilização dos sistemas ao longo de 15 anos, que serão operados conforme as necessidades do Operador Nacional do Sistema Elétrico (ONS), entidade responsável por orquestrar a rede de transmissão e as grandes usinas de eletricidade do país. Nas contas da consultoria Greener, se considerada só a primeira rodada, foram contratadas sete vezes mais baterias em um dia do que toda a compra de 2026."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petróleo 'verde' do Brasil será um diferencial, diz conselheira consultiva da Shell",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/petroleo-mais-verde-do-brasil-sera-um-diferencial-no-futuro-diz-conselheira-da-shell.shtml",
+   "resumo_original": "Para Cristina Pinho, que é conselheira consultiva da Shell e de outras empresas de óleo e gás, apesar do fracasso em se conseguir um acordo na COP31 , a conferência da ONU na Turquia trouxe avanços. Um dos mais importantes deles, diz, é o consenso sobre a necessidade de um avanço na eletrificação. Ela afirma que o cenário geopolítico de guerras impulsionou a transição energética no mundo em busca de alternativas ao petróleo , e que o Brasil, nessa conjuntura, tem papel estratégico. Leia mais (12/05/2026 - 07h00)",
+   "data": "2026-12-05T07:00:00-03:00",
+   "texto": "Editado por Stéfanie Rigamonti, espaço cobre os bastidores da economia e de negócios. Com Luana Franzão.\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nReceba no seu email as informações exclusivas da coluna Painel S.A.\nPara Cristina Pinho, que é conselheira consultiva da Shell e de outras empresas de óleo e gás, apesar do fracasso em se conseguir um acordo na COP31 , a conferência da ONU na Turquia trouxe avanços. Um dos mais importantes deles, diz, é o consenso sobre a necessidade de um avanço na eletrificação. Ela afirma que o cenário geopolítico de guerras impulsionou a transição energética no mundo em busca de alternativas ao petróleo , e que o Brasil, nessa conjuntura, tem papel estratégico.\nA engenheira diz que, no pré-sal, o CO₂ (dióxido de carbono) produzido nos campos é reinjetado nos poços, o que faz com que o petróleo tenha um percentual muito baixo de pegada de carbono. Segundo a Petrobras , seu programa de reinjeção de CO₂ na Bacia de Santos é o maior do mundo. Por isso, na opinião da executiva, esse petróleo será no futuro um diferencial no mundo. \"Um dia vão pagar a mais por ele, por ser mais verde do que os outros\", diz.\nUma das primeiras mulheres a gerir uma plataforma de petróleo, Pinho se dedicou à Petrobras por 31 anos e foi membro do Conselho de Administração da Ocyan.\nMas apesar da carreira marcada pelo setor de óleo e gás, a executiva também é ativista pelo meio ambiente , sendo fundadora e presidente do Instituto Luísa Pinho Sartori, ONG dedicada à conservação ambiental. O nome do instituto é uma homenagem à sua filha, que era estudante de biologia e morreu em um acidente de carro aos 20 anos de idade.\nO fracasso da COP31 indica algo sobre o avanço da transição energética? Vou discordar um pouco de você porque eu não acho que foi um fracasso. Realmente não se chegou a um acordo e foi a primeira vez que isso aconteceu depois de muitos anos. Isso é frustrante. E não teve acordo porque os países mais vulneráveis às mudanças climáticas não aceitaram, junto com a União Europeia e outros, que não houvesse nada sobre Transition Away from Fossil Fuels [eliminação gradual dos combustíveis fósseis]. Os países árabes bateram o pé dizendo que não colocariam isso no acordo final. Essa é uma governança, inclusive, que eu acho que tinha que ser revista, porque, quando há centenas de países que querem algo e meia dúzia que não quer, não sai nada. Mas o pacto é um documento que não é impositivo, sabemos disso. E, por outro lado, outras coisas importantes foram discutidas na COP.\nComo o quê? Houve um compromisso de todos os países de intensificar a eletrificação. Em grandes capitais onde a eletrificação está avançando, a redução da poluição sonora e do ar é absurda. Paris é outra agora. O Japão, há anos, era uma poluição que não dava para enxergar nada. E hoje é tudo lindo, céu azul. Isso é resultado do avanço de políticas de eletrificação, que têm benefícios enormes para a saúde das pessoas. Além disso, 30 países já começaram a elaborar os roteiros de transição para reduzir os combustíveis fósseis, mesmo isso não estando no pacto. O Brasil é um deles.\nO que tem levado a esse avanço na transição energética mesmo sem acordo entre os países? De uns quatro anos para cá ficou muito mais importante olhar para a segurança energética do que propriamente para as emissões. O que fez a diferença nesse sentido foi a guerra da Ucrânia, porque isso trouxe uma insegurança energética para os países. Eles foram obrigados a encontrar outras saídas, como energia solar, eólica, mais hidrelétricas. Por outro lado, todo mundo sabe que precisa ser uma transição mesmo, porque o mundo depende demais da indústria fóssil. Agora não podemos abrir mão do [combustível] fóssil completamente. Então é uma transição para a não dependência.\nPor quanto tempo essa dependência ainda vai durar? Estudos que indicavam que chegaríamos a um pico de demanda em 2030 já ficaram ultrapassados. Porque o caminho para a segurança energética leva para o desenvolvimento de mais energias alternativas ao fóssil, mas também para produzir mais fóssil. As empresas de petróleo estão investindo pesado em produzir mais. O plano da Petrobras elevou para US$ 120 bilhões [os investimentos] e 70% é exploração e produção de petróleo. Então não sei se existe hoje uma previsão confiável sobre isso. Eu acho que está reduzindo a dependência, mas ao mesmo tempo o mundo está crescendo, então a demanda de energia aumenta.\nA Shell abandonou as metas de diminuir a produção de petróleo e fazer a transição? Não abandonou completamente, não. Eles estão apostando muito na transição através do gás natural. Mas eles não podem ficar para trás, todas as outras grandes companhias globais de petróleo estão aumentando a produção.\nO Brasil é estratégico para a Shell nesse sentido? Estamos em uma situação excelente, porque, primeiro, nós estamos longe dos conflitos. A Shell sofreu no Catar com bombardeio. Isso não tem no Brasil. Em segundo lugar, nós somos independentes de geração. A única dependência que nós temos é do diesel. E, mesmo assim, temos plano de aumentar a adição de biocombustível no diesel.\nAlém disso, nosso petróleo tem uma pegada baixíssima de emissão de CO₂ perto de outros petróleos. Principalmente no pré-sal, porque nós reinjetamos nos poços todo o CO₂ que produzimos nos campos. E esse petróleo tem baixo nível de contaminante. Um dia vão pagar por ele, por ser mais verde do que os outros. Ainda não é o caso, nosso petróleo hoje é só uma commodity como outra qualquer.\nCristina Pinho, 68 Formada em engenharia pela Universidade Federal do Rio de Janeiro, iniciou a carreira na Petrobras, onde se dedicou por 31 anos, assumindo cargos executivos. Foi conselheira de administração da Ocyan. Hoje é conselheira consultiva da Shell e de outras empresas do setor de óleo e gás, faz parte da equipe de meio ambiente do Conselhão do governo federal e é presidente do Instituto Luísa Pinho Sartori, ONG dedicada à conservação ambiental.\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/restaurantes-acusam-empresas-de-vale-refeicao-de-descumprirem-decreto-e-cobrar-altas-taxas.shtml",
+   "resumo_original": "Um ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado. Leia mais (12/05/2026 - 18h00)",
+   "data": "2026-12-05T18:00:00-03:00",
+   "texto": "Editado por Fábio Zanini, espaço traz notícias e bastidores da política. Com Carlos Petrocilo e Gabriela Echenique\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nReceba no seu email as informações exclusivas da coluna Painel\nUm ano após o governo editar um decreto que estabelece novas regras para empresas que operam vale-refeição e vale- alimentação , donos de restaurantes e supermercados afirmam que elas ainda não cumprem o previsto e praticam altas taxas no mercado.\nUma das medidas limita a 3,6% a cobrança da taxa média descontada pelas operadoras dos estabelecimentos. Uma pesquisa encomendada pela Associação Nacional dos Restaurantes (ANR), no entanto, aponta que o custo médio do benefício foi de 6,18% em 2026.\nSegundo o levantamento, entre os pequenos comerciantes o custo chega a 6,44%. Além disso, 58% dos entrevistados disseram não ter notado mudanças nas taxas.\nEm novembro, as empresas conseguiram uma liminar na Justiça que suspendeu os efeitos do decreto. A decisão caiu no final do mês passado. O comércio diz que, mesmo sem a liminar, as operadoras de vale-alimentação não cumprem as novas regras.\n\"A interoperabilidade dos meios de pagamento, o teto de 3,6% para as taxas e a redução do prazo de repasse para até 15 dias são avanços que favorecem o fluxo de caixa e a previsibilidade financeira dos restaurantes, reduzindo custos diretos ao consumidor. Infelizmente, até o momento, as empresas vêm descumprindo as determinações legais\", disse o diretor-executivo da ANR, Fernando Blower.\nBlower reforça que as denúncias têm sido enviadas ao Ministério do Trabalho e que o governo federal trabalha em conjunto com o setor para punir as empresas em caso de descumprimento.\nA ABBT (Associação Brasileira das Empresas de Benefícios ao Trabalhador) rejeitou a acusação de que as empresas descumprem as regras e disse que elas trabalham para se adequar a elas.\n\"[Estamos] Acompanhando as diferentes etapas de implementação e os ajustes necessários diante da complexidade das mudanças estruturais introduzidas em uma política pública dessa relevância\", disse ao Painel.\nAs empresas dizem que ainda buscam o diálogo com o governo em defesa da modernização do PAT (Programa de Alimentação do Trabalhador) para preservar a finalidade social do programa e o equilíbrio entre trabalhadores, empresas e estabelecimentos.\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "'Acho que esse e-mail não é para mim': as confusões de quem recebe mensagens destinadas a xarás",
+   "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/06/acho-que-esse-e-mail-nao-e-para-mim-as-confusoes-de-quem-recebe-mensagens-destinadas-a-xaras.ghtml",
+   "resumo_original": "Luis Felipe dos Santos criou uma conta no Gmail em 2004 e coleciona histórias de mensagens que deveriam ter sido enviadas para homônimos",
+   "data": "2026-12-06T04:00:00-03:00",
+   "texto": "Bilhões de e-mails circulam diariamente no mundo: segundo a consultoria americana Radicati, foram 361,6 bilhões disparados por dia em 2024. Porém, nem sempre essas mensagens chegam a quem deveriam chegar. Entre os donos de endereços mais antigos, virou um problema comum receber mensagens destinadas a terceiros — geralmente gente com nomes e sobrenomes iguais ou parecidos. A situação rende histórias divertidas, mas pode criar riscos à privacidade e à segurança digital, tanto para o destinatário quanto para o remetente.\n'Gemidão do Zap' volta a assombrar usuários após WhatsApp estrear figurinhas com áudio A IA pode ajudar no amor? Homem recorre a chatbots para tentar encontrar o par ideal\nA confusão com homônimos do e-mail costuma acometer contas mais velhas, de quando criar uma conta em serviço gratuito, como Gmail ou Hotmail , era tão fácil quanto pescar em pesqueiro — bastava usar nome e sobrenome para ter seu próprio endereço.\nÉ um cenário impensável nos dias atuais, quando o alto volume de contas já registradas em serviços populares força formulações mais complexas, com números e combinações incomuns de letras.\nQuando conseguiu, em 2004, um endereço simples do Gmail, Luis Felipe dos Santos comemorou — os amigos da época não deram muita bola para a façanha, mas o gaúcho, então com 19 anos, sabia que tinha algo incomum nas mãos.\nRiscos: Anthropic e OpenAI prometem acelerar avanços em criptografia para prevenir ataques\nO que ele não podia imaginar é que se tornaria um grande ímã para todo tipo de assunto envolvendo um “Luis Felipe” na América Latina. Ao GLOBO, ele relembra como tudo começou, cerca de 15 anos atrás.\n— Uma garota chamada Luana me escreveu um textão, dizendo: “Por que você não me responde? Desculpa se falei alguma coisa errada”. Ela pedia desculpas para um cara que claramente estava dando um ghosting nela — ele conta. — Respondi: “Olha, não sou o cara que você está procurando, mas te dou uma dica: para de correr atrás de homem assim, porque ele não quer nada contigo”.\nCom o tempo, a situação se agravou. Luis conta que passou a receber notificações do sistema de monitoramento de uma bomba automática de irrigação: problema na bomba, e-mail na caixa dele. Recebeu também um plano de trânsito urbano de uma cidade no Paraguai.\nCibersegurança: Google e Mozilla aceleram abandono de padrão de criptografia após alerta de agência dos EUA\nO documento continha mapas detalhados da cidade e foi enviado para que ele desse a “aprovação” final do projeto. A resposta dele foi: proíbam carros até às 22h! Essa era uma época em que ele ainda achava graça das situações, mas, com o tempo, parou de responder.\nEle diz que, depois da pandemia, o cenário piorou. Ele acumula mais de 20 e-mails com passagens e 15 bilhetes de avião prontos para embarque, além de cartões de fidelidade de companhias como Avianca e Gol.\nRecebeu mensagens pessoais entre um coroinha e um padre em uma diocese na Guatemala. Sem jamais ter feito solicitação, ele descobriu que foi cadastrado como sócio-torcedor do Fluminense e do Fortaleza. O ápice da confusão veio justamente no futebol:\n— Um influenciador, torcedor fanático do Flamengo , anunciou no Twitter que daria uma camisa do time para a primeira pessoa que enviasse um e-mail. Ele esqueceu de incluir seu próprio sobrenome no endereço. Recebi 2,4 mil e-mails em uma hora de rubro-negros pedindo a camisa. No meio dessa montanha, tinha uma mensagem do influenciador pedindo desculpas e perguntando o que poderia fazer para se desculpar.\nTorcedor do Inter, Luis recebeu, como pedido de perdão, uma camisa usada em jogo pelo atacante Yuri Alberto , que levou o clube gaúcho a ser vice-campeão brasileiro naquele ano. Símbolo do caos em sua vida digital, a camisa permanece com ele até hoje.\nApple e Amazon querem gravar suas conversas o tempo todo. Isso é uma boa ideia?\nRaramente, esse tipo de confusão está conectado a um problema dos serviços de e-mail, explica Nathan Berloffa, especialista em segurança da informação da Trellix:\n— Na maioria das vezes, é falta de atenção, com algum erro de digitação. Tem também o domínio. Por exemplo: o e-mail ser “hotmail” e a pessoa enviar para o “gmail”. Diferenças entre o “.com.br” e “.com” também acontecem com frequência.\nÉ o tipo de detalhe que serve para alugar a paciência do jornalista Henrique Martin, que também conquistou um endereço fácil do Gmail, em 2004, com seu nome e uma única letra de um dos sobrenomes.\nEntenda: O que é e onde se usa criptografia, tecnologia de segurança digital que agência americana alerta estar ameaçado pela IA\nÉ o suficiente para que ele receba todo tipo de comunicação para outros Henriques. Ele costuma receber teses de mestrado e doutorado, extratos bancários do banco Santander em Portugal, notas fiscais da Drogarias Pacheco em Minas Gerais e comprovantes de serviços de manutenção de áudio prestados em Porto Alegre.\n— Uma vez me botaram no grupo de e-mails de condomínio na Bahia. Em uma das discussões, eles tiveram a seguinte ideia: “Vamos contratar uma única internet (residencial) e colocar para todo mundo com Wi-Fi”. Eu decidi responder: “Gente, eu não sou do condomínio, mas isso que vocês estão propondo é crime. Beijo”. Nunca mais recebi mensagens deles.\nOs especialistas apontam que, além de escrever os endereços de maneira equivocada, ferramentas que realizam o autopreenchimento, tanto no próprio e-mail quanto em formulários em páginas na web, podem induzir ao erro. Então, a regra principal para não disparar mensagens erradas é simples: preste atenção.\nHá o mito também de que pontos alteram o endereço, mas o Google esclarece que “josesilva” e “jose.silva” são o mesmo e-mail. Nas contas pessoais do Gmail, não há distinção entre pontos desde o início do serviço para evitar golpes e erros. Ou seja, acrescentar um ponto não cria um endereço diferente. Procurada, a Microsoft não quis comentar.\nApesar de render boas histórias, e-mails enviados erroneamente podem representar riscos para remetente e destinatário. Para o primeiro grupo, o problema é compartilhar informações que podem gerar golpes, como CPF, nome completo, dados bancários e hábitos de consumo.\nDo Bitcoin ao WhatsApp: entenda como avanço da IA traz riscos de segurança\nO oceanógrafo João Albuquerque, outro da “turma raiz” do Gmail, diz que recebe mensagens de cobrança e inadimplência voltadas a um político do Nordeste, incluindo parcelas atrasadas de consórcio de moto, prestações de veículos, contas de telefone não pagas e propostas de renegociação de dívidas.\nAlém disso, os remetentes podem abrir informações pessoais demais, que levam a situações constrangedoras — foi o que aconteceu com um homem russo que acabou na caixa de e-mails da diretora de comunicação Marina Zveibil:\n— Eu comecei a receber e-mails que não eram de propaganda: não tinha imagem e nem link. Não entendo russo, mas joguei no Google Tradutor. Era um homem que havia terminado um relacionamento com uma Marina e queria as coisas dele de volta, como roupas, livros e CDs. Durante três meses. Eu não respondia e dava risada. Mas as mensagens começaram a ficar mais longas e agressivas. Ele falou em chamar a polícia ou mandar terceiros à casa da mulher.\nDesvalorização: Bitcoin cai abaixo de US$ 50 mil em meio a temores relacionados à segurança da IA\nA Marina brasileira decidiu quebrar o silêncio por temer que sua xará estivesse correndo algum risco real pela falta de respostas. Ela mandou um e-mail em inglês, explicando o engano. O homem pediu desculpas e afirmou que sua ex-companheira havia sumido. Depois disso, ele nunca mais escreveu.\nPara quem recebe, mensagens erradas em grandes volumes podem aumentar as brechas para golpes e tentativas de engenharia social — segundo a Microsoft, foram detectadas 8,3 bilhões de ameaças de phishing por e-mail no primeiro trimestre deste ano.\n— O principal risco para quem recebe é que a mensagem pareça um erro inofensivo de cadastro, mas seja na verdade uma tentativa disfarçada de golpe contendo links para roubo de dados ou cofres de senhas — explica Márcio de Freitas, gerente de Engenharia de Sistemas da Veeam Software.\nEndereços de e-mails mais simples, com nome e sobrenome, costumam também ser alvos mais fáceis de tentativas de invasão justamente por serem mais genéricos — além disso, por serem mais antigos, é possível que apareçam em listas de vazamentos de dados, compiladas ao longo dos anos por cibercriminosos.\nEntenda o alerta global: Avanços da IA podem ameaçar criptografia que protege mensagens do WhatsApp e apps de bancos\nLuis Felipe recebe semanalmente notificações sobre tentativas de invasão — ele também já recebeu uma proposta de US$ 50 para vender o endereço a um universitário chileno.\n— Ele cadastrou por engano o meu endereço para realizar a inscrição na universidade. Todas as confirmações oficiais, dados de acesso e cartão de estudante chegavam para mim. Ele não conseguia montar a grade de disciplinas nem acessar o sistema acadêmico e ficou desesperado. Não vendi o e-mail, mas ajudei ele a não perder a vaga na faculdade.\nPara quem recebe e-mails de terceiros, os especialistas recomendam não interagir.\n— Não clique em nada. Não baixe nada. Se o e-mail for de uma grande instituição, apague, porque não adianta responder. No cenário corporativo, é preciso também reportar à empresa pelos canais oficiais — explica Fernando de Falchi, gerente de engenharia de segurança da Check Point.\nPara quem envia mensagens erradas, ele sugere entrar em contato com quem recebeu a mensagem, informar o equívoco e pedir que o destinatário apague o e-mail. No ambiente corporativo — que pode envolver dados sensíveis —, ele recomenda notificar a empresa para que ela possa registrar formalmente o incidente de segurança e adotar medidas de contenção de danos.\nFunção para agendar mensagens no WhatsApp é lançada no Brasil; veja como usar\nPara quem acha que os donos de endereços já se acostumaram com mensagens para terceiros, já existe uma nova fase do problema, como conta Luis:\n— Minha chave Pix é o meu e-mail. Já recebi cerca de R$ 15 mil em transferências erradas. Devolvo todas, mas é preciso ficar de olho nas notificações."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias hoje: alívio no petróleo divide espaço com nova onda de preocupação sobre IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzJKdmdZa0VKa0x4dTVBVmZMR24yQ0Z4TjlNUGlQMk1KeHNHRjBqYUlQNDZsbmFxRVFCTVcxTTRMYW9Ga2wzeUpmVHBtTnZLSG5OVHZIR3F4cFd2Y21pbzVFbGQ4dFR4clM4UTF3V0VaMjQ2dmF3NXptT2pIQXRoTW1OODlGbVRxNUh0U3hiOUcycGxtUVRYSUc0RzJpbjZURzNxQzc0NXRkc0Z2a3cxM2pLMDU3OXdpWTZJU3I5eUtwdTJVZkZqdnM3WVVCNUZnT0lMSQ?oc=5",
+   "resumo_original": "Bolsas europeias hoje: alívio no petróleo divide espaço com nova onda de preocupação sobre IA Estadão",
+   "data": "2026-12-05T13:33:40-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Câmara aprova projeto de mercados digitais que amplia poderes do Cade sobre big techs",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSWV6aWZVZlVZdllvODFRaGpEVXpGczlzZEkzTGVUZV9mUE1pUzJfV3VEU2l0VmhvYmFac18tVUJha0ZmU3JGYlZMWlVjNE5wUVhJWG80T2N3M1RtOUotQ3hGSFdaQlNEV1VIRjBwRFF4eGt1ajRLdDQzd2FqVi1yQ3g1dWFqTWNRd1JydEZEUGVaeDhlSkRuYXhXd2Z0QlpwUmI4cnZ6OWNCQUFwUkJLcVpEQUJpMThsQzBCbHo1LVdLUTVPQ2JkZGNCZFFZY1RYY0hfbERpOVF1dDNZ?oc=5",
+   "resumo_original": "Câmara aprova projeto de mercados digitais que amplia poderes do Cade sobre big techs Estadão",
+   "data": "2026-12-05T10:47:31-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Em leilão de 10 horas, governo contrata 69 projetos de baterias que terão R$ 15 bi em investimentos",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVlnd1k2a2VpZXhEMDhndXpxV0VrcjVoWXBCaWNwWG45Z2RiUk5XLWpOeUYyWDUxUlZBWGY0VE93TG9mTG8zc0NWU1VNZFBQZmV6UUtlNE5WUW84dlRlRlZHc21NeHpQTEh6V1ZuODdPVm1YYnBCaWtTTnA4bTF1THBEdGxjcE9tYy1mMFpGWENQN3dwcGZQdFdkTkNkTS1EaWNFNzJ6R2s0RnlJVi1iLWVBVGNkUQ?oc=5",
+   "resumo_original": "Em leilão de 10 horas, governo contrata 69 projetos de baterias que terão R$ 15 bi em investimentos Estadão",
+   "data": "2026-12-05T13:23:58-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVZzNlNnOGFTbzQwRWxrd2VNaTRpdmtwSUU2Ym1xbnNfZkxEc1ItOE54QzFOdVl4aVFCNElzMkJseEtGZTdOaVBjMVRUY2NWWm5pdnRPNXB1bW44ckNfdHpEaE5tcnBGX01sSFZJb2hEa0FLLVpTZE5SX0dpUnlrelRZRFpYanVfQjlndGZ6Mm5mcFNpYnI3LU5tR19SeHFaaXgtZ3RhdUlGQmdwaE1YbnVHQm9wSVl4MXJwQm9FcFJTZ1NWOHB0aWx5Z3RicU5K?oc=5",
+   "resumo_original": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global Estadão",
+   "data": "2026-12-05T02:42:37-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkNmTjZtenhBMC1XcTNjT0dZeGZtQ2VhdXg4bHB4NlpQLVloelRRdmVDSFJ4cldVbVpEajB6NzhiZlhCcjViV2Z4WDhJMG1GSEpzVnF6djV4bW1NTF9hVzNyT19rTFc3RjRVMEhPTHFPa1RRSjdkR1RoeGIzb2RoVm5oOEt2NXNpaTRoWDloSlRTV2dBRy1xV29hQlVsQjVVaEE?oc=5",
+   "resumo_original": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos Estadão",
+   "data": "2026-12-05T23:44:59-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe na contramão de Wall Street com petróleo em alta e Nvidia sob pressão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2Y1YzZiU3FYWFRiQ0FDWldUVC1MUUdXaTZQRTdmOS05NFBHcHBRLWczWFFsUGZBOEVxU2pSY05pcTZOWHBTZk5mWHJEV29mMWFKV3hsQkFUdUtUQ3VmY0IzQ2I0WlBjUXVnRHJ2Ym5DOTF5SGtkZVZhTzV6cjVSbFN5VDVrSDlXWUhDSjlJOHZiX0ctVU1FSVlIVmI3UzEzNFk0UW5KOVpNQkNrMm5wRFc0dUwwNlB6X3RndFE5R05FdlNZWGktd1ZzMHJ5dXNYSkgxS0xUZw?oc=5",
+   "resumo_original": "Dow Jones sobe na contramão de Wall Street com petróleo em alta e Nvidia sob pressão Estadão",
+   "data": "2026-12-05T23:08:58-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Cade pode ter poderes ampliados para fiscalizar práticas abusivas de big techs",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnNRbDdJcXhjdnVqSnJkclFSVndHQm9VN1NscWxmRFJteVdKR1JzblFWbHlYMlZBb1RiLWU5R0s2N0NLTG56T2RmbkpaODdZak8tT3BmUVRySEFESkhyMVJjYXNJQ2lIVktraFVHenJ3bTZpUldjNEtrUzRjcmdTSlFFM0llQVhLX0dWWHdMOXBDYS1nc0hzQVNaNGVUQmxLZTRwV1hpV3ZkNnJjcjh2NjZ1SUNLMEhXOTFONVltMEtrRTkzVmwwckVRQlN3Zw?oc=5",
+   "resumo_original": "Cade pode ter poderes ampliados para fiscalizar práticas abusivas de big techs Estadão",
+   "data": "2026-12-05T11:52:09-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Suzano conclui aquisição de 10% de participação em projeto portuário no Espírito Santo",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWdBYUVVMS1xRGh4M1VWR1BvaFhlOEE4aWxqQTVHR2lnYk5DOGtZb1NzTmE1Yy1sOUFwbHZPRGhCR0ZQbEpUTFhoaHdCTlNZNDhfNDJUVVZYd1o0WkItZGhuaVdyUWxWZjluTDM0bGppcmNHeUJBNVFmMXpMV3lTUmZ3SDF0U2dMU3gtYVdoXzhjRE0wY3RLSE8wVUU4TVFhenlULS1ONEpxV3NuWWVyTS16R2hWMy1sZUFQRm40M1o1VHladng3Zlln?oc=5",
+   "resumo_original": "Suzano conclui aquisição de 10% de participação em projeto portuário no Espírito Santo Estadão RI",
+   "data": "2026-12-05T05:30:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Leilões de baterias contratam quase 3 mil MW e movimentam R$ 20,4 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXJ4cFljODN0aDhwVmtOT3F4TGgtVUtKc0Z0TEt3NzViVC05ekRuZkx0aWRYZUs3S1V0ZEhfcWVjaWoxcTR0Z3JvalRydFg1ejFXYWNKOGNuM21TR0FaaXdOWWpzWms5QUtvQ3VzZnRQSEE3LWV2OC1abDJYT3Y3NEVDMU9ZbXppcGtWaVl5Z0ZxSEt5dDZSMFpRSHFOVm9SOTJHQU1ueWh6V1U?oc=5",
+   "resumo_original": "Leilões de baterias contratam quase 3 mil MW e movimentam R$ 20,4 bilhões CNN Brasil",
+   "data": "2026-12-05T04:30:14-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Análise: elétricos superam carros a gasolina na UE",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0w4Y0VwNTMtcS1xcW5STEVVRFhzaTNYUHd1UUl4ZnZwa05BRkVJT0pxVmJWb0Z0M3lxa01BLU5rZERQeGtJSm1YOTJUWHRhS0loRGNLSnJoSzB5YWpmbmszcXRpLUFmbW9xeWJlOUtobHpmSEx5dnc4b0lrX1BoX3dNNkcwcUZUSG0wZ0FNZ3pJUzkzWS0yZ1dKTEkzQnVOVF9ZMFNn?oc=5",
+   "resumo_original": "Análise: elétricos superam carros a gasolina na UE CNN Brasil",
+   "data": "2026-12-06T03:37:31-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petrobras avalia como tornar Brasil autossuficiente em diesel e gasolina",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWnlTWkUwRHBqZVFRVTlfUy1lcXprSV9yQk9Fb0Rqa1E0TjFkWjd5OFJvcVhkQTAtVTRLM2J6amlKcnA5VExRaUQ2X3lQa09yQktFUi1BaE03LTJ3NzFHZ09uRkI4OGY0M1ZKSG1UR3FOaGJjSE0yWW1DbjAtSlJCVVhMckhqOFNsRFlXRkpmbzFMeFdONnV5Z2pTUzJ0dzlBMkMteDVPbno3UGw2?oc=5",
+   "resumo_original": "Petrobras avalia como tornar Brasil autossuficiente em diesel e gasolina CNN Brasil",
+   "data": "2026-12-06T00:44:58-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Austrália e EUA reforçam o apoio a minerais críticos com US$ 3,5 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUm9UcmszcDFINmZRUnhFMjkzaGx5dm11cngxOXRjOWxSS2VmVUpiWTFsT2VSRDEtcTE1MEtZUlJPZ3oyTEJNc1JBR1RscTNuY1RhRzFHY3hpRmpMd2RFRTZiTDhwWmFMb2dDZ0pxZnZoRzlBWGlleTVLaFlyUXdBOVkxRmRSWjNHSjkzWFJZa0VEZFZsR291Sl9xMUN5N1lmcXhOQjVldmJ3dw?oc=5",
+   "resumo_original": "Austrália e EUA reforçam o apoio a minerais críticos com US$ 3,5 bilhões CNN Brasil",
+   "data": "2026-12-05T05:31:34-03:00"
+  }
+ ]
+}
