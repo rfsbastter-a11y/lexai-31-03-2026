@@ -808,5 +808,14 @@
   "titulo": "Radar Regulatório",
   "texto": "Radar Regulatório: a semana de 30/11 a 4/12\n\nLeilões de baterias, Angra 1 e 2, Tarifa Social, PL dos mercados digitais, lista de minerais críticos e o que está no radar para as próximas semanas.\n\nFontes: CCEE, ANEEL, Câmara dos Deputados, Cimce, ANP e MME.\n\n#MarquesESerra #RadarRegulatório #SetorElétrico #Mineração #Regulação",
   "primeiro_comentario": ""
+ },
+ {
+  "id": "2026-12-07-linkedin-ronald-imagem-1",
+  "rede": "linkedin-ronald",
+  "tipo": "imagem",
+  "midia_url": "https://raw.githubusercontent.com/rfsbastter-a11y/lexai-31-03-2026/ed0ebb4a1db1df015391f2fbd157344789feb272/midia/2026-12-07/minerais-criticos.png",
+  "titulo": "",
+  "texto": "O governo publicou no Diário Oficial de 4/12 a lista de 27 minerais considerados críticos e estratégicos para a industrialização do país, aprovada pelo Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos (Cimce).\n\nComo a resolução organiza a lista:\n\n• Classe 1 (atuação prioritária do Estado): terras raras, grafita, lítio, níquel, cobalto, cobre, manganês, silício e urânio.\n• Classe 2 (medidas de desenvolvimento e redução de vulnerabilidades): tungstênio, cromo, vanádio, tântalo, titânio, fosfato, potássio e enxofre.\n• Classe 3 (monitoramento estratégico): nióbio, estanho, ferro, zinco, ouro, magnésio, molibdênio, tório, alumínio e grupo da platina.\n\nOs critérios incluem risco geopolítico, concentração de oferta, substituibilidade, posição brasileira na cadeia produtiva e dependência do país.\n\nProjetos com minerais das classes 1 e 2 ficam sujeitos à triagem de controle acionário e de contratos de venda; os da classe 3, só à de controle acionário. As regras dessa triagem ainda serão definidas pelo conselho. A classe também indica a ordem de acesso a recursos de fomento federal.\n\nO MDIC tem 15 dias para propor as cadeias produtivas prioritárias, primeiro passo do Plano Nacional de Minerais Críticos e Estratégicos.\n\n#Mineração #MineraisCríticos #TerrasRaras #Regulação #Industrialização",
+  "primeiro_comentario": "Pergunta técnica: a triagem de controle acionário e de contratos de venda para as classes 1 e 2 deve funcionar como um controle prévio de investimentos, nos moldes de outros países, ou como um acompanhamento posterior às operações?\n\nMatéria: https://eixos.com.br/transicao-energetica/governo-publica-lista-com-27-minerais-criticos-e-estrategicos/"
  }
 ]
