@@ -1,0 +1,479 @@
+{
+ "data": "2026-12-07",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 37,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 8,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Arquivo Notícias - Página 4186 de 834",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YVFl6V3hFWi1pLW5hZkI1dVIwdVMtY1NMNkpOX1dWb1JQTl9FY3NQU1lKMm1aNkpuV0dlSjlvTXBGQ0lhX3BpUGJvVzdJT1h4TG5kNU9lbjJURjhLOGZhcmZjTTlPdzRhNzNz?oc=5",
+   "resumo_original": "Arquivo Notícias - Página 4186 de 834 CanalEnergia",
+   "data": "2026-12-06T06:29:25-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Setor mineral teme politização da ANM, que fica sem quatro diretores",
+   "link": "https://eixos.com.br/mineracao/setor-mineral-teme-politizacao-da-anm/",
+   "resumo_original": "Fim dos mandatos de Mauro Sousa e Caio Seabra deixa quatro das cinco cadeiras sem titular; setor cobra nomes técnicos em meio à política de minerais críticos e ao PL das Agências O post Setor mineral teme politização da ANM, que fica sem quatro diretores apareceu primeiro em agência eixos .",
+   "data": "2026-12-06T06:39:00-03:00",
+   "texto": "A Agência Nacional de Mineração ( ANM ) está, desde sábado (5/12), com quatro das cinco cadeiras da diretoria colegiada sem titular. Os mandatos do diretor-geral Mauro Henrique Moreira Sousa e do diretor Caio Mário Trivellato Seabra Filho terminaram na sexta (4/12). O único titular que fica é José Fernando Gomes, com mandato até 2028. Seabra chegou a ser preso em setembro de 2025 na Operação Rejeito , da Polícia Federal, que investiga corrupção e mineração ilegal em Minas Gerais. Desde então, estava afastado do cargo por decisão judicial .\nA renovação preocupa o setor mineral. Interlocutores ouvidos pela agência eixos temem a politização da ANM. Para eles, a agência precisa recuperar a credibilidade, ganhar eficiência e reduzir a insegurança jurídica da mineração. As indicações ficam para o novo mandato de Lula, em 2027. Segundo o senador Randolfe Rodrigues (PT-AP), o Senado não vai sabatinar indicados às agências antes do recesso .\nSegundo esses interlocutores, a preocupação junta três movimentos. O primeiro são as articulações políticas para compor a diretoria. Os outros são a implementação da Política Nacional de Minerais Críticos e Estratégicos ( PNMCE ) e o PL das Agências ( PL 2896/2022 ), em discussão no Senado.\nA lei 15506/2026 , que criou a PNMCE, pôs sob a Presidência da República o Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos ( Cimce ). O conselho tem poder de homologar mudanças de controle societário de empresas com ativos minerais estratégicos. Para o setor, isso amplia a influência política sobre as decisões da mineração.\nO resultado dos leilões de baterias, o fracasso da IMO e nada dos decretos do SBCE\nNo resumo da semana: Brasil contrata baterias, enquanto discute quem paga; mercado regulado de carbono aguarda decretos; e o naufágio da taxa sobre emissões da IMO\nEnerWatt, EDF e Engie lideram os leilões de baterias da semana\nOs três grupos ficaram com 41% dos 3 GW contratados na semana. A CPFL confirmou projeto de 90 MW, o único do Sul.\nO Cimce publicou na sexta (4/12) a lista de 27 minerais críticos e estratégicos . O conselho ainda vai definir as regras da triagem de controle acionário.\nAo mesmo tempo, o PL das Agências flexibiliza as regras para indicar dirigentes das agências reguladoras . O texto também reduz a quarentena de 36 meses exigida hoje de políticos. Na última semana, o Senado adiou a votação mais de uma vez . O presidente da Casa, Davi Alcolumbre (União-AP), defende votar o texto da Câmara .\nNa avaliação desses interlocutores, a ANM ainda não tem a maturidade institucional de outras agências reguladoras federais. Por isso, fica mais exposta a interferências políticas. O setor também cobra mais governança e integridade na agência depois da Operação Rejeito .\nChefe de gabinete da Vice-Presidência da República, Pedro Guerra é o nome preferido do vice-presidente Geraldo Alckmin (PSB) para a diretoria-geral da ANM. É o que dizem interlocutores do governo e do setor mineral.\nPara interlocutores do mercado, ele tem a vantagem de não depender do ministro de Minas e Energia, Alexandre Silveira (PSD-MG).\nGuerra já tem o apoio de associações empresariais da indústria, de fertilizantes e de outros segmentos da mineração.\nAliados apresentam a indicação como uma renovação da agência. A agenda seria de internacionalização e de cooperação com reguladores e organismos internacionais em minerais críticos e estratégicos. Segundo interlocutores do governo, foi a atuação de Guerra na construção da política de minerais críticos que o projetou e fortaleceu a candidatura.\nGuerra busca mostrar ao mercado um perfil técnico, e não de indicação política de Alckmin. Ainda enfrenta, porém, resistência de parte da mineração, que questiona o domínio dele das especificidades técnicas e regulatórias da atividade.\nEle também apoia a indicação de Israel Lacerda , consultor legislativo do Senado, para uma das cadeiras do colegiado. Agentes do setor veem em Lacerda um perfil técnico.\nCom o fim do mandato, Mauro Sousa trabalha para continuar na ANM. Interlocutores do setor reconhecem nele um perfil técnico, que os empresários gostariam de ver reforçado na diretoria.\nA permanência de Sousa, porém, esbarra em dúvidas jurídicas sobre a vedação à recondução de diretores, prevista na lei geral das agências ( lei 13848/2019 ).\nO ex-diretor Tasso Mendonça Júnior também trabalha para voltar à ANM, agora para uma cadeira de diretor, e não para a diretoria-geral. Goiano, Mendonça tem o apoio do senador Wilder Morais (PL-GO) e, segundo interlocutores, a simpatia de Alcolumbre.\nO presidente do Senado, porém, não estaria empenhado em garantir uma indicação para a ANM. Segundo esses interlocutores, a agência não está entre as mais cobiçadas pelas principais lideranças do Congresso.\nWilder é senador por Goiás, onde fica a Serra Verde , produtora de terras raras em Minaçu. A norte-americana USA Rare Earth concluiu a compra da Serra Verde , por US$ 2,8 bilhões, em 3 de setembro. Foi antes da sanção do marco legal dos minerais críticos, em 16 de setembro.\nO negócio virou símbolo das discussões sobre soberania mineral e sobre o controle de operações societárias com ativos minerais estratégicos no Brasil. Na tramitação do marco legal no Senado, Wilder apresentou um texto alternativo . A proposta trocava o poder do governo de homologar essas operações pelo registro e acompanhamento delas.\nEm meio às articulações políticas, o setor mineral discute nomes de perfil técnico para a diretoria colegiada.\nUm deles é Luiz Paniago Neves , que atuou como diretor substituto da agência. O nome dele pode entrar numa lista de candidatos dos quadros da ANM a ser encaminhada ao governo federal.\nPaniago tem o respaldo de interlocutores do setor que defendem mais qualificação técnica no colegiado. Até agora, não tem padrinho político identificado.\nOutro nome que busca apoio é o de João Marcos Pires Camargo . Ele dirige o Departamento de Planejamento e Política Mineral do Ministério de Minas e Energia (MME). Mineiro, Camargo tem aproveitado eventos do setor para buscar apoio a uma possível indicação. O setor recebe bem o nome dele. Segundo interlocutores, ele seria um nome do ministro Silveira.\nTambém busca uma vaga no colegiado Cícero Pedro da Silva Filho , advogado ligado à Ordem dos Advogados do Brasil (OAB) da Paraíba. Ele foi superintendente de Ordenamento Mineral e Disponibilidade de Áreas da ANM.\nSilva Filho tem o apoio institucional da Associação Brasileira dos Municípios Mineradores (Amig Brasil). Já teve o apoio político do senador Efraim Filho (PL-PB) e do deputado federal Neto Carletto (Avante-BA).\nSegundo interlocutores, uma alternativa seria mobilizar a bancada da Paraíba por meio do presidente da Câmara, Hugo Motta (Republicanos-PB). A ANM, porém, não estaria entre as prioridades de Motta, que trabalha pela reeleição ao comando da Casa.\nO ex-secretário de Geologia, Mineração e Transformação Mineral do MME Carlos Nogueira da Costa Júnior também está entre os postulantes a uma vaga no colegiado. Em outubro, a Agência iNFRA informou que ele se movimentava pelo apoio do PT.\nA troca na diretoria acontece quando a ANM vai assumir novas atribuições com a política de minerais críticos. A agência ainda não resolveu problemas que a acompanham desde a criação.\nO Tribunal de Contas da União (TCU) já apontou a falta de estrutura e de servidores diante das novas competências da agência ( 2020 e 2025 ). O tribunal também cobrou do governo a autonomia orçamentária das agências reguladoras , a ANM entre elas.\nEm novembro, o Ministério Público junto ao TCU pediu providências diante do risco de colapso da agência. Segundo o MPTCU, a ANM tinha cerca de 80% dos recursos bloqueados e 60% dos cargos vagos.\nPara o setor, a discussão sobre a diretoria precisa vir junto com a das condições de funcionamento da ANM. O interesse político pelos recursos minerais cresce com a relevância geopolítica deles. Na avaliação das fontes, a credibilidade da agência depende de dirigentes técnicos, de mais capacidade operacional, de decisões previsíveis e de autonomia."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A STELLA TECNOLOGIA SE DESENVOLVEU EM 2026, CRIOU DRONES DE VIGILÂNCIA E ATAQUE E ESPERA TESTES NO NAVIO MULTIPROPÓSITO ATLÂNTICO EM 2027",
+   "link": "https://petronoticias.com.br/a-stella-tecnologia-se-desenvolveu-em-2026-criou-drones-de-vigilancia-e-ataque-e-espera-testes-no-navio-multiproposito-atlantico-em-2027/",
+   "resumo_original": "O Projeto Perspectivas 2027 abre esta semana (7) trazendo uma entrevista especial com o empresário brasileiro Gilberto Buffara Júnior, criador e presidente da empresa Stella Tecnologia. Foi ela quem criou e desenvolveu os primeiros drones militares do país, hoje tão conhecido do público pelo seu uso nos conflitos do oriente médio e na guerra entre […]",
+   "data": "2026-12-07T04:00:10-03:00",
+   "texto": "O Projeto Perspectivas 2027 abre esta semana (7) trazendo uma entrevista especial com o empresário brasileiro Gilberto Buffara Júnior , criador e  presidente da empresa Stella Tecnologia . Foi ela quem criou e desenvolveu os primeiros drones militares do país, hoje tão conhecido do público pelo seu uso nos conflitos do oriente médio e na guerra entre a Rússia e a Ucrânia. São vários aviões que nada devem aos que são usados pelas forças miliares internacionais. A Stella Tecnologia já tem um acordo com a companhia vietnamita SLAVIE Science Joint Stock Company, além da gigante francesa Thales América Latina . A Stella é capaz de  produzir no Brasil,  aviões de reconhecimento e vigilância até em voos noturnos, transmitindo imagens durante 24 horas.  A empresa prepara lançamentos para o  2027 e aguarda aval da Marinha do Brasil para operar um de seu aviões,  o Albatroz ,  no Navio-Aeródromo Multipropósito Atlântico . O avião nasceu e foi desenvolvido  para voar e aproveitar todo potencial  do Atlântico, o maior navio da nossa marinha.  Enquanto aguarda a autorização para levar a aeronave ao navio, a Stella Tecnologia seguiu desenvolvendo o modelo e apresentou em voo este ano, uma versão a jato com turbina brasileira. Nesta participação no Petronotícias, Buffara Júnior , fala sobre esse trabalho, sobre os próximos lançamentos e a travessia oceânica de 3 mil quilômetros que planeja realizar com parceiros do Brasil e do exterior e deixa claro que as nossas forças armadas pode aproveitar o potencial brasileiro para se desenvolver tecnologicamente.\n— Como a sua empresa atravessou o ano de 2026? Quais foram os resultados obtidos e tudo saiu dentro do que estava sendo esperado?\n– Na relação com a Força Aérea Brasileira, avançamos como esperávamos. Em 5 de fevereiro, assinamos um novo protocolo de intenções com a FAB para estudar e desenvolver sistemas aéreos\nremotamente pilotados. É um trabalho que vem de 2023. Para quem projeta uma aeronave, faz diferença poder conversar com quem vai operá-la. Uma dificuldade que o operador aponta no início pode mudar uma decisão importante de projeto. Um dos marcos de 2026 foi a demonstração do Albatroz Vortex na Base Aérea de Salvador, em junho. O Albatroz já acumulou muitas horas de voo e serviu de base para desenvolvermos, em parceria com a Aero Concepts, uma versão a jato. A Stella fez a aeronave, e a Aero Concepts desenvolveu a turbina. O primeiro voo dessa versão foi em dezembro de 2025, na Base Aérea de Santa Cruz. Em Salvador, tivemos a\noportunidade de mostrar em público o resultado desse trabalho.\nHá um passo que eu gostaria de ter dado. Quando desenhamos o Albatroz, tínhamos um navio e uma missão específicos em mente, o Navio-Aeródromo Multipropósito Atlântico e a operacão a partir dele. Foi para voar a partir dele que desenvolvemos a aeronave. O projeto de levá-la a bordo ficou parado, e nós seguimos trabalhando no Albatroz. Da nossa parte, estamos prontos para operar a partir do Atlântico. Aguardamos anciosamente o sinal verde da Marinha do Brasil. Do lado comercial, o desafio é produzir em maior escala. Com o Atobá e o Albatroz, acumulamos experiência em projetar aeronaves e integrar sensores e sistemas de bordo. Para organizar a produção, precisamos saber quantas unidades o cliente pretende usar, em que prazo e de que assistência vai precisar. É isso que permite sentar com os fornecedores e assumir compromissos de entrega.\n— Qual foi o impacto nas atividades da empresa de dois grandes eventos: a Copa do Mundo e as eleições presidenciais no Brasil?\n– A Copa pode mudar o horário de uma reunião, mas pesa pouco quando decidimos contratar um engenheiro ou investir em uma aeronave que vai levar anos para ficar pronta. A eleição tem outra importância para nós. As prioridades do governo, o orçamento e as decisões de compra influenciam os compromissos que a empresa pode assumir. Em setembro de 2025, participei de uma audiência no Senado sobre o orçamento da Defesa. Ouvi de militares e de outros empresários uma preocupação que também é minha. Quando um projeto fica parado por muito tempo, o dinheiro pode voltar no orçamento seguinte, mas o engenheiro que conhecia aquele sistema em detalhe talvez já esteja trabalhando em outro lugar. Para planejar 2027, o que mais nos ajudaria seria saber quais programas terão continuidade, com que recursos e em que prazo.\n— Que medidas governamentais e políticas prejudicaram o andamento dos negócios e se refletiram nas atividades da empresa?\n– O que mais dificulta nosso trabalho é o intervalo entre o fim de uma etapa de pesquisa e a decisão sobre a seguinte. A empresa conclui os testes, apresenta os resultados e precisa saber se o cliente quer novos ensaios, se pretende fazer uma encomenda ou se o projeto termina ali. Enquanto essa resposta não vem, a folha de pagamento vence todo mês. Gostaria que o governo levasse isso em conta ao definir seus prazos de avaliação e contratação.\nNa Finep, eu daria mais espaço às pequenas e médias empresas que desenvolvem tecnologia própria. Ao conceder uma subvenção, acho que deveria pesar mais a diferença que aquele dinheiro faz para o projeto. Uma empresa com acesso a crédito pode conseguir financiar um ensaio por conta própria. Para outra, com uma ideia igualmente promissora, a subvenção pode ser a única maneira de construir o protótipo e testá-lo.\nA Finep e o BNDES têm um papel importante nesse percurso. O que eu gostaria de ver é uma ligação mais próxima entre quem apoia a pesquisa e quem poderá usar o produto. Também precisamos avaliar cada etapa pelo que ela pode demonstrar. Se um ensaio revela que uma peça precisa ser redesenhada, a equipe aprendeu algo que pode evitar um problema bem mais caro quando a aeronave entrar em produção.\n— Se pudesse influir nas decisões do governo e do Congresso, quais seriam as suas sugestões?\nEu começaria por uma pergunta. Quais sistemas o Brasil precisa ter condições de operar, manter e modificar por conta própria? Feita essa escolha, cada programa deveria ter orçamento, cronograma e um responsável pela execução. As empresas, por sua vez, precisam assumir compromissos de prazo, desempenho e qualidade. Usaria mais o poder de compra do Estado. A encomenda tecnológica já permite ao governo contratar o desenvolvimento de uma solução que envolve risco tecnológico e prever a opção de comprá-la em escala se ela atender à necessidade do órgão. Quando a empresa conhece os critérios que o produto precisa cumprir e tem uma ideia de quantas unidades o cliente poderá comprar, consegue planejar os testes, a compra de ferramental e a contratação de fornecedores. Tudo isso custa dinheiro antes da primeira entrega. O financiamento precisa alcançar essa fase também.\nNas compras públicas, eu daria mais peso ao que acontece depois que o equipamento chega. Quanto vai custar mantê-lo funcionando? Quem pode atualizar o software? Se uma peça sair de linha, a equipe brasileira terá o conhecimento e os direitos necessários para substituí-la? Essas perguntas valem também para a cooperação internacional. Há componentes que compensa importar e tecnologias que podemos desenvolver em parceria. A decisão depende do que precisamos dominar aqui e do que acontecerá se o fornecimento parar. Por fim, investiria nas pessoas que vão fazer esse trabalho. Isso envolve bons laboratórios, instalações de ensaio e mais projetos em comum entre empresas e universidades. Envolve também salário e perspectiva de carreira. Um jovem engenheiro que recebe uma proposta para trabalhar fora precisa conseguir enxergar o que poderá fazer no Brasil depois que o projeto atual terminar.\n— Quais são as perspectivas de negócios da sua empresa para 2027?\nTemos contratos de desenvolvimento em andamento, inclusive na área de aviação híbrido-elétrica, e planejamos apresentar esses projetos ao público ao longo de 2027. Acredito que alguns desses lançamentos poderão marcar a indústria aeroespacial brasileira. Um projeto que eu quero muito ver acontecer é uma travessia oceânica de 3 mil quilômetros com uma das nossas aeronaves. Já estamos trabalhando com várias empresas e instituições brasileiras e internacionais para realizar esse voo. Vamos divulgar os detalhes mais adiante. Para as equipes envolvidas, acompanhar o desempenho da aeronave e dos sistemas de bordo durante todo esse percurso sobre o mar terá um valor especial. Completar a travessia será uma validação importante das tecnologias que a Stella e seus parceiros vêm desenvolvendo.\nNa área comercial, vemos oportunidades em defesa e segurança e também em atividades próximas ao leitor do Petronotícias, como a inspeção de faixas de dutos, o acompanhamento de instalações portuárias e o monitoramento ambiental. Quem cuida de um duto, por exemplo, quer saber em que trecho precisa mandar uma equipe para fazer uma vistoria. É pensando em perguntas assim que trabalhamos na integração dos sensores e no uso de inteligência artificial para ajudar o operador a interpretar as imagens.\nNo exterior, queremos dar sequência ao memorando que anunciamos em agosto com a empresa vietnamita Slavie Science. Aeronaves de carga e de uso agrícola estão entre as possibilidades que pretendemos avaliar juntos. Cada projeto dependerá de um acordo específico. Para a Stella, o melhor resultado em 2027 seria ver mais aeronaves brasileiras em uso e ter encomendas que permitam às nossas equipes e aos nossos fornecedores planejar as próximas entregas.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "SEMINÁRIO SOBRE TRANSIÇÃO ENERGÉTICA REÚNE TALENTOS PARA DEBATER O SETOR EM EVENTO NESTA SEGUNDA-FEIRA NO RIO",
+   "link": "https://petronoticias.com.br/seminario-sobre-transicao-energetica-reune-talentos-para-debater-o-setor-em-evento-nesta-segunda-feira-no-rio/",
+   "resumo_original": "Como transformar a matriz energética brasileira para enfrentar as mudanças climáticas e sustentar o crescimento do país? Para discutir os caminhos dessa transformação, tema estratégico para o Brasil, a Academia Brasileira de Ciências (ABC) e a Academia Nacional de Engenharia (ANE) promovem na próxima segunda (7) o Seminário ANE-ABC sobre Transição Energética, no auditório da […]",
+   "data": "2026-12-06T13:00:04-03:00",
+   "texto": "Como transformar a matriz energética brasileira para enfrentar as mudanças climáticas e sustentar o crescimento do país? Para discutir os caminhos dessa transformação, tema estratégico para o Brasil, a Academia Brasileira de Ciências (ABC) e a Academia Nacional de Engenharia (ANE) promovem na próxima segunda (7) o Seminário ANE-ABC sobre Transição Energética, no auditório da ABC, no Rio de Janeiro. O evento começa às 8h30 e será aberto ao público mediante inscrição neste link . Sob coordenação dos membros titulares da ABC Alvaro Prata, professor da Universidade Federal de Santa Catarina (UFSC) e presidente da Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii), e José Roberto Boisson de Marca, presidente fundador da Sociedade Brasileira de Telecomunicações (SBrT), o evento terá quatro painéis dedicados a temas como descarbonização, planejamento, operação e regulação do Sistema Elétrico Nacional, biocombustíveis e novas alternativas energéticas. Os debates reunirão pesquisadores, representantes do setor produtivo e especialistas em políticas públicas para discutir desafios tecnológicos, econômicos, ambientais e regulatórios da transição energética. A ideia é aproximar ciência, engenharia e setor produtivo na busca por caminhos que ajudem a conciliar a redução das emissões, a segurança energética e o desenvolvimento do país. Programação: 08h30–09h00 | Abertura Mário Menel, Presidente da ANE Helena Nader, Presidente da ABC José Roberto Boisson de Marca(e) (ABC/ANE), coordenador do Seminário 09h00–10h30 | Painel 1 – Descarbonização Coordenação: Nelson Martins (ANE) Palestrantes: Edson Watanabe (COPPE-UFRJ/ABC/ANE) Mercedes Bustamante (UnB/ABC) Estevão F. de Figueiredo (Arcelor Mittal) 10h30–11h00 | Coffee break 11h00–12h30 | Painel 2 – Planejamento, operação e regulação do Sistema Elétrico Nacional Coordenação: Albert Melo (UERJ/ANE) Palestrantes: Thiago Prado (EPE) Alexandre N. Zucarato (ONS) João Carlos O. Mello (ANE/Thymos Energia/Cigre-Brasil) 12h30–14h00 | Almoço 14h00–15h30 | Painel 3 – Biocombustíveis Coordenação: Graça Foster(E) (ANE) Palestrantes: Mario Murakami (LNBR/CNPEM) Vinicius Di Nucci (Embraer) Marlon Arraes J. Leal (MME) 15h30–16h00 | Coffee break 16h00–17h30 | Painel 4 – Novas alternativas energéticas Coordenação: Djalma Falcão (UFRJ/ANE) Palestrantes: Pedro G. Kassab (Diamante Energia) Helton J. Alves (UFPR) Roberto Brandão (GESEL-UFRJ) Compartilhar: WhatsApp Tweet Share 0 LinkedIn 0\nComo transformar a matriz energética brasileira para enfrentar as mudanças climáticas e sustentar o crescimento do país? Para discutir os caminhos dessa transformação, tema estratégico para o Brasil, a Academia Brasileira de Ciências (ABC) e a Academia Nacional de Engenharia (ANE) promovem na próxima segunda (7) o Seminário ANE-ABC sobre Transição Energética, no auditório da ABC, no Rio de Janeiro. O evento começa às 8h30 e será aberto ao público mediante inscrição neste link . Sob coordenação dos membros titulares da ABC Alvaro Prata, professor da Universidade Federal de Santa Catarina (UFSC) e presidente da Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii), e José Roberto Boisson de Marca, presidente fundador da Sociedade Brasileira de Telecomunicações (SBrT), o evento terá quatro painéis dedicados a temas como descarbonização, planejamento, operação e regulação do Sistema Elétrico Nacional, biocombustíveis e novas alternativas energéticas. Os debates reunirão pesquisadores, representantes do setor produtivo e especialistas em políticas públicas para discutir desafios tecnológicos, econômicos, ambientais e regulatórios da transição energética. A ideia é aproximar ciência, engenharia e setor produtivo na busca por caminhos que ajudem a conciliar a redução das emissões, a segurança energética e o desenvolvimento do país.\nJosé Roberto Boisson de Marca(e) (ABC/ANE), coordenador do Seminário\n11h00–12h30 | Painel 2 – Planejamento, operação e regulação do Sistema Elétrico Nacional\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O PERIGO E OS RISCOS NO TRANSPORTE RODOVIÁRIO DE PÁS DE TORRES EÓLICAS CHAMAM ATENÇÃO DE EMPRESAS QUE SE ESPECIALIZARAM NESTE SEGMENTO",
+   "link": "https://petronoticias.com.br/o-perigo-e-os-riscos-no-transporte-rodoviario-de-pas-de-torres-eolicas-chamam-atencao-de-empresas-que-se-especializaram-neste-segmento/",
+   "resumo_original": "O tombamento de uma carreta que transportava uma pá eólica nas proximidades de Catolé do Rocha, no Sertão das Paraíba, expõe uma complexidade logística do setor elétrico no Brasil: transportar componentes sensíveis e de altíssimo valor agregado por milhares de quilômetros em estradas mal conservadas. Neste segmento, um acidente como esse desencadeia um efeito dominó […]",
+   "data": "2026-12-06T04:00:50-03:00",
+   "texto": "O tombamento de uma carreta que transportava uma pá eólica nas proximidades de Catolé do Rocha, no Sertão das Paraíba, expõe uma complexidade logística do setor elétrico no Brasil: transportar componentes sensíveis e de altíssimo valor agregado por milhares de quilômetros em estradas mal conservadas. Neste segmento, um acidente como esse desencadeia um efeito dominó que interrompe uma cadeia de valor e gera prejuízos milionários. Segundo estimativas do setor, o custo de fabricação e transporte especial de uma única pá eólica moderna — que pode ultrapassar 70 metros de comprimento — varia de R$ 1,5 milhão a R$ 3 milhões, dependendo da tecnologia e do porte do aerogerador. No entanto, a perda financeira pode ir muito além do equipamento danificado e do veículo avariado. Quem chamou a atenção para este detalhe, que quase ninguém se dá conta,  foi o CEO da AHM Solution, Afonso Moreira , empresa especializada em gestão de riscos na logística: “ Quando uma pá é perdida em trânsito, a reposição não é imediata: a fabricação sob encomenda e a nova operação logística — que exige escoltas, licenças especiais e planejamento viário — podem levar meses. Esse atraso compromete o cronograma de montagem das torres, posterga o início da geração de energia e pode acarretar multas contratuais severas aos empreendedores do setor .”\nEnquanto fabricantes de componentes eólicos estão concentrados no Sudeste, grande parte dos parques geradores está instalada no Nordeste, o que obriga essas cargas de alto valor a cruzarem o país por trajetos extensos. Trepidações excessivas, inclinações e curvas acentuadas submetem as estruturas de fibra de vidro e carbono a estresses mecânicos severos, elevando o risco de microfissuras invisíveis, que podem comprometer seu funcionamento. Para gerenciar esses riscos, empresas do setor recorrem a sistemas de monitoramento por telemetria em tempo real. “São registradores de impacto, vibração e tombamento acoplados diretamente à carga e que funcionam como uma ‘caixa-preta’ inteligente da operação “, relata Moreira.\nPor meio desses dispositivos, os gestores logísticos conseguem identificar com exatidão o local e o momento das ocorrências de trepidação, impactos ou inclinações perigosas. Além de gerar um histórico técnico para auditoria de integridade estrutural — garantindo que uma pá não seja instalada com danos internos causados por vibração excessiva na estrada —, esses sistemas enviam alertas em tempo real, que possibilitam intervenções imediatas e contribuem com o replanejamento de rotas futuras com base em dados sobre a real condição das rodovias. A visibilidade sobre o que acontece na estrada pode evitar prejuízos. “Ao mapear os pontos críticos, a gestão logística deixa de atuar apenas reativamente e passa a planejar rotas mais seguras, preservando a integridade do equipamento e a rentabilidade do projeto” , conclui o CEO da Companhia.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Brasil Mineral",
+   "idioma": "pt",
+   "titulo": "Instituto de Engenharia debate futuro e oportunidades em mineração e petróleo",
+   "link": "https://brasilmineral.com.br/noticias/instituto-de-engenharia-debate-futuro-e-oportunidades-em-mineracao-e-petroleo",
+   "resumo_original": "Ciclo gratuito em 9 e 10 de dezembro, na sede do instituto em São Paulo, terá painéis sobre minerais críticos, terras raras, energia nuclear, óleo e gás e agrominerais",
+   "data": "2026-12-06T11:49:31-03:00",
+   "texto": "Ciclo gratuito em 9 e 10 de dezembro, na sede do instituto em São Paulo, terá painéis sobre minerais críticos, terras raras, energia nuclear, óleo e gás e agrominerais\nCom o objetivo de discutir os desafios e oportunidades da Mineração e do Petróleo, dois setores considerados estratégicos para o desenvolvimento econômico e energético do Brasil e de entender o funcionamento e inter-relacionamento destas cadeias produtivas estratégicas, o Instituto de Engenharia, com apoio da Organização Mínero-negócio e Apemi, está organizando o “CICLO MINERAÇÃO e PETRÓLEO: Estratégicos e Críticos” , nos dias 9 e 10 de dezembro, em formato presencial, na sede do IE (Av. Dr. Dante Pazzanese, 120, Vila Mariana, São Paulo), com transmissão pelos canais do Instituto.\nPainel 1 (8h às 10h) Tema: Cadeias Produtivas Estratégicas e Minerais Críticos: conceitos, definições, governança, papéis, legislação e tecnologia\nPainel 2 (10h15 às 13h) Tema: TERRAS RARAS : Aplicações, parque produtivo, panorama internacional, desenvolvimento tecnológico, perspectivas\nPainel 3 (14h às 18h) Tema: BRASIL NUCLEAR : Recursos, Reservas, Produção, Projetos, Entraves, Combustível Nuclear. Angra 3, pequenas e micro usinas.\nPainel 4 (8h às 12h) Tema: ÓLEO & GÁS : Produção e fornecimento de insumos críticos para indústria e agronegócio. Suprimento de Gás, Refino, Margem Equatorial, Bacia de Santos, Pelotas\nPainel 5 (14h às 18h) Tema: AGRO MINERAIS : A dependência do setor agropecuário brasileiro de insumos originados na produção de óleo e gás, dependência externa e medidas para sua redução. Projetos em implantação, dificuldades e perspectivas.\nA participação é gratuita e as inscrições podem ser feitas através do email [email protected]"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Carga de tributos e encargos do setor elétrico cresce em 2025, aponta estudo da PwC Brasil e Instituto Acende Brasil",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/06/carga-de-tributos-e-encargos-do-setor-eltrico-cresce-em-2025-aponta-estudo-da-pwc-brasil-e-instituto-acende-brasil.ghtml",
+   "resumo_original": "Ricardo Botelho/MME Tributos e encargos que incidem sobre a receita bruta de empresas do setor elétrico brasileiro atingiram a marca de 47,4% em 2025, alta de 2,6 pontos percentuais em relação a 2024, de acordo com estudo realizado pela PwC Brasil e o Instituto Acende Brasil e divulgado esta semana. Segundo o levantamento, tributos e encargos efetivamente recolhidos por empresas dos segmentos de geração, transmissão e distribuição de energia elétrica somaram R$ 129,8 bilhões, 13,2% acima dos R$ 114,6 bilhões apurados no ano anterior. O estudo aponta que a principal causa do aumento foi a eleva",
+   "data": "2026-12-06T17:32:50-03:00",
+   "texto": "Tributos e encargos que incidem sobre a receita bruta de empresas do setor elétrico brasileiro atingiram a marca de 47,4% em 2025, alta de 2,6 pontos percentuais em relação a 2024 , de acordo com estudo realizado pela PwC Brasil e o Instituto Acende Brasil e divulgado esta semana.\nSegundo o levantamento, tributos e encargos efetivamente recolhidos por empresas dos segmentos de geração, transmissão e distribuição de energia elétrica somaram R$ 129,8 bilhões, 13,2% acima dos R$ 114,6 bilhões apurados no ano anterior .\nO estudo aponta que a principal causa do aumento foi a elevação dos encargos setoriais, especialmente da Conta de Desenvolvimento Energético (CDE ), responsável pelo financiamento de políticas públicas e subsídios do setor.\nA participação dos tributos federais e estaduais na receita apresentou redução de 30,0% para 27,5% da receita: em 2025, os tributos federais representaram 11,6% da receita, contra 13,3% em 2024 – queda de 1,7 ponto percentual. Porém, os tributos estaduais recuaram 0,8 ponto percentual, de 16,7% para 15,9%.\nPor outro lado, os encargos setoriais passaram de 14,8% para 19,9%, mais do que compensando a queda da carga tributária. A CDE foi o principal componente. A CDE é um encargo que reúne o custeio das principais políticas públicas do setor elétrico, como o programa Luz para Todos, a tarifa social, a Conta de Consumo de Combustíveis (CCC). O orçamento aprovado pela Agência Nacional de Energia Elétrica (CDE) em 2026 foi de R$ 52,66 bilhões.\nEmbora o percentual de 47,4% registrado em 2025 esteja abaixo do pico de 51,6% observado em 2015, a carga tributária total no ano passado representou reversão da queda verificada entre 2022 e 2024, quando a carga consolidada passou de 48,1% para 44,8%.\n\"Os números evidenciam o peso crescente dos encargos setoriais na composição dos custos da energia elétrica e reforçam a relevância do debate sobre o financiamento das políticas públicas e a distribuição desses custos entre os consumidores\", disse o Instituto Acende Brasil, em nota."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "LG suspende temporariamente produção de baterias no mundo após ataque hacker",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lg-suspende-producao-de-baterias-no-mundo-apos-ataque-hacker.shtml",
+   "resumo_original": "A sul-coreana LG Energy Solution anunciou nesta segunda-feira (7) a suspensão da produção em suas fábricas ao redor do mundo após detectar um ataque cibernético no dia anterior. Leia mais (12/07/2026 - 03h21)",
+   "data": "2026-12-07T03:21:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nA sul-coreana LG Energy Solution anunciou nesta segunda-feira (7) a suspensão da produção em suas fábricas ao redor do mundo após detectar um ataque cibernético no dia anterior.\nA companhia é uma das maiores fabricantes mundiais de baterias para veículos elétricos e está entre as empresas de maior valor de mercado da Coreia do Sul .\nEm comunicado, a empresa afirmou que identificou o ataque na madrugada de domingo (6) e que \"desligou proativamente os sistemas em todas as suas operações globais para evitar danos maiores\".\nA LG acrescentou que implementou \"uma solução para lidar com o incidente cibernético e concluiu sua adoção em todos os seus sistemas\".\nA companhia mantém fábricas em diversos países, entre elas uma unidade no estado da Geórgia, nos Estados Unidos, em parceria com o grupo automotivo Hyundai.\nO episódio ocorre em meio a uma onda de ataques cibernéticos contra empresas e governos ao redor do mundo e ao crescente receio de que ferramentas de inteligência artificial tornem essas ações mais rápidas e fáceis de executar.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [
+    "Mineração"
+   ],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petrobras-e-vale-lideram-pagamentos-de-dividendos-em-2026-veja-quando-vale-a-pena-investir.shtml",
+   "resumo_original": "A Petrobras liderou a distribuição de dividendos no Brasil em 2026 , seguida pela Vale , segundo dados da consultoria Elos Ayta, com informações disponibilizadas até setembro. A petroleira distribuiu R$ 27,5 bilhões no período, e a mineradora, R$ 23,1 bilhões. Leia mais (12/06/2026 - 23h00)",
+   "data": "2026-12-06T23:00:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nA Petrobras liderou a distribuição de dividendos no Brasil em 2026 , seguida pela Vale , segundo dados da consultoria Elos Ayta, com informações disponibilizadas até setembro. A petroleira distribuiu R$ 27,5 bilhões no período, e a mineradora, R$ 23,1 bilhões.\nCompletam o ranking dos cinco primeiros Bradesco (R$ 15,7 bilhões), Itaú (R$ 11,5 bilhões) e BB Seguridade, empresa do grupo Banco do Brasil que atua nos segmentos de seguros e previdência (R$ 8,9 bilhões).\nOs dividendos são uma parcela dos lucros de uma empresa distribuída entre seus acionistas. Ao comprar uma ação negociada na B3, o investidor se torna sócio da companhia e pode receber parte dos resultados na forma de proventos.\nEnquanto algumas empresas distribuem uma parcela dos lucros aos acionistas, outras preferem reinvestir os recursos no próprio negócio, com o objetivo de ampliar as operações e aumentar os resultados no futuro.\nNo terceiro trimestre, o Brasil foi o maior pagador de dividendos da América Latina, com distribuição de US$ 7,2 bilhões (R$ 41,06 bilhões), alta de 26% em relação ao mesmo período do ano anterior, segundo dados da gestora global Janus Henderson Investors.\nO valor corresponde a cerca de dois terços dos US$ 11 bilhões (R$ 62,7 bilhões) pagos pelas empresas latino-americanas no período. O desempenho da região acompanhou a expansão dos dividendos globais, que somaram US$ 534,9 bilhões (R$ 3,05 trilhões) no terceiro trimestre de 2026.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nFelipe Cima, analista de renda variável da Manchester Investimentos, considera válido o interesse dos investidores em empresas que distribuem dividendos. Ele diz, porém, que é importante observar a situação financeira de cada companhia.\n\"O investidor deve olhar além do percentual de dividendos anunciado. Uma forma de avaliar a capacidade de pagamento é consultar o balanço da empresa e analisar quanto ela gera de caixa com suas operações, quanto precisa investir no negócio, quanto gasta com juros da dívida e quanto distribui aos acionistas\", afirma.\nSegundo ele, se os gastos com investimentos, juros e dividendos superarem o caixa gerado pelas operações, a empresa estará consumindo recursos para manter a remuneração dos acionistas. Com o tempo, essa situação pode se tornar insustentável e levar ao aumento do endividamento.\nFilipe Villegas, estrategista de renda variável da Genial Investimentos, afirma que o pagamento de dividendos pode ser um critério adicional na escolha de uma empresa, desde que a companhia apresente uma situação financeira saudável. Ele desaconselha comprar uma ação apenas porque ela distribui pagamentos.\nVillegas também recomenda não concentrar os investimentos apenas em empresas que distribuem dividendos. \"Combinar essas companhias com outras que preferem reinvestir os lucros no próprio negócio ajuda a diversificar a carteira. Essas últimas podem se beneficiar mais de períodos de queda dos juros e de aceleração da economia, quando encontram condições favoráveis para expandir suas atividades e aumentar os resultados\", diz.\nO cenário econômico brasileiro, porém, exige cautela nas projeções para os próximos anos. Segundo o Boletim Focus mais recente, divulgado em 30 de novembro , o PIB (Produto Interno Bruto) deve crescer 1,7% em 2026 e 0,9% em 2027. A Selic , taxa básica de juros, tem previsão de encerrar este ano em 13,75%, patamar atual, e cair para 13% no próximo ano.\nNa avaliação de Villegas, a perspectiva de crescimento mais fraco da economia e a manutenção dos juros em dois dígitos podem limitar a distribuição de dividendos. \"Uma economia fraca pode prejudicar o lucro dos setores mais cíclicos, e o dividendo cai junto. Por outro lado, há empresas segurando investimentos enquanto não enxergam a direção da política fiscal. O caixa que não vai para investimentos pode virar dividendo\", afirma.\nPara o estrategista, os bancos devem continuar se destacando no pagamento de dividendos, por apresentarem, em média, carteiras de crédito saudáveis e capacidade de gerar resultados. O Banco do Brasil, porém, é uma exceção. A instituição foi afetada pelo aumento da inadimplência no agronegócio , o que pressionou seus lucros e pode reduzir os valores destinados aos acionistas, diz.\nCima também chama a atenção para empresas dos setores de serviços públicos e commodities, que podem enfrentar obstáculos para manter ou ampliar a distribuição de dividendos. No setor de saneamento, por exemplo, há companhias que podem se tornar boas pagadoras de dividendos no futuro, mas ainda precisam concluir ciclos importantes de investimento.\nSegundo Cima, as empresas de commodities se beneficiam de períodos em que os preços internacionais estão elevados, o que aumenta a geração de caixa e permite distribuir uma parcela maior dos resultados aos acionistas. \"Quando os preços das matérias-primas caem, porém, o movimento pode se inverter, levando as companhias a enfrentar dificuldades operacionais e até registrar prejuízos\", afirma.\nAs ações que pagam dividendos também concorrem com os investimentos de renda fixa, que continuam atrativos diante da Selic em 13,75%. Entre as alternativas estão os títulos pós-fixados, cuja remuneração acompanha a taxa básica de juros ou o CDI (Certificado de Depósito Interbancário), referência para aplicações de renda fixa no mercado privado.\nOutra opção são os títulos atrelados ao IPCA (Índice Nacional de Preços ao Consumidor Amplo), que pagam uma taxa prefixada acrescida da inflação acumulada no período. Com isso, oferecem uma remuneração acima da inflação para quem mantém o investimento até o vencimento.\n\"Um título IPCA+ oferece uma taxa de juros que garante um ganho real se o investidor mantiver o papel até o vencimento. Além disso, quem compra ações está sujeito a dois riscos: a empresa pode reduzir ou suspender o pagamento de dividendos, e o preço do papel pode cair na Bolsa\", diz Villegas.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Vale a pena resgatar sua previdência privada ao atingir a alíquota de 10%?",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/vale-a-pena-resgatar-sua-previdencia-privada-ao-atingir-a-aliquota-de-10.shtml",
+   "resumo_original": "Muitos investidores ficam contando os dias para que os recursos aplicados em previdência privada atinjam a alíquota de 10% do IR (Imposto de Renda). Assim que isso ocorre, querem resgatar o dinheiro e transferi-lo para outra aplicação, como se, enquanto estivesse na previdência, o patrimônio não lhes pertencesse. Leia mais (12/06/2026 - 18h00)",
+   "data": "2026-12-06T18:00:00-03:00",
+   "texto": "Michael Viriato escreve sobre como cuidar do seu dinheiro, poupar e planejar o futuro\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nMuitos investidores ficam contando os dias para que os recursos aplicados em previdência privada atinjam a alíquota de 10% do IR (Imposto de Renda). Assim que isso ocorre, querem resgatar o dinheiro e transferi-lo para outra aplicação, como se, enquanto estivesse na previdência, o patrimônio não lhes pertencesse.\nCuriosamente, esses investidores desejam abandonar a aplicação justamente quando passam a usufruir de uma de suas maiores vantagens.\nAtingir a menor alíquota da tabela regressiva não representa o vencimento de seu investimento. Pelo contrário, existem boas razões para manter os recursos aplicados por muitos outros anos.\nA primeira é que os novos rendimentos produzidos pelas contribuições que já atingiram a alíquota de 10% também usufruem dessa tributação. Esses rendimentos não precisam permanecer aplicados por outros dez anos para alcançar a menor alíquota.\nPortanto, mesmo os rendimentos produzidos no próximo mês poderão ser resgatados com uma tributação de apenas 10%. Ao transferir os recursos para uma aplicação convencional tributada, você abre mão dessa vantagem.\nA segunda razão é que, enquanto você não resgatar os recursos, continuará usufruindo do benefício da postergação do pagamento do IR.\nImagine que você possua R$ 1 milhão aplicado em um VGBL sujeito à tabela regressiva, dos quais R$ 500 mil correspondam a rendimentos. Considere que todas as contribuições tenham sido realizadas há mais de dez anos.\nCaso decida resgatar os recursos, pagará R$ 50 mil de IR e terá R$ 950 mil disponíveis para investir em outra aplicação.\nAo permanecer na previdência, entretanto, continuará recebendo rendimentos sobre R$ 1 milhão. Ou seja, até mesmo o dinheiro que seria destinado ao pagamento do imposto continuará trabalhando para você.\nConsiderando uma rentabilidade de 10% ao ano, somente esses R$ 50 mil produziriam aproximadamente R$ 80 mil em rendimentos adicionais em dez anos e R$ 286 mil em 20 anos, antes da tributação final.\nPara compreender a dimensão da vantagem, suponha que, após resgatar a previdência, você consiga investir os R$ 950 mil em uma aplicação com a mesma rentabilidade, sem come-cotas e com tributação de 15% sobre os rendimentos no resgate.\nApós 20 anos, descontados todos os impostos, você teria aproximadamente R$ 5,57 milhões. Caso permanecesse na previdência, teria R$ 6,10 milhões.\nA diferença de mais de meio milhão de reais representa um patrimônio líquido cerca de 9,5% maior e resulta exclusivamente das condições tributárias, pois ambas as aplicações apresentaram a mesma rentabilidade.\nSe o motivo para resgatar é a insatisfação com o fundo de previdência, lembre-se de que você pode alterar sua estratégia de investimento por meio da portabilidade, sem antecipar o pagamento do IR e preservando os prazos tributários já conquistados.\nExiste ainda uma terceira razão para manter os recursos na previdência: os benefícios sucessórios.\nAlém da possibilidade de indicar diretamente os beneficiários e facilitar a transferência dos recursos em caso de falecimento, os valores de PGBL e VGBL recebidos pelos beneficiários nessa circunstância não estão sujeitos ao imposto sobre heranças (ITCMD), conforme decidiu o Supremo Tribunal Federal.\nEssas vantagens deveriam influenciar inclusive a ordem em que você consome seu patrimônio durante a aposentadoria.\nAo se aposentar, dificilmente você saberá quanto do patrimônio acumulado ao longo da vida precisará consumir e quanto deixará de herança.\nAo consumir primeiro os recursos de outras aplicações, você preserva as vantagens tributárias da previdência durante a vida e seus benefícios sucessórios após a morte. Naturalmente, diferenças de rentabilidade, custos, riscos e tributação das demais aplicações precisam ser consideradas nessa decisão.\nPor isso, a previdência privada deveria, em geral, ser a última aplicação financeira a ser resgatada.\nMichael Viriato é planejador patrimonial e sócio fundador da Casa do Investidor .\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilão das baterias",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/culpa-da-conta-de-luz-alta-e-do-sistema-que-privilegia-energia-cara-diz-relator-de-pl-do-leilao-das-baterias.shtml",
+   "resumo_original": "O deputado federal Danilo Forte (PP-CE) rebateu críticas de que o projeto de lei que trata sobre a conta do leilão das baterias, e do qual é relator, vai encarecer os custos de energia para os consumidores. O texto revoga a determinação de que os gastos com sistemas de armazenamento de energia sejam somente das empresas geradoras , e exige que a conta seja divida também com os consumidores. Leia mais (12/06/2026 - 09h00)",
+   "data": "2026-12-06T09:00:00-03:00",
+   "texto": "Editado por Stéfanie Rigamonti, espaço cobre os bastidores da economia e de negócios. Com Luana Franzão.\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nReceba no seu email as informações exclusivas da coluna Painel S.A.\nO deputado federal Danilo Forte (PP-CE) rebateu críticas de que o projeto de lei que trata sobre a conta do leilão das baterias, e do qual é relator, vai encarecer os custos de energia para os consumidores. O texto revoga a determinação de que os gastos com sistemas de armazenamento de energia sejam somente das empresas geradoras , e exige que a conta seja divida também com os consumidores.\nForte diz que as geradoras de energia não são filantrópicas e que elas repassam o preço aos consumidores quando são taxadas por produtos que oferecem ou quando fazem investimentos, como é o caso das baterias. Segundo o deputado, nesse repasse as pessoas acabam sendo tributadas duplamente —na conta paga pelas empresas e, depois, pelos próprios consumidores.\n\"É uma oneração de, no mínimo, 20% em torno da conta de energia. Quando eu tiro a intermediação e faço a divisão isonômica por todo o sistema, essa cobrança só é feita de uma vez, não tem bitributação e não tem bicobrança de investimento ou de taxa de lucro com relação a isso\", disse ao Painel S.A.\nA FNCE (Frente Nacional dos Consumidores de Energia) estima que a divisão do investimento em sistemas de armazenamento poderá elevar em até R$ 6,26 bilhões por ano as contas de luz.\nDanilo Forte criticou quem culpa as energias renováveis, que são responsáveis pela transição energética no Brasil, pela conta mais cara dos consumidores. Ele afirmou que o leilão das baterias também vai baratear a conta de luz porque tornará menos dependente o sistema de energias mais caras, como a das usinas térmicas, que são acionadas em momentos de mais insegurança energética, dada a intermitência das energias renováveis.\nSegundo Forte, com o armazenamento de energia, não será mais preciso acionar com tanta frequência as térmicas, que geram uma energia mais cara e mais suja para o meio ambiente. O deputado deu como exemplo o seu estado.\n\"O Ceará hoje produz três vezes mais que consome. O Ceará joga fora hoje metade da energia que gera. Se essa energia tivesse ido para bateria e para o sistema, que é a energia do sol e do vento, que chega a ser 10%, 15% do valor da energia térmica, a conta estava muito mais barata. A culpa da conta da energia ser cara no Brasil é da política energética que o Brasil está tendo nesses últimos quatro anos, que privilegia a energia cara em detrimento da barata.\"\nOutro ponto polêmico do projeto de lei foram os jabutis que o deputado inseriu no texto. Um deles amplia as possibilidades de compensação às geradoras pelos \"curtailments\", que são os cortes de energia em momentos de pico de oferta, que causam sobrecarga no sistema elétrico.\nTambém tem o jabuti que diz respeito ao Redata , política de incentivo a data centers que virou lei há dois meses, mas ainda aguarda regulamentação. A mudança do relator impõe que o suprimento de energia para projetos beneficiados pelo regime especial venha de novas usinas renováveis ou de baixa emissão.\nMas representantes de consumidores criticam a medida, dizendo que ela também encareceria a conta de luz, além de desestimular a chegada de data centers ao Brasil.\nQuestionado sobre o motivo de incluir os jabutis na matéria, Forte disse que esta é a oportunidade de consertar os erros do passado que fizeram com que as eólicas do Nordeste quebrassem. Ele afirmou que a demanda dos data centers será capaz de responder ao excedente de energia que é gerado na região.\nSem apresentar uma expectativa de votação do texto na Câmara dos Deputados, que tramita depois de o leilão de baterias já ter sido feito , o parlamentar afirmou à coluna que ficou surpreso com o posicionamento de parte do governo de ser contrário ao projeto de lei. Ele afirmou que o texto é importante para o Nordeste, região decisiva na eleição do presidente Lula (PT).\n\"O governo virou as costas para o setor de energia renovável no Nordeste. Infelizmente, o Lula não está enxergando que essa é a alternativa [projeto de lei] para a região que ganha eleição para ele.\"\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Gigante sul-coreana suspende produção de baterias devido a ciberataque",
+   "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/07/gigante-sul-coreana-suspende-producao-de-baterias-devido-a-ciberataque.ghtml",
+   "resumo_original": "Gigante sul-coreana de tecnologia, LG suspendeu produção de baterias apó sofrer ciberataque",
+   "data": "2026-12-07T02:15:09-03:00",
+   "texto": "A gigante sul-coreana de baterias LG Energy Solution anunciou, nesta segunda-feira, a suspensão da produção em suas unidades ao redor do mundo, após detectar um ciberataque no dia anterior. A LG Energy Solution (LGES) é uma das maiores fabricantes mundiais de baterias para veículos elétricos e figura entre as empresas mais valiosas da Coreia do Sul em termos de valor de mercado.\nA empresa informou, em um comunicado, que detectou o ciberataque na madrugada de domingo e que \"desligou proativamente os sistemas em todas as suas operações globais para evitar danos maiores\".\nA LG acrescentou que implementou \"uma solução para lidar com o incidente cibernético e concluiu sua adoção em todos os seus sistemas\".\n1 de 5 Instagram do ator Lee Do Hyun foi hackeado em 23 de agosto de 2022 — Foto: Reprodução\n2 de 5 Instagram do ator Lee Do Hyun foi hackeado em 23 de agosto de 2022 — Foto: Reprodução\n3 de 5 Instagram do ator Lee Do Hyun foi hackeado em 23 de agosto de 2022 — Foto: Reprodução\n4 de 5 Instagram do ator Lee Do Hyun foi hackeado em 23 de agosto de 2022 — Foto: Reprodução\n5 de 5 Instagram do ator Lee Do Hyun foi hackeado em 23 de agosto de 2022 — Foto: Reprodução\nA companhia opera diversas fábricas ao redor do mundo, incluindo uma unidade na Geórgia, nos Estados Unidos, em parceria com o Hyundai Motor Group.\nO ciberataque ocorre em meio a uma onda de incidentes semelhantes contra empresas e governos ao redor do mundo, em um momento em que cresce o receio de que ferramentas de inteligência artificial tornem os ataques cibernéticos mais rápidos e fáceis de executar."
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "'Acho que esse e-mail não é para mim': as confusões de quem recebe mensagens destinadas a xarás",
+   "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/06/acho-que-esse-e-mail-nao-e-para-mim-as-confusoes-de-quem-recebe-mensagens-destinadas-a-xaras.ghtml",
+   "resumo_original": "Luis Felipe dos Santos criou uma conta no Gmail em 2004 e coleciona histórias de mensagens que deveriam ter sido enviadas para homônimos",
+   "data": "2026-12-06T04:00:00-03:00",
+   "texto": "Bilhões de e-mails circulam diariamente no mundo: segundo a consultoria americana Radicati, foram 361,6 bilhões disparados por dia em 2024. Porém, nem sempre essas mensagens chegam a quem deveriam chegar. Entre os donos de endereços mais antigos, virou um problema comum receber mensagens destinadas a terceiros — geralmente gente com nomes e sobrenomes iguais ou parecidos. A situação rende histórias divertidas, mas pode criar riscos à privacidade e à segurança digital, tanto para o destinatário quanto para o remetente.\n'Gemidão do Zap' volta a assombrar usuários após WhatsApp estrear figurinhas com áudio A IA pode ajudar no amor? Homem recorre a chatbots para tentar encontrar o par ideal\nA confusão com homônimos do e-mail costuma acometer contas mais velhas, de quando criar uma conta em serviço gratuito, como Gmail ou Hotmail , era tão fácil quanto pescar em pesqueiro — bastava usar nome e sobrenome para ter seu próprio endereço.\nÉ um cenário impensável nos dias atuais, quando o alto volume de contas já registradas em serviços populares força formulações mais complexas, com números e combinações incomuns de letras.\nQuando conseguiu, em 2004, um endereço simples do Gmail, Luis Felipe dos Santos comemorou — os amigos da época não deram muita bola para a façanha, mas o gaúcho, então com 19 anos, sabia que tinha algo incomum nas mãos.\nRiscos: Anthropic e OpenAI prometem acelerar avanços em criptografia para prevenir ataques\nO que ele não podia imaginar é que se tornaria um grande ímã para todo tipo de assunto envolvendo um “Luis Felipe” na América Latina. Ao GLOBO, ele relembra como tudo começou, cerca de 15 anos atrás.\n— Uma garota chamada Luana me escreveu um textão, dizendo: “Por que você não me responde? Desculpa se falei alguma coisa errada”. Ela pedia desculpas para um cara que claramente estava dando um ghosting nela — ele conta. — Respondi: “Olha, não sou o cara que você está procurando, mas te dou uma dica: para de correr atrás de homem assim, porque ele não quer nada contigo”.\nCom o tempo, a situação se agravou. Luis conta que passou a receber notificações do sistema de monitoramento de uma bomba automática de irrigação: problema na bomba, e-mail na caixa dele. Recebeu também um plano de trânsito urbano de uma cidade no Paraguai.\nCibersegurança: Google e Mozilla aceleram abandono de padrão de criptografia após alerta de agência dos EUA\nO documento continha mapas detalhados da cidade e foi enviado para que ele desse a “aprovação” final do projeto. A resposta dele foi: proíbam carros até às 22h! Essa era uma época em que ele ainda achava graça das situações, mas, com o tempo, parou de responder.\nEle diz que, depois da pandemia, o cenário piorou. Ele acumula mais de 20 e-mails com passagens e 15 bilhetes de avião prontos para embarque, além de cartões de fidelidade de companhias como Avianca e Gol.\nRecebeu mensagens pessoais entre um coroinha e um padre em uma diocese na Guatemala. Sem jamais ter feito solicitação, ele descobriu que foi cadastrado como sócio-torcedor do Fluminense e do Fortaleza. O ápice da confusão veio justamente no futebol:\n— Um influenciador, torcedor fanático do Flamengo , anunciou no Twitter que daria uma camisa do time para a primeira pessoa que enviasse um e-mail. Ele esqueceu de incluir seu próprio sobrenome no endereço. Recebi 2,4 mil e-mails em uma hora de rubro-negros pedindo a camisa. No meio dessa montanha, tinha uma mensagem do influenciador pedindo desculpas e perguntando o que poderia fazer para se desculpar.\nTorcedor do Inter, Luis recebeu, como pedido de perdão, uma camisa usada em jogo pelo atacante Yuri Alberto , que levou o clube gaúcho a ser vice-campeão brasileiro naquele ano. Símbolo do caos em sua vida digital, a camisa permanece com ele até hoje.\nApple e Amazon querem gravar suas conversas o tempo todo. Isso é uma boa ideia?\nRaramente, esse tipo de confusão está conectado a um problema dos serviços de e-mail, explica Nathan Berloffa, especialista em segurança da informação da Trellix:\n— Na maioria das vezes, é falta de atenção, com algum erro de digitação. Tem também o domínio. Por exemplo: o e-mail ser “hotmail” e a pessoa enviar para o “gmail”. Diferenças entre o “.com.br” e “.com” também acontecem com frequência.\nÉ o tipo de detalhe que serve para alugar a paciência do jornalista Henrique Martin, que também conquistou um endereço fácil do Gmail, em 2004, com seu nome e uma única letra de um dos sobrenomes.\nEntenda: O que é e onde se usa criptografia, tecnologia de segurança digital que agência americana alerta estar ameaçado pela IA\nÉ o suficiente para que ele receba todo tipo de comunicação para outros Henriques. Ele costuma receber teses de mestrado e doutorado, extratos bancários do banco Santander em Portugal, notas fiscais da Drogarias Pacheco em Minas Gerais e comprovantes de serviços de manutenção de áudio prestados em Porto Alegre.\n— Uma vez me botaram no grupo de e-mails de condomínio na Bahia. Em uma das discussões, eles tiveram a seguinte ideia: “Vamos contratar uma única internet (residencial) e colocar para todo mundo com Wi-Fi”. Eu decidi responder: “Gente, eu não sou do condomínio, mas isso que vocês estão propondo é crime. Beijo”. Nunca mais recebi mensagens deles.\nOs especialistas apontam que, além de escrever os endereços de maneira equivocada, ferramentas que realizam o autopreenchimento, tanto no próprio e-mail quanto em formulários em páginas na web, podem induzir ao erro. Então, a regra principal para não disparar mensagens erradas é simples: preste atenção.\nHá o mito também de que pontos alteram o endereço, mas o Google esclarece que “josesilva” e “jose.silva” são o mesmo e-mail. Nas contas pessoais do Gmail, não há distinção entre pontos desde o início do serviço para evitar golpes e erros. Ou seja, acrescentar um ponto não cria um endereço diferente. Procurada, a Microsoft não quis comentar.\nApesar de render boas histórias, e-mails enviados erroneamente podem representar riscos para remetente e destinatário. Para o primeiro grupo, o problema é compartilhar informações que podem gerar golpes, como CPF, nome completo, dados bancários e hábitos de consumo.\nDo Bitcoin ao WhatsApp: entenda como avanço da IA traz riscos de segurança\nO oceanógrafo João Albuquerque, outro da “turma raiz” do Gmail, diz que recebe mensagens de cobrança e inadimplência voltadas a um político do Nordeste, incluindo parcelas atrasadas de consórcio de moto, prestações de veículos, contas de telefone não pagas e propostas de renegociação de dívidas.\nAlém disso, os remetentes podem abrir informações pessoais demais, que levam a situações constrangedoras — foi o que aconteceu com um homem russo que acabou na caixa de e-mails da diretora de comunicação Marina Zveibil:\n— Eu comecei a receber e-mails que não eram de propaganda: não tinha imagem e nem link. Não entendo russo, mas joguei no Google Tradutor. Era um homem que havia terminado um relacionamento com uma Marina e queria as coisas dele de volta, como roupas, livros e CDs. Durante três meses. Eu não respondia e dava risada. Mas as mensagens começaram a ficar mais longas e agressivas. Ele falou em chamar a polícia ou mandar terceiros à casa da mulher.\nDesvalorização: Bitcoin cai abaixo de US$ 50 mil em meio a temores relacionados à segurança da IA\nA Marina brasileira decidiu quebrar o silêncio por temer que sua xará estivesse correndo algum risco real pela falta de respostas. Ela mandou um e-mail em inglês, explicando o engano. O homem pediu desculpas e afirmou que sua ex-companheira havia sumido. Depois disso, ele nunca mais escreveu.\nPara quem recebe, mensagens erradas em grandes volumes podem aumentar as brechas para golpes e tentativas de engenharia social — segundo a Microsoft, foram detectadas 8,3 bilhões de ameaças de phishing por e-mail no primeiro trimestre deste ano.\n— O principal risco para quem recebe é que a mensagem pareça um erro inofensivo de cadastro, mas seja na verdade uma tentativa disfarçada de golpe contendo links para roubo de dados ou cofres de senhas — explica Márcio de Freitas, gerente de Engenharia de Sistemas da Veeam Software.\nEndereços de e-mails mais simples, com nome e sobrenome, costumam também ser alvos mais fáceis de tentativas de invasão justamente por serem mais genéricos — além disso, por serem mais antigos, é possível que apareçam em listas de vazamentos de dados, compiladas ao longo dos anos por cibercriminosos.\nEntenda o alerta global: Avanços da IA podem ameaçar criptografia que protege mensagens do WhatsApp e apps de bancos\nLuis Felipe recebe semanalmente notificações sobre tentativas de invasão — ele também já recebeu uma proposta de US$ 50 para vender o endereço a um universitário chileno.\n— Ele cadastrou por engano o meu endereço para realizar a inscrição na universidade. Todas as confirmações oficiais, dados de acesso e cartão de estudante chegavam para mim. Ele não conseguia montar a grade de disciplinas nem acessar o sistema acadêmico e ficou desesperado. Não vendi o e-mail, mas ajudei ele a não perder a vaga na faculdade.\nPara quem recebe e-mails de terceiros, os especialistas recomendam não interagir.\n— Não clique em nada. Não baixe nada. Se o e-mail for de uma grande instituição, apague, porque não adianta responder. No cenário corporativo, é preciso também reportar à empresa pelos canais oficiais — explica Fernando de Falchi, gerente de engenharia de segurança da Check Point.\nPara quem envia mensagens erradas, ele sugere entrar em contato com quem recebeu a mensagem, informar o equívoco e pedir que o destinatário apague o e-mail. No ambiente corporativo — que pode envolver dados sensíveis —, ele recomenda notificar a empresa para que ela possa registrar formalmente o incidente de segurança e adotar medidas de contenção de danos.\nFunção para agendar mensagens no WhatsApp é lançada no Brasil; veja como usar\nPara quem acha que os donos de endereços já se acostumaram com mensagens para terceiros, já existe uma nova fase do problema, como conta Luis:\n— Minha chave Pix é o meu e-mail. Já recebi cerca de R$ 15 mil em transferências erradas. Devolvo todas, mas é preciso ficar de olho nas notificações."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Brava Energia chega ao fundo do poço na Bolsa por problemas que vão além da produção de petróleo",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWFuTzd4alZ6ZzVEZFhZQWJ2Z21BdHc3YXhlZFBvVHg5Z0FvaGVDRWlTbDZYcDUwa1BWUmFxdjQwX2djZ2JmTE9UTmhQdm1TMmdPNXFFUVlmMDhudW5BM2FqTFZEMXJuSHd4aWV4ZjU3NWJQYXRKaGVSLUg3SHlhV0psczFvTlJTRjAxM2FCRmRuYndvUXNmTWFiOHFXb0xCUFFyNWFvRl91SWpGdXJhMmJYQmhSd28wRmliTVpQX1o4ejdfaGN5TnU3Wm04Mnl1MkFzaHF3c1RobUUtVjVJeGpsLXFBWEoxM21jeE1sZElEeFVXWEE?oc=5",
+   "resumo_original": "Brava Energia chega ao fundo do poço na Bolsa por problemas que vão além da produção de petróleo Estadão",
+   "data": "2026-12-06T20:27:49-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Segundo leilão de baterias seleciona 24 projetos e viabiliza R$ 5,5 bilhões em investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUNGdXl4ZVhfUWhvSGc5SzA1bzNBT0QtNG40R1dDRjFmOFRYbEhzSm84QVl4aHJ4ZmlVQ2Q4U0dkUlRTY3Z1SmhNSmg3dkJpME4xRHhjLXNlRHlIbmpHTVQxVXhTcXE0YlozNUhCVk1QLVNWSm1kcG1UczhOYi01TGJhMHNPeFVhNkhYZXh5VmZzTmxmcE9aSm1NVkpCRlo4YllpUzJYU2YwV2Q4T1dsNlQyNA?oc=5",
+   "resumo_original": "Segundo leilão de baterias seleciona 24 projetos e viabiliza R$ 5,5 bilhões em investimentos Estadão",
+   "data": "2026-12-06T18:53:38-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias hoje: alívio no petróleo divide espaço com nova onda de preocupação sobre IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzJKdmdZa0VKa0x4dTVBVmZMR24yQ0Z4TjlNUGlQMk1KeHNHRjBqYUlQNDZsbmFxRVFCTVcxTTRMYW9Ga2wzeUpmVHBtTnZLSG5OVHZIR3F4cFd2Y21pbzVFbGQ4dFR4clM4UTF3V0VaMjQ2dmF3NXptT2pIQXRoTW1OODlGbVRxNUh0U3hiOUcycGxtUVRYSUc0RzJpbjZURzNxQzc0NXRkc0Z2a3cxM2pLMDU3OXdpWTZJU3I5eUtwdTJVZkZqdnM3WVVCNUZnT0lMSQ?oc=5",
+   "resumo_original": "Bolsas europeias hoje: alívio no petróleo divide espaço com nova onda de preocupação sobre IA Estadão",
+   "data": "2026-12-06T18:44:14-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Câmara aprova projeto de mercados digitais que amplia poderes do Cade sobre big techs",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSWV6aWZVZlVZdllvODFRaGpEVXpGczlzZEkzTGVUZV9mUE1pUzJfV3VEU2l0VmhvYmFac18tVUJha0ZmU3JGYlZMWlVjNE5wUVhJWG80T2N3M1RtOUotQ3hGSFdaQlNEV1VIRjBwRFF4eGt1ajRLdDQzd2FqVi1yQ3g1dWFqTWNRd1JydEZEUGVaeDhlSkRuYXhXd2Z0QlpwUmI4cnZ6OWNCQUFwUkJLcVpEQUJpMThsQzBCbHo1LVdLUTVPQ2JkZGNCZFFZY1RYY0hfbERpOVF1dDNZ?oc=5",
+   "resumo_original": "Câmara aprova projeto de mercados digitais que amplia poderes do Cade sobre big techs Estadão",
+   "data": "2026-12-06T05:42:55-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVZzNlNnOGFTbzQwRWxrd2VNaTRpdmtwSUU2Ym1xbnNfZkxEc1ItOE54QzFOdVl4aVFCNElzMkJseEtGZTdOaVBjMVRUY2NWWm5pdnRPNXB1bW44ckNfdHpEaE5tcnBGX01sSFZJb2hEa0FLLVpTZE5SX0dpUnlrelRZRFpYanVfQjlndGZ6Mm5mcFNpYnI3LU5tR19SeHFaaXgtZ3RhdUlGQmdwaE1YbnVHQm9wSVl4MXJwQm9FcFJTZ1NWOHB0aWx5Z3RicU5K?oc=5",
+   "resumo_original": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global Estadão",
+   "data": "2026-12-06T16:13:01-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkNmTjZtenhBMC1XcTNjT0dZeGZtQ2VhdXg4bHB4NlpQLVloelRRdmVDSFJ4cldVbVpEajB6NzhiZlhCcjViV2Z4WDhJMG1GSEpzVnF6djV4bW1NTF9hVzNyT19rTFc3RjRVMEhPTHFPa1RRSjdkR1RoeGIzb2RoVm5oOEt2NXNpaTRoWDloSlRTV2dBRy1xV29hQlVsQjVVaEE?oc=5",
+   "resumo_original": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos Estadão",
+   "data": "2026-12-06T08:24:05-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe na contramão de Wall Street com petróleo em alta e Nvidia sob pressão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2Y1YzZiU3FYWFRiQ0FDWldUVC1MUUdXaTZQRTdmOS05NFBHcHBRLWczWFFsUGZBOEVxU2pSY05pcTZOWHBTZk5mWHJEV29mMWFKV3hsQkFUdUtUQ3VmY0IzQ2I0WlBjUXVnRHJ2Ym5DOTF5SGtkZVZhTzV6cjVSbFN5VDVrSDlXWUhDSjlJOHZiX0ctVU1FSVlIVmI3UzEzNFk0UW5KOVpNQkNrMm5wRFc0dUwwNlB6X3RndFE5R05FdlNZWGktd1ZzMHJ5dXNYSkgxS0xUZw?oc=5",
+   "resumo_original": "Dow Jones sobe na contramão de Wall Street com petróleo em alta e Nvidia sob pressão Estadão",
+   "data": "2026-12-05T23:08:58-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias fecham em alta com petróleo em alta e sinais de alívio na inflação",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajNjcmR3NW90Y3UwbTBLN2VRSVp5UUlCTlhmclpmTnBZMlRncl9CdlVpRnduOUZ5NkJUQzRzSmZDMDBKZjFGVUl0TXdUMGFoT2loaXZDU3VIZV91R0dFdy12Q0pQblBRV3NlV202NWt2M2FEX29vckN1VmpWb3I5UVo2Z3pxYW9wQXBieFJkZEVMU3dra0s0RFhVOGdHWDFpUkIxUHNZc3A0eG1qR0pJdmMyd0I5XzZHQVZwSjNRTDdLdTBpMFdwdXNMa25oNk9wb2FNcVFnNlczc3M?oc=5",
+   "resumo_original": "Bolsas europeias fecham em alta com petróleo em alta e sinais de alívio na inflação Estadão",
+   "data": "2026-12-06T08:37:34-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Análise: elétricos superam carros a gasolina na UE",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0w4Y0VwNTMtcS1xcW5STEVVRFhzaTNYUHd1UUl4ZnZwa05BRkVJT0pxVmJWb0Z0M3lxa01BLU5rZERQeGtJSm1YOTJUWHRhS0loRGNLSnJoSzB5YWpmbmszcXRpLUFmbW9xeWJlOUtobHpmSEx5dnc4b0lrX1BoX3dNNkcwcUZUSG0wZ0FNZ3pJUzkzWS0yZ1dKTEkzQnVOVF9ZMFNn?oc=5",
+   "resumo_original": "Análise: elétricos superam carros a gasolina na UE CNN Brasil",
+   "data": "2026-12-06T03:37:31-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "AGU se opõe à ação sobre venda da Serra Verde no STF e defende Cade",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRE82MzYwMjBWcEZJQTU1N3FYOTNUY29CZ1JBZmJ3TDhMemVoUHc1N3BnT1o1SF9QWDZrZ3k3RG5KX3FIdHRDbW41WnM1WXd6NFU4V0djdjNSREJDMDFEWjVXd1FXLTNBcWYya000elZleVlibGJCQWpUQllva1dkN2JwYzZYMUx5dThKbWxpUHFmNXlRYTY1NHVEN3dNVnlTOVZ4aWV3?oc=5",
+   "resumo_original": "AGU se opõe à ação sobre venda da Serra Verde no STF e defende Cade CNN Brasil",
+   "data": "2026-12-06T21:02:32-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petrobras avalia como tornar Brasil autossuficiente em diesel e gasolina",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWnlTWkUwRHBqZVFRVTlfUy1lcXprSV9yQk9Fb0Rqa1E0TjFkWjd5OFJvcVhkQTAtVTRLM2J6amlKcnA5VExRaUQ2X3lQa09yQktFUi1BaE03LTJ3NzFHZ09uRkI4OGY0M1ZKSG1UR3FOaGJjSE0yWW1DbjAtSlJCVVhMckhqOFNsRFlXRkpmbzFMeFdONnV5Z2pTUzJ0dzlBMkMteDVPbno3UGw2?oc=5",
+   "resumo_original": "Petrobras avalia como tornar Brasil autossuficiente em diesel e gasolina CNN Brasil",
+   "data": "2026-12-06T00:44:58-03:00"
+  }
+ ]
+}
