@@ -475,5 +475,102 @@
    "resumo_original": "Petrobras avalia como tornar Brasil autossuficiente em diesel e gasolina CNN Brasil",
    "data": "2026-12-06T00:44:58-03:00"
   }
- ]
+ ],
+ "selecao": {
+  "cabecalho": "Segunda-feira. 24 matérias, com duplicadas agrupadas; o volume é baixo por causa do fim de semana.",
+  "destaque": {
+   "ids": [
+    10,
+    6
+   ],
+   "titulo": "PL 3.716: relator rebate críticas sobre o custeio das baterias; tributos e encargos chegam a 47,4% da receita do setor",
+   "texto": "O relator do PL 3.716/2026 na Câmara rebateu críticas de que o texto encarece a energia. O substitutivo revoga a regra de que só as geradoras custeiem os sistemas de armazenamento e divide a conta também com os consumidores; uma frente de consumidores estima impacto de até R$ 6,26 bilhões por ano nas tarifas. Os leilões da semana passada contrataram cerca de 3 GW de baterias, com entrega a partir de agosto de 2028. No mesmo tema, estudo do setor aponta que tributos e encargos somaram 47,4% da receita bruta de geração, transmissão e distribuição em 2025, alta de 2,6 pontos, puxada pela CDE, cujo orçamento de 2026 é de R$ 52,66 bilhões."
+  },
+  "itens": [
+   {
+    "ids": [
+     1
+    ],
+    "titulo": "Setor mineral teme politização da ANM, que fica sem quatro diretores",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     6
+    ],
+    "titulo": "Carga de tributos e encargos do setor elétrico cresce em 2025, aponta estudo",
+    "resumo": "Estudo com 43 empresas de geração, transmissão e distribuição; encargos puxados pela CDE."
+   },
+   {
+    "ids": [
+     10
+    ],
+    "titulo": "Relator do PL 3.716 atribui conta de luz alta a sistema que privilegia energia cara",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     14,
+     18
+    ],
+    "titulo": "Leilões de baterias: segunda etapa contrata 24 projetos e R$ 5,5 bilhões; análise aponta incertezas sobre custos",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     7,
+     11
+    ],
+    "titulo": "Fabricante sul-coreana suspende produção de baterias no mundo após ataque hacker",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     16
+    ],
+    "titulo": "Câmara aprova PL dos mercados digitais, que amplia os poderes do Cade sobre big techs",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     22
+    ],
+    "titulo": "AGU defende o Cade em ação no STF sobre venda de mineradora de terras raras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     23
+    ],
+    "titulo": "Estatal avalia como tornar o Brasil autossuficiente em diesel e gasolina",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     2,
+     3,
+     4,
+     5,
+     13,
+     15,
+     17,
+     19,
+     20,
+     21
+    ],
+    "titulo": "Outras de energia, óleo e gás: transporte de pás eólicas, seminário de transição energética, mercados",
+    "resumo": "Resumo indisponível; veja o link."
+   },
+   {
+    "ids": [
+     0,
+     8,
+     9,
+     12
+    ],
+    "titulo": "Outras",
+    "resumo": "Resumo indisponível; veja o link."
+   }
+  ]
+ }
 }
