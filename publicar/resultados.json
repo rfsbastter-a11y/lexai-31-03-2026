@@ -853,5 +853,113 @@
     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534315261227687938",
     "erro": "",
     "quando": "2026-12-03T17:57:21.000Z"
+  },
+  {
+    "id": "2026-12-04-instagram-escritorio-documento-1",
+    "rede": "instagram-escritorio",
+    "tipo": "documento",
+    "status": "tentando",
+    "link": "",
+    "erro": "TimeoutExpired(['git', '-C', 'C:\\\\Users\\\\DELL\\\\postiz-fila\\\\repo-midia', 'push', '-q', 'origin', 'HEAD:ms-midia'], 180)",
+    "quando": "2026-12-08T12:12:35.000Z"
+  },
+  {
+    "id": "2026-12-04-linkedin-escritorio-documento-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536040781409710080",
+    "erro": "",
+    "quando": "2026-12-08T12:14:14.000Z"
+  },
+  {
+    "id": "2026-12-04-linkedin-ronald-texto-1",
+    "rede": "linkedin-ronald",
+    "tipo": "texto",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:share:7536040645346430976",
+    "erro": "",
+    "quando": "2026-12-08T12:14:22.000Z"
+  },
+  {
+    "id": "2026-12-04-instagram-escritorio-reel-1",
+    "rede": "instagram-escritorio",
+    "tipo": "reel",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/Dgr-voFouSy/",
+    "erro": "",
+    "quando": "2026-12-08T12:14:30.000Z"
+  },
+  {
+    "id": "2026-12-04-linkedin-escritorio-reel-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536041323460517890",
+    "erro": "",
+    "quando": "2026-12-08T12:14:39.000Z"
+  },
+  {
+    "id": "2026-12-04-instagram-ronald-reel-1",
+    "rede": "instagram-ronald",
+    "tipo": "reel",
+    "status": "publicado",
+    "link": "https://www.instagram.com/reel/Dgr-weJBxSM/",
+    "erro": "",
+    "quando": "2026-12-08T12:14:46.000Z"
+  },
+  {
+    "id": "2026-12-07-instagram-escritorio-documento-1",
+    "rede": "instagram-escritorio",
+    "tipo": "documento",
+    "status": "publicado",
+    "link": "https://www.instagram.com/p/Dgr_j8kjnCY/",
+    "erro": "",
+    "quando": "2026-12-08T12:21:32.000Z"
+  },
+  {
+    "id": "2026-12-07-linkedin-escritorio-documento-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-08T12:22:36.000Z"
+  },
+  {
+    "id": "2026-12-07-linkedin-ronald-imagem-1",
+    "rede": "linkedin-ronald",
+    "tipo": "imagem",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-08T12:22:44.000Z"
+  },
+  {
+    "id": "2026-12-07-instagram-escritorio-reel-1",
+    "rede": "instagram-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-08T12:22:49.000Z"
+  },
+  {
+    "id": "2026-12-07-linkedin-escritorio-reel-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-08T12:22:59.000Z"
+  },
+  {
+    "id": "2026-12-07-instagram-ronald-reel-1",
+    "rede": "instagram-ronald",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-08T12:23:05.000Z"
   }
 ]
