@@ -1,0 +1,375 @@
+{
+ "cabecalho": "Terça-feira. 212 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   53,
+   74
+  ],
+  "titulo": "Lei dos postes é sancionada sem vetos",
+  "texto": "O governo sancionou sem vetos a lei que regula o compartilhamento de postes entre distribuidoras de energia e empresas de telecomunicações (PL 3.220/2019, aprovado pelo Senado em 18/11). O texto mantém a gestão dos postes com as distribuidoras e restringe a cessão compulsória da exploração a outra empresa aos casos de desempenho inadequado, mediante chamada pública conduzida pela ANEEL, que terá de rever a regulamentação. No setor elétrico, a associação de grandes consumidores estima que o PL 3.716/2026, sobre o custeio das baterias, pode gerar R$ 47 bilhões em custos extras na conta de luz até 2030."
+ },
+ "itens": [
+  {
+   "ids": [
+    35,
+    53,
+    74,
+    88,
+    106,
+    134
+   ],
+   "titulo": "Lei dos postes é sancionada sem vetos; gestão fica com as distribuidoras e a ANEEL terá de rever a regulamentação",
+   "resumo": "Lei mantém a exploração dos postes com as distribuidoras e restringe a cessão compulsória a casos de desempenho inadequado."
+  },
+  {
+   "ids": [
+    130,
+    171,
+    59,
+    108
+   ],
+   "titulo": "Associação de grandes consumidores estima que o PL das baterias pode gerar R$ 47 bilhões em custos extras na conta de luz até 2030",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    174,
+    192,
+    199,
+    207,
+    40,
+    29,
+    93,
+    184,
+    190,
+    195
+   ],
+   "titulo": "Baterias: leilões atraem R$ 20,4 bilhões; estudo vê benefício de pelo menos R$ 5,5 bilhões ao sistema; EPE estuda limites de uso",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    68,
+    121
+   ],
+   "titulo": "ONS e EPE definem critérios e cronograma da 1ª temporada de acesso à transmissão de 2027",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    47
+   ],
+   "titulo": "EPE finaliza estudos para conexão de 10 GW de data centers em São Paulo",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    26
+   ],
+   "titulo": "Consumidor com 'gato solar' pode perder descontos na conta de luz",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    128
+   ],
+   "titulo": "Governo abre duas consultas públicas sobre regras do mercado regulado de carbono",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    39,
+    55,
+    77,
+    92,
+    107,
+    112,
+    126,
+    78,
+    104
+   ],
+   "titulo": "Mercado voluntário de carbono: geradora estreia com oferta de 870 mil créditos eólicos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    30,
+    31,
+    38,
+    82
+   ],
+   "titulo": "Renováveis: comercializadora rescinde contratos; eólicas desistem por falta de conexão; nova linha no Ceará alivia gargalos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    41,
+    89,
+    182,
+    111
+   ],
+   "titulo": "Preço da energia para dezembro cai 22% na BBCE; levantamento aponta alta das contas em 10 estados",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    33,
+    208,
+    27,
+    28
+   ],
+   "titulo": "ANEEL: pedido de hidrelétrica negado; área técnica vê renovação de concessões; multas por segurança de barragens",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    37,
+    83,
+    84,
+    187
+   ],
+   "titulo": "Vendaval deixa 223 mil clientes sem energia na Grande São Paulo; ONS aponta causa de apagão no Norte",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    34,
+    36,
+    85,
+    86,
+    103,
+    113,
+    209,
+    91,
+    102,
+    80,
+    64,
+    118,
+    70,
+    96,
+    43,
+    62,
+    65,
+    66,
+    67,
+    69,
+    71,
+    81,
+    87,
+    90,
+    98,
+    101,
+    114,
+    117,
+    119,
+    120,
+    122,
+    123,
+    79,
+    76,
+    32
+   ],
+   "titulo": "Outras do setor elétrico: venda de concessões de transmissão e de data center, investimentos, mercado solar",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    51,
+    75,
+    97,
+    115,
+    127,
+    138,
+    183
+   ],
+   "titulo": "Leilão spot da PPSA: 1,5 milhão de barris do campo de Búzios arrematados",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    57
+   ],
+   "titulo": "TCU: acordo de R$ 50 bilhões entre ANP e estatal deve ficar para 2027",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    133,
+    185
+   ],
+   "titulo": "Subvenções aos combustíveis chegam a 2027 com pagamentos pendentes; governo projeta importação de diesel por 10 anos",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    56,
+    63,
+    109,
+    129,
+    143,
+    166,
+    210,
+    42,
+    94,
+    99,
+    100,
+    105,
+    110,
+    116,
+    124,
+    125,
+    135,
+    136,
+    139,
+    140,
+    141,
+    142,
+    164,
+    168,
+    170,
+    173,
+    177,
+    180,
+    191,
+    198,
+    200,
+    201,
+    202,
+    211,
+    95,
+    72
+   ],
+   "titulo": "Outras de óleo e gás: nova plataforma chega a Búzios, contratos de serviços, petróleo no mercado internacional",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    61,
+    73,
+    156,
+    169
+   ],
+   "titulo": "ANM tem diretor-geral interino; MPF pede desbloqueio de orçamento da agência",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    155,
+    160,
+    175,
+    186,
+    193
+   ],
+   "titulo": "Primeiro fundo brasileiro de minerais críticos capta R$ 400 milhões e mira R$ 1 bilhão",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    158,
+    162,
+    205
+   ],
+   "titulo": "Mineração: cobrança bilionária contestada, escala 6x1, autuação em projeto de terras raras",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    157,
+    159,
+    161,
+    172,
+    58,
+    165,
+    196,
+    197
+   ],
+   "titulo": "Outras de mineração: exportações do Pará, projetos de lítio e terras raras",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    0,
+    24,
+    25,
+    167,
+    204
+   ],
+   "titulo": "PL das big techs: presidente do Cade defende urgência das regras; Anatel aponta conflito de atribuições",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    16,
+    188,
+    20
+   ],
+   "titulo": "União Europeia revisa as regras de controle de fusões",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    163,
+    176,
+    178,
+    179,
+    181,
+    189,
+    194,
+    203,
+    206
+   ],
+   "titulo": "Concorrência e fusões: mercado internacional, seguros, tecnologia",
+   "resumo": "Resumo indisponível; veja o link."
+  },
+  {
+   "ids": [
+    44,
+    45,
+    46,
+    48,
+    49,
+    50,
+    52,
+    54,
+    60,
+    131,
+    132,
+    137,
+    144,
+    145
+   ],
+   "titulo": "Infraestrutura, agências e outras",
+   "resumo": "Resumo indisponível; veja o link."
+  }
+ ]
+}
