@@ -2568,5 +2568,796 @@
    "resumo_original": "Reserva a diesel no Chile: consumidores pagam \"por um serviço que não pode ser entregue fisicamente\" BNamericas",
    "data": "2026-12-10T12:56:51-03:00"
   }
- ]
+ ],
+ "selecao": {
+  "cabecalho": "Sexta-feira. 226 matérias, com duplicadas agrupadas.",
+  "destaque": {
+   "ids": [
+    51,
+    57,
+    38
+   ],
+   "titulo": "Senado aprova PEC do ajuste fiscal sem recursos do pré-sal e governo prorroga desoneração de combustíveis",
+   "texto": "O Senado aprovou em 10/12 a PEC do ajuste fiscal, que cria um fundo para infraestrutura e transição energética; o relator retirou o trecho que permitia leiloar a parcela da União nos contratos de partilha, e o texto segue para a Câmara. O governo prorrogou até 31/12 a alíquota zero de PIS/Cofins e Cide sobre gasolina e etanol (impacto de R$ 1,8 bilhão) e abriu crédito de R$ 15,4 bilhões para o subsídio ao diesel. No setor elétrico, o CMSE antecipou para agosto de 2027 a entrada de 12 térmicas (1,8 GW), e a PPSA projeta produção de 1,8 a 2 milhões de barris por dia na partilha até 2041. Em concorrência, o Cade abriu inquérito contra plataforma de delivery por suspeita de venda casada."
+  },
+  "itens": [
+   {
+    "ids": [
+     38,
+     67,
+     91,
+     111,
+     151,
+     132
+    ],
+    "titulo": "CMSE antecipa para 2027 contratos de 12 térmicas e reduz níveis da curva de referência",
+    "resumo": "Comitê aprovou em 09/12 a antecipação de 1,8 GW do LRCAP para agosto de 2027, como medida preventiva diante da previsão de El Niño intenso."
+   },
+   {
+    "ids": [
+     136,
+     141,
+     122,
+     142,
+     56,
+     185
+    ],
+    "titulo": "PL 5.017: relator tira térmicas a gás e garante 8,5 GW de outras fontes; rateio do custo de baterias volta ao texto",
+    "resumo": "Novo parecer no Senado mantém 4,9 GW de pequenas hidrelétricas. Associação de grandes consumidores estimava impacto de até R$ 1,5 trilhão na versão anterior; geradoras térmicas questionam o preço das baterias no leilão."
+   },
+   {
+    "ids": [
+     34
+    ],
+    "titulo": "ONS quer iniciar cortes automáticos de geração distribuída em dezembro",
+    "resumo": "Distribuidoras pedem revisão do cronograma."
+   },
+   {
+    "ids": [
+     37
+    ],
+    "titulo": "ANEEL convoca reunião extraordinária para deliberar sobre a tarifa horária",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     39,
+     63
+    ],
+    "titulo": "ANEEL abre consulta pública sobre monitoramento do mercado de energia e fiscalização",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     212
+    ],
+    "titulo": "ANEEL pauta reajustes de duas distribuidoras paulistas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     72
+    ],
+    "titulo": "ANEEL aprova reajuste com efeito médio de 14,40% em Rondônia",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     31,
+     118,
+     96,
+     211
+    ],
+    "titulo": "Obras de linha de transmissão são paralisadas após acidente com seis mortos em MG; MME cobra fiscalização da ANEEL",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     33,
+     75,
+     88
+    ],
+    "titulo": "ONS aponta queimadas como origem do apagão que isolou Amazonas, Roraima e parte do Pará",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     120
+    ],
+    "titulo": "Novo encargo pode dobrar o prazo de retorno da geração distribuída em 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     32,
+     215
+    ],
+    "titulo": "Geradora descarta expansão em geração distribuída e avalia venda de ativos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     30,
+     64
+    ],
+    "titulo": "Queda de preços ampliou a vantagem do mercado livre em novembro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     78
+    ],
+    "titulo": "Liquidação do mercado de curto prazo movimenta R$ 1,94 bilhão em outubro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     74
+    ],
+    "titulo": "ONS e CCEE aprovam novo modelo de previsão de carga para fevereiro de 2027, com desvio quase 30% menor",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     79,
+     92,
+     84,
+     89,
+     81,
+     85
+    ],
+    "titulo": "Documentos do ONS: previsões de carga para o PLAN 2027-2031, capacidade remanescente e temporada de acesso",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     86,
+     129
+    ],
+    "titulo": "Estudos mapeiam data centers no país: 291 fora do mapa e demanda de até 3,7 GW médios até 2030",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     36
+    ],
+    "titulo": "Consultoria prevê bandeira verde até outubro de 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     87,
+     98
+    ],
+    "titulo": "Distribuidora de SP quer usar resposta à ventania para reverter caducidade",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     214
+    ],
+    "titulo": "Justiça nega compensação integral por cortes de geração a eólicas e solares",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     199,
+     93
+    ],
+    "titulo": "Ibama nega definitivamente licença prévia de termelétrica a gás no DF",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     152
+    ],
+    "titulo": "Fórum de associações cobra definição sobre o futuro de Angra 3",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     28,
+     94
+    ],
+    "titulo": "Fabricante fornecerá turbinas de 1 GW a térmicas, em acordo de R$ 2,5 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     76
+    ],
+    "titulo": "Associação vê segurança jurídica na nova lei de compartilhamento de postes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     114
+    ],
+    "titulo": "Associação de consumidores propõe novos indicadores para fiscalizar distribuidoras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     77
+    ],
+    "titulo": "Itaipu atinge 3,2 bilhões de MWh gerados na história",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     83,
+     95
+    ],
+    "titulo": "Licença de hidrelétrica renovada no RS; reservatórios do Nordeste com 58,3%",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     128,
+     127,
+     123,
+     130,
+     131
+    ],
+    "titulo": "Armazenamento: isenções fiscais podem reduzir em 23,5% o custo de baterias até 2030",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     70,
+     97,
+     103,
+     105,
+     121,
+     90,
+     62,
+     71
+    ],
+    "titulo": "Mercado: energia solar por assinatura, simuladores, monitoramento de reservatórios e outros",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     35,
+     134
+    ],
+    "titulo": "Carros elétricos superam os a combustão pela primeira vez na China",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     80,
+     82,
+     204,
+     203
+    ],
+    "titulo": "Eletrificação e biomassa avançam na indústria",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     180,
+     183,
+     221,
+     223
+    ],
+    "titulo": "Internacional: apagão no Paraguai, data centers no Japão, eólica offshore no México e El Niño na Colômbia",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     57,
+     65,
+     147,
+     188,
+     197,
+     200,
+     206,
+     207,
+     208,
+     216,
+     104,
+     113
+    ],
+    "titulo": "Governo prorroga até 31/12 a desoneração de gasolina e etanol e destina R$ 15,4 bilhões ao subsídio do diesel",
+    "resumo": "Decreto estende a alíquota zero de PIS/Cofins e Cide; impacto de R$ 1,8 bilhão, segundo a Fazenda."
+   },
+   {
+    "ids": [
+     51,
+     137,
+     50,
+     55,
+     69,
+     140,
+     144,
+     198,
+     201,
+     202,
+     193
+    ],
+    "titulo": "Senado aprova PEC do ajuste fiscal com fundo para infraestrutura, sem recursos do pré-sal",
+    "resumo": "O relator retirou o trecho que permitia leiloar a parcela da União nos contratos de partilha; o texto abre brecha para manter a desoneração de combustíveis em 2027 e segue para a Câmara."
+   },
+   {
+    "ids": [
+     41,
+     149
+    ],
+    "titulo": "Senado aprova PL do ajuste fiscal e poupa debêntures incentivadas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     52,
+     73,
+     101,
+     143,
+     155,
+     186,
+     195
+    ],
+    "titulo": "PPSA projeta produção de 1,8 a 2 milhões de barris por dia na partilha até 2041 e R$ 743 bilhões em 15 anos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     40
+    ],
+    "titulo": "PPSA prevê lançar o 2º Leilão de Gás Natural da União em meados de 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     46,
+     117,
+     133,
+     177
+    ],
+    "titulo": "PPSA defende partilha para Margem Equatorial, Pelotas e minerais críticos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     110
+    ],
+    "titulo": "Indústria do vidro pede mais lotes nos próximos leilões da PPSA",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     29,
+     125,
+     150,
+     179,
+     219
+    ],
+    "titulo": "IBP projeta US$ 126 bilhões em investimentos em óleo e gás até 2030",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     27
+    ],
+    "titulo": "Nove empresas fecham acordo para trazer gás da Argentina pelo Gasbol",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     139,
+     115
+    ],
+    "titulo": "Revisão tarifária do transporte de gás: quem paga os contratos legados",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     26,
+     42
+    ],
+    "titulo": "Chamada de biometano em MG atrai 26 propostas e potencial de 800 mil m³/dia",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     102,
+     135
+    ],
+    "titulo": "Biometano: valor do atributo ambiental e transporte de etanol",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     99
+    ],
+    "titulo": "Gás representa até 35% do custo de produção de cerâmicas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     153
+    ],
+    "titulo": "Começam as obras de gasoduto de R$ 540 milhões no RS",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     106,
+     217
+    ],
+    "titulo": "STJ afasta royalties a municípios com estações de compressão de gás",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     138,
+     154
+    ],
+    "titulo": "Projeto que veda formulação de combustíveis: entidade baixa o tom com o relator",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     148
+    ],
+    "titulo": "Uso de IA na fiscalização da ANP exige devido processo tecnológico, diz artigo",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     112
+    ],
+    "titulo": "ANP abre 2ª rodada do programa de startups NAVE",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     191,
+     159,
+     109,
+     126
+    ],
+    "titulo": "SAF: eletrificação de carros pode liberar etanol; certificação de óleo de milho e piloto de financiamento",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     192
+    ],
+    "titulo": "Empresa de energia conclui aumento de capital de R$ 32 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     174
+    ],
+    "titulo": "Petrobras detalha pagamento de R$ 15,3 bilhões em proventos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     184
+    ],
+    "titulo": "Petrobras defende desenvolver mercados para o óleo brasileiro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     175,
+     182
+    ],
+    "titulo": "Petróleo: Brent e WTI em direções opostas; tensões EUA-Irã",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     224,
+     225,
+     158,
+     213,
+     116
+    ],
+    "titulo": "Internacional e indústria naval",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     25,
+     176,
+     194
+    ],
+    "titulo": "Cade abre inquérito contra plataforma de delivery por suspeita de venda casada e abuso de posição dominante",
+    "resumo": "A investigação foi aberta pela Superintendência-Geral a pedido de associação de bares e restaurantes; a empresa nega irregularidades."
+   },
+   {
+    "ids": [
+     0
+    ],
+    "titulo": "Cade publica pauta da sessão de julgamento de 16/12",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     53,
+     66,
+     124,
+     146,
+     157,
+     187,
+     196,
+     220
+    ],
+    "titulo": "Duas empresas de perfuração offshore anunciam fusão e criam a terceira maior do mundo",
+    "resumo": "Operação por troca de ações reúne frota de 12 sondas próprias; deve passar pelo Cade."
+   },
+   {
+    "ids": [
+     181
+    ],
+    "titulo": "Venda de bilheteria digital é concluída após aval do Cade",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     189
+    ],
+    "titulo": "Fabricante de motores compra 51% de distribuidora no Canadá",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     61,
+     49
+    ],
+    "titulo": "Disputa em Suape leva concorrência entre TUPs e arrendamentos à ANTAQ",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     17
+    ],
+    "titulo": "Missouri processa fabricantes de fertilizantes por cartel",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5,
+     16,
+     13
+    ],
+    "titulo": "FTC: fornecedoras veterinárias contestam bloqueio de fusão; aquisição de clínicas de retina com condições",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     18
+    ],
+    "titulo": "FTC e DOJ preparam orientação sobre \"reverse acquihires\"",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     9
+    ],
+    "titulo": "Desvio de procuradores para imigração ameaça o antitruste do DOJ",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     6,
+     22
+    ],
+    "titulo": "Tribunal de Justiça da UE confirma poderes de requisição de informações da Comissão",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     14
+    ],
+    "titulo": "Banco perde recurso contra multa de € 26,6 milhões por cartel de títulos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     21
+    ],
+    "titulo": "Big tech contesta multa da UE por descumprimento",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     19
+    ],
+    "titulo": "Advogada-geral apoia sigilo de decisões de inspeção transfronteiriça",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     12
+    ],
+    "titulo": "UE propõe pacote de proteção a cadeias de suprimento críticas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     24
+    ],
+    "titulo": "Emissoras francesas preparam nova tentativa de fusão",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     15
+    ],
+    "titulo": "Autoridade britânica aprova venda de unidade de frotas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "titulo": "Outros casos nos EUA: games, hóquei, marcas, propriedade de TV e fusões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     160,
+     172
+    ],
+    "titulo": "Cade aprova sem restrições venda de cimenteira de R$ 12,7 bilhões a grupo chinês",
+    "resumo": "A Superintendência-Geral analisou o caso em rito sumário; a operação ainda depende de anuência prévia da ANEEL e de aprovações na China."
+   },
+   {
+    "ids": [
+     168
+    ],
+    "titulo": "Brasil adverte UE sobre reciprocidade se o bloco barrar venda de ativos de níquel a grupo chinês",
+    "resumo": "Decisão europeia foi adiada para 27/01/2027; o Cade não se opôs ao negócio."
+   },
+   {
+    "ids": [
+     165
+    ],
+    "titulo": "Projeto de terras raras na Bahia mira exportar concentrado em 2030, com capex de US$ 87 milhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     218
+    ],
+    "titulo": "Cobre avança no Brasil e muda o perfil dos investimentos em mineração",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     166
+    ],
+    "titulo": "Crise do minério de ferro contrasta com alta do ouro e do nióbio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     170
+    ],
+    "titulo": "MPF vai à Justiça para garantir recursos à fiscalização da ANM",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     167
+    ],
+    "titulo": "PGR defende manter suspensão de mina de ouro no Xingu",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     162
+    ],
+    "titulo": "BNDES e Ipea firmam parceria de até R$ 5,9 milhões para monitorar o Fundo Rio Doce",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     164,
+     156,
+     171
+    ],
+    "titulo": "Caminhões elétricos e alimentação em movimento são testados em Carajás",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     163
+    ],
+    "titulo": "Venda de 10% de operadora ferroviária pode render R$ 3,4 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     161
+    ],
+    "titulo": "worldsteel lança relatório de indicadores 2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     173
+    ],
+    "titulo": "Lançado instituto de estudos sobre energia e mineração",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     205,
+     210
+    ],
+    "titulo": "Jequié quer ser polo de mineração; chineses querem investir no setor",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     190,
+     222
+    ],
+    "titulo": "Internacional: cobre nos EUA e taxa minerária na Argentina",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     43
+    ],
+    "titulo": "ANTAQ avalia que governo pode prorrogar contrato de terminal em Itajaí",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     54
+    ],
+    "titulo": "Leilão de rodovia fica em aberto com pressão por adiamento",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     45
+    ],
+    "titulo": "Autoridade portuária de Santos restabelece 90% dos sistemas após ataque cibernético",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     47
+    ],
+    "titulo": "Fluxo em rodovias pedagiadas recua 0,5% em novembro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     44
+    ],
+    "titulo": "Estudo aponta lacunas na descarbonização dos transportes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     58
+    ],
+    "titulo": "STF valida consulta prévia da Convenção 169 da OIT sem poder de veto",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     48,
+     59
+    ],
+    "titulo": "Artigos: fim da escala 6x1 e contratos de infraestrutura",
+    "resumo": "Só a manchete está disponível."
+   }
+  ]
+ }
 }
