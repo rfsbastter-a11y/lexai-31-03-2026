@@ -1,0 +1,395 @@
+{
+ "data": "2026-12-13",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 18,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 49,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 31,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 33,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 9,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Lula adia anúncio de ministros e exige fidelidade de futuros aliados",
+   "link": "https://eixos.com.br/politica/lula-adia-anuncio-de-ministros-e-exige-fidelidade-de-futuros-aliados/",
+   "resumo_original": "Presidente diz que partido que quiser espaço no governo terá de entregar os votos de toda a bancada e anúncio de ministros fica depois do G20 O post Lula adia anúncio de ministros e exige fidelidade de futuros aliados apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T13:29:54-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "O caso dos primeiros retornos de clientes livres ao cativo e o que isso diz sobre o mercado de gás",
+   "link": "https://eixos.com.br/newsletters/newsletter-gas-week/o-caso-dos-primeiros-retornos-de-clientes-livres-ao-cativo-e-o-que-isso-diz-sobre-o-mercado-de-gas/",
+   "resumo_original": "Em Santa Catarina, duas indústrias formalizaram o pedido à SCGás para retornarem à base de clientes da distribuidora em 2027 O post O caso dos primeiros retornos de clientes livres ao cativo e o que isso diz sobre o mercado de gás apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T09:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval",
+   "link": "https://eixos.com.br/energia-eletrica/baterias-podem-ampliar-efeito-da-tarifa-hora-certa-diz-sandoval/",
+   "resumo_original": "Diretor-geral da Aneel diz que baterias entram onde o consumo não sai do horário de pico. A regra aprovada põe na tarifa por horário quem gasta a partir de 500 kWh por mês. O post Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T07:37:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Tarifa Hora Certa desidrata pressão por emendas no PL das Baterias",
+   "link": "https://eixos.com.br/energia-eletrica/tarifa-hora-certa-desidrata-pressao-por-emendas-no-pl-das-baterias/",
+   "resumo_original": "A agência garantiu tarifa de preço único até 2045 a quem já gera energia solar. Na Câmara, segue em aberto o valor da energia guardada em baterias. O post Tarifa Hora Certa desidrata pressão por emendas no PL das Baterias apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T07:13:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Por que enterrar resíduos ainda é a opção mais barata no Brasil?",
+   "link": "https://eixos.com.br/politica/meio-ambiente/por-que-enterrar-residuos-ainda-e-a-opcao-mais-barata-no-brasil/",
+   "resumo_original": "O que o Reino Unido ensina ao Brasil sobre o preço do aterro e a economia circular, escreve Yuri Schmitke O post Por que enterrar resíduos ainda é a opção mais barata no Brasil? apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T06:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ANP LANÇA PLATAFORMA PARA EMISSÃO DE CERTIFICADOS DE ORIGEM DO BIOMETANO",
+   "link": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
+   "resumo_original": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de Garantia de Origem de Biometano (CGOB) e a execução dos procedimentos relacionados à certificação da origem do combustível. A ferramenta é voltada aos Agentes Certificadores de Origem (ACOs), emissores e escrituradores, […]",
+   "data": "2026-12-13T04:00:14-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A MRN LANÇA ESCRITÓRIOS DE PROJETOS EM TRÊS MUNICÍPIOS DA ÁREA DE lNFLUÊNCIA DE NOVAS MINAS EM ACORDO COM A AGENDA PÚBLICA",
+   "link": "https://petronoticias.com.br/a-mrn-lanca-escritorios-de-projetos-em-tres-municipios-da-area-de-lnfluencia-de-novas-minas-em-acordo-com-a-agenda-publica/",
+   "resumo_original": "A Mineração Rio do Norte (MRN) e a Agenda Pública lançaram escritórios de projetos em Terra Santa, Faro e Oriximiná, municípios na área de influência do Projeto Novas Minas (PNM), no oeste do Pará. Por meio da iniciativa “Conexão para o Amanhã”, as prefeituras terão apoio técnico para transformar prioridades locais em projetos, buscar financiamento […]",
+   "data": "2026-12-12T13:00:31-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FIM DE SEMANA E AS OPORTUNIDADES DE VAGAS, ESTÁGIOS E TRAINNES. É SÓ APROVEITAR.",
+   "link": "https://petronoticias.com.br/fim-de-semana-e-as-oportunidades-de-vagas-estagios-e-trainnes-e-so-aproveitar/",
+   "resumo_original": "A Light Soluções, empresa do grupo Light, está com 100 vagas abertas para o cargo de motorista eletricista comercial. As oportunidades são para atuação em Santo Cristo e Campo Grande, na cidade do Rio de Janeiro, e em Nova Iguaçu, na Baixada Fluminense. As inscrições podem ser feitas até 31 de janeiro de 2027. Para […]",
+   "data": "2026-12-12T04:00:04-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Valobras anuncia projeto na Bahia de mina e fábrica de cimento",
+   "link": "https://revistaminerios.com.br/valobras/",
+   "resumo_original": "Conhecida pela linha de cimento Faciment, a Valobras, ao lado da Companhia Baiana de Pesquisa Mineral (CBPM), anunciou projeto de implantação de mina calcário destinada à fabricação de clínquer e cimento, no norte da Bahia. A unidade industrial deve ser construída em Jacobina, no extremo norte da Chapada Diamantina, no interior baiano. O investimento inicial […] O post Valobras anuncia projeto na Bahia de mina e fábrica de cimento apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-12T08:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Rio Tinto investirá US$ 2,9 bilhões na expansão da Kennecott",
+   "link": "https://revistaminerios.com.br/rio-tinto-cobre/",
+   "resumo_original": "A Rio Tinto investirá US$ 2,9 bilhões ao longo de nove anos para estender a vida útil de suas operações de cobre em Kennecott, nos EUA, até pelo menos 2041, estimando uma produção equivalente a 2 milhões de toneladas de cobre. O investimento financiará o projeto Apex, que inclui um novo sistema de empilhamento de […] O post Rio Tinto investirá US$ 2,9 bilhões na expansão da Kennecott apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-12T08:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Minerais críticos podem gerar disputa entre PP e PT em novo mandato de Lula",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/minerais-criticos-podem-gerar-disputa-entre-pp-e-pt-em-novo-mandato-de-lula.shtml",
+   "resumo_original": "Com o início da montagem dos ministérios da gestão Lula 4, integrantes do governo já preveem uma disputa entre partidos na definição da política nacional de m inerais críticos . A principal delas deve ser travada entre o PP e o PT . Leia mais (12/11/2026 - 23h00)",
+   "data": "2026-12-11T23:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Marcas dos Cariocas 2026: postos de combustível",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/13/marcas-dos-cariocas-2026-postos-de-combustivel.ghtml",
+   "resumo_original": "BR Petrobras vence na categoria Postos de combustível do Marcas dos Cariocas 2026",
+   "data": "2026-12-13T04:00:01-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanQ5QlFCLVBqbV9JNjBNU09VQjJuVGpoX2tZWk1qeGJnbTkwZVduUG05blllYXFCN0dIaXJJa3Nsc2ZYQ0MxRUFCTk1pTVVGcHRiZS1qaWp5TDlnVy00bzM1cXpIUjgyOENiczhkZ3drd1lHZzNkc2NtZnJzX2VueGZTVVNodDVLXzc0a1Y1cEFzVFdDMnZyWWVna3JvRkd4M0M4M2tDZU50ZE1QX0Jva19JYmF1M3dRczhQS1M3NnpTT25tYmVveGlPSFN2aW5DZUNmbVVtY2E1Zw?oc=5",
+   "resumo_original": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor Estadão",
+   "data": "2026-12-12T11:26:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Vídeo: reunião da Agência Nacional de Energia Elétrica é interrompida por falta de luz",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWRkRjFEcjNSbzRkLWJ0VkhtLVhOanJqMkNMQ3czS1RZQWh0TEtJaGpneW9XdVo5NDFNVFJ3alF5TTBMREZTc2RIVEhKaWgwNm9IODYyZFQ2S1ZXM0I1aEJNN1l1MmRPR0hqeVJrc3FVTC13S0N1VEhEMzFFNmZSODJsMlIzclEzX2xvUWRrVzh3YVhpR2JGODhmNVZxTGxTZ1psM2RHdVY3VWhGSHRBWVlheTdYSHlQa0xZSEZEcERHSjRP?oc=5",
+   "resumo_original": "Vídeo: reunião da Agência Nacional de Energia Elétrica é interrompida por falta de luz Estadão",
+   "data": "2026-12-12T00:52:35-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlQ4ai1LemFxazFOaG4xSHFwWW4ycjd5QTFSSVc1N2lMV1JpYkZmUkFfZEVVQzZnbERVZlJMT1RuZlFDRFpVY1A3RDZYLURaTHE3d1doMFBSNGFzVVhaNXdFdmk1OEZ5TUJIOTkxSUpURzZ0ZTlvaDJsODlkejRhMG1LMy1GT3dCcEhvTGdiQXQ3R1VSaFNQTFJWZ1pSU3NjdWJ5V0tpN2x3dWQzSlFuSEZ5czd5RTZCUVEzWkN6YlBFc2RiMHEzZUZnQnJsUzJ2N1pCXw?oc=5",
+   "resumo_original": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA Estadão",
+   "data": "2026-12-13T02:03:42-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejV5N3dLa09ja1BYN0hId2hmZDBxQXZ0S0poQTRTcXcySVhhT28wZ0hLTWtwaTR6ZHdySk5WQVJEd25fdl9iLV82QVhKMTBiNWZFbFB6cVZicXNxNWxfbGxySUZMMzM3b0RrUDVkQnY5aGRQejZHSkxWN3g1RHlYSzkzM3NiUnBaN09HUGw1bUp4TWNaTm5vSFBEZU1JNTNyckFjQmdWZktEbjBGWi0zS0xRdFJIUU1TUVVPSndR?oc=5",
+   "resumo_original": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem CNN Brasil",
+   "data": "2026-12-12T03:30:11-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Venezuela diz na COP31 ter direito soberano de ampliar produção de petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMURsNl9uUU5TamUyUWRKV3FHV25EN09uU2J6dy1aOHU0LTRvUzNWdWpEX2VPcTRqQlhuNFpPeEtNQ2NnT01KeG5HdGFZMzhpQWxSM1hCN3dycS05dG82UXFsWkJhV3lhaFhaTWt5RFhLV2hBeVlwTE1Sd1BMaktWSENIVEMzMFAtOUhyS0I4ZzFjX2J6a2IxQnMtYVlaenc2aW84WFFFekhfWTVnTmtDSHpmV0M3emVKbFlz?oc=5",
+   "resumo_original": "Venezuela diz na COP31 ter direito soberano de ampliar produção de petróleo CNN Brasil",
+   "data": "2026-12-11T23:13:23-03:00"
+  }
+ ]
+}

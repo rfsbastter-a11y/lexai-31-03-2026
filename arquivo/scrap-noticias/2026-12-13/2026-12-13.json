@@ -1,0 +1,80 @@
+{
+ "cabecalho": "Domingo. 17 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   2,
+   3
+  ],
+  "titulo": "Tarifa Hora Certa muda debate do PL das baterias",
+  "texto": "Depois da aprovação da Tarifa Hora Certa pela ANEEL em 11/12, o diretor-geral da agência afirmou que as baterias podem ampliar o efeito da nova tarifa, por atuar onde o consumo não sai do horário de pico. A regra coloca na tarifa por horário os consumidores a partir de 500 kWh e garante tarifa de preço único até 2045 a quem já gera energia solar, o que reduziu a pressão por emendas no PL das baterias (PL 3.716/2026). Na Câmara, segue em aberto o valor da energia armazenada. No gás, duas indústrias de Santa Catarina pediram para voltar do mercado livre ao cativo em 2027."
+ },
+ "itens": [
+  {
+   "ids": [
+    2,
+    3
+   ],
+   "titulo": "Tarifa Hora Certa: baterias podem ampliar o efeito, e a regra reduz pressão por emendas no PL das baterias",
+   "resumo": "O diretor-geral da ANEEL diz que as baterias entram onde o consumo não sai do horário de pico; a regra põe na tarifa por horário quem consome a partir de 500 kWh e garante preço único até 2045 a quem já gera energia solar."
+  },
+  {
+   "ids": [
+    13
+   ],
+   "titulo": "Vídeo: reunião da ANEEL interrompida por falta de luz",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Mercado de gás: primeiras indústrias pedem para voltar do mercado livre ao cativo em SC",
+   "resumo": "Duas indústrias formalizaram o retorno à distribuidora estadual em 2027."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "ANP lança plataforma para emissão de Certificados de Garantia de Origem do Biometano",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4
+   ],
+   "titulo": "Artigo: por que enterrar resíduos ainda é a opção mais barata no Brasil",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    15,
+    12,
+    14,
+    16
+   ],
+   "titulo": "Petróleo: tendência de queda em 2027, mercados e COP31",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "Projeto de mina de calcário e fábrica de cimento na Bahia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6
+   ],
+   "titulo": "Mineradora abre escritórios de projetos em municípios do Pará",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "Investimento de US$ 2,9 bilhões estende mina de cobre nos EUA até 2041",
+   "resumo": "Só a manchete está disponível."
+  }
+ ]
+}
