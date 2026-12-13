@@ -1,0 +1,405 @@
+{
+ "data": "2026-12-13",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 18,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 49,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 31,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 33,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 9,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Lula adia anúncio de ministros e exige fidelidade de futuros aliados",
+   "link": "https://eixos.com.br/politica/lula-adia-anuncio-de-ministros-e-exige-fidelidade-de-futuros-aliados/",
+   "resumo_original": "Presidente diz que partido que quiser espaço no governo terá de entregar os votos de toda a bancada e anúncio de ministros fica depois do G20 O post Lula adia anúncio de ministros e exige fidelidade de futuros aliados apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T13:29:54-03:00",
+   "texto": "O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado (12/12) que os partidos que quiserem participar do governo terão de entregar os votos de toda a bancada no Congresso. Além disso, Lula adiou para depois da reunião do G20 , nos Estados Unidos, o anúncio dos novos ministros.\n“O partido tem 40 deputados, tem 40 deputados. O partido vai entregar 40 votos para as coisas importantes que nós precisamos. Entregaram, então pode participar. Você não vai entregar, não participa”, disse Lula.\nO presidente falou em transmissão ao vivo com o deputado André Janones (Rede-MG), apontada nos últimos dias como a data dos primeiros anúncios do quarto mandato. Segundo ele, a negociação da coalizão é feita com os presidentes dos partidos, e não com deputados e senadores um a um.\nNa mesma transmissão, Lula mandou um recado ao próprio eleitorado sobre os ministros que vão chegar com os novos aliados. “No meu governo não existe política de ministro. O ministro que entrar, seja do PT ou de qualquer partido, ele não tem política própria dele”, disse.\nLula leva secretaria de minerais críticos do MDIC para Minas e Energia\nA estrutura que instrui os processos do conselho de minerais críticos sai do MDIC e vai para o ministério que Rui Costa deve assumir em janeiro\nPropostas somam mais de 800 mil m³/dia em potencial, mais que o triplo da meta de contratação da distribuidora; volume supera a produção atual do país\n“Nenhuma proposta de ministro será colocada em prática se não passar pelo crivo do governo, porque as políticas públicas são do governo e não de ministros”, completou o presidente. O recado veio no momento em que o governo negocia espaço com partidos que estiveram do outro lado na eleição.\nO PT elegeu 70 deputados e 9 senadores, número que chega a 10 no Senado porque o senador Omar Aziz (PSD-AM) foi eleito governador do Amazonas e a primeira suplente, Cheila Moreira, que assume a vaga, é do PT.\nA conta pode mudar com a montagem do governo. Se o senador eleito Rui Costa (PT-BA), cotado para Minas e Energia, virar ministro, a cadeira fica com o suplente, Ronaldo Carletto, do Avante.\nCom bancadas desse tamanho, afirmou o presidente, o governo precisa de acordo com outros partidos, inclusive os que estiveram do outro lado na eleição.\n“Muitas vezes as pessoas estranham: olha, como é que o Lula vai fazer aliança com alguém que foi contra ele? É, mas aliança às vezes ela tem que ser feita com os contrários, porque os aliados já são nossos mesmo”, disse.\nAs conversas envolvem MDB , PSD , União Brasil, PP e Republicanos. Lula disse que alguns acordos já estão fechados e que outros ainda dependem da escolha de nomes. A discussão dentro do PT, afirmou, ainda vai começar. Depois dos ministérios, o governo vai indicar “outros cargos importantes, empresas importantes”.\nO presidente disse que os indicados ouvem a mesma regra em todas as reuniões. “Olha, qualquer denúncia de corrupção , a pessoa será afastada imediatamente”, afirmou. “Nós precisamos moralizar o país.”\nNa mesma linha, Lula citou a reforma do Judiciário, a reforma política e a posição dele contra o fundo partidário.\nTambém disse que vai mandar ao Congresso um projeto contra os altos salários no serviço público. “Não é uma coisa fácil, mas nós vamos tentar acabar”, afirmou.\nLula viaja neste domingo (13/12) para Miami, onde participa da cúpula do G20. Na agenda, segundo ele, estão uma reunião bilateral com o presidente da China, Xi Jinping, uma reunião com os líderes do Canadá e do México e um encontro com 15 a 20 dirigentes sindicais americanos.\n“Quando eu voltar semana que vem, eu termino de montar o governo, aí eu anuncio os partidos que estão aliados com a gente e os ministros do PT, as ministras do PT”, disse.\nSegundo Lula, anunciar os nomes antes da viagem deixaria aliados em suspenso. “Eu anunciar agora e gente que não foi escolhida ficar chateada, gente que vai entrar fica feliz e gente que vai sair fica triste. Eu não quero anunciar e viajar, seria muito ruim da minha parte”, afirmou.\nAté aqui, Lula anunciou dois ministros, Geraldo Alckmin (PSB), para a Segurança Pública, e Luiz Carlos Trabuco, para a Fazenda. A imprensa esperava para este sábado cerca de dez nomes, entre eles o senador eleito Rui Costa (PT-BA), no Ministério de Minas e Energia, e o senador Camilo Santana (PT-CE), na Casa Civil. Nenhum nome foi citado na transmissão.\nEntre as prioridades do quarto mandato, Lula listou cursos digitais em institutos federais e universidades, investimentos em inteligência artificial e nas economias criativa, digital, verde e industrial. Lula também prometeu “fazer a revolução dos materiais críticos e terras raras que vai dar ao Brasil uma nova dimensão”.\nNa transmissão, Lula agradeceu aos presidentes do Senado, Davi Alcolumbre , e da Câmara, Hugo Motta , pela votação do ajuste fiscal no Congresso. Segundo ele, o objetivo é abrir espaço no Orçamento para investir e atrair investimento privado. Lula disse que o dinheiro que sobra para investimento caiu de 21% para 16% do PIB desde o primeiro governo dele. Ao mesmo tempo, ele repetiu que o ajuste não corta benefícios. “Não mexeremos num centavo dos benefícios públicos desse país”, afirmou.\nLula também disse ser contra o pedido de entidades empresariais para adiar o fim da escala 6×1. Segundo ele, o decreto e as portarias do Ministério do Trabalho já regulamentam a mudança, e problemas de cada categoria devem ser resolvidos em negociação. “Eu sou contra o adiamento”, disse.\nEsta matéria foi produzida com auxílio de inteligência artificial e revisada por um editor da eixos. Conheça nossos princípios editoriais e nossa política de correções ."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "O caso dos primeiros retornos de clientes livres ao cativo e o que isso diz sobre o mercado de gás",
+   "link": "https://eixos.com.br/newsletters/newsletter-gas-week/o-caso-dos-primeiros-retornos-de-clientes-livres-ao-cativo-e-o-que-isso-diz-sobre-o-mercado-de-gas/",
+   "resumo_original": "Em Santa Catarina, duas indústrias formalizaram o pedido à SCGás para retornarem à base de clientes da distribuidora em 2027 O post O caso dos primeiros retornos de clientes livres ao cativo e o que isso diz sobre o mercado de gás apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T09:00:00-03:00",
+   "texto": "PIPELINE. Mercado de gás tem os primeiros casos confirmados de retorno de clientes livres para o mercado cativo . Movimento é pontual, mas o que ele diz sobre o momento da abertura?\nNovas tarifas do Gasbol ameaçam gás argentino. Gas Bridge desenvolve polo gás-químico em Uruguaiana . Governo antecipa térmicas do LRCAP. Mitsui amplia fatia na Bahiagás . A emissão do 1º CGOB . Térmicas locacionais voltam ao debate no Congresso e mais. Confira:\nAo menos dois consumidores livres de gás natural vão retornar ao mercado cativo em 2027 , depois de uma experiência frustrada com a migração. São os primeiros casos oficialmente confirmados do tipo, desde que o mercado se abriu em 2021. Um movimento pontual , por ora: em Santa Catarina , duas indústrias formalizaram o pedido à SCGás para retornarem à base de clientes da distribuidora a partir de janeiro.\nÉ pouco dentro de um universo de mais de 140 consumidores industriais livres e também em termos de volume: nenhum dos casos envolve consumidores gás-intensivos. Os dois clientes que pediram o retorno consomem, juntos, cerca de 50 mil m³/dia , menos de 1% do volume movimentado hoje no mercado livre . Há, no entanto, relatos no mercado de que outras indústrias (inclusive de outros estados) consideram voltar ao cativo e de que algumas outras seguraram migrações em curso ao longo do ano – o que sugere que, apesar de pontual, o movimento diz algo: O mercado livre entregou em 2026 retornos menores que o esperado para muitas das indústrias que migraram, sobretudo dentre consumidores menores. A tendência, porém, é de continuidade na abertura: as perspectivas para 2027 são de novas migrações no início do próximo ano, ainda que o ritmo esteja desacelerando.\nA frustração de alguns usuários livres se dá depois de um 2026 de mudanças no equilíbrio de forças entre os mercados livre e cativo. O quadro se alterou logo no início do ano em São Paulo, quando o mercado cativo ganhou mais competitividade, temporariamente, após a devolução integral do saldo da conta gráfica da Comgás pró-consumidores. Foi o primeiro baque para o usuário que optou por migrar este ano e se deparou, logo nos primeiros meses de experiência no mercado livre, com um cenário menos favorável que o projetado para o ano. Com a eclosão da guerra no Oriente Médio veio o segundo sacolejo. Como o petróleo é o principal indexador do preço do gás tanto no mercado livre quanto no cativo, grandes choques globais tendem a afetar os dois ambientes de contratação. É no mercado livre, aliás, onde o consumidor tem as melhores chances de encontrar condições melhores de precificação e flexibilidade. Mas o fator novo este ano foi a criação do mecanismo de pisos e tetos nos preços da Petrobras. Embora a estatal também tenha oferecido a condição a clientes livres, o alcance da medida foi maior no cativo, onde houve ampla adesão das distribuidoras . “No momento em que a Petrobras limitou os efeitos da guerra sobre os preços, ela aumentou a competitividade das distribuidoras. Isso foi, certamente, um dos fatores que permitiram o cativo ganhar certa competitividade este ano”, analisou o diretor Comercial da Infinity Energias, Lucas Tocchetto . Fato é que os ganhos obtidos com as migrações para o mercado livre, este ano, ficaram aquém do inicialmente esperado para muitas das indústrias.\nTocchetto explica que a disparada do Brent também aumentou os custos dos consumidores livres com penalidades – o que também contribuiu para tornar ainda mais complexa a experiência no mercado livre. Em geral, penalidades pela não retirada do gás nos termos da cláusula de take or pay , por exemplo, são precificadas com base no Brent – aí, se o petróleo fica mais caro, também fica mais custoso pagar as penalidades. “Esse é um dos fatores que também pode distorcer, usualmente, o resultado esperado com uma migração”, comentou. Há também elementos de ordem microeconômica: empresas que eventualmente podem ter necessidade de uma economia imediata no cativo, sem tempo de espera por ganhos mais substanciais no mercado livre. A eixos tentou contato, sem sucesso, com a Angelgres, para entender os motivos do retorno ao cativo. O espaço segue aberto.\nO gerente Comercial Industrial e Veicular da SCGás, Rafael Nicolazzi , atribui o retorno de clientes ao mercado cativo, no estado, ao ganho de competitividade do portfólio de suprimento da concessionária – uma das distribuidoras a aderir aos pisos e tetos da Petrobras. A SCGás diz que, na faixa dos 10 mil m³/dia de consumo no segmento industrial, possui, atualmente, a 2ª tarifa mais baixa do Brasil dentre as concessionárias estaduais. Além do teto nos preços da Petrobras, Nicolazzi conta que houve também um ajuste na forma como é feito o repasse semestral do custo de aquisição do gás nas tarifas, por meio da conta gráfica – e que permitiu amortecer ainda mais o reajuste tarifário de julho. “Esses clientes que estão voltando nos reportaram que nós estamos numa condição de suprimento muito boa e que eles não estão encontrando com os comercializadores uma condição tão atrativa quanto no nosso mercado cativo”, resumiu. Nicolazzi não acredita, porém, que o movimento ganhe escala neste momento – ele cita, inclusive, que importantes clientes livres do estado, como a Dexco, Mohawk e Cebrace, redobraram a aposta no mercado livre, ao saírem vencedoras do leilão de gás da União , em outubro. “Eu não vejo que seja um movimento de mercado, é mais pontual… Também não acho que seja uma posição definitiva. Acho que eles [usuários livres que estão retornando para o cativo] estão com um olho aqui e um outro lá”, disse. Pela regulação catarinense, o retorno precisa ser comunicado previamente à distribuidora, com uma antecedência de seis meses. Nicolazzi conta, no entanto, que os dois casos foram notificados no fim de outubro, mas que, pelos baixos volumes envolvidos, foi possível acomodar dentro do portfólio de suprimento e antecipar o retorno.\nDe acordo com o Boletim Mensal do Mercado Livre e Industrial de Gás Natural, relatório exclusivo para assinantes do eixos PRO Full , em setembro havia 47 indústrias com 100% de suas carteiras de suprimento por vencer nos meses seguintes , sobretudo na virada do ano.\nGestoras de contratos no mercado livre consultadas pela eixos acreditam que a tendência é que, salvo raras exceções, essas indústrias se recontrem no mercado livre, um caminho irreversível. E que há novas migrações por vir na virada do ano. As migrações continuam a acontecer e o mercado livre segue crescendo, embora num ritmo mais fraco. A desaceleração é um processo natural, já que as grandes migrações já ocorreram. Convencer usuários de menor porte a migrar é uma tarefa mais árdua – ao contrário do grande consumidor industrial, o pequeno cliente tem, em geral, um contrato mais simples com a distribuidora, sem penalidades.\nApesar disso, Tocchetto, da Infinity, relata que, aos poucos, já há indústrias com consumos abaixo de 10 mil m³/dia migrando.\nGás mais caro no spot. De acordo com dados da plataforma da GasHub, o gás natural ficou 12% mais caro no mercado spot em novembro, ante outubro, mesmo com as chuvas acima da média histórica, sob influência do El Niño — e com o menor despacho das termelétricas conectadas à malha de gasodutos.\nGás argentino ameaçado? As novas tarifas do Gasbol podem comprometer a competitividade do gás importado da Argentina e da Bolívia em 2027. A tarifa de entrada em Corumbá (MS) deve subir 28,9%.\nPolo gás-químico em Uruguaiana. A Gas Bridge Chemicals está desenvolvendo um projeto de um complexo gás-químico batizado de Fertilis Gas, de R$ 12 bilhões, que visa transformar gás importado da Argentina em fertilizantes e em metanol. Opinião: Quem paga a conta dos contratos legados de transporte? Proposta da ANP para a revisão tarifária do transporte pode repassar aos novos carregadores custos da ociosidade dos contratos legados da Petrobras, escrevem o diretor da Abrace Energia Adrianno Lorenzon e a especialista Juliana Rodrigues. Venda da Bahiagás. O governo da Bahia assinou contrato de R$ 1,3 bilhão com a japonesa Mitsui para a venda de 41,5% da distribuidora estadual. Com a operação, a empresa passa a deter 83% do capital total, mas o estado mantém o controle, com 51% das ações ordinárias. Governo avalia mudanças no leilão de gás. A PPSA e o Ministério de Minas e Energia (MME) avaliam mudanças no leilão de gás da União de 2027 . A indústria que comprou no primeiro certame, em outubro, pede mais prazo, mais volume e ajustes nas regras. Térmicas locacionais voltam ao debate no Congresso. O relator do PL 5017/2019, Marcos Rogério (PL-RO), apresentou um novo parecer e retirou do texto a contratação obrigatória de 2,5 GW de térmicas a gás .\nAntecipação. O governo antecipou o início do fornecimento de 12 termelétricas a gás contratadas no leilão de reserva de capacidade de 2026. As usinas somam 1,8 GW e devem começar a operar em agosto de 2027, mais de um ano antes do previsto, para reforçar o sistema diante dos riscos associados ao El Niño. Arxen contrata turbinas para térmicas do LRCAP. A empresa, resultado da cisão da New Fortress, contratou a Omterra (Siemens Energy Brasil) para fornecer quatro turbinas a gás, que somam cerca de 1 GW de capacidade, para os projetos da UTE Lins (SP) e Novo Tempo Barcarena II (PA).\nO primeiro CGOB. A Cri Geo Biogás emitiu nesta sexta (11/12) o primeiro Certificado de Garantia de Origem de Biometano – ativo que será usado para cumprimento das metas de descarbonização do mercado de gás previstas na lei do Combustível do Futuro. O Instituto Totum atuou como escriturador.\nGás no Fundo Clima. O relator do projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, senador Eduardo Gomes (PL/TO), incluiu o gás natural entre as opções de combustível elegíveis ao apoio do Fundo Clima, desde que utilizado com biometano certificado. A medida prioriza projetos de descarbonização do transporte pesado e coletivo, mas não garante recursos para o segmento. Oferta de biometano dispara. A Gasmig recebeu 26 propostas na segunda chamada pública de biometano de 2026. Juntas, elas somam mais de 800 mil m³/dia em volume potencial – mais que o triplo dos 250 mil m³/dia que a distribuidora quer contratar nos próximos anos. Copersucar amplia uso do gás renovável. A empresa anunciou a ampliação do projeto BioRota para o transporte de etanol até o Porto de Santos, por meio de caminhões movidos a biometano."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval",
+   "link": "https://eixos.com.br/energia-eletrica/baterias-podem-ampliar-efeito-da-tarifa-hora-certa-diz-sandoval/",
+   "resumo_original": "Diretor-geral da Aneel diz que baterias entram onde o consumo não sai do horário de pico. A regra aprovada põe na tarifa por horário quem gasta a partir de 500 kWh por mês. O post Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T07:37:00-03:00",
+   "texto": "Baterias podem ampliar o efeito da Tarifa Hora Certa, aprovada na sexta (11/12), avalia o diretor-geral da Agência Nacional de Energia Elétrica ( Aneel ), Sandoval Feitosa. Elas servem a quem não consegue tirar o consumo do horário de ponta.\nA ideia é carregar a bateria com a tarifa mais baixa e usar a energia guardada quando o preço sobe. Assim, o consumo da rede muda de horário, e a rotina do consumidor continua a mesma.\n“Existem determinadas atividades próprias da dinâmica urbana que você não consegue deslocar o horário”, disse.\nNa avaliação do diretor-geral, a queda do custo das baterias pode tornar essa combinação viável no futuro.\nAneel vai incorporar mudanças sobre curtailment do PL das Baterias se texto virar lei, diz Sandoval\nAgência prevê concluir em 2027 a regra para cortes desde novembro de 2025. Parecer de Danilo Forte alcança o mesmo período e amplia as hipóteses de compensação\nAneel define Tarifa Hora Certa e pacifica disputa com solar distribuída\nQuem já gera energia solar pelas regras de transição poderá ficar numa tarifa de preço único até 2045. Cobrança por horário vira padrão a partir de 2028 para quem consome mais.\nReduzir a demanda no fim do dia, afirmou, pode diminuir a contratação de potência e de linhas de transmissão. Hoje o sistema precisa desse reforço para atender a duas ou três horas de maior pressão.\nSegundo Sandoval, a expansão das renováveis e os cortes de geração levaram a agência a antecipar a decisão. Pesou também a alta da demanda no fim do dia.\nA regra permite ajustes por área de concessão. Segundo Sandoval, o perfil de consumo muda de uma região para outra. Por isso, as distribuidoras poderão propor desenhos diferentes à Aneel.\nAs distribuidoras terão 120 dias, a partir da entrada em vigor da resolução, para propor ajustes. As propostas podem mudar os horários e a diferença de preço entre eles.\nEssa diferença define quanto o consumidor pode economizar ao mudar o horário de uso da rede. Vale também para quem carrega bateria fora da ponta.\nA Aneel deverá concluir em 2027 os testes de tarifa dinâmica, eletromobilidade e pré-pagamento.\nOs resultados poderão embasar novos ajustes após análise de impacto e discussão com a sociedade.\nA regra coloca na tarifa horária os consumidores de baixa tensão que gastam a partir de 500 kWh por mês. A mudança é escalonada, entre abril de 2028 e abril de 2031. Ficam de fora a tarifa social e o desconto social.\nQuem for enquadrado pode pedir para sair. Nesse caso, fica por até três anos numa tarifa plana temporária, sem variação por horário. Ela custa um pouco mais que a convencional.\nQuem consome menos de 500 kWh continua na tarifa convencional. Para a GD I, a opção pela Tarifa Plana Temporária vai até o fim de 2045. Assim, a decisão preserva a transição do marco legal da geração distribuída.\nSandoval afirmou que não há estudo para estender o enquadramento automático a quem consome menos de 500 kWh por mês.\nA relatora, a diretora substituta Ludimila Lima, esclareceu um ponto sobre baterias na GD I. Instalar bateria no inversor que já existe, sem novos inversores nem módulos, não altera a potência da unidade. Segundo ela, a bateria apenas desloca no tempo a energia dos painéis originais.\nSandoval também comentou o PL das Baterias ( PL 3716/2026 ), pronto para votação no plenário da Câmara. O projeto mexe no rateio de custos do armazenamento. “Nós não temos preferência de segmento A ou segmento B”, disse. Se o Congresso aprovar a mudança, a Aneel vai cumprir a lei, afirmou.\nA decisão sobre a Tarifa Hora Certa tirou parte da pressão das emendas da geração solar ao projeto . O valor da energia guardada em baterias, porém, segue em discussão na Câmara.\nEsta matéria foi produzida com auxílio de inteligência artificial e revisada por um editor da eixos. Conheça nossos princípios editoriais e nossa política de correções ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Tarifa Hora Certa desidrata pressão por emendas no PL das Baterias",
+   "link": "https://eixos.com.br/energia-eletrica/tarifa-hora-certa-desidrata-pressao-por-emendas-no-pl-das-baterias/",
+   "resumo_original": "A agência garantiu tarifa de preço único até 2045 a quem já gera energia solar. Na Câmara, segue em aberto o valor da energia guardada em baterias. O post Tarifa Hora Certa desidrata pressão por emendas no PL das Baterias apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T07:13:00-03:00",
+   "texto": "A decisão da Aneel sobre a Tarifa Hora Certa tira parte da pressão da geração distribuída sobre o PL das Baterias, na Câmara. A agência deu aos consumidores da GD I, que já geram a própria energia pelas regras de transição, a opção de ficar numa tarifa de preço único até o fim de 2045.\nEra isso que o setor solar buscava no Congresso. Os deputados Lafayette de Andrada (PL-MG) e Augusto Coutinho (Republicanos-PE) apresentaram duas emendas ao PL das Baterias (PL 3716/2026) , que está pronto para votação no plenário.\nO projeto, do deputado Arnaldo Jardim (Cidadania-SP), tramita em regime de urgência desde outubro. O relator, Danilo Forte (PP-CE), apresentou parecer em 2 de dezembro. Desde então, o texto esteve na pauta do plenário em sete dias, sem votação. Na sexta (11/12), o plenário adiou a votação mais uma vez.\nA primeira emenda tornaria opcional a tarifa por horário para quem tem bateria ligada a painel solar ou a outra geração própria. A proposta não se limita à GD I.\nAneel define Tarifa Hora Certa e pacifica disputa com solar distribuída\nQuem já gera energia solar pelas regras de transição poderá ficar numa tarifa de preço único até 2045. Cobrança por horário vira padrão a partir de 2028 para quem consome mais.\nÁrea técnica da Aneel recomenda tarifa de Itaipu provisória 27,7% menor em 2027 ante 2026\nSem acordo entre Brasil e Paraguai sobre o Anexo C, técnicos propõem tarifa de US$ 12,76/kW.mês, com queda de 27,7% ante 2026 e potência contratada pela ENBPar 27,9% menor\nA Aneel foi por outro caminho. Manteve todos na Tarifa Hora Certa por padrão, mas deixou os consumidores da GD I pedirem a mudança para a tarifa plana até 31 de dezembro de 2045. A opção vale para quem tem bateria e para quem não tem.\nNa avaliação da Absolar , a decisão da Aneel “supera as emendas”.\nA decisão não cobre todos os casos da emenda. Quem passar a gerar a própria energia a partir de 5 de abril de 2027 entra na Tarifa Hora Certa sem opção de saída. Se a emenda passar como está, esse consumidor poderá escolher a tarifa desde o início, desde que tenha bateria.\nA mesma emenda manda a Aneel criar, em até 12 meses, um fator que dê mais valor à energia guardada na bateria e devolvida à rede num horário diferente daquele em que foi gerada. O uso do fator seria opcional e exigiria medição individual.\nÉ o ponto do PL das Baterias que interessa ao armazenamento. A tarifa da Aneel define quanto o consumidor paga em cada horário. Quanto vale a energia que ele guarda e injeta em outro horário continua em discussão na Câmara.\nA segunda emenda, dos mesmos deputados, deixa claro que a micro e a minigeração distribuída previstas na lei 14300/2022 são produção de energia para consumo próprio, com exceções listadas no texto. Essa definição está fora do alcance da decisão tarifária da Aneel.\nOs deputados apresentaram as duas emendas na quinta (10/12), depois do parecer do relator, e Danilo Forte ainda não se manifestou sobre elas.\nA RED disse à eixos que cabe a Lafayette de Andrada decidir se mantém as propostas.\nEsta matéria foi produzida com auxílio de inteligência artificial e revisada por um editor da eixos. Conheça nossos princípios editoriais e nossa política de correções ."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Por que enterrar resíduos ainda é a opção mais barata no Brasil?",
+   "link": "https://eixos.com.br/politica/meio-ambiente/por-que-enterrar-residuos-ainda-e-a-opcao-mais-barata-no-brasil/",
+   "resumo_original": "O que o Reino Unido ensina ao Brasil sobre o preço do aterro e a economia circular, escreve Yuri Schmitke O post Por que enterrar resíduos ainda é a opção mais barata no Brasil? apareceu primeiro em agência eixos .",
+   "data": "2026-12-12T06:00:00-03:00",
+   "texto": "O Reino Unido levou cerca de três décadas para praticamente deixar de enviar o lixo urbano para aterros sanitários e agora descobriu que esse era apenas o primeiro degrau.\nÉ o que mostra uma visão de longo prazo para o setor de resíduos que interessa diretamente ao Brasil: o relatório Stewardship: A circular economy vision 2050 and the role of the resources and waste sector , elaborado por Mark Shayler e Emma Beal para o CIWM (Chartered Institution of Wastes Management) e o Circular Economy Institute (CEI) . O documento foi lançado em 17 de novembro, durante a COP31 , na Turquia.\nA tese central do relatório é que eficiência no fim da cadeia não produz, sozinha, uma economia circular . O Reino Unido construiu um sistema capaz de coletar, tratar e, em parte, reciclar resíduos; até 2050, esse sistema precisa se organizar em torno da stewardship , isto é, do cuidado e da responsabilidade sobre produtos, componentes, materiais e recursos naturais.\nO princípio organizador é simples: produto antes de componente, componente antes de material, material antes de energia, e aterro apenas quando as opções de maior valor estiverem esgotadas . É a hierarquia de resíduos convertida em regra de decisão.\nCopersucar projeta reduzir em dez vezes as emissões do transporte de etanol marítimo com biometano\nCaminhões movidos a biometano passaram transportar etanol produzido por usinas no interior de São Paulo para abastecer navios em Santos\nGoverno prorroga desoneração de gasolina e etanol e abre crédito de R$ 15,4 bilhões para diesel\nDecreto estende até 31 de dezembro alíquota zero de PIS/Cofins e Cide\nO relatório não elimina a recuperação energética ; define seu lugar. Na recuperação de materiais, a ambição é grande: em 2050, o setor de orgânicos terá quadruplicado, a reciclagem terá dobrado e o reuso terá escala comparável.\nNa recuperação energética, o documento reconhece o que já foi entregue: o investimento em usinas de energia a partir de resíduos não recicláveis permitiu que alguns governos locais enviassem menos de 3% de seus resíduos ao aterro, evitando emissões substanciais de metano.\nAo mesmo tempo, delimita esse papel. As usinas devem receber apenas o que não pode ser processado de outra forma, sem plásticos de origem fóssil, eletroeletrônicos, têxteis, embalagens ou resíduos alimentares e de jardim, e devem incorporar captura de carbono. O aterro fica restrito somente a emergências.\nHá ainda um alerta valioso: a capacidade de tratamento do rejeito deve ser planejada para uma demanda decrescente , de modo a não aprisionar o país em contratos que dependam de gerar resíduos.\nO caminho britânico até aqui tem um ponto de partida claro: a taxa de aterro ( Landfill Tax ), que o próprio relatório aponta, ao lado da responsabilidade do produtor e das metas municipais de reciclagem, como catalisador da mudança.\nCriada em outubro de 1996 a £7 por tonelada, a taxa ganhou força com a escala de reajustes anunciada em 2007, que elevou a alíquota em £8 por tonelada a cada ano entre 2008 e 2014. Desde abril de 2026, ela é de £130,75 por tonelada.\nO resultado é visível: na Inglaterra, a parcela de resíduos municipais enviada ao aterro caiu de 84% em 1996/97 para 5,5% em 2024/25 , enquanto a reciclagem e compostagem de resíduos domiciliares subiu de 7% para 42%, e a incineração com recuperação de energia passou a receber mais da metade de todo o lixo municipal.\nAo encarecer a disposição no solo, a taxa tornou competitivas a reciclagem, a compostagem e a recuperação energética, e a previsibilidade dos aumentos deu segurança aos investimentos.\nO caso também revela limites, e é justamente por isso que a visão para 2050 existe. A reciclagem domiciliar inglesa está estacionada na casa dos 40% há mais de uma década. A taxa de aterro tirou o resíduo do aterro, mas levar o material aos degraus superiores da hierarquia exige novos instrumentos, como responsabilidade estendida do produtor, coleta padronizada e metas de reuso.\nO Brasil tem a hierarquia na lei, mas não o sinal econômico que a faça funcionar . A Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010) estabelece a ordem de prioridades, e o Novo Marco Legal do Saneamento fixou agosto de 2024 como prazo final para encerrar os lixões.\nAinda assim, segundo o Panorama 2025 da Abrema, das 81,6 milhões de toneladas de resíduos sólidos urbanos geradas em 2024, 40,3% tiveram destinação inadequada , a reciclagem de resíduos secos respondeu por apenas 8,7% do total e quase 3 mil lixões seguem em operação.\nO país de hoje se parece com o Reino Unido de meados dos anos 1990, com uma diferença decisiva: não há aqui um instrumento que torne o aterro a opção mais cara. Enquanto aterrar ou despejar em um lixão custar menos do que triar, compostar, biodigerir ou recuperar energia, a hierarquia seguirá sendo uma lista de intenções.\nA primeira lição, portanto, é precificar a disposição no solo. Um instrumento econômico sobre o aterro, cujo desenho jurídico exige análise própria, deve começar em patamar baixo, crescer de forma gradual e anunciada com antecedência e ter a receita vinculada ao encerramento de lixões e à infraestrutura de valorização dos resíduos .\nA segunda é colocar a recuperação de materiais em primeiro lugar , com coleta seletiva efetiva, triagem antes de qualquer tratamento térmico, inclusão produtiva de catadoras e catadores e logística reversa que remunere o custo real da coleta.\nA terceira é priorizar os orgânicos , que respondem por cerca de metade do lixo urbano brasileiro: compostagem, biodigestão e biometano retiram dos aterros a fração que mais gera metano e a transformam em fertilizante e combustível renovável.\nA quarta lição é destinar a recuperação energética ao rejeito, e não ao reciclável. As usinas de recuperação energética devem substituir o aterro, não a reciclagem , e a experiência britânica mostra o ganho climático de tirar o rejeito do aterro.\nProjetos brasileiros devem prever triagem prévia, contratos com flexibilidade de volume e preparação para a captura de carbono no longo prazo, em linha com a Portaria Interministerial nº 274/2019, que já condiciona a recuperação energética de resíduos urbanos ao respeito à hierarquia.\nO Brasil não precisa repetir os trinta anos do percurso britânico. Pode adotar desde já o sinal econômico que funcionou lá e combiná-lo com o que os britânicos aprenderam depois: o que pode ser reutilizado, reutiliza-se; o que pode ser reciclado ou compostado, recicla-se ou composta-se; o que resta vira energia; e só o que não tem outro destino vai ao aterro .\nO que ouvi em Londres e na COP31 confirma que a pergunta-guia do relatório vale também para nós: estamos atendendo às necessidades das pessoas com menos recursos virgens, preservando mais valor e causando menos dano?\nYuri Schmitke é presidente Executivo da Abren, co-chair do WTERT Brasil, advogado sócio da CR&Partners, consultor de mercado e tecnologias e certificado pela ISWA como international waste manager."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ANP LANÇA PLATAFORMA PARA EMISSÃO DE CERTIFICADOS DE ORIGEM DO BIOMETANO",
+   "link": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
+   "resumo_original": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de Garantia de Origem de Biometano (CGOB) e a execução dos procedimentos relacionados à certificação da origem do combustível. A ferramenta é voltada aos Agentes Certificadores de Origem (ACOs), emissores e escrituradores, […]",
+   "data": "2026-12-13T04:00:14-03:00",
+   "texto": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de Garantia de Origem de Biometano (CGOB) e a execução dos procedimentos relacionados à certificação da origem do combustível. A ferramenta é voltada aos Agentes Certificadores de Origem (ACOs), emissores e escrituradores, que podem acessar o sistema por este link . A plataforma foi criada para garantir a rastreabilidade das operações de comercialização de biometano e de seus respectivos atributos ambientais.\nO Certificado de Garantia de Origem de Biometano (CGOB) foi instituído pela Lei nº 14.993/2024, no âmbito do Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano. O documento comprova os atributos ambientais do combustível e assegura sua rastreabilidade desde a produção até a comercialização, com base em certificação realizada por um Agente Certificador de Origem credenciado pela ANP.\nProdutores e importadores de biometano interessados em participar do programa deverão contratar um ACO para conduzir o processo de certificação da origem do combustível e viabilizar a emissão dos certificados.\nO Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano busca estimular a pesquisa, a produção, a comercialização e o consumo de biometano e biogás na matriz energética brasileira, contribuindo para a redução das emissões no setor de gás natural.\nEntre seus principais mecanismos está a definição de metas nacionais anuais de descarbonização para o segmento. Cabe ao Conselho Nacional de Política Energética (CNPE) estabelecer esses objetivos, que são posteriormente convertidos pela ANP em metas individuais compulsórias para produtores e importadores de gás natural, de acordo com a participação de cada agente no mercado.\nO cumprimento das obrigações individuais será comprovado por meio da baixa dos CGOBs correspondentes.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A MRN LANÇA ESCRITÓRIOS DE PROJETOS EM TRÊS MUNICÍPIOS DA ÁREA DE lNFLUÊNCIA DE NOVAS MINAS EM ACORDO COM A AGENDA PÚBLICA",
+   "link": "https://petronoticias.com.br/a-mrn-lanca-escritorios-de-projetos-em-tres-municipios-da-area-de-lnfluencia-de-novas-minas-em-acordo-com-a-agenda-publica/",
+   "resumo_original": "A Mineração Rio do Norte (MRN) e a Agenda Pública lançaram escritórios de projetos em Terra Santa, Faro e Oriximiná, municípios na área de influência do Projeto Novas Minas (PNM), no oeste do Pará. Por meio da iniciativa “Conexão para o Amanhã”, as prefeituras terão apoio técnico para transformar prioridades locais em projetos, buscar financiamento […]",
+   "data": "2026-12-12T13:00:31-03:00",
+   "texto": "A Mineração Rio do Norte (MRN) e a Agenda Pública lançaram escritórios de projetos em Terra Santa, Faro e Oriximiná, municípios na área de influência do Projeto Novas Minas (PNM), no oeste do Pará. Por meio da iniciativa “ Conexão para o Amanhã”, as prefeituras terão apoio técnico para transformar prioridades locais em projetos, buscar financiamento e acompanhar a execução dos investimentos. A MRN financia o trabalho, e a Agenda Pública responde pela execução técnica em parceria com as equipes municipais. A iniciativa acompanha nova etapa da mineração de bauxita na região, onde a MRN atua há 47 anos. O Projeto Novas Minas prevê a continuidade das operações por mais 15 anos a partir do início da produção nas novas áreas. Para Raphael Cadinelli , líder do PNM, esse horizonte reforça a importância de fortalecer a capacidade de planejamento das prefeituras. “ As cidades e as pessoas permanecem. As novas gerações continuarão construindo suas histórias aqui. Quando falamos em desenvolvimento, precisamos olhar além do ciclo da mineração “, afirmou.\nNos três lançamentos, a Agenda Pública apresentou o diagnóstico Território em Foco – Oeste do Pará: prioridades e oportunidades. O documento reúne demandas identificadas pelas secretarias municipais ao longo do segundo semestre de 2026 e indicadores oficiais de infraestrutura, saneamento, saúde, educação e desenvolvimento econômico. Também examina as finanças municipais e o planejamento do uso das receitas minerais. Segundo Everton Farias , coordenador de projetos da Agenda Pública, os dados vão orientar a seleção das propostas que poderão ser apresentadas aos governos estadual e federal e a parceiros privados. “ A gente encerra então o ano com o lançamento do diagnóstico para que em 2027 possamos pensar em projetos estratégicos “, explicou. Em água e saneamento, Terra Santa deve planejar melhorias no abastecimento de água e no esgotamento sanitário conforme as condições de cada comunidade. “ Sabemos o quanto isso é desafiador na Amazônia, mas também sabemos que existem recursos e tecnologias sociais para isso “, afirmou Jéssica Naime , gerente-geral de Desempenho Social e Comunicação da MRN. O segundo eixo prevê a destinação adequada dos resíduos, a coleta seletiva e a reciclagem, enquanto a bioeconomia busca ampliar a renda com atividades sustentáveis.\nO secretário municipal de Governo , José Miguel Lobato , citou a produção rural, o turismo e a confecção de biojoias como oportunidades locais. “São projetos que vão impactar diretamente o desenvolvimento da nossa cidade”, avaliou. Para Milenilson Freitas, presidente eleito da Câmara Municipal, o planejamento ajuda a cidade a se preparar para a implantação do Novas Minas. “ A gente tem que se preparar para aproveitar esse impacto econômico “, afirmou.  Em Faro, a secretária municipal de Assistência Social , Márcia Regina de Souza Castro , vê no escritório uma oportunidade de aproximar as equipes que atendem crianças, adolescentes e idosos . “Com o escritório, podemos buscar parcerias para atender melhor a essas demandas, em conjunto com as equipes de Saúde e Educação” , afirmou. O presidente da Câmara Municipal , João Seixas Castro, também manifestou interesse em participar. “A Câmara está de portas abertas para colaborar com esse trabalho.” O vice-prefeito Quinho Azevedo vê na parceria uma oportunidade de “avançar em áreas como saúde, educação e segurança pública “. O presidente da Câmara Municipal, Renan Monteiro, destacou a inserção dos jovens no mercado de trabalho. “ Um dos pontos que eu destaco é a qualificação profissional, para que os jovens tenham mais oportunidades de entrar no mercado de trabalho “, afirmou. Para Rai Magalhães, secretária municipal de Assistência Social, o escritório pode ajudar a desenvolver “projetos que fortaleçam os serviços e o acompanhamento das pessoas em situação de vulnerabilidade”\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FIM DE SEMANA E AS OPORTUNIDADES DE VAGAS, ESTÁGIOS E TRAINNES. É SÓ APROVEITAR.",
+   "link": "https://petronoticias.com.br/fim-de-semana-e-as-oportunidades-de-vagas-estagios-e-trainnes-e-so-aproveitar/",
+   "resumo_original": "A Light Soluções, empresa do grupo Light, está com 100 vagas abertas para o cargo de motorista eletricista comercial. As oportunidades são para atuação em Santo Cristo e Campo Grande, na cidade do Rio de Janeiro, e em Nova Iguaçu, na Baixada Fluminense. As inscrições podem ser feitas até 31 de janeiro de 2027. Para […]",
+   "data": "2026-12-12T04:00:04-03:00",
+   "texto": "A Light Soluções, empresa do grupo Light, está com 100 vagas abertas para o cargo de motorista eletricista comercial. As oportunidades são para atuação em Santo Cristo e Campo Grande, na cidade do Rio de Janeiro, e em Nova Iguaçu, na Baixada Fluminense. As inscrições podem ser feitas até 31 de janeiro de 2027. Para se candidatar, é necessário ter ensino médio completo, CNH nas categorias B ou D e curso técnico em eletrotécnica em andamento ou concluído. A remuneração é compatível com o mercado e inclui adicional de periculosidade. O pacote de benefícios contempla vale-transporte, cartão iFood para alimentação, assistência médica e odontológica, Wellhub, seguro de vida, previdência privada e participação nos lucros e resultados (PLR). “Estamos ampliando nossa equipe e buscamos profissionais comprometidos com a segurança, a qualidade dos serviços e o atendimento ao cliente. Essas oportunidades também representam uma possibilidade de desenvolvimento profissional no setor elétrico “, afirma Antônio Queiroz, superintendente da Light Soluções. As Inscrições vão  até o dia  31 de janeiro de 2027 no link https://lightsolucoes.gupy.io/jobs/12785943?jobBoardSource=gupy_public_page . Benefícios: adicional de periculosidade, vale-transporte, cartão iFood para alimentação, assistência médica e odontológica, Wellhub, seguro de vida, previdência privada e PLR de até um salário\nA Motiva,  uma das maiores empresas de infraestrutura de mobilidade do Brasil, está com inscrições abertas até 12 de janeiro para a segunda edição do Quest_, seu programa de trainee, que tem como objetivo formar futuros líderes do setor. Ao todo, são oferecidas 26 vagas nos estados de São Paulo, Minas Gerais e Santa Catarina com salário inicial de R$ 10 mil, destinadas a profissionais com pelo menos três anos de experiência. Os selecionados terão a oportunidade de atuar em projetos estratégicos da Companhia, que prevê investir mais de R$ 63 bilhões em rodovias e trilhos nos próximos anos. Nesta nova edição, o Programa Quest_ oferece vagas nas cidades de Jundiaí (SP), São Paulo, Osasco (SP), São José dos Campos (SP), Sorocaba (SP), Tubarão (SC) e Pouso Alegre (MG), onde estão localizados escritórios das operações de rodovias e trilhos e a sede corporativa da Motiva. Caso o candidato aprovado seja de outro município, a Companhia irá apoiar com um auxílio-mudança no primeiro mês. Com duração de 24 meses, o Quest_ dobra o tempo de desenvolvimento em relação à primeira edição, que teve duração de 12 meses, e passa a adotar o modelo Trainee Expert, voltado a profissionais das áreas de Engenharia, Tecnologia e Negócios com experiência de mercado e interesse em acelerar seu desenvolvimento em posições estratégicas. O programa oferece duas trilhas de desenvolvimento: Liderar, voltada à preparação de futuros gestores, e Acelerar, destinada à formação de especialistas. Ao longo da jornada, os participantes terão contato direto com operações, projetos e lideranças responsáveis pela transformação dos negócios da Motiva, ampliando sua visão sobre os diferentes desafios e oportunidades.\n“O Quest_ foi desenhado para formar profissionais preparados para os desafios de um setor em transformação, sem perder de vista aquilo que faz a diferença nas organizações: as pessoas. Queremos atrair talentos com diferentes vivências, perspectivas e repertórios, fortalecendo uma cultura de diversidade, colaboração e inovação. Buscamos pessoas com coragem para questionar, propor e aprender com cada desafio. Mais do que desenvolver especialistas e futuras lideranças, buscamos formar profissionais capazes de exercer uma liderança profundamente humana, que combine excelência técnica, capacidade de transformação e cuidado com as pessoas” , afirma Graziella Maso(esquerda), diretora de Pessoas da Motiva. As inscrições deverão ser realizadas pelo site oficial do programa .\nO Grupo Equatorial está com inscrições abertas para o Programa de Estágio Superior 2027, com oportunidades presenciais distribuídas nas cinco regiões do Brasil. As vagas contemplam Amapá, Pará, Alagoas, Maranhão, Piauí, Goiás, São Paulo, Rio Grande do Sul e o Distrito Federal. Os interessados podem se candidatar gratuitamente até o dia 7 de janeiro de 2027, por meio da plataforma Eureca. Voltado a estudantes de graduação (bacharelado) que estejam no penúltimo ou último ano do curso, o programa busca jovens interessados em aprender na prática e atuar em desafios reais de negócios essenciais para o desenvolvimento do país, como distribuição de energia, saneamento, energias renováveis, telecomunicações e tecnologia. Há oportunidades para áreas como Engenharia, Operações, Finanças, Inovação, Jurídico, Marketing, Sustentabilidade, Gente e Gestão e Relacionamento com Clientes.\nCom o mote “ Sua atitude pode transformar a sua carreira “, a iniciativa adota o modelo presencial para aproximar os estagiários da rotina das operações e das equipes. Além de bolsa auxílio compatível com o mercado, os selecionados terão acesso a trilha de desenvolvimento acelerado, plataforma de saúde e bem-estar, ajuda de custo para transporte e cursos da Universidade Saber, plataforma de educação corporativa do Grupo. Os benefícios podem variar conforme a localidade e a jornada. “ Hoje, o mercado busca jovens que vão além do currículo tradicional. Competências como protagonismo, senso crítico, capacidade de adaptação e colaboração ganham cada vez mais relevância, especialmente em operações complexas. Quando reunimos negócios essenciais como energia, saneamento, renováveis, telecomunicações e tecnologia, conseguimos oferecer aos estagiários uma vivência prática multidisciplinar que amplia a visão de negócio e acelera a formação de novos talentos preparados para os desafios do setor de infraestrutura no Brasil “, afirma Layla Mohamed, gerente de Atração e Marca Empregadora. O Grupo Equatorial reforça que todo o processo seletivo é gratuito e não envolve cobrança de taxas ou solicitação de dados bancários. As comunicações oficiais são realizadas exclusivamente pela plataforma Eureca e pelo e-mail eu@eureca.me . Onde se inscrever: Link\nO início de um novo ano pode ser a oportunidade ideal para investir na formação profissional. Pensando nisso, a Firjan SENAI disponibiliza 2.760 vagas gratuitas em cursos técnicos de nível médio em 20 unidades do estado do Rio de Janeiro. As oportunidades abrangem diversas áreas de atuação e a  pré-inscrição deve ser feita exclusivamente pela internet até o dia 8 de janeiro,  podendo ser encerrada automaticamente quando o número de inscritos atingir o limite de vagas oferecidas. As aulas começam em 15 de fevereiro. Na Região Metropolitana, no Maracanã, Jacarepaguá, Nova Iguaçu, Caxias, Benfica, Niterói, São Gonçalo, Tijuca e Itaguaí; na Serra, em Petrópolis, Friburgo e Friburgo MODA; no Sul, em Três Rios, Barra Mansa, Barra do Piraí, Resende, Valença e Volta Redonda; e no Norte Fluminense, em Campos e Macaé. As aulas acontecem de manhã, à tarde ou à noite, de acordo com a disponibilidade de cada unidade.\nAo todo, são 16 cursos disponíveis – todos eles 100% presenciais: Automação Industrial, Desenvolvimento de Sistemas, Eletroeletrônica, Eletromecânica, Eletrotécnica, Instrumentista Industrial, Logística, Manutenção de Máquinas Industriais, Mecânica, Modelagem do Vestuário, Multimídia, Planejamento e Controle da Produção, Rede de Computadores, Refrigeração e Climatização, Segurança do Trabalho e Sistemas de Energia Renovável. Após a pré-inscrição on-line , o candidato deve comparecer presencialmente à unidade Firjan SENAI escolhida no prazo máximo de até 48 horas, munido de documento oficial com foto e CPF para validar a inscrição e assinar a documentação necessária. No período das festas de fim de ano, esta etapa estará disponível até 22 de dezembro; dias 28 e 29 de dezembro; e de 4 a 8 de janeiro. O não comparecimento do candidato no prazo de 48h após a pré-inscrição on-line causa o cancelamento automático.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Valobras anuncia projeto na Bahia de mina e fábrica de cimento",
+   "link": "https://revistaminerios.com.br/valobras/",
+   "resumo_original": "Conhecida pela linha de cimento Faciment, a Valobras, ao lado da Companhia Baiana de Pesquisa Mineral (CBPM), anunciou projeto de implantação de mina calcário destinada à fabricação de clínquer e cimento, no norte da Bahia. A unidade industrial deve ser construída em Jacobina, no extremo norte da Chapada Diamantina, no interior baiano. O investimento inicial […] O post Valobras anuncia projeto na Bahia de mina e fábrica de cimento apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-12T08:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Rio Tinto investirá US$ 2,9 bilhões na expansão da Kennecott",
+   "link": "https://revistaminerios.com.br/rio-tinto-cobre/",
+   "resumo_original": "A Rio Tinto investirá US$ 2,9 bilhões ao longo de nove anos para estender a vida útil de suas operações de cobre em Kennecott, nos EUA, até pelo menos 2041, estimando uma produção equivalente a 2 milhões de toneladas de cobre. O investimento financiará o projeto Apex, que inclui um novo sistema de empilhamento de […] O post Rio Tinto investirá US$ 2,9 bilhões na expansão da Kennecott apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-12T08:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Minerais críticos podem gerar disputa entre PP e PT em novo mandato de Lula",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/minerais-criticos-podem-gerar-disputa-entre-pp-e-pt-em-novo-mandato-de-lula.shtml",
+   "resumo_original": "Com o início da montagem dos ministérios da gestão Lula 4, integrantes do governo já preveem uma disputa entre partidos na definição da política nacional de m inerais críticos . A principal delas deve ser travada entre o PP e o PT . Leia mais (12/11/2026 - 23h00)",
+   "data": "2026-12-11T23:00:00-03:00",
+   "texto": "Editado por Fábio Zanini, espaço traz notícias e bastidores da política. Com Carlos Petrocilo e Gabriela Echenique\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nReceba no seu email as informações exclusivas da coluna Painel\nCom o início da montagem dos ministérios da gestão Lula 4, integrantes do governo já preveem uma disputa entre partidos na definição da política nacional de m inerais críticos . A principal delas deve ser travada entre o PP e o PT .\nIsso porque a secretaria responsável por analisar projetos e acompanhar as operações do setor está vinculada ao Ministério do Desenvolvimento, Indústria e Comércio, que deve ficar com o deputado Aguinaldo Ribeiro (PP-PB).\nMas a regulação e a política mineral continuarão ligadas ao Ministério de Minas e Energia , que deve ser comandado por Rui Costa (PT-BA).\nAlém disso, o governo Lula cogita criar uma supersecretaria de investimentos, que ficaria no Palácio do Planalto, e que também cuidaria do assunto. A área, que teria status de ministério, pode ficar sob a batuta de Alexandre Silveira (PSD-MG) ou de Miriam Belchior, atual ministra da Casa Civil.\nA política de minerais críticos é cobiçada por diversos setores e partidos porque deve ter função prioritária no governo Lula 4. O assunto estará na pauta de discussões com o governo dos Estados Unidos em meio ao tarifaço imposto por Donald Trump .\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Marcas dos Cariocas 2026: postos de combustível",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/13/marcas-dos-cariocas-2026-postos-de-combustivel.ghtml",
+   "resumo_original": "BR Petrobras vence na categoria Postos de combustível do Marcas dos Cariocas 2026",
+   "data": "2026-12-13T04:00:01-03:00",
+   "texto": "O uso de inteligência artificial (IA) para analisar o fluxo de veículos e pessoas nos postos e a maior oferta de combustíveis aditivados estão entre as iniciativas que ajudaram a BR Petrobras, operada pela Vibra, a conquistar a primeira colocação.\nA BR Petrobras tem 139 postos na cidade do Rio. No estado, são 442 unidades. Entre as iniciativas da empresa está o projeto Posto 360, que usa dados, visão computacional e IA para analisar o fluxo de veículos, o comportamento do consumidor e o desempenho das unidades.\n— Avançamos na ampliação de produtos aditivados e premium na rede, tornando esse portfólio disponível para mais consumidores. Na BR Mania (loja de conveniência), trabalhamos de forma integrada, com lançamentos de produtos de marca própria, levando ofertas e soluções aos clientes que abastecem — diz Mariana Santarém, vice-presidente de Marketing e Experiência do Cliente da Vibra.\nA rede Ipiranga ficou em segundo lugar. Júlio Sattamini, vice-presidente de Marketing e Desenvolvimento de Negócios da empresa, diz que o Rio é uma das praças prioritárias.\nEntre as iniciativas para fortalecer sua presença estão a ampliação da oferta de combustíveis aditivados Ipimax, a comercialização de lubrificantes Ipiranga nos postos, os serviços automotivos Jet Oil e a rede de lojas de conveniência AmPm. No estado, a empresa conta com 280 postos.\n— Estar entre as marcas mais lembradas pelos cariocas é motivo de orgulho. Seguimos investindo no Rio para fortalecer a rede de postos, tornar a operação mais eficiente e estar mais próximos do consumidor. A comunicação e as experiências fazem parte da aproximação, como o patrocínio do Rock in Rio — diz.\nNa terceira colocação, a Shell, marca licenciada pela Raízen, aposta em inovação e conveniência. Ela relançou os combustíveis V-Power Racing e V-Power Diesel, com tecnologias voltadas ao desempenho dos motores. Rodrigo Patuzzo, diretor de Marketing Integrado da Raízen, diz que estar entre as marcas mais lembradas é um reconhecimento e cita a expansão das lojas Shell Select e Shell Café:\n— Temos o Shell Box, app de pagamentos e fidelidade que completa dez anos, com pontos acumulados por abastecimento convertidos em benefícios."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanQ5QlFCLVBqbV9JNjBNU09VQjJuVGpoX2tZWk1qeGJnbTkwZVduUG05blllYXFCN0dIaXJJa3Nsc2ZYQ0MxRUFCTk1pTVVGcHRiZS1qaWp5TDlnVy00bzM1cXpIUjgyOENiczhkZ3drd1lHZzNkc2NtZnJzX2VueGZTVVNodDVLXzc0a1Y1cEFzVFdDMnZyWWVna3JvRkd4M0M4M2tDZU50ZE1QX0Jva19JYmF1M3dRczhQS1M3NnpTT25tYmVveGlPSFN2aW5DZUNmbVVtY2E1Zw?oc=5",
+   "resumo_original": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor Estadão",
+   "data": "2026-12-12T11:26:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Vídeo: reunião da Agência Nacional de Energia Elétrica é interrompida por falta de luz",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWRkRjFEcjNSbzRkLWJ0VkhtLVhOanJqMkNMQ3czS1RZQWh0TEtJaGpneW9XdVo5NDFNVFJ3alF5TTBMREZTc2RIVEhKaWgwNm9IODYyZFQ2S1ZXM0I1aEJNN1l1MmRPR0hqeVJrc3FVTC13S0N1VEhEMzFFNmZSODJsMlIzclEzX2xvUWRrVzh3YVhpR2JGODhmNVZxTGxTZ1psM2RHdVY3VWhGSHRBWVlheTdYSHlQa0xZSEZEcERHSjRP?oc=5",
+   "resumo_original": "Vídeo: reunião da Agência Nacional de Energia Elétrica é interrompida por falta de luz Estadão",
+   "data": "2026-12-12T00:52:35-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlQ4ai1LemFxazFOaG4xSHFwWW4ycjd5QTFSSVc1N2lMV1JpYkZmUkFfZEVVQzZnbERVZlJMT1RuZlFDRFpVY1A3RDZYLURaTHE3d1doMFBSNGFzVVhaNXdFdmk1OEZ5TUJIOTkxSUpURzZ0ZTlvaDJsODlkejRhMG1LMy1GT3dCcEhvTGdiQXQ3R1VSaFNQTFJWZ1pSU3NjdWJ5V0tpN2x3dWQzSlFuSEZ5czd5RTZCUVEzWkN6YlBFc2RiMHEzZUZnQnJsUzJ2N1pCXw?oc=5",
+   "resumo_original": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA Estadão",
+   "data": "2026-12-13T02:03:42-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejV5N3dLa09ja1BYN0hId2hmZDBxQXZ0S0poQTRTcXcySVhhT28wZ0hLTWtwaTR6ZHdySk5WQVJEd25fdl9iLV82QVhKMTBiNWZFbFB6cVZicXNxNWxfbGxySUZMMzM3b0RrUDVkQnY5aGRQejZHSkxWN3g1RHlYSzkzM3NiUnBaN09HUGw1bUp4TWNaTm5vSFBEZU1JNTNyckFjQmdWZktEbjBGWi0zS0xRdFJIUU1TUVVPSndR?oc=5",
+   "resumo_original": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem CNN Brasil",
+   "data": "2026-12-12T03:30:11-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Venezuela diz na COP31 ter direito soberano de ampliar produção de petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMURsNl9uUU5TamUyUWRKV3FHV25EN09uU2J6dy1aOHU0LTRvUzNWdWpEX2VPcTRqQlhuNFpPeEtNQ2NnT01KeG5HdGFZMzhpQWxSM1hCN3dycS05dG82UXFsWkJhV3lhaFhaTWt5RFhLV2hBeVlwTE1Sd1BMaktWSENIVEMzMFAtOUhyS0I4ZzFjX2J6a2IxQnMtYVlaenc2aW84WFFFekhfWTVnTmtDSHpmV0M3emVKbFlz?oc=5",
+   "resumo_original": "Venezuela diz na COP31 ter direito soberano de ampliar produção de petróleo CNN Brasil",
+   "data": "2026-12-11T23:13:23-03:00"
+  }
+ ]
+}
