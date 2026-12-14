@@ -1,0 +1,385 @@
+{
+ "data": "2026-12-14",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 43,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 84,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 1,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O ANO DE 2027 SERÁ DECISIVO PARA A CONCLUSÃO DE ANGRA 3 E TAMBÉM FAZER O BRASIL DESLANCHAR NO SETOR NUCLEAR INTERNACIONAL",
+   "link": "https://petronoticias.com.br/291862-2/",
+   "resumo_original": "O setor nuclear volta a ser o tema do nosso projeto Perspectivas 2027 com defesas e argumentos que deveriam levar à sua expansão no país, por sua importância estratégica. Para isso, convidamos Leonam Guimarães, ex-presidente da Eletronuclear, Diretor Técnico da Abdan, além de ser uma espécie de conselheiro do Diretor-Geral da Agência Internacional de Energia […]",
+   "data": "2026-12-14T04:00:34-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O G-20 COMEÇA AMANHÃ EM MIAMI COM MUITOS TEMAS INTERNACIONAIS SENSÍVEIS. A LIBERTAÇÃO DA DITADURA CUBANA PELOS ESTADOS UNIDOS ESTÁ ENTRE ELES",
+   "link": "https://petronoticias.com.br/o-g-20-comeca-amanha-em-miami-com-muitos-temas-internacionais-sensiveis-a-libertacao-da-ditadura-cubana-pelos-estados-unidos-esta-entre-eles/",
+   "resumo_original": "ORLANDO – POR Fabiana Rocha – O presidente Donald Trump, em discurso ontem(12) à noite, afirmou que seu governo “ainda não está pensando” em uma ação militar contra Cuba, após relatos de que planos militares com o objetivo de depor os principais líderes cubanos poderiam ser autorizados já neste mês. Ao chegar em West Palm […]",
+   "data": "2026-12-13T14:50:32-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "UM DOS TRÊS ÚLTIMOS LÍDERES DA ESQUERDA LATINA ESTÁ INTERNADO NA UTI DE UM HOSPITAL DA NICARÁGUA À BEIRA DA MORTE",
+   "link": "https://petronoticias.com.br/um-dos-tres-ultimos-lideres-da-esquerda-latina-esta-internado-na-uti-de-um-hospital-da-nicaragua-a-beira-da-morte/",
+   "resumo_original": "Como está a velha a esquerda na América Latina. Vai cair, não de madura, mas de velhice. Ao lado dos cubanos, o mais radical sanguinário da região, é o coronel sandinista, líder do regime da Nicarágua, o ditador nicaraguense Daniel Ortega, de 81 anos, que está hospitalizado há vários dias e encontra-se em estado […]",
+   "data": "2026-12-13T12:38:40-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ARÁBIA SAUDITA DESTRÓI PRISÃO NO IÊMEM. TERRORISTAS HOUTHIS REAGEM E DESTROEM PARTE DE UM OLEODUTO SAUDITA",
+   "link": "https://petronoticias.com.br/a-arabia-saudita-destroi-prisao-no-iemem-terroristas-houthis-reagem-e-destroem-parte-de-um-oleoduto-saudita/",
+   "resumo_original": "Os terroristas Houthis, apoiados pelo Irã, reivindicaram as autorias dos cinco ataques lançados contra a Arábia Saudita, destruindo parte do porto de Jeddah e do oleoduto Leste-Oeste. Horas antes, os houthis culparam os sauditas por um ataque aéreo contra um centro de detenção que matou 55 pessoas, no Iêmem. Os houthis afirmaram que realizaram […]",
+   "data": "2026-12-13T12:10:05-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "PUBLICADO O EDITAL DA SEGUNDA EDIÇÃO DO PROGRAMA DE EMPREENDEDORISMO NAVE",
+   "link": "https://petronoticias.com.br/anp-publica-edital-da-segunda-edicao-do-programa-de-empreendedorismo-nave/",
+   "resumo_original": "A Agência Nacional do Petróleo (ANP) publicou o edital da segunda edição do NAVE-ANP, seu Programa de Empreendedorismo. O prazo para inscrições termina em 29 de janeiro de 2027. A iniciativa aproxima empresas do setor energético, startups e instituições científicas, tecnológicas e de inovação (ICTs), com o objetivo de transformar os recursos obrigatórios da Cláusula […]",
+   "data": "2026-12-13T11:00:15-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ANP LANÇA PLATAFORMA PARA EMISSÃO DE CERTIFICADOS DE ORIGEM DO BIOMETANO",
+   "link": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
+   "resumo_original": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de Garantia de Origem de Biometano (CGOB) e a execução dos procedimentos relacionados à certificação da origem do combustível. A ferramenta é voltada aos Agentes Certificadores de Origem (ACOs), emissores e escrituradores, […]",
+   "data": "2026-12-13T04:00:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Acesso dos EUA a terras raras da China melhora, mas licenças seguem como gargalo",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/acesso-dos-eua-a-terras-raras-da-china-melhora-mas-licenas-seguem-como-gargalo.ghtml",
+   "resumo_original": "O presidente dos Estados Unidos, Donald Trump, e o presidente da China, Xi Jinping, na Cúpula de Líderes da Cooperação Econômica Ásia-Pacífico (Apec)",
+   "data": "2026-12-14T01:45:39-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Analistas cortam preços-alvo da Petrobras após aumento dos investimentos previstos pela estatal",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/13/analistas-cortam-preos-alvo-da-petrobras-aps-aumento-dos-investimentos-previstos-pela-estatal.ghtml",
+   "resumo_original": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-13T08:33:07-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Magnata odiado na Venezuela busca glória no petróleo com Trump",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/13/magnata-odiado-na-venezuela-busca-gloria-no-petroleo-com-trump.ghtml",
+   "resumo_original": "Alejandro Betancourt, ao centro, em Caracas, em 2014",
+   "data": "2026-12-13T08:30:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Elas no setor elétrico: coalização de mulheres lança livro sobre desafios jurídicos desse mercado",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/elas-no-setor-eletrico-coalizacao-de-mulheres-lanca-livro-sobre-desafios-juridicos-desse-mercado.shtml",
+   "resumo_original": "A Editora Lumen Juris e a Comissão Especial de Energia do Conselho Federal da OAB (Ordem dos Advogados do Brasil) lançam, na próxima terça-feira (15), o livro \"Elas no Setor Elétrico: Contribuições Femininas ao Direito da Energia ? Volume I\". O lançamento será feito em um coquetel na Biblioteca do Senado Federal, em Brasília, a partir das 18h30. Leia mais (12/13/2026 - 09h00)",
+   "data": "2026-12-13T09:00:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Cade abre processo contra a Meta por restrições à oferta de serviços de IA no WhatsApp",
+   "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/13/cade-abre-processo-contra-a-meta-retricoes-a-oferta-de-servicos-de-ia-no-whatsapp.ghtml",
+   "resumo_original": "WhatsApp Business se tornou ferramenta útil para empresas, mas é um aplicativo praticamente monopolista",
+   "data": "2026-12-13T18:22:43-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Marcas dos Cariocas 2026: postos de combustível",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/13/marcas-dos-cariocas-2026-postos-de-combustivel.ghtml",
+   "resumo_original": "BR Petrobras vence na categoria Postos de combustível do Marcas dos Cariocas 2026",
+   "data": "2026-12-13T04:00:01-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Cade instaura processo contra a Meta por restrições à oferta de IA no WhatsApp",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0N3Zk1IQ2pLakNGVGROYzFJOFBJQ1NPclBHckpEWGtGRVpEbEZiQVR0T0M5ZXhwNG1DTXVvelBDaldBV2NtUFpCLTB2R2ZubmRIVDJpZDZrMlVWMlNNN2xnSGZiNGNOVE5VWlItb3lPYWZfckNZbnhhUUlEQy1fRmN0bDVGMlBWLS1DU09UY0d5ZEstaUFieklyMXFjTm9BTS1JYWJCekdCZVNfZmJzRWluTDFjQdIBuwFBVV95cUxObTNrclR0eVpvYzN3cnRZRDJFbmhoN0trWmYzdGlBbk9qRlJNVlRpOVlMWVJtNnFrcFU2MlVzVlcxOXdjWnBST1hCbnhFOXpnMWpqbFl3dndUX0o1VmUxQzAyLTZRbHROTDN6dENESkg3ZHhidmhiR2czSUNSclI2Qmp6aVdkZl9WLVFKazZBUGtlY05RdF9iSC1DYzRLNi15cndWQnJVVGRRYzkwdWZwelNwRHlLbzBpNGFR?oc=5",
+   "resumo_original": "Cade instaura processo contra a Meta por restrições à oferta de IA no WhatsApp Estadão",
+   "data": "2026-12-13T13:23:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlQ4ai1LemFxazFOaG4xSHFwWW4ycjd5QTFSSVc1N2lMV1JpYkZmUkFfZEVVQzZnbERVZlJMT1RuZlFDRFpVY1A3RDZYLURaTHE3d1doMFBSNGFzVVhaNXdFdmk1OEZ5TUJIOTkxSUpURzZ0ZTlvaDJsODlkejRhMG1LMy1GT3dCcEhvTGdiQXQ3R1VSaFNQTFJWZ1pSU3NjdWJ5V0tpN2x3dWQzSlFuSEZ5czd5RTZCUVEzWkN6YlBFc2RiMHEzZUZnQnJsUzJ2N1pCXw?oc=5",
+   "resumo_original": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA Estadão",
+   "data": "2026-12-13T02:03:42-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Médico agride mulher em condomínio após confusão envolvendo cachorros",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcFRGSGFHX3R6eXZZRkpkR0lJVElmQURZclBIcTZjT2hXa0tGRkFPNkoyYVFxRXNrenR3cnk0MFFnZGhHY01kQ2xERmxKSFNVTUpPVDRfbUREc1BJcVc3d0xieE9ELUIyVm9KeHh2bUd1SlVGWXY0UnpaT1p1b1h4TVRsbkkxUjAxM1Fqamo0OGU2WW96dzZjZHdJSGdNNldtcy1tNUsyd3pwYkxZUGpr?oc=5",
+   "resumo_original": "Médico agride mulher em condomínio após confusão envolvendo cachorros Estadão",
+   "data": "2026-12-13T21:51:53-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2I3eVlTdExIYTlhYTBVSmdsLXJCaC10cGFtYjBBQlF5ODQ1OFhpSGN6RUVvbjk0cHJzckJmZ2FkLTRWeU9WdE5JbDJpOWRJOTBnU2w2WFBac0QwTFB3dG1OZzBZUjJiOWZoY1AwMHFqdFBDYmZ3ZXNlQ1JIU21JMUdPUUxTRFphOVJxVjVoVEhiRkNKM1VaVWotWk55ekZpMklMUHdNX05TRmlZRGM3NElFUGpXTHpXZHNYQk9KMDhiT0RtTUhXS21FeF9HYl9SU2FJSmw0c3ZoUQ?oc=5",
+   "resumo_original": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp CNN Brasil",
+   "data": "2026-12-13T09:09:27-03:00"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "cabecalho": "Segunda-feira. 16 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   10,
+   12,
+   15
+  ],
+  "titulo": "Cade abre processo sobre acesso de assistentes de IA ao WhatsApp",
+  "texto": "A Superintendência-Geral do Cade instaurou na sexta (11/12) processo administrativo para apurar se uma grande empresa de tecnologia usa a posição dominante em aplicativos de mensagem para favorecer o próprio assistente de inteligência artificial. Os novos termos do WhatsApp Business passaram a vetar provedores cuja atividade principal é IA, enquanto o assistente da própria empresa segue disponível no aplicativo. Para o Cade, a restrição pode elevar o custo de aquisição de usuários e dificultar a expansão de concorrentes. A empresa diz que apresentará defesa; o caso segue para instrução e depois para o Tribunal. Na ANP, entrou no ar a plataforma de emissão dos certificados de origem do biometano."
+ },
+ "itens": [
+  {
+   "ids": [
+    10,
+    12,
+    15
+   ],
+   "titulo": "Cade abre processo contra big tech por restringir assistentes de IA de concorrentes no WhatsApp",
+   "resumo": "A Superintendência-Geral vê indícios de uso de posição dominante em apps de mensagem para favorecer o próprio assistente de IA, após mudança nos termos do WhatsApp Business que vetou provedores cuja atividade principal é IA. A investigação começou há um ano, por representações de dois assistentes concorrentes; a empresa diz que vai apresentar defesa."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "ANP lança plataforma para emitir Certificados de Garantia de Origem do Biometano (CGOB)",
+   "resumo": "O sistema atende agentes certificadores, emissores e escrituradores e dá rastreabilidade à venda do biometano e de seus atributos ambientais. O CGOB vem da Lei 14.993/2024; as metas individuais de descarbonização de produtores e importadores de gás serão cumpridas com a baixa desses certificados."
+  },
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "Perspectivas 2027: setor nuclear e conclusão de Angra 3",
+   "resumo": "Entrevista defende tratar a indústria nuclear como política de Estado, com estratégia de longo prazo, financiamento definido e continuidade entre governos."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "Livro 'Elas no Setor Elétrico' é lançado nesta terça (15) em Brasília",
+   "resumo": "Obra de 23 autoras, com apoio da Comissão Especial de Energia do Conselho Federal da OAB, trata de leilões de reserva de capacidade, curtailment, baterias e transição energética."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "Analistas cortam preços-alvo da estatal de petróleo após alta dos investimentos previstos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6
+   ],
+   "titulo": "Acesso dos EUA a terras raras da China melhora, mas licenças seguem como gargalo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "Empresário venezuelano busca espaço no petróleo do país",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3
+   ],
+   "titulo": "Ataque atinge parte de oleoduto saudita após ação no Iêmen",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4
+   ],
+   "titulo": "Edital da segunda edição do programa de empreendedorismo Nave",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    11
+   ],
+   "titulo": "Pesquisa de marcas no Rio: postos de combustível",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13
+   ],
+   "titulo": "Bolsas europeias recuam com juros, petróleo e IA",
+   "resumo": "Só a manchete está disponível."
+  }
+ ]
+}
