@@ -1,0 +1,395 @@
+{
+ "data": "2026-12-14",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 43,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 84,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 1,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O ANO DE 2027 SERÁ DECISIVO PARA A CONCLUSÃO DE ANGRA 3 E TAMBÉM FAZER O BRASIL DESLANCHAR NO SETOR NUCLEAR INTERNACIONAL",
+   "link": "https://petronoticias.com.br/291862-2/",
+   "resumo_original": "O setor nuclear volta a ser o tema do nosso projeto Perspectivas 2027 com defesas e argumentos que deveriam levar à sua expansão no país, por sua importância estratégica. Para isso, convidamos Leonam Guimarães, ex-presidente da Eletronuclear, Diretor Técnico da Abdan, além de ser uma espécie de conselheiro do Diretor-Geral da Agência Internacional de Energia […]",
+   "data": "2026-12-14T04:00:34-03:00",
+   "texto": "O setor nuclear volta a ser o tema do nosso projeto Perspectivas 2027 com defesas e argumentos que deveriam levar à sua expansão no país, por sua importância estratégica. Para isso, convidamos Leonam Guimarães ,   ex-presidente da Eletronuclear, Diretor Técnico da Abdan, além  de ser uma espécie de conselheiro  do Diretor-Geral da  Agência Internacional de Energia Atômica, Rafael Grossi, um amigo de longa data. Ele faz defesas contundentes do Programa Nuclear Brasileiro, fala sobre a necessidade de se terminar a Usina Angra 3  e sobre o desenvolvimento de outros programas, como o Reator Multipropósito. Leonam diz que o que  falta ao Brasil, “não é capacidade tecnológica, mas a transformação dessa capacidade em uma estratégia industrial consistente, com continuidade, escala e previsibilidade.” Ele vê como a principal recomendação seria tratar a indústria nuclear como uma política de Estado e não apenas como um conjunto de projetos isolados ou iniciativas subordinadas às prioridades de cada governo. “ O Brasil precisa estabelecer uma estratégia nuclear de longo\nPor enquanto, apenas duas usinas nucleares: Angra 1 e Angra 2\nprazo, com objetivos claros, prioridades definidas, fontes de financiamento identificadas e mecanismos de acompanhamento que assegurem continuidade entre diferentes administrações.”\nPara 2027, ele acredita que “ A indústria nuclear brasileira tem condições de crescer significativamente. Para isso, precisa deixar de ser uma indústria de potencialidades recorrentes e passar a ser uma indústria de realizações continuadas.” Vamos, então , saber as opiniões de Leonam, que vai começar o ano preocupado com o andamento de todos os projetos nucleares que o Brasil está determinado a resolver dentro das orientações sugeridas pela AIEA :\n– Como o setor atravessou o ano de 2026? Tudo saiu dentro do que estava sendo esperado?\n– olha, o ano de 2026 foi marcado por avanços importantes, mas também pela persistência de desafios estruturais para a indústria nuclear brasileira. O setor\nAngra 3, espera por uma decisão tardia, que atrasa o projeto da nossa maior usina nuclear\natravessou um período de crescente reconhecimento da importância estratégica da energia nuclear para a segurança energética, a descarbonização da economia, a soberania tecnológica e o desenvolvimento industrial. Entretanto, esse reconhecimento ainda não se traduziu, na velocidade necessária, em decisões de investimento e continuidade dos principais empreendimentos. O Brasil dispõe de uma base tecnológica e industrial construída ao longo de décadas, com competências relevantes em engenharia nuclear, ciclo do combustível, enriquecimento de urânio, construção de submarinos e aplicações nucleares na medicina, na indústria e na pesquisa. O desafio continua sendo transformar essas competências em uma cadeia produtiva mais integrada, competitiva e sustentável\nProjetos estruturantes, como Angra 3, o Reator Multipropósito Brasileiro e o Programa Nuclear da Marinha, evidenciam tanto o potencial quanto as dificuldades do setor. A necessidade de financiamento estável, previsibilidade regulatória, continuidade administrativa e preservação de competências especializadas permanece como condicionante fundamental de seu desenvolvimento. Portanto, não se pode afirmar que tudo tenha transcorrido conforme as expectativas. Houve avanços tecnológicos e institucionais, mas o ritmo de transformação do potencial nuclear brasileiro em resultados industriais e econômicos concretos continua aquém do desejável.\n– Como a Copa do Mundo, as eleições e as medidas políticas e governamentais impactaram o andamento dos negócios em 2026?\n– Os efeitos da Copa do Mundo sobre a indústria nuclear foram essencialmente indiretos e pouco relevantes. Já o processo eleitoral e as decisões governamentais tiveram importância significativamente maior, considerando que o setor depende de investimentos de longo prazo, políticas públicas consistentes e um ambiente regulatório previsível. Em um ano eleitoral, decisões estruturantes podem enfrentar maior dificuldade de encaminhamento, especialmente quando envolvem compromissos financeiros de grande magnitude e resultados que ultrapassam os mandatos governamentais. Para a indústria nuclear, cuja escala de planejamento se mede em décadas, essa descontinuidade representa um risco particularmente significativo. Por outro lado, a crescente preocupação com a segurança energética, a competitividade industrial, a transição para uma economia de baixo carbono e a autonomia tecnológica contribuiu para ampliar o espaço da energia nuclear no debate nacional.\nTambém merece destaque a discussão sobre o aproveitamento dos recursos minerais estratégicos, incluindo o urânio, e sobre a participação de empresas privadas em diferentes etapas da cadeia produtiva nuclear. A modernização do marco institucional pode abrir oportunidades relevantes, desde que acompanhada de regras claras, segurança jurídica e mecanismos adequados de fiscalização. O principal impacto sobre os negócios, portanto, não decorreu de eventos conjunturais, mas da capacidade — ou da dificuldade — de converter diretrizes políticas em decisões concretas, investimentos e encomendas industriais. – Quais seriam suas sugestões ao Congresso, ao governo e ao mercado para melhorar o ambiente de negócios?\n– A principal recomendação seria tratar a indústria nuclear como uma política de Estado, e não apenas como um conjunto de projetos isolados ou iniciativas subordinadas às prioridades de cada governo. O Brasil precisa estabelecer uma estratégia nuclear de longo prazo, com objetivos claros, prioridades definidas, fontes de financiamento identificadas e mecanismos de acompanhamento que assegurem continuidade entre diferentes administrações. Ao Congresso Nacional, caberia contribuir para a modernização e consolidação do marco legal, reduzindo ambiguidades e criando condições para maior participação do investimento privado, sem comprometer as responsabilidades constitucionais da União, a segurança nuclear e os compromissos internacionais do país.\nAo Poder Executivo, recomendaria maior coordenação entre os órgãos responsáveis pelas políticas energética, industrial, científica, tecnológica e de defesa. A fragmentação institucional frequentemente dificulta a execução de projetos que exigem integração de competências e recursos. Também considero fundamental aperfeiçoar a governança dos grandes empreendimentos, com decisões tempestivas, transparência, gestão profissional e mecanismos de financiamento compatíveis com seus longos ciclos de maturação.\nAo mercado, recomendaria uma postura mais ativa na identificação de oportunidades de investimento, desenvolvimento tecnológico e formação de parcerias industriais. A indústria nuclear não deve ser vista exclusivamente como um mercado de construção de grandes usinas. Ela envolve uma cadeia diversificada de bens e serviços de elevado conteúdo tecnológico, com aplicações em energia, saúde, defesa, pesquisa e processos industriais. O que falta ao Brasil não é capacidade tecnológica, mas a transformação dessa capacidade em uma estratégia industrial consistente, com continuidade, escala e previsibilidade. – Quais são as perspectivas de negócios do setor para 2027?\n– As perspectivas para 2027 são potencialmente positivas, embora condicionadas a decisões estratégicas que ainda precisam ser consolidadas. A crescente demanda por eletricidade confiável e de baixa emissão de carbono, associada à expansão dos centros de dados, à eletrificação de processos industriais e à necessidade de segurança energética, tende a ampliar o interesse pela geração nuclear. Nesse contexto, os pequenos reatores modulares, conhecidos como SMRs, representam uma oportunidade de médio e longo prazo. Suas possíveis aplicações em instalações industriais, refinarias, regiões isoladas e sistemas elétricos específicos poderão abrir novas frentes para empresas brasileiras de engenharia, fabricação, integração tecnológica e serviços especializados. Entretanto, sua viabilidade comercial dependerá da maturidade dos projetos, do licenciamento, da competitividade econômica e da existência de demanda efetiva.\nNo curto prazo, oportunidades mais concretas encontram-se na extensão da vida útil das usinas existentes, na modernização de instalações, no desenvolvimento do ciclo do combustível, na produção de radioisótopos e na continuidade dos programas nucleares estratégicos. O setor nuclear nacional reúne competências especializadas que podem contribuir para esses segmentos, tanto no atendimento às demandas do programa nuclear brasileiro quanto no desenvolvimento de novas oportunidades de serviços tecnológicos e engenharia. O cenário de 2027 dependerá, sobretudo, da capacidade de transformar oportunidades em projetos contratados, com financiamento assegurado e cronogramas exequíveis. A indústria nuclear brasileira tem condições de crescer significativamente. Para isso, precisa deixar de ser uma indústria de potencialidades recorrentes e passar a ser uma indústria de realizações continuadas.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O G-20 COMEÇA AMANHÃ EM MIAMI COM MUITOS TEMAS INTERNACIONAIS SENSÍVEIS. A LIBERTAÇÃO DA DITADURA CUBANA PELOS ESTADOS UNIDOS ESTÁ ENTRE ELES",
+   "link": "https://petronoticias.com.br/o-g-20-comeca-amanha-em-miami-com-muitos-temas-internacionais-sensiveis-a-libertacao-da-ditadura-cubana-pelos-estados-unidos-esta-entre-eles/",
+   "resumo_original": "ORLANDO – POR Fabiana Rocha – O presidente Donald Trump, em discurso ontem(12) à noite, afirmou que seu governo “ainda não está pensando” em uma ação militar contra Cuba, após relatos de que planos militares com o objetivo de depor os principais líderes cubanos poderiam ser autorizados já neste mês. Ao chegar em West Palm […]",
+   "data": "2026-12-13T14:50:32-03:00",
+   "texto": "ORLANDO – POR Fabiana Rocha – O presidente Donald Trump, em discurso ontem(12) à noite,  afirmou que seu governo “ ainda não está pensando” em uma ação militar contra Cuba, após relatos de que planos militares com o objetivo de depor os principais líderes cubanos poderiam ser autorizados já neste mês. Ao chegar em West Palm Beach, antes da cúpula do G20 em Doral, amanhã (14) repórteres perguntaram a Trump o quão perto ele estava de decidir sobre uma ação militar em Cuba. “Bem, ainda não estamos pensando nisso, mas Cuba está em sérios apuros . Provavelmente algo acontecerá com Cuba em um futuro não muito distante.” Trump disse que já identificou alguém que funcionará como Delcy Rodrigues na Venezuela: “ Sim, eu o identifiquei, mas não quero lhe dizer quem é.” Seus comentários surgiram um dia depois de a revista The Atlantic ter noticiado que Washington está avaliando maneiras de remover a liderança de Cuba.\nA revista noticiou que os planos para uma ação militar visando depor a alta cúpula do governo cubano aguardavam a aprovação de Trump e do secretário de Estado Marco Rubio. Três fontes disseram à revista que a autorização poderia ser concedida já neste mês, antes que os democratas assumam o controle do Congresso em janeiro. O governo ofereceu exílio na Turquia e pode também usar o Brasil, dependendo de conversas entre o ministro Mauro Vieira , das Relações Exteriores e o Secretário Marco Rubio . Pelo  menos três autoridades cubanas ( possivelmente a até seis) seriam beneficiadas.  Entre elas estão o presidente Miguel Díaz-Canel , o ex-presidente Raúl Castro e o neto de Castro, Raúl Guillermo Rodríguez Castro, conhecido como “El Cangrejo”.\nMiguel Diaz-Canel e Raul Castro, a manutenção da violência contra a população massacrada\nDrones de vigilância da Marinha dos EUA têm realizado longas missões ao redor de Cuba esta semana, mas atualmente não há sinais de um grande aumento da presença militar no Caribe. Díaz-Canel: ‘Nenhum agressor se renderá’ Horas antes, em Havana, Díaz-Canel encerrou o plenário de fim de ano do Partido Comunista com um discurso desafiador, prometendo que “nenhuma força nos derrotará”. Ele disse aos membros do Comitê Central do partido que “ as ameaças de agressão contra Cuba são reais e crescentes, e nunca as subestimamos ”. Díaz-Canel não abordou diretamente os planos militares descritos pela revista The Atlantic. Ele atacou o New York Times, dizendo que o jornal “ acabou de publicar um artigo desajeitado e mentiroso que demonstra sua falta de informação sobre Cuba e que trai a confiança de seus leitores. Diante dessa possibilidade, mantemos alta prioridade na preparação para a defesa, partindo do princípio de que nenhum agressor encontrará rendição nesta ilha e que o preço a pagar por isso será suficientemente alto ”, disse ele.\nEle afirmou que a “ retórica repetida de agressão militar” levou Cuba a ativar estruturas de guerra em tempos de paz, como parte de sua estratégia defensiva de “Guerra de todo o\npovo”. Ele disse que tem visitado as zonas de defesa semanalmente. “ Este país jamais será governado, dominado ou colocado sob a tutela de qualquer potência estrangeira ”, disse Díaz-Canel , sob aplausos. Ele também afirmou que o governo cubano não deseja um confronto com os Estados Unidos e permanece aberto ao diálogo, mas somente se for “respeitoso, sem pressão, em termos de igualdade e com absoluto respeito à nossa soberania e autodeterminação ”. Díaz-Canel classificou a acusação de assassinato contra Raúl Castro, divulgada em Miami em maio, referente ao abate do avião Brothers to the Rescue em 1996, como uma provocação “ sem fundamento legal”. Ele afirmou que a acusação foi “ claramente concebida como um pretexto para uma eventual intervenção militar ”. Ele se referiu à operação dos EUA na Venezuela em 3 de janeiro, que resultou na captura de Maduro e na morte de 32 cubanos. O líder cubano elogiou os mortos e disse que Washington havia se vangloriado de que o golpe “deixaria a Revolução Cubana sem qualquer chance de sobrevivência “. A maior parte do discurso tratou da crise econômica que se agravou depois que Cuba perdeu o petróleo venezuelano e os Estados Unidos impuseram o que Díaz-Canel chamou de “cerco energético”.\nEle afirmou que a crise levou a apagões prolongados e ao adiamento de mais de 100 mil cirurgias, 11 mil delas em crianças. Ele também disse que as taxas de sobrevivência entre pacientes com câncer caíram quase 20%. Ele atribuiu alguns dos problemas da ilha a falhas internas. “O bloqueio explica parte da dificuldade, mas não explica a ineficiência interna, e essa ineficiência tem, sim, pessoas responsáveis “, disse ele. “O ano que vem será tão difícil quanto este”, alertou ele. O governo Trump tem enviado sinais contraditórios nos últimos dias. Em sua coletiva de imprensa de fim de ano, na quarta-feira, Rubio afirmou que a transição para a democracia em Cuba “será um processo, não um evento isolado”. Ele se recusou a discutir o andamento das negociações, dizendo apenas que continua “esperançoso de que algo possa acontecer”. O diretor da CIA , John Ratcliffe, disse na semana passada que as pessoas que planejaram a operação para capturar Maduro estão agora “muito focadas no problema de Cuba”.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "UM DOS TRÊS ÚLTIMOS LÍDERES DA ESQUERDA LATINA ESTÁ INTERNADO NA UTI DE UM HOSPITAL DA NICARÁGUA À BEIRA DA MORTE",
+   "link": "https://petronoticias.com.br/um-dos-tres-ultimos-lideres-da-esquerda-latina-esta-internado-na-uti-de-um-hospital-da-nicaragua-a-beira-da-morte/",
+   "resumo_original": "Como está a velha a esquerda na América Latina. Vai cair, não de madura, mas de velhice. Ao lado dos cubanos, o mais radical sanguinário da região, é o coronel sandinista, líder do regime da Nicarágua, o ditador nicaraguense Daniel Ortega, de 81 anos, que está hospitalizado há vários dias e encontra-se em estado […]",
+   "data": "2026-12-13T12:38:40-03:00",
+   "texto": "Como está a velha a esquerda na América Latina. Vai cair, não de madura, mas de velhice. Ao lado dos cubanos, o mais radical sanguinário da região, é o coronel sandinista,   líder do regime da Nicarágua, o  ditador nicaraguense Daniel Ortega , de 81 anos, que  está hospitalizado há vários dias e encontra-se em estado grave. Segundo o Nicarágua Investiga , um veículo de notícias exilado, a  informação não foi confirmada pela imprensa oficial do país. Segundo uma fonte próxima a pessoas que trabalham para a família, citada pela plataforma de notícias, o estado de saúde de Ortega piorou e sua família teme que ele não sobreviva este ano. Os outros líderes esquerdistas da América do Sul e Caribe, são Raul Castro, Miguel Diaz-Canel e Lula . Todos também do quase finado Foro de São Paulo Apesar disso, sua esposa e co-presidente, Rosario Murillo, deu instruções para que tudo dentro do regime sandinista continue normalmente, presumivelmente para evitar suspeitas sobre a saúde de Ortega. Esta semana, o portal de notícias digitais Divergentes informou que o ditador permanece hospitalizado em uma unidade médica exclusiva do Hospital Militar de Ensino Alejandro Dávila Bolaños.\nAs publicações surgem um mês depois da aparição pública do ditador octogenário, após uma ausência de 66 dias, que pôs fim aos rumores sobre sua saúde. Esse foi o seu maior período de ausência da vista do público desde 2007, quando retornou ao poder e assumiu seu quarto mandato. Embora tenha reaparecido na quarta-feira passada (9), revelou também a deterioração de seu estado de saúde, como pôde ser visto nas imagens divulgadas pela mídia oficial nicaraguense e pelas redes sociais. O ditador movia-se lentamente; avançava com passos curtos, segurando a mão de Murillo. Mal sorriu e apenas bateu palmas algumas vezes quando os jovens ao seu redor cantaram “Las Mañanitas” para ele, por ocasião de seu aniversário, que seria comemorado dois dias depois. Segundo informações do El País e da Divergentes , o ditador sofreu recaídas e foi internado no Hospital Carlos Roberto Huembes no final de outubro. Também surgiram relatos não confirmados de que ele sofre de lúpus e problemas renais. Em meados de novembro, o jornalista exilado Miguel Mendoza relatou que vários funcionários do referido hospital, administrado pela polícia nicaraguense, haviam sido presos após vazamentos de informações sobre a saúde de Ortega.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ARÁBIA SAUDITA DESTRÓI PRISÃO NO IÊMEM. TERRORISTAS HOUTHIS REAGEM E DESTROEM PARTE DE UM OLEODUTO SAUDITA",
+   "link": "https://petronoticias.com.br/a-arabia-saudita-destroi-prisao-no-iemem-terroristas-houthis-reagem-e-destroem-parte-de-um-oleoduto-saudita/",
+   "resumo_original": "Os terroristas Houthis, apoiados pelo Irã, reivindicaram as autorias dos cinco ataques lançados contra a Arábia Saudita, destruindo parte do porto de Jeddah e do oleoduto Leste-Oeste. Horas antes, os houthis culparam os sauditas por um ataque aéreo contra um centro de detenção que matou 55 pessoas, no Iêmem. Os houthis afirmaram que realizaram […]",
+   "data": "2026-12-13T12:10:05-03:00",
+   "texto": "Os terroristas Houthis,  apoiados pelo Irã, reivindicaram  as autorias dos cinco ataques lançados contra a Arábia Saudita, destruindo parte do porto de Jeddah e do oleoduto Leste-Oeste.  Horas antes, os houthis culparam os sauditas por um ataque aéreo contra um centro de detenção que matou 55 pessoas, no Iêmem. Os houthis afirmaram que realizaram cinco operações contra alvos sauditas, incluindo o porto de Jeddah e uma estação de bombeamento no oleoduto leste-oeste do reino, de acordo com o porta-voz militar do grupo. Os houthis já reivindicaram ataques contra infraestrutura saudita em meio a uma escalada de ataques de retaliação. O oleoduto Leste-Oeste transporta petróleo bruto dos campos petrolíferos do leste da Arábia Saudita até o porto de Yanbu, no Mar Vermelho, contornando o Estreito de Ormuz. Os alegados ataques ocorreram horas depois de a agência de notícias Saba, controlada pelos houthis do Iêmen, ter informado que pelo menos 55 pessoas foram mortas e 27 ficaram feridas em ataques aéreos sauditas que, segundo a agência, tiveram como alvo um centro de detenção na cidade de Saada, no norte do país, no dia anterior. Seria um dos ataques mais mortais desde que a guerra no Iêmen, que opõe os houthis ao governo iemenita apoiado pela Arábia Saudita, foi reacendida neste verão, como consequência do conflito entre os EUA e o Irã.\nA agência Saba informou que o centro de detenção era administrado pelo serviço de segurança e inteligência. Imagens da Al Masirah TV, controlada pelos houthis, mostraram os destroços de um prédio destruído e uma vítima sendo retirada dos escombros e levada em uma maca. Homens retiraram outra vítima em uma maca, colocando-a no chão ao lado de outras duas. Em um comunicado, Abdulqader al-Mortada, chefe do Comitê de Assuntos Prisionais dos Houthis, afirmou que a instalação “ não era uma prisão secreta ou um local suspeito, mas sim um lugar conhecido por todos que abrigava dezenas de prisioneiros”. Desde a retomada da guerra, os houthis intensificaram os ataques com mísseis e drones contra a Arábia Saudita, disparando contra infraestruturas sauditas, instalações de energia e edifícios emblemáticos na capital, Riade. A Arábia Saudita, por sua vez, tem se envolvido em uma campanha aérea no Iêmen em apoio ao governo iemenita internacionalmente reconhecido, sediado em Aden. Os houthis, que tomaram a capital Sanaa em 2014, obtiveram ganhos territoriais significativos contra as forças do governo iemenita desde a retomada dos combates neste verão.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "PUBLICADO O EDITAL DA SEGUNDA EDIÇÃO DO PROGRAMA DE EMPREENDEDORISMO NAVE",
+   "link": "https://petronoticias.com.br/anp-publica-edital-da-segunda-edicao-do-programa-de-empreendedorismo-nave/",
+   "resumo_original": "A Agência Nacional do Petróleo (ANP) publicou o edital da segunda edição do NAVE-ANP, seu Programa de Empreendedorismo. O prazo para inscrições termina em 29 de janeiro de 2027. A iniciativa aproxima empresas do setor energético, startups e instituições científicas, tecnológicas e de inovação (ICTs), com o objetivo de transformar os recursos obrigatórios da Cláusula […]",
+   "data": "2026-12-13T11:00:15-03:00",
+   "texto": "A Agência Nacional do Petróleo (ANP) publicou o edital da segunda edição do NAVE-ANP, seu Programa de Empreendedorismo. O prazo para inscrições termina em 29 de janeiro de 2027. A iniciativa aproxima empresas do setor energético, startups e instituições científicas, tecnológicas e de inovação (ICTs), com o objetivo de transformar os recursos obrigatórios da Cláusula de Pesquisa, Desenvolvimento e Inovação (PD&I) dos contratos de exploração e produção de petróleo e gás em soluções tecnológicas.\nA nova edição traz mudanças voltadas ao aprimoramento da efetividade, da governança e do alcance dos investimentos. Entre as principais alterações está a classificação das startups de acordo com seus níveis de maturidade tecnológica.\nA segunda edição também reformulou o escopo temático do programa, com uma reorganização dos desafios tecnológicos apresentados ao mercado. Agora, são quatro macrotemas e 20 desafios, definidos a partir do Mapa Estratégico da ANP e das demandas identificadas junto às empresas participantes do Comitê Gestor.\nOutra novidade é a ampliação do prazo de execução dos projetos, que passa de 12 para 24 meses. O edital também admite uma prorrogação excepcional de até seis meses, desde que haja justificativa técnica e aprovação da entidade gestora. Nesse caso, não haverá aumento dos recursos inicialmente aprovados.\nO programa também passa a prever incentivos à participação de empresas de diferentes regiões do país. Até duas startups sediadas no Norte, duas no Nordeste e duas no Centro-Oeste poderão receber prioridade na classificação, desde que atendam aos critérios de elegibilidade, admissibilidade e desempenho mínimo estabelecidos no processo seletivo.\nAs principais novidades e regras do edital foram apresentadas em um webinar promovido pela agência na última sexta-feira. A gravação do encontro será disponibilizada posteriormente no canal da ANP no YouTube . O cronograma completo e as orientações para participação estão disponíveis no edital da segunda edição .\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ANP LANÇA PLATAFORMA PARA EMISSÃO DE CERTIFICADOS DE ORIGEM DO BIOMETANO",
+   "link": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
+   "resumo_original": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de Garantia de Origem de Biometano (CGOB) e a execução dos procedimentos relacionados à certificação da origem do combustível. A ferramenta é voltada aos Agentes Certificadores de Origem (ACOs), emissores e escrituradores, […]",
+   "data": "2026-12-13T04:00:14-03:00",
+   "texto": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de Garantia de Origem de Biometano (CGOB) e a execução dos procedimentos relacionados à certificação da origem do combustível. A ferramenta é voltada aos Agentes Certificadores de Origem (ACOs), emissores e escrituradores, que podem acessar o sistema por este link . A plataforma foi criada para garantir a rastreabilidade das operações de comercialização de biometano e de seus respectivos atributos ambientais.\nO Certificado de Garantia de Origem de Biometano (CGOB) foi instituído pela Lei nº 14.993/2024, no âmbito do Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano. O documento comprova os atributos ambientais do combustível e assegura sua rastreabilidade desde a produção até a comercialização, com base em certificação realizada por um Agente Certificador de Origem credenciado pela ANP.\nProdutores e importadores de biometano interessados em participar do programa deverão contratar um ACO para conduzir o processo de certificação da origem do combustível e viabilizar a emissão dos certificados.\nO Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de Incentivo ao Biometano busca estimular a pesquisa, a produção, a comercialização e o consumo de biometano e biogás na matriz energética brasileira, contribuindo para a redução das emissões no setor de gás natural.\nEntre seus principais mecanismos está a definição de metas nacionais anuais de descarbonização para o segmento. Cabe ao Conselho Nacional de Política Energética (CNPE) estabelecer esses objetivos, que são posteriormente convertidos pela ANP em metas individuais compulsórias para produtores e importadores de gás natural, de acordo com a participação de cada agente no mercado.\nO cumprimento das obrigações individuais será comprovado por meio da baixa dos CGOBs correspondentes.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Acesso dos EUA a terras raras da China melhora, mas licenças seguem como gargalo",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/acesso-dos-eua-a-terras-raras-da-china-melhora-mas-licenas-seguem-como-gargalo.ghtml",
+   "resumo_original": "O presidente dos Estados Unidos, Donald Trump, e o presidente da China, Xi Jinping, na Cúpula de Líderes da Cooperação Econômica Ásia-Pacífico (Apec)",
+   "data": "2026-12-14T01:45:39-03:00",
+   "texto": "O acesso dos Estados Unidos a terras raras e minerais críticos da China melhorou de forma modesta, mas os atrasos nas análises de licenças persistem um ano depois de Pequim prometer flexibilizar as restrições às exportações desses materiais, essenciais para a manufatura avançada.\nA conclusão é de uma pesquisa do Conselho de Negócios EUA-China (USCBC), grupo de lobby empresarial com sede em Washington. As aprovações de exportação de certas terras raras continuaram a melhorar desde fevereiro, quando o conselho consultou seus associados pela última vez.\nA China impôs em 2025 amplos controles à exportação de terras raras e de ímãs de alto desempenho que as utilizam, o que levou à paralisação dos embarques. As restrições foram depois suspensas até 10 de janeiro de 2027, como parte de uma trégua comercial com os EUA.\nNa pesquisa, feita entre outubro e novembro com 16 empresas que dependem de minerais críticos e ímãs chineses, 67% disseram que o acesso melhorou, e um quarto relatou que não houve mudança. Mas as decisões de licenciamento estão demorando mais: um quarto das empresas informou prazos médios de análise superiores a quatro meses, muito acima do prazo legal de 45 dias, segundo os resultados obtidos pelo \"Nikkei Asia\". Mais da metade dos entrevistados disse que o desembaraço aduaneiro também causou atrasos.\nA demora alimenta a incerteza das empresas americanas, que aguardam para saber se a trégua será deixada expirar e se os controles chineses voltarão a valer. \"Os atrasos nas licenças são fonte de incerteza, mas a maior preocupação é se a China fechará a torneira de vez, caso os dois lados continuem a elevar as tensões\", disse Kyle Sullivan, vice-presidente do USCBC. Segundo ele, é fundamental que a trégua seja estendida pelo restante do governo Trump, para que as empresas possam planejar.\nO USCBC afirmou que a pesquisa não indica tendências mais amplas, mas oferece uma visão da experiência de empresas americanas sujeitas às exigências chinesas de licenciamento de exportação de minerais críticos.\nO controle de Pequim sobre a cadeia de suprimentos de minerais críticos e ímãs de terras raras foi sua principal alavanca no impasse tarifário com os EUA no ano passado. Os presidentes dos dois países devem se reunir pela quarta vez este ano, à margem da cúpula do G20 em Miami, que começa nesta segunda-feira (14). Dias antes, Donald Trump disse a jornalistas que haveria uma extensão da trégua, pela qual Pequim concordou em afrouxar os controles sobre terras raras e Washington prometeu reduzir tarifas sobre produtos chineses e adiar novos controles à exportação de tecnologia. Pequim não disse se concorda com a extensão.\nSegundo as empresas ouvidas, os ímãs de terras raras continuam sendo os itens mais difíceis de obter, enquanto o acesso a alguns minerais críticos, como gálio e germânio, melhorou. Por outro lado, a análise de licenças para ímãs costuma ser mais curta que a de minerais críticos, que frequentemente enfrentam atrasos, o que \"sugere que produtos de etapas iniciais da cadeia podem despertar mais atenção por preocupações com desvio\".\nDesde fevereiro, mais empresas têm fornecedores que receberam licenças cobrindo vários embarques por um período prolongado, mas as licenças aprovadas no ano passado vencem no fim do ano, sem um processo claro de renovação.\nO USCBC consultou as 16 empresas antes da cúpula da Cooperação Econômica Ásia-Pacífico (Apec), na qual Trump e o presidente chinês, Xi Jinping, se reuniram pela terceira vez no ano.\nOs embarques chineses de terras raras e minerais críticos sujeitos a controles para os EUA aumentaram em setembro e outubro, na comparação com o mês anterior, segundo dados da alfândega chinesa, embora as exportações globais totais desses materiais continuem em mínimas históricas. O superávit comercial geral do país está a caminho de um recorde.\nEUA, Índia e Japão, principais destinos das terras raras chinesas, tiveram queda no volume de embarques da China entre janeiro e outubro de 2026, na comparação com o mesmo período de 2024, segundo análise do Silverado Policy Accelerator, centro de estudos geopolítico bipartidário. A entidade acrescentou que os EUA diversificaram suas fontes de ímãs de terras raras, mas as importações da China parecem migrar para ímãs menores, já que a quantidade aumentou enquanto o peso total diminuiu."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Analistas cortam preços-alvo da Petrobras após aumento dos investimentos previstos pela estatal",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/13/analistas-cortam-preos-alvo-da-petrobras-aps-aumento-dos-investimentos-previstos-pela-estatal.ghtml",
+   "resumo_original": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-13T08:33:07-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Magnata odiado na Venezuela busca glória no petróleo com Trump",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/13/magnata-odiado-na-venezuela-busca-gloria-no-petroleo-com-trump.ghtml",
+   "resumo_original": "Alejandro Betancourt, ao centro, em Caracas, em 2014",
+   "data": "2026-12-13T08:30:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Elas no setor elétrico: coalização de mulheres lança livro sobre desafios jurídicos desse mercado",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/elas-no-setor-eletrico-coalizacao-de-mulheres-lanca-livro-sobre-desafios-juridicos-desse-mercado.shtml",
+   "resumo_original": "A Editora Lumen Juris e a Comissão Especial de Energia do Conselho Federal da OAB (Ordem dos Advogados do Brasil) lançam, na próxima terça-feira (15), o livro \"Elas no Setor Elétrico: Contribuições Femininas ao Direito da Energia ? Volume I\". O lançamento será feito em um coquetel na Biblioteca do Senado Federal, em Brasília, a partir das 18h30. Leia mais (12/13/2026 - 09h00)",
+   "data": "2026-12-13T09:00:00-03:00",
+   "texto": "Editado por Stéfanie Rigamonti, espaço cobre os bastidores da economia e de negócios. Com Luana Franzão.\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nReceba no seu email as informações exclusivas da coluna Painel S.A.\nA Editora Lumen Juris e a Comissão Especial de Energia do Conselho Federal da OAB (Ordem dos Advogados do Brasil) lançam, na próxima terça-feira (15), o livro \"Elas no Setor Elétrico: Contribuições Femininas ao Direito da Energia – Volume I\". O lançamento será feito em um coquetel na Biblioteca do Senado Federal, em Brasília, a partir das 18h30.\nA obra coletiva tem o apoio institucional da OAB e é organizada pela advogada Fernanda de Paula, que é consultora da comissão de energia da ordem dos advogados e sócia fundadora de um escritório dedicado exclusivamente ao direito regulatório.\nEscrito exclusivamente por mulheres especialistas com atuação prática no setor elétrico , o livro analisa os desafios jurídicos e regulatórios desse mercado. No total, são 23 autoras. A proposta é ampliar a presença feminina nos espaços em que o setor é pensado e regulado.\nEntre os temas abordados no livro estão leilões de reserva de capacidade, curtailment (cortes compulsórios de geração devido ao excesso de oferta de energia no sistema), armazenamento de energia em baterias, transição energética, gargalos regulatórios e políticas públicas.\nAlém desse livro, a advogada Fernanda de Paula Forte também organizou a obra \"Mulheres na Mineração: Contribuições Femininas ao Direito Minerário\", lançada em 2025.\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Cade abre processo contra a Meta por restrições à oferta de serviços de IA no WhatsApp",
+   "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/13/cade-abre-processo-contra-a-meta-retricoes-a-oferta-de-servicos-de-ia-no-whatsapp.ghtml",
+   "resumo_original": "WhatsApp Business se tornou ferramenta útil para empresas, mas é um aplicativo praticamente monopolista",
+   "data": "2026-12-13T18:22:43-03:00",
+   "texto": "O Conselho Administrativo de Defesa Econômica (Cade) instaurou um processo administrativo contra o WhatsApp e o Facebook , redes sociais da Meta , para apurar possíveis infrações relacionadas a restrições impostas pela big tech à oferta de serviços de inteligência artificial (IA) de outras empresas por meio do WhatsApp.\nO procedimento foi aberto na sexta-feira, mas a investigação teve início há um ano, a partir de representações apresentadas pelas empresas responsáveis pelos assistentes de inteligência artificial Luzia e Zapia.\nApós uma alteração unilateral dos termos de uso da plataforma WhatsApp Business, os contratos passaram a proibir o uso da plataforma de conversas por provedores de IA que tivessem essa tecnologia como funcionalidade principal de seus serviços. Ao mesmo tempo, a Meta manteve a disponibilização de seu próprio assistente, o Meta AI, no aplicativo.\nSegundo a Superintendência-Geral do Cade, foram identificados indícios de que a Meta estaria utilizando sua posição dominante no mercado de apps de comunicação para favorecer sua atuação no mercado de assistentes de IA, \"mediante a restrição do acesso de concorrentes a um importante canal de distribuição de seus serviços\".\nEm comunicado, o órgão destacou que, embora existam outros canais de distribuição de serviços de IA, a ampla presença do WhatsApp no Brasil e sua integração aos hábitos de comunicação dos usuários \"conferem à plataforma características concorrenciais diferenciadas\". Segundo o Cade, \"tais práticas podem comprometer o processo competitivo e desestimular investimentos\".\niFood: Cade abre investigação por suspeita de venda casada e práticas contra concorrência\n\"A restrição de acesso a esse canal pode elevar os custos de aquisição de usuários, dificultar a expansão de concorrentes e limitar o desenvolvimento de modelos de negócio inovadores\", declarou o Cade.\nCaso sejam condenadas no Tribunal do Cade, as empresas estarão sujeitas às sanções, o que inclui multas e fim das práticas consideradas anticoncorrenciais.\nEm nota, a Meta afirmou que \"não há motivo para o Cade intervir na API do WhatsApp Business\", e que apresentará sua defesa.\n\"Existem muitas opções de IA e as pessoas podem usá-las por meio de lojas de aplicativos, sistemas operacionais, dispositivos, sites e parcerias do setor. Essa lógica presume incorretamente que a API do WhatsApp Business é um canal de distribuição essencial para esses chatbots\", diz nota da empresa.\nDe maneira preventiva, o órgão determinou que a Meta suspenda as restrições e assegure o restabelecimento das condições de acesso ao WhatsApp Business antes da alteração contratual. A decisão foi posteriormente confirmada, por unanimidade, pelo Tribunal do Cade.\nAlém disso, a Superintendência do órgão lavrou um auto de infração por descumprimento da medida preventiva, em razão da implementação de política de cobrança específica para provedores de IA, cujas condições econômicas, na avaliação do Cade, reproduziam \"efeitos exclusionários da proibição originalmente estabelecida\"."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Marcas dos Cariocas 2026: postos de combustível",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/13/marcas-dos-cariocas-2026-postos-de-combustivel.ghtml",
+   "resumo_original": "BR Petrobras vence na categoria Postos de combustível do Marcas dos Cariocas 2026",
+   "data": "2026-12-13T04:00:01-03:00",
+   "texto": "O uso de inteligência artificial (IA) para analisar o fluxo de veículos e pessoas nos postos e a maior oferta de combustíveis aditivados estão entre as iniciativas que ajudaram a BR Petrobras, operada pela Vibra, a conquistar a primeira colocação.\nRio de Janeiro: 'As marcas querem vestir a cidade', diz Luiz Oscar Niemeyer As favoritas: veja o ranking do Marcas dos Cariocas 2026\nA BR Petrobras tem 139 postos na cidade do Rio. No estado, são 442 unidades. Entre as iniciativas da empresa está o projeto Posto 360, que usa dados, visão computacional e IA para analisar o fluxo de veículos, o comportamento do consumidor e o desempenho das unidades.\n— Avançamos na ampliação de produtos aditivados e premium na rede, tornando esse portfólio disponível para mais consumidores. Na BR Mania (loja de conveniência), trabalhamos de forma integrada, com lançamentos de produtos de marca própria, levando ofertas e soluções aos clientes que abastecem — diz Mariana Santarém, vice-presidente de Marketing e Experiência do Cliente da Vibra.\nA rede Ipiranga ficou em segundo lugar. Júlio Sattamini, vice-presidente de Marketing e Desenvolvimento de Negócios da empresa, diz que o Rio é uma das praças prioritárias.\nEntre as iniciativas para fortalecer sua presença estão a ampliação da oferta de combustíveis aditivados Ipimax, a comercialização de lubrificantes Ipiranga nos postos, os serviços automotivos Jet Oil e a rede de lojas de conveniência AmPm. No estado, a empresa conta com 280 postos.\n— Estar entre as marcas mais lembradas pelos cariocas é motivo de orgulho. Seguimos investindo no Rio para fortalecer a rede de postos, tornar a operação mais eficiente e estar mais próximos do consumidor. A comunicação e as experiências fazem parte da aproximação, como o patrocínio do Rock in Rio — diz.\nNa terceira colocação, a Shell, marca licenciada pela Raízen, aposta em inovação e conveniência. Ela relançou os combustíveis V-Power Racing e V-Power Diesel, com tecnologias voltadas ao desempenho dos motores. Rodrigo Patuzzo, diretor de Marketing Integrado da Raízen, diz que estar entre as marcas mais lembradas é um reconhecimento e cita a expansão das lojas Shell Select e Shell Café:\n— Temos o Shell Box, app de pagamentos e fidelidade que completa dez anos, com pontos acumulados por abastecimento convertidos em benefícios."
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Cade instaura processo contra a Meta por restrições à oferta de IA no WhatsApp",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0N3Zk1IQ2pLakNGVGROYzFJOFBJQ1NPclBHckpEWGtGRVpEbEZiQVR0T0M5ZXhwNG1DTXVvelBDaldBV2NtUFpCLTB2R2ZubmRIVDJpZDZrMlVWMlNNN2xnSGZiNGNOVE5VWlItb3lPYWZfckNZbnhhUUlEQy1fRmN0bDVGMlBWLS1DU09UY0d5ZEstaUFieklyMXFjTm9BTS1JYWJCekdCZVNfZmJzRWluTDFjQdIBuwFBVV95cUxObTNrclR0eVpvYzN3cnRZRDJFbmhoN0trWmYzdGlBbk9qRlJNVlRpOVlMWVJtNnFrcFU2MlVzVlcxOXdjWnBST1hCbnhFOXpnMWpqbFl3dndUX0o1VmUxQzAyLTZRbHROTDN6dENESkg3ZHhidmhiR2czSUNSclI2Qmp6aVdkZl9WLVFKazZBUGtlY05RdF9iSC1DYzRLNi15cndWQnJVVGRRYzkwdWZwelNwRHlLbzBpNGFR?oc=5",
+   "resumo_original": "Cade instaura processo contra a Meta por restrições à oferta de IA no WhatsApp Estadão",
+   "data": "2026-12-13T13:23:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlQ4ai1LemFxazFOaG4xSHFwWW4ycjd5QTFSSVc1N2lMV1JpYkZmUkFfZEVVQzZnbERVZlJMT1RuZlFDRFpVY1A3RDZYLURaTHE3d1doMFBSNGFzVVhaNXdFdmk1OEZ5TUJIOTkxSUpURzZ0ZTlvaDJsODlkejRhMG1LMy1GT3dCcEhvTGdiQXQ3R1VSaFNQTFJWZ1pSU3NjdWJ5V0tpN2x3dWQzSlFuSEZ5czd5RTZCUVEzWkN6YlBFc2RiMHEzZUZnQnJsUzJ2N1pCXw?oc=5",
+   "resumo_original": "Bolsas europeias destoam de Wall Street e sofrem com pressão dos juros, petróleo e IA Estadão",
+   "data": "2026-12-13T02:03:42-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Médico agride mulher em condomínio após confusão envolvendo cachorros",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcFRGSGFHX3R6eXZZRkpkR0lJVElmQURZclBIcTZjT2hXa0tGRkFPNkoyYVFxRXNrenR3cnk0MFFnZGhHY01kQ2xERmxKSFNVTUpPVDRfbUREc1BJcVc3d0xieE9ELUIyVm9KeHh2bUd1SlVGWXY0UnpaT1p1b1h4TVRsbkkxUjAxM1Fqamo0OGU2WW96dzZjZHdJSGdNNldtcy1tNUsyd3pwYkxZUGpr?oc=5",
+   "resumo_original": "Médico agride mulher em condomínio após confusão envolvendo cachorros Estadão",
+   "data": "2026-12-13T21:51:53-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2I3eVlTdExIYTlhYTBVSmdsLXJCaC10cGFtYjBBQlF5ODQ1OFhpSGN6RUVvbjk0cHJzckJmZ2FkLTRWeU9WdE5JbDJpOWRJOTBnU2w2WFBac0QwTFB3dG1OZzBZUjJiOWZoY1AwMHFqdFBDYmZ3ZXNlQ1JIU21JMUdPUUxTRFphOVJxVjVoVEhiRkNKM1VaVWotWk55ekZpMklMUHdNX05TRmlZRGM3NElFUGpXTHpXZHNYQk9KMDhiT0RtTUhXS21FeF9HYl9SU2FJSmw0c3ZoUQ?oc=5",
+   "resumo_original": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp CNN Brasil",
+   "data": "2026-12-13T09:09:27-03:00"
+  }
+ ]
+}
