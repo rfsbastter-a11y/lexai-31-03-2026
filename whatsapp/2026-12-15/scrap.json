@@ -2438,5 +2438,828 @@
    "resumo_original": "Tanker carrying Russian diesel, redirected from US, to discharge in Brazil, port data shows Reuters",
    "data": "2026-12-14T17:18:54-03:00"
   }
- ]
+ ],
+ "selecao": {
+  "cabecalho": "Terça-feira. 213 matérias, com duplicadas agrupadas.",
+  "destaque": {
+   "ids": [
+    138,
+    32,
+    56
+   ],
+   "titulo": "ANEEL define regras dos medidores inteligentes e demanda bate recorde",
+   "texto": "A ANEEL publicou em 14/12 a Resolução Normativa nº 1.189, com os requisitos mínimos dos medidores inteligentes de residências e pequenos comércios: medição da energia consumida e injetada em ao menos quatro postos tarifários, dados a cada 15 minutos e acesso do consumidor em até 24 horas. A regra vale para novas compras e prepara a Tarifa Hora Certa. No mesmo dia, a demanda instantânea bateu recorde de 111.676,9 MW, 2,5% acima da máxima de 11/12. Na quarta (16), a ANEEL decide a tarifa de Itaipu para 2027, com voto pela redução, e a ANP se reúne para regulamentar o ProBioQAV. Em concorrência, o Cade aponta que a big tech manteve no Brasil a tarifa a provedores de IA que deixou de cobrar na Europa."
+  },
+  "itens": [
+   {
+    "ids": [
+     138
+    ],
+    "titulo": "ANEEL define requisitos mínimos dos medidores inteligentes na baixa tensão (REN 1.189)",
+    "resumo": "Publicada no DOU de 14/12, vale para novas compras: medição de energia consumida e injetada em ao menos quatro postos tarifários, memória de 37 dias em intervalos de 15 minutos, corte e religamento remotos, dados ao consumidor em até 24 horas, segurança cibernética, LGPD e interoperabilidade."
+   },
+   {
+    "ids": [
+     32
+    ],
+    "titulo": "Brasil bate novo recorde de demanda instantânea: 111.676,9 MW em 14/12",
+    "resumo": "Alta de 2,5% sobre a máxima de 11/12, segundo o ONS; o calor associado ao El Niño puxa a carga. O Nordeste também bateu recorde de carga média em 10/12."
+   },
+   {
+    "ids": [
+     56,
+     39,
+     106,
+     107,
+     132,
+     182
+    ],
+    "titulo": "Itaipu: ANEEL decide a tarifa de 2027 na quarta (16), com voto da relatora pela redução",
+    "resumo": "A Frente Nacional dos Consumidores de Energia pede ao governo que a tarifa caia de US$ 19,28 para até US$ 9 por kW/mês, corte de 53,4%."
+   },
+   {
+    "ids": [
+     42,
+     82,
+     119,
+     123,
+     136,
+     207
+    ],
+    "titulo": "Tarifa Hora Certa: repercussão da aprovação pela ANEEL",
+    "resumo": "Cobrança por horário com implantação gradual a partir de 2028 e condições diferenciadas para GD I até 2045; o setor solar comemora, mas o novo encargo da CDE preocupa para 2027."
+   },
+   {
+    "ids": [
+     31,
+     114,
+     131,
+     196
+    ],
+    "titulo": "Indústria pede ao Congresso a rejeição dos PLs das baterias (3.716/2026) e 5.017/2019",
+    "resumo": "Coalizão de 75 entidades divulgou carta aberta; a Abrace estima que o PL 5.017 pode elevar a conta de luz em 11%."
+   },
+   {
+    "ids": [
+     55,
+     71,
+     83
+    ],
+    "titulo": "PL das baterias: relator retira exigência de energia nova para data centers",
+    "resumo": "Novo parecer foi apresentado em 11/12; a exigência avança em outros países, mas divide o setor no Brasil."
+   },
+   {
+    "ids": [
+     62
+    ],
+    "titulo": "Associação de armazenamento pede regra de transição no PL das baterias para proteger leilões de R$ 20,4 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     37,
+     54
+    ],
+    "titulo": "Consórcio desiste de cautelar na ANEEL contra lance de R$ 1 no leilão de baterias",
+    "resumo": "O pedido buscava suspender os efeitos do lance de receita fixa de R$ 1 no leilão de 4/12."
+   },
+   {
+    "ids": [
+     117,
+     118,
+     88
+    ],
+    "titulo": "Baterias: maior vencedora do leilão mira Fundo Clima e BNB; fabricante chinesa estuda produção local",
+    "resumo": "Projeto de 540 MW busca financiamento; artigo avalia os leilões como passo na direção correta."
+   },
+   {
+    "ids": [
+     38
+    ],
+    "titulo": "ANEEL autoriza conexão de data center de 300 MW à Rede Básica em SP",
+    "resumo": "A demanda contratada começa em 1º de janeiro."
+   },
+   {
+    "ids": [
+     79
+    ],
+    "titulo": "Data centers enfrentam resistência diante de vácuo sobre licenciamento",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     84
+    ],
+    "titulo": "Maioria dos data centers no Texas não tem clientes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     34
+    ],
+    "titulo": "ANEEL valida R$ 4,75 bilhões em compensação financeira de hidrelétricas para MG abater dívida com a União",
+    "resumo": "Recebíveis da CFURH de 2026 a 2055."
+   },
+   {
+    "ids": [
+     35
+    ],
+    "titulo": "MME enquadra nove projetos de transmissão no Reidi",
+    "resumo": "Os reforços e melhorias ficam com suspensão de PIS/Cofins."
+   },
+   {
+    "ids": [
+     30
+    ],
+    "titulo": "ANEEL reconhece reembolso de custos de gás de térmica acionada fora da ordem de mérito",
+    "resumo": "Inclui transporte e margem de distribuição do gás."
+   },
+   {
+    "ids": [
+     36
+    ],
+    "titulo": "ANEEL aprova CVU de térmicas a gás; custo chega a R$ 3 mil/MWh com alta do gás",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     40
+    ],
+    "titulo": "Geradoras térmicas questionam resposta da demanda e baterias na ponta",
+    "resumo": "O PDE 2036 prevê 4 GW de resposta da demanda."
+   },
+   {
+    "ids": [
+     95
+    ],
+    "titulo": "Fornecimento de 1 GW em turbinas a gás para novos projetos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     28,
+     153
+    ],
+    "titulo": "Falta de gás pode custar até US$ 110 milhões a refinaria de alumina no Pará no 1º trimestre",
+    "resumo": "A empresa diz que não recebe o gás contratado desde agosto e compra no mercado spot."
+   },
+   {
+    "ids": [
+     41,
+     81,
+     104
+    ],
+    "titulo": "Preços futuros de energia caem até 13,5% na BBCE",
+    "resumo": "O contrato para janeiro de 2027 passou de R$ 117,37 para R$ 101,52/MWh."
+   },
+   {
+    "ids": [
+     92
+    ],
+    "titulo": "Bandeiras tarifárias devem ficar verdes de janeiro a outubro de 2027, aponta coluna",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     102,
+     111,
+     77,
+     87
+    ],
+    "titulo": "Reservatórios devem fechar dezembro acima de 50% em três regiões",
+    "resumo": "O Norte opera com 45,6%; o Cantareira chega a 67,8%."
+   },
+   {
+    "ids": [
+     86,
+     93,
+     91
+    ],
+    "titulo": "El Niño e eventos climáticos elevam custos e interrupções nas redes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     29
+    ],
+    "titulo": "Abertura do mercado livre e curtailment podem ampliar a judicialização no setor elétrico",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     121
+    ],
+    "titulo": "Fim de descontos tarifários muda as condições de entrada no mercado livre em 2027",
+    "resumo": "Avaliação de comercializadora para pequenas e médias empresas."
+   },
+   {
+    "ids": [
+     59
+    ],
+    "titulo": "Proposta da ANEEL sobre furtos de energia em áreas com grupos armados preocupa distribuidoras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     73,
+     101
+    ],
+    "titulo": "ANEEL negocia com o MME lista de diretores substitutos e abrirá dois escritórios regionais em 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     193
+    ],
+    "titulo": "Vídeo: reunião da ANEEL interrompida por falta de luz",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     43,
+     69,
+     80,
+     108
+    ],
+    "titulo": "Distribuidora mineira prevê investir R$ 40,5 bilhões entre 2027 e 2031",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     90,
+     169
+    ],
+    "titulo": "Transmissora estima R$ 5 bilhões em investimentos para a revisão tarifária de 2028",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     60,
+     76,
+     89,
+     96,
+     116,
+     122,
+     135,
+     145,
+     190,
+     205
+    ],
+    "titulo": "Petroleira francesa eleva de 34% para 49% a participação em geradora de renováveis brasileira",
+    "resumo": "Exercício de opção de compra de mais 15%; 300 MW renováveis são transferidos."
+   },
+   {
+    "ids": [
+     183
+    ],
+    "titulo": "Transmissora é questionada por atrasos após vencer lotes em leilão de transmissão",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     100
+    ],
+    "titulo": "Transmissora contesta relação de usina com mortandade de peixes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     61,
+     66,
+     75
+    ],
+    "titulo": "IA e IoT no monitoramento de barragens e usinas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     67,
+     78
+    ],
+    "titulo": "LED já é 43% da iluminação pública e gera economia de R$ 707 milhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     70
+    ],
+    "titulo": "Recarga de veículos elétricos pressiona condomínios a rever rateio de custos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     120
+    ],
+    "titulo": "Simulador gratuito de economia com energia solar e baterias",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     124,
+     125
+    ],
+    "titulo": "Solar: novas células e pacote de políticas da China",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     109
+    ],
+    "titulo": "Artigo: o investimento do consumidor que ainda não retornou",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     204
+    ],
+    "titulo": "Artigo: o desafio diário da operação do setor elétrico",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     148
+    ],
+    "titulo": "Perspectivas 2027: setor nuclear e Angra 3",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     141
+    ],
+    "titulo": "Usina nuclear flutuante será construída em estaleiro na Coreia do Sul",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     58,
+     74
+    ],
+    "titulo": "ANP faz reunião extraordinária na quarta (16) para regulamentar o ProBioQAV",
+    "resumo": "Em pauta, a resolução do Programa Nacional de Combustível Sustentável de Aviação."
+   },
+   {
+    "ids": [
+     137
+    ],
+    "titulo": "ANP fixa em R$ 7,31 a tarifa de uso da plataforma do certificado de biometano",
+    "resumo": "Valor pago ao Serpro pelo registro e movimentação do CGOB."
+   },
+   {
+    "ids": [
+     112
+    ],
+    "titulo": "ANP exige registro de plantas dispensadas de autorização",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     113
+    ],
+    "titulo": "2027 pode ser o ano da consolidação do mercado de gás",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     97
+    ],
+    "titulo": "Webinar apresenta mudanças na segunda edição do programa Nave da ANP",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     72,
+     98,
+     133,
+     146
+    ],
+    "titulo": "Estatal retoma produção em Albacora com plataformas revitalizadas",
+    "resumo": "Início de novo ciclo de revitalização de campos maduros na Bacia de Campos."
+   },
+   {
+    "ids": [
+     51
+    ],
+    "titulo": "Volta a perfuração em Sudoeste Urucu, na Bacia do Solimões, após 11 anos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     46
+    ],
+    "titulo": "Mulheres indígenas pedem consulta sobre perfuração na Foz do Amazonas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     45,
+     115,
+     139
+    ],
+    "titulo": "Venda de 20% do projeto Orca, no pré-sal, a petroleira do Kuwait é concluída",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     140
+    ],
+    "titulo": "Começa a quarta campanha de sísmica 3D na Bacia de Pelotas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     94,
+     105,
+     144
+    ],
+    "titulo": "Negócio submarino e de dutos flexíveis é vendido por US$ 3,5 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     134,
+     187
+    ],
+    "titulo": "BP vende ativos no Mar do Norte por até US$ 3,6 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     126
+    ],
+    "titulo": "Projeto de e-metanol no Maranhão disputa mercado europeu",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     128
+    ],
+    "titulo": "Preço do etanol sobe em 15 estados, segundo a ANP",
+    "resumo": "Semana de 6 a 12 de dezembro."
+   },
+   {
+    "ids": [
+     195
+    ],
+    "titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     181,
+     212
+    ],
+    "titulo": "Navio com diesel russo desviado dos EUA deve descarregar no Brasil",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     179
+    ],
+    "titulo": "Reino Unido flexibiliza regras de combustível sustentável de aviação",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     103
+    ],
+    "titulo": "Centro de biogás recebe credenciamento da Embrapii",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     127,
+     130,
+     200
+    ],
+    "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 5,1 milhões de bpd em 2027",
+    "resumo": "Também reduziu a previsão de demanda global em 2026; o PIB do G20 cresceu 1% no 3º trimestre."
+   },
+   {
+    "ids": [
+     129,
+     173,
+     194,
+     201
+    ],
+    "titulo": "Petróleo: preços sobem com tensões no Oriente Médio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     211
+    ],
+    "titulo": "Trinidad e Tobago abre pré-qualificação para retomar refinaria",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     110
+    ],
+    "titulo": "Empresa contrata serviços de petróleo na Venezuela",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     174,
+     27,
+     203
+    ],
+    "titulo": "Cade: big tech deixou de cobrar concorrentes de IA na Europa, mas mantém tarifa no Brasil",
+    "resumo": "Para a Superintendência-Geral, a diferença reforça indícios de descumprimento da medida preventiva que manda restabelecer o acesso de provedores independentes de IA ao aplicativo de mensagens."
+   },
+   {
+    "ids": [
+     9,
+     25
+    ],
+    "titulo": "Reino Unido e Israel também agem contra restrições a IAs rivais no WhatsApp",
+    "resumo": "Somam-se a UE, Brasil, Turquia e Comesa."
+   },
+   {
+    "ids": [
+     26,
+     202
+    ],
+    "titulo": "Cade aprova sem restrições a união de negócios de couro de dois frigoríficos",
+    "resumo": "A nova empresa terá 31 fábricas em 6 países."
+   },
+   {
+    "ids": [
+     170
+    ],
+    "titulo": "Fabricante de alimentos conclui compra de 80% de outra empresa do setor",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     188
+    ],
+    "titulo": "Artigo: o projeto de lei dos mercados digitais e a duração dos processos no Cade",
+    "resumo": "O PL 4.675/2025 está no Senado."
+   },
+   {
+    "ids": [
+     0
+    ],
+    "titulo": "Cade abre processo seletivo para a Assessoria de Comunicação",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     17,
+     23
+    ],
+    "titulo": "Reino Unido bloqueia fusão de £ 2 bilhões em banda larga",
+    "resumo": "A autoridade concorrencial viu risco de alta nos preços de atacado."
+   },
+   {
+    "ids": [
+     8
+    ],
+    "titulo": "Comissão Europeia aprova compra de empresa francesa de aluguel de apartamentos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     24
+    ],
+    "titulo": "França: nova fusão de emissoras de TV testa definição de mercado de publicidade",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     7,
+     19
+    ],
+    "titulo": "EUA: empresas de IA pedem rejeição de ação por suposto conluio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     2
+    ],
+    "titulo": "EUA: juíza mantém ação da Califórnia contra varejista online por fixação de preços",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     18
+    ],
+    "titulo": "EUA: distribuidoras de medicamentos são acusadas de fixar preços",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     3
+    ],
+    "titulo": "EUA: mantida acusação antitruste sobre remédio para Parkinson",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     1,
+     16,
+     22
+    ],
+    "titulo": "Ações contra buscador e publicidade digital nos EUA e no Reino Unido",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     15,
+     21
+    ],
+    "titulo": "Reino Unido: ação coletiva de £ 3,1 bilhões contra rede social por uso de dados",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     11,
+     20
+    ],
+    "titulo": "Ação antitruste contra a FIFA é extinta por citações falsas geradas por IA",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5
+    ],
+    "titulo": "EUA: empresa de IA defende uso de notícias como uso justo",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     4
+    ],
+    "titulo": "EUA: proposta de prazo para análise de licenças na FCC",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     172,
+     180
+    ],
+    "titulo": "Acionistas aprovam fusão de grupo de mídia com empresa de fusão nuclear",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     162
+    ],
+    "titulo": "ANM revoga suspensão da cobrança de royalties por 90 dias",
+    "resumo": "Votação unânime; a agência citou risco de prescrição e atraso nos repasses a estados e municípios."
+   },
+   {
+    "ids": [
+     158
+    ],
+    "titulo": "ANM lança sistema de análise remota da mineração por satélite",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     160
+    ],
+    "titulo": "AGU fecha acordo para a ANM recuperar R$ 11,3 milhões de CFEM",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     165
+    ],
+    "titulo": "MG e PA concentram 79% dos repasses estaduais de CFEM em novembro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     155,
+     206
+    ],
+    "titulo": "TCE-MG suspende análise de licenças de projetos de terras raras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     151
+    ],
+    "titulo": "Mato Grosso propõe taxa sobre minérios, inclusive na exportação",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     64,
+     197
+    ],
+    "titulo": "Comando do Conselho de Minerais Críticos passa ao MME",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     166
+    ],
+    "titulo": "Instituto da mineração cobra política para industrializar minerais críticos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     68
+    ],
+    "titulo": "Edital de R$ 60 milhões para minerais críticos e terras raras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     176
+    ],
+    "titulo": "Investimentos em cobre no Brasil devem chegar a US$ 8,6 bilhões até 2030",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     178,
+     184
+    ],
+    "titulo": "Mineradora anglo-australiana levanta capital para investir em cobre",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     154,
+     185
+    ],
+    "titulo": "Terras raras: escassez e mercado de ímãs",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     156
+    ],
+    "titulo": "Produção mundial de concentrado de cobre cresce 10% em dez anos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     52
+    ],
+    "titulo": "Justiça condena sete por mineração ilegal em MG",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     191
+    ],
+    "titulo": "Mineradora amplia controle sobre fornecedores ligados ao crime organizado",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     171,
+     177,
+     186,
+     189,
+     192,
+     199
+    ],
+    "titulo": "Bolsa cai ao menor patamar desde janeiro com queda de mineradora; dólar a R$ 5,77",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     149,
+     152,
+     150,
+     157,
+     161,
+     163,
+     164,
+     167,
+     168,
+     159
+    ],
+    "titulo": "Outras notícias da mineração: operação remota, biodiversidade, recompra de ações, calendário 2027, novo instituto e equipamentos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     210,
+     208
+    ],
+    "titulo": "Internacional: crise hídrica em mina no Chile e mineração andina",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     44,
+     48,
+     50,
+     53,
+     57,
+     47,
+     49
+    ],
+    "titulo": "Infraestrutura: integração sul-americana, transportes em 2027, saneamento, porto de Santos, licenciamento e água",
+    "resumo": "Só a manchete está disponível."
+   }
+  ]
+ }
 }
