@@ -1,0 +1,14 @@
+ANEEL define requisitos mínimos dos medidores inteligentes na baixa tensão
+
+A ANEEL publicou no Diário Oficial de 14/12 a Resolução Normativa nº 1.189, que estabelece os requisitos técnicos e operacionais mínimos dos sistemas de medição inteligente usados no faturamento de consumidores do grupo B, como residências e pequenos comércios.
+
+▪️ A norma vale para sistemas cuja aquisição ou contratação comece a partir da publicação; equipamentos já adquiridos não precisam ser trocados só para atendê-la.
+▪️ O medidor deve registrar energia e potência consumidas e injetadas na rede, com apuração em ao menos quatro postos tarifários programáveis e memória de 37 dias em intervalos de 15 minutos.
+▪️ Exige comunicação remota, detecção de interrupções, alarme antifraude e corte e religamento a distância.
+▪️ As distribuidoras devem disponibilizar ao consumidor, em até 24 horas após a coleta, os dados usados no faturamento e o registro das últimas 100 interrupções.
+▪️ A resolução traz diretrizes de segurança cibernética (REN nº 964/2021 e LGPD) e exige interoperabilidade entre fabricantes.
+
+Fonte: ANEEL, Resolução Normativa nº 1.189/2026, via eixos (14/12/2026).
+Vídeos: Mixkit (licença gratuita).
+
+#MarquesESerra #SetorElétrico #ANEEL #MedidoresInteligentes #Regulação
