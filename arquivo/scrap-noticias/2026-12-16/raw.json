@@ -1,0 +1,2067 @@
+{
+ "data": "2026-12-16",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 20,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 9,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 10,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 19,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 30,
+   "no_periodo": 15,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 69,
+   "no_periodo": 20,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 49,
+   "no_periodo": 23,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 20,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 10,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CADE",
+   "idioma": "pt",
+   "titulo": "Cade firma 118º Acordo de Leniência desde 2003",
+   "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-firma-118o-acordo-de-leniencia-desde-2003",
+   "resumo_original": "",
+   "data": "2026-12-15T12:00:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CADE",
+   "idioma": "pt",
+   "titulo": "Em encontro sobre concorrência em Portugal, Cade apresenta panorama da atuação da autarquia",
+   "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/em-encontro-sobre-concorrencia-em-portugal-cade-apresenta-panorama-da-atuacao-da-autarquia",
+   "resumo_original": "",
+   "data": "2026-12-15T12:00:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Epic Says Google Wants 'Friction' In Rival Store Downloads",
+   "link": "https://www.law360.com/competition/articles/2567463?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Google wants to make it too hard for people to download a functionality onto their phones that would allow them to more easily access rival app stores, Epic Games has told the California federal court that ordered the remedy as part of antitrust litigation that Epic won three years ago.",
+   "data": "2026-12-15T19:28:54-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Medtronic Faces Injunction After $382M Antitrust Loss",
+   "link": "https://www.law360.com/competition/articles/2567613?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "A California federal judge Tuesday said he would impose a permanent injunction against Medtronic after a jury found the medical device giant unlawfully used its monopoly power to crush competition in the market for a specialized electrosurgical instrument.",
+   "data": "2026-12-15T19:23:16-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Calif. Court Rejects Blue Cross 'Single Entity' Claims",
+   "link": "https://www.law360.com/competition/articles/2566736?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "A California state court has denied a bid for summary judgment from the Blue Cross Blue Shield network in an antitrust case alleging its units carve up the national market.",
+   "data": "2026-12-15T19:04:24-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Amazon Seeks Discovery Stay In FTC's Ad Pricing Suit",
+   "link": "https://www.law360.com/competition/articles/2566898?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Amazon urged a Washington federal judge to pause discovery in a lawsuit from the Federal Trade Commission and 22 states over advertising prices on the e-commerce platform, contending that no further discovery is needed for the court to rule on the company's dismissal motion.",
+   "data": "2026-12-15T18:59:47-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "College Sports Bill Clears Last-Minute House Push",
+   "link": "https://www.law360.com/competition/articles/2567364?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Congress's rally to regulate college sports and resolve some of the thorny legal issues bedeviling the NCAA advanced on Tuesday, as the U.S. House of Representatives passed a revised version of legislation passed in the Senate.",
+   "data": "2026-12-15T17:50:10-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "'Big 3' Drug Wholesalers Colluded To Grab Market, Suit Says",
+   "link": "https://www.law360.com/competition/articles/2567394?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The three companies that distribute roughly 98% of the country's pharmaceuticals have colluded to divide the wholesale market among themselves by leveraging their control over brand-name medications to hike prices and block competition, according to a lawsuit filed in New York federal court.",
+   "data": "2026-12-15T17:39:02-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "NJ Contractors Allege Public Agencies Enabled Bid Shopping",
+   "link": "https://www.law360.com/competition/articles/2567501?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "A trade association representing several hundred New Jersey construction companies has accused the Garden State and a half dozen local government entities of unlawfully allowing general contractors awarded prime contracts to use subcontractors other than the ones named in bids.",
+   "data": "2026-12-15T16:27:06-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Lupin Unit Agrees To $30M Price-Fixing Deal With State AGs",
+   "link": "https://www.law360.com/competition/articles/2566633?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Generic-drug maker Lupin Pharmaceuticals Inc. has agreed to pay $30 million to settle wide-ranging antitrust claims brought by nearly every U.S. attorney general, and most of the money will be earmarked for restitution to buyers who were allegedly overcharged.",
+   "data": "2026-12-15T15:44:35-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Ranchers, Restaurants Defend Price-Fix Classes At 8th Circ.",
+   "link": "https://www.law360.com/competition/articles/2567315?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Consumers, ranchers, restaurants and wholesalers are urging the Eighth Circuit not to let Cargill, JBS, Tyson and National Beef scrap the class certifications they won in sprawling beef price-fixing litigation, arguing that meatpacker assertions of uninjured class members are based on a mischaracterization.",
+   "data": "2026-12-15T15:08:09-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "FCC Staff Approves Rocket Lab's $8B Iridium Deal",
+   "link": "https://www.law360.com/competition/articles/2567528?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Federal Communications Commission staff have approved Rocket Lab's application to acquire satellite operator Iridium Communications in an $8 billion cash-and-stock deal.",
+   "data": "2026-12-15T14:55:12-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Apple Pushes High Court To Nix Contempt Order",
+   "link": "https://www.law360.com/competition/articles/2567011?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Apple told the U.S. Supreme Court that Epic Games is advocating for an overhaul of the court's civil contempt standard that requires a \"mind-reading exercise\" to determine if the goal or purpose of an order has been violated, in a case over Apple's app store policies.",
+   "data": "2026-12-15T14:50:53-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "The Top Copyright Decisions Of 2026",
+   "link": "https://www.law360.com/competition/articles/2564384?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The U.S. Supreme Court upended decades of copyright jurisprudence this year by narrowing contributory infringement liability, while the Third Circuit delivered the first federal appellate ruling on whether using copyrighted material to train artificial intelligence qualifies as fair use. Here is Law360's selection of the top copyright rulings of 2026.",
+   "data": "2026-12-15T14:34:49-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Patent Holder Drops Interactive IP Suit Against Lego",
+   "link": "https://www.law360.com/competition/articles/2567519?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "An Israeli patent holder has voluntarily dropped a suit against Lego accusing the Danish toymaker of infringing patents on motion-sensitive toys with wireless communication and corresponding lights and sounds.",
+   "data": "2026-12-15T14:16:45-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Judges On AI: A Framework For Hallucination Sanctions",
+   "link": "https://www.law360.com/competition/articles/2565125?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "New York Supreme Court Justice Linda Kevins lays out a step-by-step process for courts to determine appropriate sanctions when confronted with filings that contain hallucinations generated by artificial intelligence, discussing how to identify the problem, develop an adequate record, protect due process, evaluate professional responsibility and impose proportionate remedies.",
+   "data": "2026-12-15T13:47:56-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Banks Reach $408M Deal To Settle VRDO Rate-Rigging Suit",
+   "link": "https://www.law360.com/competition/articles/2567260?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Banks including Morgan Stanley, Bank of America and JPMorgan Chase & Co. have reached a $408 million settlement to end a class action by investors accusing them of rigging interest rates on municipal debt securities known as variable rate demand obligations.",
+   "data": "2026-12-15T13:43:58-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Calif. Warns Realtors Over 'Anticompetitive' Pirate Listings",
+   "link": "https://www.law360.com/competition/articles/2566944?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "California's Department of Real Estate warned real estate brokerages that they may be violating state law by steering home sellers to use anticompetitive pirate listing marketing strategies that serve the interests of the companies above those of their clients.",
+   "data": "2026-12-15T13:06:29-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "NFL Gets Support For 9th Circ. Sunday Ticket Case Rehearing",
+   "link": "https://www.law360.com/competition/articles/2567304?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Four amicus briefs have been filed supporting the National Football League's rehearing bid after the Ninth Circuit revived the verdict in an antitrust class action.",
+   "data": "2026-12-15T12:44:55-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Skydance Taps MoFo Antitrust Leader As Litigation Head",
+   "link": "https://www.law360.com/competition/articles/2566966?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Skydance has hired the global chair of Morrison Foerster LLP's antitrust law practice group and a former deputy assistant attorney general in the U.S. Department of Justice's Antitrust Division to serve as litigation head.",
+   "data": "2026-12-15T12:11:53-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Zillow Faces Another Antitrust Suit Over Realtor Referrals",
+   "link": "https://www.law360.com/competition/articles/2566906?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Property listing company Zillow Group Inc. and several of its subsidiaries have been hit with yet another proposed antitrust class action over referral programs for real estate agents and brokerages.",
+   "data": "2026-12-15T11:53:39-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Quinn Emanuel Elevates 15 In Largest Class Since 2022",
+   "link": "https://www.law360.com/competition/articles/2566653?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Quinn Emanuel Urquhart & Sullivan LLP has elected 15 lawyers to its partnership in its largest promotions round since 2022, with London matching the record set that year.",
+   "data": "2026-12-15T10:50:34-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "Banks pay $408m to settle municipal bond case",
+   "link": "https://globalcompetitionreview.com/gcr-usa/article/banks-pay-408m-settle-municipal-bond-case",
+   "resumo_original": "Eight major banks have agreed to pay $408 million to resolve a class action alleging they conspired to inflate interest rates for variable-rate municipal bonds.&nbsp;",
+   "data": "2026-12-15T20:39:57-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "Dance partners: The Tipline for 15 December 2026",
+   "link": "https://globalcompetitionreview.com/gcr-usa/article/dance-partners-the-tipline-15-december-2026",
+   "resumo_original": "Former Department of Justice colleagues Makan Delrahim and Alex Okuliar are back for the sequel. Skydance has hired Okuliar from Morrison & Foerster to lead its litigation programme. Also in Tipline, the merger of freight rivals CH Robinson Worldwide and RXO has secured an early termination.&nbsp;",
+   "data": "2026-12-15T18:44:21-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "Google class action faces scrutiny over potential conflict of interest",
+   "link": "https://globalcompetitionreview.com/article/google-class-action-faces-scrutiny-over-potential-conflict-of-interest",
+   "resumo_original": "The UK’s Competition Appeal Tribunal will consider potential conflicts of interest arising from a £3 billion class action against Google when deciding whether to certify the claim, after a rival claimant raised concerns about ties between the solicitors and insurer backing the lawsuit.&nbsp;",
+   "data": "2026-12-15T14:31:10-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "Dissenting view in Nexfibre/Netomnia merger block could impact potential appeal",
+   "link": "https://globalcompetitionreview.com/article/dissenting-view-in-nexfibrenetomnia-merger-block-could-impact-potential-appeal",
+   "resumo_original": "Nexfibre could rely on a first-of-its-kind dissenting opinion in a merger block by the UK’s Competition and Markets Authority as part of any potential appeal against the prohibition of its £2 billion tie-up with broadband rival Netomnia.&nbsp;",
+   "data": "2026-12-15T14:23:23-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "CAT denies Royal Mail’s bid to reverse opt-out certification in £878.5 million class action",
+   "link": "https://globalcompetitionreview.com/article/cat-denies-royal-mails-bid-reverse-opt-out-certification-in-ps8785-million-class-action",
+   "resumo_original": "Royal Mail has become the latest defendant to fail to convince the UK’s Competition Appeal Tribunal to decertify a class action based on the Supreme Court’s landmark&nbsp; Evans&nbsp; ruling .",
+   "data": "2026-12-15T14:19:18-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "French enforcer lacks resources to “actively” pursue DMA cases, Cœuré says",
+   "link": "https://globalcompetitionreview.com/article/french-enforcer-lacks-resources-actively-pursue-dma-cases-coeure-says",
+   "resumo_original": "France's Competition Authority is not deploying personnel to seek out potential infringements of the EU's Digital Markets Act, even while it cooperates effectively with the European Commission, according to Benoît Cœuré.",
+   "data": "2026-12-15T13:37:06-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "Cœuré: TV advertising market has shifted since failed TF1/M6 merger",
+   "link": "https://globalcompetitionreview.com/article/coeure-tv-advertising-market-has-shifted-failed-tf1m6-merger",
+   "resumo_original": "France’s television advertising market has evolved since a proposed tie-up between broadcasters TF1 and M6 fell apart amidst antitrust pushback, Benoît Cœuré has said ahead of the parties trying to merge once more.",
+   "data": "2026-12-15T13:28:09-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "On the cards: The Briefing for 15 December 2026",
+   "link": "https://globalcompetitionreview.com/article/the-cards-the-briefing-15-december-2026",
+   "resumo_original": "France’s Competition Authority may soon show its hand in an antitrust probe into Nvidia, after its lead investigator signalled that an update could be on the horizon. The agency first revealed it had raided the graphics card maker back in 2023. Also in The Briefing, a software company offers commitments in a landmark Dutch no-poach probe, and Korea’s competition watchdog proposes revisions to its ...",
+   "data": "2026-12-15T07:16:34-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Global Competition Review",
+   "idioma": "en",
+   "titulo": "Meta ordered to pay €275m fine for “opaque” ad partnership conditions",
+   "link": "https://globalcompetitionreview.com/article/meta-ordered-pay-eur275m-fine-opaque-ad-partnership-conditions",
+   "resumo_original": "France’s Competition Authority has hit Meta with a €275 million fine for abusing its dominant position in the market for online display advertising on social media.",
+   "data": "2026-12-15T06:59:30-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "J&F quer transformar autorização de usina de 57 MW em projeto de 1 GW",
+   "link": "https://megawhat.uol.com.br/noticias/jf-quer-transformar-autorizacao-de-usina-de-57-mw-em-projeto-de-1-gw/",
+   "resumo_original": "Termelétrica Mário Covas, conhecida como usina Cuiabá, cumpre contratos do PCS que a J&F comprou da EPP em 2021. O grupo J&F tenta reaproveitar a outorga de uma das termelétricas contratadas no Procedimento Competitivo Simplificado (PCS) de 2021, leilão emergencial realizado durante a crise hídrica, para viabilizar um novo projeto de geração a gás natural de 1 GW em Cuiabá, no Mato Grosso. A proposta, entretanto, recebeu parecer desfavorável da área técnica da Agência […] O post J&F quer transformar autorização de usina de 57 MW em projeto de 1 GW apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T18:34:55-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Ministro paraguaio vai a Brasília para reunião sobre tarifa de Itaipu",
+   "link": "https://megawhat.uol.com.br/economia-e-politica/ministro-paraguaio-vai-a-brasilia-para-reuniao-sobre-tarifa-de-itaipu/",
+   "resumo_original": "Entrada da usina de Itaipu O ministro das Relações Exteriores do Paraguai, Rubén Ramírez Lezcano, viaja nesta quarta-feira, 16 de dezembro, a Brasília para participar da reunião das Altas Partes de Itaipu. O encontro deverá tratar sobre a a tarifa da energia gerada pela usina sobre o Anexo C do Tratado. A reunião dá continuidade aos acordos firmados pelos presidentes […] O post Ministro paraguaio vai a Brasília para reunião sobre tarifa de Itaipu apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T17:36:44-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
+   "link": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/aneel-da-aval-para-ons-iniciar-cortes-automaticos-na-gd/",
+   "resumo_original": "Sala de Controle do ONS em Recife | Foto: Divulgação A área técnica da Agência Nacional de Energia Elétrica (Aneel) deu aval nesta terça-feira, 15 de dezembro, para que o Operador Nacional do Sistema Elétrico (ONS) avance com a implantação do mecanismo de corte automático de geração distribuída (GD), sem a necessidade de regulamentação específica prévia. O cronograma original do ONS previa a disponibilização dos […] O post Aneel dá aval para ONS iniciar cortes automáticos na GD apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T16:37:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Terminal da Arxen arrendado à J&F recebe autorização para exportar GNL",
+   "link": "https://megawhat.uol.com.br/oleo-e-gas/terminal-da-arxen-arrendado-a-jf-recebe-autorizacao-para-exportar-gnl/",
+   "resumo_original": "Terminal Gás Sul (TGS) A Arxen (antiga operação brasileira da New Fortress Energy) recebeu da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) autorização para exportar até 15 milhões de m³ de gás natural liquefeito (GNL) pelo Terminal Gás Sul (TGS), localizado em São Francisco do Sul, em Santa Catarina. O TGS pertence à própria Arxen e está […] O post Terminal da Arxen arrendado à J&F recebe autorização para exportar GNL apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T16:29:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Danilo Forte altera PL das baterias novamente e recua em curtailment e adicionalidade",
+   "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/danilo-forte-altera-pl-das-baterias-novamente-e-recua-em-curtailment-e-adicionalidade/",
+   "resumo_original": "Deputado federal Danilo Forte (PP-CE) O deputado federal Danilo Forte (PP-CE) apresentou dois novos substitutivos ao projeto de lei (PL) 3.716/2026, do qual é relator. O texto original do PL, de autoria do deputado Arnaldo Jardim (Cidadania – SP), se limitava a alterar o custeio das baterias contratadas como reserva de capacidade, mas Forte vem propondo mudanças para geradores renováveis […] O post Danilo Forte altera PL das baterias novamente e recua em curtailment e adicionalidade apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T14:39:16-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Consumo do Paraguai reduz PLD mínimo a R$ 46,32/MWh em 2027",
+   "link": "https://megawhat.uol.com.br/geracao/consumo-do-paraguai-reduz-pld-minimo-a-r-4632-mwh-em-2027/",
+   "resumo_original": "Conta de luz / Crédito: Marcus Santos (USP) A Agência Nacional de Energia Elétrica (Aneel) reduziu em 19,2%, de R$ 57,31/MWh para R$ 46,32/MWh, o limite mínimo do Preço de Liquidação das Diferenças (PLD) para 2027, principalmente em função da perspectiva de redução da cessão de energia da hidrelétrica de Itaipu pelo Paraguai ao Brasil. Os limites máximos foram reajustados em 4,82%, pelo […] O post Consumo do Paraguai reduz PLD mínimo a R$ 46,32/MWh em 2027 apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T11:54:50-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Brasil mais que dobra gastos com importação de energia para atender à ponta em novembro",
+   "link": "https://megawhat.uol.com.br/mercado-energetico/consumo/brasil-mais-que-dobra-gastos-com-importacao-de-energia-para-atender-a-ponta-em-novembro/",
+   "resumo_original": "Consumo de energia na indústria / Pixabay Gastos com importação de energia da Argentina e do Uruguai aumentaram 117% em novembro, enquanto custo da geração térmica subiu 13%, para R$ 1,6 bilhão O post Brasil mais que dobra gastos com importação de energia para atender à ponta em novembro apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T11:43:09-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Certificação do biometano entra em operação e pode movimentar R$ 4 bi por ano",
+   "link": "https://megawhat.uol.com.br/oleo-e-gas/biometano/certificacao-do-biometano-entra-em-operacao-e-pode-movimentar-r-4-bi-por-ano/",
+   "resumo_original": "Planta de biometano da Gás Verde em Seropédica, no Rio de Janeiro | Crédito: Gás Verde Dois anos após a promulgação da lei do Combustível do Futuro (lei nº 14.993/2024), começou a operar, na última quinta-feira, 20 de dezembro, a Plataforma CGOB, que dará lastro às emissões de Certificados de Garantia de Origem do Biometano (CGOBs). A Plataforma CGOB foi desenvolvida pelo Serviço Federal de Processamento de Dados (Serpro) a partir […] O post Certificação do biometano entra em operação e pode movimentar R$ 4 bi por ano apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T10:10:12-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Como energia solar e baterias transformaram uma comunidade isolada na Amazônia",
+   "link": "https://megawhat.uol.com.br/videos/como-energia-solar-e-baterias-transformaram-uma-comunidade-isolada-na-amazonia/",
+   "resumo_original": "MegaWhat Visita a Vila Restauração, no Acre *Conteúdo oferecido pela Energisa O acesso à energia elétrica durante 24 horas por dia transformou a rotina dos moradores da Vila Restauração, comunidade isolada no município de Marechal Thaumaturgo, no Acre. Antes atendida por apenas três horas diárias de eletricidade, a vila passou a contar, em 2021, com uma microrrede instalada pela Energisa, que combina […] O post Como energia solar e baterias transformaram uma comunidade isolada na Amazônia apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T09:30:40-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Mercado livre mira migração em massa, mas pode frustrar economia na conta – Edição do dia",
+   "link": "https://megawhat.uol.com.br/megaexpresso/mercado-livre-mira-migracao-em-massa-mas-pode-frustrar-economia-na-conta-edicao-do-dia/",
+   "resumo_original": "Imagem-Arek-Socha-Pixabay- Confira as notícias mais relevantes veiculadas na imprensa no MegaExpresso, nosso clipping diário disponível para assinantes. O post Mercado livre mira migração em massa, mas pode frustrar economia na conta – Edição do dia apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T09:10:41-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "TotalEnergies eleva fatia na Casa dos Ventos a 49% de olho em data centers",
+   "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/totalenergies-eleva-fatia-na-casa-dos-ventos-a-49-de-olho-em-data-centers/",
+   "resumo_original": "TotalEnergies. Foto: Divulgação A francesa TotalEnergies anunciou, nesta segunda-feira, 14 de dezembro, que exerceu a opção de compra de uma participação adicional de 15% na Casa dos Ventos, ampliando sua fatia na companhia brasileira de 34% para 49%. Os 51% restantes permanecem com o FIP Salus, veículo de investimentos de Mário Araripe, fundador da Casa dos Ventos. Como […] O post TotalEnergies eleva fatia na Casa dos Ventos a 49% de olho em data centers apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T08:33:15-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "MegaWhat",
+   "idioma": "pt",
+   "titulo": "Bolognesi negocia acordo para viabilizar novo leilão do GSF",
+   "link": "https://megawhat.uol.com.br/economia-e-politica/bolognesi-negocia-acordo-para-viabilizar-novo-leilao-do-gsf/",
+   "resumo_original": "Depois de optar por não participar do leilão de passivos do risco hidrológico (GSF, na sigla em inglês) realizado em agosto de 2025, o grupo Bolognesi tenta chegar a um acordo com a União e a Agência Nacional de Energia Elétrica (Aneel) para viabilizar uma nova edição do certame e equacionar uma dívida de R$ […] O post Bolognesi negocia acordo para viabilizar novo leilão do GSF apareceu primeiro em MegaWhat .",
+   "data": "2026-12-15T07:58:24-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "ONS registra recorde de demanda instantânea de energia de 112,2 GW",
+   "link": "https://agenciainfra.com/blog/ons-registra-recorde-de-demanda-instantanea-de-energia-de-1122-gw/?utm_source=rss&utm_medium=rss&utm_campaign=ons-registra-recorde-de-demanda-instantanea-de-energia-de-1122-gw",
+   "resumo_original": "da Agência iNFRA O ONS (Operador Nacional do Sistema Elétrico) registrou, na segunda-feira (14), um novo recorde histórico de demanda máxima instantânea no SIN (Sistema Interligado Nacional). A carga atingiu 112.186 MW (megawatts) às 14h, impulsionada pelas altas temperaturas observadas em diversas regiões do país. A marca supera o recorde anterior, registrado em 2 de […] O post ONS registra recorde de demanda instantânea de energia de 112,2 GW apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T20:29:53-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "CNT estima impacto de até R$ 13,1 bi com escala 5×2 no transporte",
+   "link": "https://agenciainfra.com/blog/cnt-estima-impacto-de-ate-r-131-bi-com-escala-5x2-no-transporte/?utm_source=rss&utm_medium=rss&utm_campaign=cnt-estima-impacto-de-ate-r-131-bi-com-escala-5x2-no-transporte",
+   "resumo_original": "da Agência iNFRA A CNT (Confederação Nacional do Transporte) estima que a implementação da escala 5×2 poderá gerar custos adicionais de R$ 10,6 bilhões a R$ 13,1 bilhões anuais em nove segmentos do setor de transporte sujeitos a contratos de outorga pública. Apenas no transporte por ônibus, o impacto projetado varia de R$ 6,1 bilhões […] O post CNT estima impacto de até R$ 13,1 bi com escala 5×2 no transporte apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T20:15:46-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Nova tarifa de Itaipu reduz PLD e pode baixar conta de luz em até 2,4%",
+   "link": "https://agenciainfra.com/blog/nova-tarifa-de-itaipu-reduz-pld-e-pode-baixar-conta-de-luz-em-ate-24/?utm_source=rss&utm_medium=rss&utm_campaign=nova-tarifa-de-itaipu-reduz-pld-e-pode-baixar-conta-de-luz-em-ate-24",
+   "resumo_original": "Geraldo Campos Jr., da Agência iNFRA A redução da tarifa de Itaipu em 27,7% em 2027, que será analisada nesta quarta-feira (16) pela ANEEL (Agência Nacional de Energia Elétrica), provocará queda nas contas de luz para consumidores regulados e livres. A proposta na mesa é reduzir temporariamente a tarifa dos atuais US$ 17,66 por kW/mês […] O post Nova tarifa de Itaipu reduz PLD e pode baixar conta de luz em até 2,4% apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T19:08:53-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "ATP lança plataforma sobre efeitos da lei do licenciamento no setor",
+   "link": "https://agenciainfra.com/blog/atp-lanca-plataforma-sobre-efeitos-da-lei-do-licenciamento-no-setor/?utm_source=rss&utm_medium=rss&utm_campaign=atp-lanca-plataforma-sobre-efeitos-da-lei-do-licenciamento-no-setor",
+   "resumo_original": "Vinicius Werneck, da Agência iNFRA A ATP (Associação de Terminais Portuários Privados) lançou nesta terça-feira (15), em Brasília, o Radar Ambiental Portuário, plataforma que reúne informações sobre a Lei Geral do Licenciamento Ambiental e seus efeitos para o setor. O diretor-presidente da entidade, Murillo Barbosa, defendeu que as empresas sigam a legislação, tendo em vista […] O post ATP lança plataforma sobre efeitos da lei do licenciamento no setor apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T18:59:19-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Tarcísio amplia intervenções em concessões de transportes de São Paulo",
+   "link": "https://agenciainfra.com/blog/tarcisio-amplia-intervencoes-em-concessoes-de-transportes-de-sao-paulo/?utm_source=rss&utm_medium=rss&utm_campaign=tarcisio-amplia-intervencoes-em-concessoes-de-transportes-de-sao-paulo",
+   "resumo_original": "da Agência iNFRA O governador de São Paulo, Tarcísio de Freitas (Republicanos), anunciou nesta terça-feira (15) uma intervenção na concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos, operadas pela ViaMobilidade, controlada pela Motiva. A medida, informada pelo governo como determinada pela recorrência de falhas operacionais, prevê o afastamento da atual administração executiva da concessionária […] O post Tarcísio amplia intervenções em concessões de transportes de São Paulo apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T18:45:53-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Comissão reprova ideia de visor nas bombas de combustível",
+   "link": "https://agenciainfra.com/blog/comissao-reprova-ideia-de-visor-nas-bombas-de-combustivel/?utm_source=rss&utm_medium=rss&utm_campaign=comissao-reprova-ideia-de-visor-nas-bombas-de-combustivel",
+   "resumo_original": "Ana Luísa Egues e Gabriel Vasconcelos, da Agência iNFRA A CICS (Comissão de Indústria, Comércio e Serviços) da Câmara dos Deputados rejeitou o PL (Projeto de Lei) 2.578/2026, que exige que o fluxo de combustível seja visível e transparente para o motorista durante o abastecimento. O parecer do relator, deputado Julio Lopes (PP-RJ), foi aprovado […] O post Comissão reprova ideia de visor nas bombas de combustível apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T17:59:09-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Gás em data centers seria complementar visando confiabilidade, dizem agentes",
+   "link": "https://agenciainfra.com/blog/gas-em-data-centers-seria-complementar-visando-confiabilidade-dizem-agentes/?utm_source=rss&utm_medium=rss&utm_campaign=gas-em-data-centers-seria-complementar-visando-confiabilidade-dizem-agentes",
+   "resumo_original": "Geraldo Campos Jr., da Agência iNFRA O gás natural pode ser uma fonte de suprimento complementar de energia para data centers, atuando em parceria com as usinas renováveis, afirmaram agentes de gás à Agência iNFRA. O entendimento de associações e empresas do segmento é que, dentro desse perfil de fornecimento, o insumo seria, sim, competitivo […] O post Gás em data centers seria complementar visando confiabilidade, dizem agentes apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T17:40:14-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Petrobras: Campo de Búzios chega a 1,3 milhão de barris por dia",
+   "link": "https://agenciainfra.com/blog/petrobras-campo-de-buzios-chega-a-13-milhao-de-barris-por-dia/?utm_source=rss&utm_medium=rss&utm_campaign=petrobras-campo-de-buzios-chega-a-13-milhao-de-barris-por-dia",
+   "resumo_original": "Gabriel Vasconcelos, da Agência iNFRA O campo de Búzios, no pré-sal da Bacia de Santos, superou a produção de 1,3 milhão de barris por dia de óleo nesta segunda-feira (14). O recorde foi viabilizado depois que a plataforma P-78 atingiu a marca de 212 mil barris de petróleo por dia, acima da capacidade nominal da […] O post Petrobras: Campo de Búzios chega a 1,3 milhão de barris por dia apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T16:10:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Pedágio Digital prevê alcançar 80% dos pórticos de free flow em 2026",
+   "link": "https://agenciainfra.com/blog/pedagio-digital-preve-alcancar-80-dos-porticos-de-free-flow-em-2026/?utm_source=rss&utm_medium=rss&utm_campaign=pedagio-digital-preve-alcancar-80-dos-porticos-de-free-flow-em-2026",
+   "resumo_original": "da Agência iNFRA A Pedágio Digital, plataforma de consulta e pagamento de tarifas de pedágio eletrônico criada a partir de uma joint venture entre a Motiva e a EcoRodovias, projeta alcançar 80% dos pórticos de free flow em operação no Brasil até o fim de 2026. Em seu primeiro ano de funcionamento, a plataforma quadruplicou […] O post Pedágio Digital prevê alcançar 80% dos pórticos de free flow em 2026 apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T16:01:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "ANAC e órgãos federais firmam acordo para ampliar conectividade aérea",
+   "link": "https://agenciainfra.com/blog/anac-e-orgaos-federais-firmam-acordo-para-ampliar-conectividade-aerea/?utm_source=rss&utm_medium=rss&utm_campaign=anac-e-orgaos-federais-firmam-acordo-para-ampliar-conectividade-aerea",
+   "resumo_original": "da Agência iNFRA A ANAC (Agência Nacional de Aviação Civil) e outras quatro instituições federais firmaram, na sexta-feira (11), um ACT (Acordo de Cooperação Técnica) para a implementação da Agenda Conectar, voltada à ampliação da conectividade aérea, à redução dos custos operacionais e ao aumento da oferta de voos no país. O acordo estabelece um […] O post ANAC e órgãos federais firmam acordo para ampliar conectividade aérea apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T15:46:43-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Ipiranga pede Logum independente sob Petrobras",
+   "link": "https://agenciainfra.com/blog/ipiranga-pede-logum-independente-sob-petrobras/?utm_source=rss&utm_medium=rss&utm_campaign=ipiranga-pede-logum-independente-sob-petrobras",
+   "resumo_original": "Ana Luísa Egues, da Agência iNFRA A distribuidora de combustíveis Ipiranga defende a independência da empresa de dutos de etanol Logum mesmo sob o controle unitário da Petrobras. No documento, enviado ao Cade (Conselho Administrativo de Defesa Econômica) na segunda-feira (14), a Ipiranga não questiona a aprovação da compra pelo Conselho, mas afirma que as […] O post Ipiranga pede Logum independente sob Petrobras apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T15:14:01-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Movimentação de contêineres na cabotagem cresce 3% no 3º trimestre",
+   "link": "https://agenciainfra.com/blog/movimentacao-de-conteineres-na-cabotagem-cresce-3-no-3o-trimestre/?utm_source=rss&utm_medium=rss&utm_campaign=movimentacao-de-conteineres-na-cabotagem-cresce-3-no-3o-trimestre",
+   "resumo_original": "da Agência iNFRA A movimentação de contêineres na cabotagem brasileira alcançou 480,6 mil TEUs (unidade equivalente a um contêiner de 20 pés) no terceiro trimestre de 2026, crescimento de 3% em relação ao mesmo período de 2025. Os dados da ABAC (Associação Brasileira dos Armadores de Cabotagem) foram divulgados nesta terça-feira (15) pelo MPor (Ministério […] O post Movimentação de contêineres na cabotagem cresce 3% no 3º trimestre apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T15:10:52-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "SP prevê tratar 28% dos resíduos domiciliares em usinas de energia",
+   "link": "https://agenciainfra.com/blog/sp-preve-tratar-28-dos-residuos-domiciliares-em-usinas-de-energia/?utm_source=rss&utm_medium=rss&utm_campaign=sp-preve-tratar-28-dos-residuos-domiciliares-em-usinas-de-energia",
+   "resumo_original": "da Agência iNFRA A Prefeitura de São Paulo estabeleceu a meta de tratar 28% dos resíduos da coleta domiciliar em UREs (Unidades de Recuperação Energética) até 2040. A medida integra o novo PGIRS (Plano Municipal de Gestão Integrada de Resíduos Sólidos), lançado na quarta-feira (9), que estima R$ 10 bilhões em investimentos e custos operacionais […] O post SP prevê tratar 28% dos resíduos domiciliares em usinas de energia apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T14:25:48-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Gás natural não é viável para data centers, diz executivo do segmento",
+   "link": "https://agenciainfra.com/blog/gas-natural-nao-e-viavel-para-data-centers-diz-executivo-do-segmento/?utm_source=rss&utm_medium=rss&utm_campaign=gas-natural-nao-e-viavel-para-data-centers-diz-executivo-do-segmento",
+   "resumo_original": "Geraldo Campos Jr., da Agência iNFRA O vice-presidente da Scala Data Centers, Luciano Fialho, questionou o debate em torno de dois temas que têm atrasado a publicação do decreto de regulamentação do Redata (Regime Especial de Tributação para Serviços de Datacenter): o uso de gás natural como fonte de suprimento energético e a exigência de […] O post Gás natural não é viável para data centers, diz executivo do segmento apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T14:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "ANA aprova norma de referência para padronizar contratos de saneamento",
+   "link": "https://agenciainfra.com/blog/ana-aprova-norma-de-referencia-para-padronizar-contratos-de-saneamento/?utm_source=rss&utm_medium=rss&utm_campaign=ana-aprova-norma-de-referencia-para-padronizar-contratos-de-saneamento",
+   "resumo_original": "da Agência iNFRA A ANA (Agência Nacional de Águas e Saneamento Básico) aprovou, nesta terça-feira (15), a NR (Norma de Referência) que visa padronizar os instrumentos negociais de prestação de serviços públicos de saneamento. A NR contempla diretrizes nacionais sobre o que deve ser incluído nos contratos, distinguindo elementos mínimos e facultativos, e define condições […] O post ANA aprova norma de referência para padronizar contratos de saneamento apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T14:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "TCE-MG mantém suspenso licenciamento de projetos de terras raras em MG",
+   "link": "https://agenciainfra.com/blog/tce-mg-mantem-suspenso-licenciamento-de-projetos-de-terras-raras-em-mg/?utm_source=rss&utm_medium=rss&utm_campaign=tce-mg-mantem-suspenso-licenciamento-de-projetos-de-terras-raras-em-mg",
+   "resumo_original": "da Agência iNFRA O TCE-MG (Tribunal de Contas do Estado de Minas Gerais) manteve a suspensão dos processos que correm na Feam (Fundação Estadual do Meio Ambiente) para análise e liberação das LIs (Licenças de Instalação) dos projetos Caldeira e Colossus, de extração e beneficiamento de terras raras, no Sul de Minas. A Segunda Câmara do […] O post TCE-MG mantém suspenso licenciamento de projetos de terras raras em MG apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T13:48:35-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Ferrovia Minas-Rio tem proposta única de empresas portuárias e logísticas",
+   "link": "https://agenciainfra.com/blog/ferrovia-minas-rio-tem-proposta-unica-de-empresas-portuarias-e-logisticas/?utm_source=rss&utm_medium=rss&utm_campaign=ferrovia-minas-rio-tem-proposta-unica-de-empresas-portuarias-e-logisticas",
+   "resumo_original": "Amanda Pupo e Luiz Araújo, da Agência iNFRA Um consórcio formado por empresas do ramo portuário e logístico fez a única oferta pelo projeto do corredor Minas-Rio, que vai a leilão nesta quinta-feira (17) e estreia o modelo de chamamento público para ferrovias, desenvolvido pelo Ministério dos Transportes e pela ANTT (Agência Nacional de Transportes […] O post Ferrovia Minas-Rio tem proposta única de empresas portuárias e logísticas apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T11:35:24-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Com investimento perto de R$ 15 bi, Rota 2 de Julho recebe duas propostas",
+   "link": "https://agenciainfra.com/blog/com-investimento-perto-de-r-15-bi-rota-2-de-julho-recebe-duas-propostas/?utm_source=rss&utm_medium=rss&utm_campaign=com-investimento-perto-de-r-15-bi-rota-2-de-julho-recebe-duas-propostas",
+   "resumo_original": "da Agência iNFRA A concessão da Rota 2 de Julho (BR-116/324/BA) recebeu duas propostas. Segundo apurou a Agência iNFRA, uma das ofertas veio do BTG Pactual e a outra, de um consórcio do qual fazem parte a portuguesa Mota-Engil e a Odebrecht. O certame está previsto para sexta-feira (18), às 10h, na B3, em São […] O post Com investimento perto de R$ 15 bi, Rota 2 de Julho recebe duas propostas apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T10:30:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Cristina Castro é convocada como diretora substituta na ANTAQ",
+   "link": "https://agenciainfra.com/blog/cristina-castro-e-convocada-como-diretora-substituta-na-antaq/?utm_source=rss&utm_medium=rss&utm_campaign=cristina-castro-e-convocada-como-diretora-substituta-na-antaq",
+   "resumo_original": "da Agência iNFRA A ANTAQ (Agência Nacional de Transportes Aquaviários) convocou a superintendente de ESG e Inovação Cristina Castro Lucas de Souza, para exercer interinamente o cargo de diretora substituta, na vaga decorrente do término do mandato do diretor Alber Vasconcelos no último domingo (13). Cristina ocupará o cargo por até 180 dias ou até […] O post Cristina Castro é convocada como diretora substituta na ANTAQ apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-15T09:40:20-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Tyr integra tecnologia da GreenAnt e prepara operação para abertura do mercado livre na baixa tensão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2ZjVFdtc3dpcUtxTlhMVHZwVVVHVkxQS2hZUHpGUDE2Y2JxV0RYQ25vM0FrSDJwVXVPWno2a0M1TmJXWnFvRG1yMWhENEhiS1FmNTRLMU1uZTQzbjVGaGl4d2dHbkdyRk5raU9IelMyMU5VSE9wVGJpdW9BSVJObWNWeW5JMTVtcERIWjMya2ZYbjV2eWVEYi1XRUhoSkJ6SDNfYWg5NE9BZnpLcjZPOUtmb2VTYWFUNHhDcmZ6bFBRbWp4bmlWR0xTNmhyNm5UTTMySm9BWTF6UQ?oc=5",
+   "resumo_original": "Tyr integra tecnologia da GreenAnt e prepara operação para abertura do mercado livre na baixa tensão Cenário Energia",
+   "data": "2026-12-15T11:22:30-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Eficiência energética custa menos da metade da nova geração e pode aliviar redes, aponta Danfoss",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaWxsQjBYR2tNQjBIXzVNNXBGOUxzTElZRnc5UHZMZXB1a1NEM0JXbHR3MFlFZFRXZ3F4RDB1X1I5V0ZwbVJfbHBPYjNzUzFONENIbmFQY3VldlRHdk4zVGoza0JjVV9SWVNGejBLWjFEd0VyUFNnZWN6VWFvNkM3dG1ORExvN0pJaWVNWERaT2ZENFE0a0VEb1lfTXBtb2IxSU5YSHIwVnBJQVdoOWNQSkxsa0UxS09xc0kzZmtQNmVHaG1RZ3JXcXdzRDRDSDdrTk9N?oc=5",
+   "resumo_original": "Eficiência energética custa menos da metade da nova geração e pode aliviar redes, aponta Danfoss Cenário Energia",
+   "data": "2026-12-15T09:28:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "AXIA e Inmet vão ampliar rede meteorológica em 34% para reforçar segurança hídrica e energética",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVEwWHJTZ2tQUnB1V0JteEh2U0x1NVdkU2VDSW1QZTFLYnJzNmdtWXkxT0lxMTdYcnI3RzhnUDhSNWhtQi1Ra3p2NXZyUFB1V1FnLWgzU2RsYTRjbFIyZ0RHTF9JakJKN0JWTkpyN21kZXpMaVhXRVZrQUlmcU56RFlmRHpBajNrNVU3YktSX0QtZWNWT21rTV9mTlZINENZakprYmViZEF4QXctZUNOdkpEdnZXM0N3dXF1SlZHSVBCVFNPZC1pMTdLSTlZdEl0c3c?oc=5",
+   "resumo_original": "AXIA e Inmet vão ampliar rede meteorológica em 34% para reforçar segurança hídrica e energética Cenário Energia",
+   "data": "2026-12-15T15:36:52-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "ONS projeta reservatórios do SIN entre 77% e 95,7% em maio de 2027, mas alerta para pressão no atendimento de potência",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNFdsaGFwRXA0Q2FydV9Qdms2b1RqckdSRTVxWk5DUjZDZDFlREIxMENZTE5pMmlUNjhlMEJRTU1Ba09qRUozVlJ1RlkxUjQtU3FjWE43c0xVMlVfdjg5TWQ5TVYxcjNMcEZ3czZZNDV0eFpGdUViaUY4bFhmRV9rUk8wLWxuOXRmc1NqbWw0UWl2c0d0UDh1aXROVjZYN3RSckU2SjltNEVjVnZPeE0zU1RQelFydjJKdlQ5YWhRWnJNT1U1T2xTQ29aRjItNDlWekhzUHlrVHRHaFdrQjdJYjVpenIxS2k1bmNmZA?oc=5",
+   "resumo_original": "ONS projeta reservatórios do SIN entre 77% e 95,7% em maio de 2027, mas alerta para pressão no atendimento de potência Cenário Energia",
+   "data": "2026-12-15T10:48:44-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Shell conclui venda de 20% do projeto Orca, no pré-sal da Bacia de Santos, para a kuwaitiana KUFPEC",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZXB0ZUJLQ09KMWFfQl9HeEo3Rk9mbUJQTkRCMHc4M0FWMlVDWFA2VUpTNlNlN0wzVmxhaWhFNFpsZGY2VmE1dGVpQ095N1lyQzgySEd4aDZUZDlzTkFwWWZuR0hocUNhODhwM1lBQUpTMDJRUEdKSkdmR0xmUXg2a3dxWGJkXzJQMWRKSlRESFA2R0FqeVByMEtRNVdacEdZT3NYRDduQkxBREIzZm9JSjFteFdxSzIwbm5fT0tjeUFOcHJHMHl3eGJLcTRLZFE3WE9DTw?oc=5",
+   "resumo_original": "Shell conclui venda de 20% do projeto Orca, no pré-sal da Bacia de Santos, para a kuwaitiana KUFPEC Cenário Energia",
+   "data": "2026-12-15T09:08:34-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "São Paulo Prevê R$ 10 Bilhões Para Usinas De Recuperação Energética Até 2040",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGVJMVh1SDV5d3ZMREFpNGFtanVFazBEWmtZQVE4dHNVX3B5Ukp3QXVlZ18wZ0thWm9JaVF2bzNVb1hMVnh3SXVQMGlPQ3ZzUWJ2ODZ5cTNkTUNQSjd2eDdzTnVLNTVBU2txdGtGYS1uUm45WWJ3SGh0VGIwWFRVREQ3MGFReUwyT1pjNXoxWDhrLVNoVlRsbnkyb3d6V1FnSzgtRi10MG1JOExqSldNZkp0QlR1cm4w?oc=5",
+   "resumo_original": "São Paulo Prevê R$ 10 Bilhões Para Usinas De Recuperação Energética Até 2040 Cenário Energia",
+   "data": "2026-12-15T16:01:48-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "WEG Abre 358 Vagas Para Programa Nacional De Estágio 2027 Em Quatro Estados",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSk1UM3VaTmgwZHF6bl82bXFYUk94REdFODl4RlJtZFpnVFV4R2JTWXNLVF9fWk5WSlJlWlZoUVhuTWc4a0YzV2Q2dWFfcTNFZEFIQmhrOU1PV0pDMDU1SlQ4eEhwS21PSTFZX1RmZGRqZ1hNcDJuWXU0ZU5YOVN1eWl1bTczMk5XY3liNk95ZnBCeEU1aFh3V01mSXlIelREOGV5STVGN0pvQ2hBN19uY2NKWUpKV1h3?oc=5",
+   "resumo_original": "WEG Abre 358 Vagas Para Programa Nacional De Estágio 2027 Em Quatro Estados Cenário Energia",
+   "data": "2026-12-15T11:31:52-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "TBG e CPQD desenvolvem sistema de IA para prever falhas em baterias de estações de gás",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWhEcV9zLWpER0NxYVhuZHNkSk1sWnJITmJXN3VWSUJtb3NZMTVsbDlSekQ0a1FSTmpjU2sxak5oV0ZiY2dlNGJHR1lKTWsxN29zZjdLcFlSU3MwWmlXbGtmRy1INjl2bEQ5Vl9GNF8tT1FtaGRvYVR4ck1FS2FYRFJ3bldqZ3lfWXl1NE5WaVVDUDFaRnRWYk9MQlBlTFFWLVZvNnNLVkVQQmpIeGZXSVRuZHBJTmh3RHMzRFNVc1NHNmhjOW5z?oc=5",
+   "resumo_original": "TBG e CPQD desenvolvem sistema de IA para prever falhas em baterias de estações de gás Cenário Energia",
+   "data": "2026-12-15T12:03:41-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Brasil Tem Até 2032 Para Avançar No Processamento De Minerais Críticos, Aponta Estudo",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZlpacnZJN1pHWTJtN25OeWJCNlN4N2Q3djF3YmlvU2xUY1k4aHlBc1p0b1I3QmZlWjRxMnAySGZjTnRpOFk3WHlXbk9QeTZzdDdZRWNPOHBjQkExOFR5emJWUmpJYlkzdjJMOE5oaXcwQVhRaTg1dWFfWWNxWlZ6dGxmaXhQQ3lIVEtDU2lsamhVZmtvOFB5S1FKd0QtYjRzcUdCNHdLQ2UwUE5BVjJHY3U4TmJZS09WMGJqVnFWMnpIU25C?oc=5",
+   "resumo_original": "Brasil Tem Até 2032 Para Avançar No Processamento De Minerais Críticos, Aponta Estudo Cenário Energia",
+   "data": "2026-12-15T09:45:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Emprego ligado à eletricidade cresce 5,7% e lidera contratações globais de energia, aponta IEA",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdlUzTERabWVoSGhNVEF2RHlJYks0WGcyOXpIMHZqVGEyQldkYU9HVGpWZEo3NUs1RkhnQUJjNXFzYXluX2VyWlU2N2JELV83VllJWEtUVzdkSmJycXpOWElzS1N2QnB6WHhJWFg1eDdfTGtwWklKTDZCdWJaekw5c2I4dVF5WE93cVV2SUY5UlE4MXRIcVlrTFlXNWlpNTd3eG5pblZnRThabWRQWnFZT24wMUNYNVhmMGFyLUVnVTZYMkg3Tlp3TnVVdTVEQQ?oc=5",
+   "resumo_original": "Emprego ligado à eletricidade cresce 5,7% e lidera contratações globais de energia, aponta IEA Cenário Energia",
+   "data": "2026-12-15T10:13:08-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "TCE-MG Mantém Suspensão De Licenças De Projetos De Terras Raras Da Meteoric E Da Viridis",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXlKdThkZDlhTkUxeTIwQ2oxX2lEOGkyTzduVGFMVVJ3X2p6NkpUTU1Ra0xQalhnM2VnMGFXdE5nMnhYQTloSmdCVDlVX0Ewck4yc2pkdzFIa0NRUmtmbzk1aXJHeFpjd09sOXlpV3duMm80YzRhSTVxQ01HQ2ozbnpZaHFRNUJXbVcwUWpSQWNUd0YxVHBINncxclJIRGZUOHJzOXN6SFd5aTlmNHk4OHZBSk9qZEZSeURBX1lnd2RMY19kUlhDRkl3?oc=5",
+   "resumo_original": "TCE-MG Mantém Suspensão De Licenças De Projetos De Terras Raras Da Meteoric E Da Viridis Cenário Energia",
+   "data": "2026-12-15T15:03:58-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Equatorial Registra Queda De 20% Nos Furtos De Cabos Após Ampliar Fiscalizações Em 2026",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNektFM1hfVGx3SXZPdHFSWnBMdDE5czBiSExCalFOMDhRQ2JIc0lxWE91U3JJUm5pN0loRlpGTU9fS2FZakNIVTVsSkFlaVNfRFF0anYxVTdTZndLWVpUVHgtZ1hGNl9UVUN1dFUwTUZjalYxSEdMNU5MUnY4eGpmeFJqZGtNN01ENm8wNUoyYXRHV1JlY1ZQQWFXNDJwSURtV2ZEMnBEMmpqMHFVeFNzYUQ1YVRVUnpNVzF1WTRVWjRCdzhMUnJz?oc=5",
+   "resumo_original": "Equatorial Registra Queda De 20% Nos Furtos De Cabos Após Ampliar Fiscalizações Em 2026 Cenário Energia",
+   "data": "2026-12-15T16:20:15-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Cepel é Credenciado Pela Embrapii E Amplia Atuação Em Projetos De Inovação Industrial",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN1E4NS05NVNtN2JNREp3S2xjelYtd2ppV0M5Smo3XzdzSjg2SlBCNmN6bnFVNzd1T1dYZFlXNjBuN0F3eGtDS1YyUFVnV0pRSzVLMFZVLVItUmRzblE0cUU1d1FDUWltanE4S2lWZ0d0NGJiWWZSdFdFTTlfbGRXdVVyVHh3Y0JBTzJla1hDT2Z1b2NxZjZDQ0JCNkx0MmJBdV93TG1xUDE1SEQ4SkJTM3ZSeGpjdk8xanhzVjNQTGNVWWJNYWc?oc=5",
+   "resumo_original": "Cepel é Credenciado Pela Embrapii E Amplia Atuação Em Projetos De Inovação Industrial Cenário Energia",
+   "data": "2026-12-15T13:56:02-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "Campo de Búzios supera 1,3 milhão de barris/dia com impulso da P-78 e unidades acima da capacidade",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzdfT1dZc3lHNWQxcW9VUXJLVllubVRldm12WnpaYnRzb2RLOEVJY3JPZ1lORjA4cjFIT3RKSU93M21qb1hzMEZPZlNIZV9KalB0STFIVVpORk9jdzRhek0xdWE3bVkwcEU5QVNPSzV2Rm9YLUYwNmNORWdhc0dlb283UlpxblhuSnl4dWtqaGwyQ3JkSFVvU2JVV1VyN3NYQnY5ZnlIU1dxTGJ3c09qUzlKS0JIVkYyUW8yYmRxUW1GajRBLVZ0TTBCTkNSUDY4VS05bmV3?oc=5",
+   "resumo_original": "Campo de Búzios supera 1,3 milhão de barris/dia com impulso da P-78 e unidades acima da capacidade Cenário Energia",
+   "data": "2026-12-15T16:57:24-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Cenário Energia",
+   "idioma": "pt",
+   "titulo": "ENGIE Estreia Sistema Autoelevatório Na Bahia E Corta Tempo De Troca De Gearboxes Eólicos",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzBqQmxqLVc1WC1XY2pqZ1Z2eGpRNlZHZkRraXRjQW8taUk5a1JjdVZYUGVDTUI3ZFI4SURIOEt2b0JRTFhTdXFCb2N5anpSOVhkRzlVUm5wM19DWXBMRjAzd2dtbTNWZFI0anFxc1F0OFB5cWFIS1ZrSmJsSWJxQlM0UGV1VVFSSVF3RUo2d3ctRTlrd1dpSzRIYkJMZXRGVldKQVc1dFpsV254N1NlSUFad0ZfNndEWk1ULU5mRzNyYVdEV1FmMjkyOA?oc=5",
+   "resumo_original": "ENGIE Estreia Sistema Autoelevatório Na Bahia E Corta Tempo De Troca De Gearboxes Eólicos Cenário Energia",
+   "data": "2026-12-15T16:35:41-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "O setor elétrico em 2027: da expansão à modernização",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDhlYjd2aDFwRzRKLUk0dkZPWWxCSUxlMnRlcFQ4XzQzcFdtaXBQMU9ERVRMZDd0c2NibDctR1paS3VwN29ucHZCNVlKSUhQdU1ZR3FrT0duTFhZQURHd0EtWFVwWkxIV1RYTVlvcktKZExpeUhKYzJnOTc4SlMzZ0wtWHRXMlNGdldXdHBRT1J5dWh2M3BKVE5NTHgyQ09yamc?oc=5",
+   "resumo_original": "O setor elétrico em 2027: da expansão à modernização CanalEnergia",
+   "data": "2026-12-15T08:13:19-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Geração: boas expectativas, mas dever de casa precisa ser feito",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjZwVDRaNHVWMFhVQXRsVzZCS1liejY4c084dExNOFZsRDBDZ1doZUlUc1M1bndmUkttRGplemwxSFVQRzhzaWJZYzBnajB0bktXMFhERTRiZWFzRFFMQm1XSElmdEd3YkZTbmtzZmJlcngyNXA2cktSZ281eWhVcWFOSkphb2poNl9MdUFEUERGekxseThCMXBocUs0VU5iVzBhRzBnbjMtVW5CRG9CeWZ3?oc=5",
+   "resumo_original": "Geração: boas expectativas, mas dever de casa precisa ser feito CanalEnergia",
+   "data": "2026-12-15T20:07:32-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "As perspectivas para setor elétrico no governo Lula 4",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hUlFOaTBfeXI5czRTbVVtWkEwdUxTQTNUN2FITENnYmtNLThtTXgxbXgtQkh6VEJhbjRjTEpoSTE2TUEzeTRnYTl3U0RVc3RUcFR3S2tBQ0d5NTlHWG81b3lscmVHR2JET2ZEQXRWSzhUeHc?oc=5",
+   "resumo_original": "As perspectivas para setor elétrico no governo Lula 4 CanalEnergia",
+   "data": "2026-12-15T12:49:26-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "O que o setor elétrico espera para 2027?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEdYUUtvVEFYZGtBNXV6TnRmaDVjRllGU1BTeUxpTE0zNEQ5Sk8ycHkzRU1ad3I0VHRzRUtyLS1KN1AybHJ1eUJ2ZUdpUHJLb1l4RFNhcVVfYTJuZHdPMC1uZjIwODl5bDN4N0x2RkxMeFFuS2ItYUY4Vk5kSURiOGFhdzkwb01pZTd3Q1pYZkdfdw?oc=5",
+   "resumo_original": "O que o setor elétrico espera para 2027? CanalEnergia",
+   "data": "2026-12-15T08:13:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Aneel pode votar tarifa provisória de US$12,76 /kW.mês para Itaipu",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2oyajBqbTdlOGN6YVU4TF9hbWZkdmhMZXl4NFlaY01LWjlkU2ozM3pMYmpBWk5wYzhYM3pfWFNBUi1jRVNpWUVwT1JWUExCQ3lMRGxWVDBrWnRWTUVyeUZKblRSNUZJMW5ETjBnaFk0VWk3bkxJYzlJbUxraWZRTzZaOFZBbU81cDE0MWFIM3FwVm50R0xLVXdOQnltbEZETml0VVdDdHo2YUFCMERNYmhR?oc=5",
+   "resumo_original": "Aneel pode votar tarifa provisória de US$12,76 /kW.mês para Itaipu CanalEnergia",
+   "data": "2026-12-15T19:20:15-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "2027: o primeiro ano de uma mudança de longo prazo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGVWUFJ1OXFZdU51eHNGLUVVdG8xZ0JnMHpnTWwydjd0VDFOSExXOGcxT0EyMmtmTnNrLW1IV2ZpcWN0bUlWOHQ3RHlxZ2JOQ2FVMmc1WlpZVFdROGNRSVMzS19FZDJqaV9hTDE1aFdKNTU1TV9XRTB0S3lBNEh2RDRXSWw3amdfNm1fLXVKeVg2bW9nWFVscTJveUZPN3NQa0E?oc=5",
+   "resumo_original": "2027: o primeiro ano de uma mudança de longo prazo CanalEnergia",
+   "data": "2026-12-15T08:08:11-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Limite superior de ENA pode chegar ao 5o melhor em 96 anos, diz ONS",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGtDQzA2bkt6RlphWmZWcUlCcDJtT2lLZ2ZXOFpXMEp1RlhyMHZyNGpiR1BXVmJ5UWgxcm81U21RbmRGVE9YT29GeWxnYTFZRjNlOF9iQUJ6amRPYVNWc2NocUlGNkpmVUNMQlZKY1k1UDB0TnN3SEVvS3VRakxKTUNIR0cyNzEwdkN6N2c4bHRTbWVDTEUwend4RGM5WFdMcV9KTVo2X1dKc3JMWFFfNllxSnJ1TjQ?oc=5",
+   "resumo_original": "Limite superior de ENA pode chegar ao 5o melhor em 96 anos, diz ONS CanalEnergia",
+   "data": "2026-12-15T17:31:54-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Aneel publica editais para 3a turma de curso de formação",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFR6VUluOFlOVDFhNG96ZmhhT1ZZc3ROVGxsdTAzNFJ1aHQ2bUVfdEVwQzJjX0w4SXlhNWtBejA3clRZZFd1ZkZwUzdxZ2tFVkZaeHRxLURYSmE3WmlxSllKcHJUNTdZZTQ2UTR6akJCLXRlWG9IVTdVU05MeXBURXRoVXBEd0tIdURKNWVVOUx4aFYyZHYzbzBMRlJ6aHJLd2pLYmFQa1NLZw?oc=5",
+   "resumo_original": "Aneel publica editais para 3a turma de curso de formação CanalEnergia",
+   "data": "2026-12-15T13:03:22-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Associações cobram decisão sobre Angra 3",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajBqY2F3TlBRRHZ2WFhFMTF4clN6UC1SRjk5WnhXaGRQV1BTSGQtTVhUODJwTXlYbVFKTW5vM3ZlakNCY29XVUppd295UVh5ZWhMS2J1bUdsYmxpNmRNMi1lbU94cnVVdGF5cGJrSVAtU1FjX2czby1hcU5lbnNvS1lfU2FnSVZ4Y3RoakhTd2ZHS1hP?oc=5",
+   "resumo_original": "Associações cobram decisão sobre Angra 3 CanalEnergia",
+   "data": "2026-12-15T18:31:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "MME assume coordenação de instâncias estratégicas do CIMCE",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3UyVW9PaWJ1NW5iZTNvSElEQzFQeEF5dWZsZTR0akZwWkxPQlp1RHhCTWJOVDJZMlhmdjlLbU1ld3BCTmVWQ0RWN3dubDhsNVpfelZuX24wQng3aTlFQkdzSFNNc05sdVJGQk1wNTJzYlFCMlVSMmswb0FCaV9PdjFNdk52STJNRHBvS3hfOENrZ2QxTjBjdVRLLWhORF9XamFoNFhoampHOTV0?oc=5",
+   "resumo_original": "MME assume coordenação de instâncias estratégicas do CIMCE CanalEnergia",
+   "data": "2026-12-15T11:48:22-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Transmissão: setor se prepara para novo ciclo de expansão em 2027",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2gzclVzVnBpMjJhLVpUTDVraGhsU2l3NUE4TlB6Y3JXM19FYWdSWUhtMWU2ckl4U2YwZlFtYm1oVzdJYk4zXzRMOV9HRFdTUVFqa1JvTU1GNlpJZlZ3RmVQOGJ2bjR5ZGRVZWFpRUg2YlFKX3NhYnZqQTNXalhwN2Q0SmhFUUJMYzlkeDBra0I5QkhMa04xWXVJR3ZjOEhYOERHcm9abG9Zc0ttOE5ZSzE1WHR3UQ?oc=5",
+   "resumo_original": "Transmissão: setor se prepara para novo ciclo de expansão em 2027 CanalEnergia",
+   "data": "2026-12-15T08:03:34-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Distribuição busca equilíbrio entre investimentos e tarifas",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamIzaldFaFB0N0w0YzVRYzJ1cTI4a2w0YnZ2VmN3RHBlRTV3Xzg0VHRZNjJ1ZzlQamhQc0hBR3NVYkZ0OWhLTHc5LTF0QVpycEdzRjZMOW5YeXBfYmdDZ0hJb2gtMmhweGhGalRjdTkwbWFaUWxNZ0hHM3c0Wm9CXzNRQWltUmFERExjNlBmOVJ5OW4yWGZSb1U3V1h2YVc2QkVsUTR2dHFBNWt2NE5F?oc=5",
+   "resumo_original": "Distribuição busca equilíbrio entre investimentos e tarifas CanalEnergia",
+   "data": "2026-12-15T08:03:41-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "O novo valor da energia: abertura, flexibilidade e segurança jurídica",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGlzdVNYNkRIeFVIenNRdEpyNGNrWVU1MENrZHdWQ1VkN3gxTzNEbjQtNzZVV0JlX1FacENhVk1laTRuNlZ6QW5fSWNNUjZnd0lfcW1qR05LQmpzbEJtMXY3RU5kZWRVbHVrTXZrWXFES05XSU1JMERPb0JzeFYtSGlRdjB3T0hRN1FzODc1WGNoeG9ndXN2Tkt4Z2FLdVBfenB2VWxXWll3NGNhTWpXY0kyd1VuSW8?oc=5",
+   "resumo_original": "O novo valor da energia: abertura, flexibilidade e segurança jurídica CanalEnergia",
+   "data": "2026-12-15T15:19:50-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Agenda nao ficará restrita à abertura de mercado a partir de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3RjaEF2U09NSjVsUkxXWTlIbWllZVpxbDd0SzRLRnRZaDNZQkNXbGl6T01IWXpVckRLbWVRSWU0MV95RFFiYlVHMVgxOURrcEdsTWJqYnJKVVFpNzFUdloxUnJTa0habklZM21vekhBaEVoSzlHWXhmWXhNWEJiRE9RQ0NpQWhSdkczRWVxQlMzSGl6endjWWV4QTZRaHV5YzJULWl2NDg?oc=5",
+   "resumo_original": "Agenda nao ficará restrita à abertura de mercado a partir de 2027 CanalEnergia",
+   "data": "2026-12-15T08:03:22-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Lula defende energia limpa em discurso na Cúpula do G20",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzlnSnU0cFZGSlo2Q2NBVFFVR3YtTmhGMEFQVU9ad1JDZzlTTEdpRmh0Y0R5MlhWNkhPVk9lMldLanR2bGVUT0NTaHEwVkRDTHNDNUNyeVlhUGdhNmRoS1VwMFRLc2thQW5XNEtsNlhHVDlJTmFBaWhtczlGQkNWX0ZHRUluMklsQTlpeU80OHBQNTdKbEdYbzd3alRtMm5xM3pmQmptZVA?oc=5",
+   "resumo_original": "Lula defende energia limpa em discurso na Cúpula do G20 CanalEnergia",
+   "data": "2026-12-15T17:59:40-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Reservatórios no SIN recuam 0,4 p.p em dia de recordes de carga",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2JNZ2E3cU1yalZHdkhON3YtcnpneHNNc091UktQWXE3YTlFdTcyc01oMzRVVlREX1BBQUhYOHFXbTN5V25NUGUxNHRobkI5NW04VWZQYno4a19nN1pJVGFXN3lQLU1QYThESEktT1EwS1BqQVlRNU9Wc0RmZHc3ZjlaeWVfbTQ0VXRqOGR1MHdGNGtJZXB0eEx2SWxDbTN3QndNT29wVEFMVUt0Q3MtaDNR?oc=5",
+   "resumo_original": "Reservatórios no SIN recuam 0,4 p.p em dia de recordes de carga CanalEnergia",
+   "data": "2026-12-15T14:33:54-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Plano Edifica prevê R$ 559 milhões para eficiência energética em edifícios",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejRTN1BCUjVhaWRaNkZwOW44RE9JVU5sU29ZaldHYkZtbnA2NTlCRmgxNTB0dE1kRmdhd1dzbVo1U1dSWWQwU2JncTlfcGR1R0EyN2NzbnhtY3FhQmRaRDNyZUdWOGR4ZFVCUTc4LTJ2ZXdDeFluUGtJS05ESkc3cENDc0tUcjVRTkp0Wlh1Zy1pNHFQc0UyakN0dXdRQUl1Zm5OTlNSSHNhVTdEZDZIWDdublFJcG9PTUltS2EzTzM?oc=5",
+   "resumo_original": "Plano Edifica prevê R$ 559 milhões para eficiência energética em edifícios CanalEnergia",
+   "data": "2026-12-15T10:32:28-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "CCEE lança série sobre mercado livre de energia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQzB6UjBqd3R5TUFxcEhNb0ROb19uY3M1QlJaZHl6anJqMzFzd2NHTWZYMkl0Ni1tczY5UDlDazNfbUZCeFhiWXpqcDJ3dmJBT1diUmlCM3lhMlUwVkNRZ1FuMjBrWGFqSUxKdGRyMS12TURJSjRMM2hrU3paNk55RkxMOWpubzFVZHlONGhjcWE2aWFRRGZsRFhSREVzQQ?oc=5",
+   "resumo_original": "CCEE lança série sobre mercado livre de energia CanalEnergia",
+   "data": "2026-12-15T09:02:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Orçamento da CDE com teto de gastos será de R$ 56,5bi em 2027",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTRYSWlpdzQ4bWUzX2R5TUJzcUpQbGFORXFIUFBXNXB1eDhfakxrQWlsbXhlZ0thYjhEcU5JeUxxZElienZBYjFHdTlucUJKS1BINHdfR1NSMlZwbWpkaDhtY2JfdGR1ZGIyUjlKRk5Ob3BOdmgwczFuRTRXRWFuWmI5SjI4Wl9CMWt6S0JWVlBVVVFaM3I3YWJYb1B2RW9oZ19lQllBTUdjUzh5Um5jTTJzRzA?oc=5",
+   "resumo_original": "Orçamento da CDE com teto de gastos será de R$ 56,5bi em 2027 CanalEnergia",
+   "data": "2026-12-15T15:34:07-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CanalEnergia",
+   "idioma": "pt",
+   "titulo": "Inmet moderniza centro de previsão com aporte de R$ 4,8 milhões",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVy1WeXNMaG1xb2VJakVsQWpQaHBZRUluQVEyS2hiOHZvSGpQMzhlaGhMVlc2d2hlcEJmenNINjNNbnZXSEkyMGZCcTVQMmhxQXFjQmVGbXRxMWhxVHk2Z1BXRUdOXzVwX1VQcWRrWGxnLUx2d3RiUG1HdXJsRE9rMV80cmYyYnZuZFJNaUg4eE5zMHM2ekpveklhVjg0RDJNQkRySEM3M2Y3QUFjbk5XOA?oc=5",
+   "resumo_original": "Inmet moderniza centro de previsão com aporte de R$ 4,8 milhões CanalEnergia",
+   "data": "2026-12-15T16:31:36-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "LRCAP de baterias: agora a \"bola\" está com o BNDES",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblc5Mm83QWJ1QWswSF90MDdQX29jWUF3Vk1MRHE5N0V5UWIwV0tCWU13VkFLS1Q1LVRoU3lpZWxTWVF3Y0d4NFlGa0g4cU9SbGxBT2FvY0N6aVNIaElGdWxMY084SWdKVXYycTZ6Y0xyRWdKcGY4NlRFeVlJc1N6dnFLWWlOSWxIYUtkUg?oc=5",
+   "resumo_original": "LRCAP de baterias: agora a \"bola\" está com o BNDES Editora Brasil Energia",
+   "data": "2026-12-15T14:51:45-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Sendi 2027 abre inscrições para trabalhos técnicos",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzFDYmFBRkh1MGNXSEhmWVltNVI4ZnlZQ2ZRSERHbThoMmV4LUtCWTZ5enNVOFpxQlBsNi1ZRUw1TU1VUmZkYy1fOEtBaDZZaUIwYk8wXzFaYnYwbTJ5aXJ3ZGNaazQ5ZUZub19neFNmZUNiOUk5WVBOdHVHTjh0bXIxbXJkckxXMTloV1FkTEtLbktReTFxNVVudw?oc=5",
+   "resumo_original": "Sendi 2027 abre inscrições para trabalhos técnicos Editora Brasil Energia",
+   "data": "2026-12-15T10:00:20-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Ultragaz investe R$ 28 milhões em base de GLP em Goiás",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVlQQWdvSnVqVDBldkhfQlo3UnFYMXBGVWRkMC1XdW4xazRTRmJrbFRnTkpjZDBxb3E4akhiSVY5dVhTb2IwZDlYV0U2TlNZZzNNbHVaTEZTRVhYSEw3eFBDa1BYaGszSXF1dGN3Y04yVHhscnVld0ZxMHhSZlVoVFdIYV9EZHFMaW5wSTFNQnl0X253SFhJbGZB?oc=5",
+   "resumo_original": "Ultragaz investe R$ 28 milhões em base de GLP em Goiás Editora Brasil Energia",
+   "data": "2026-12-15T18:10:23-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Axia Targets Brazil Data Center Boom With 80-Plus Sites",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHRrMnRSLUd3VnI1MENVMnlnMWh6TzZaUkY2Q2tGSENUb2l2QlFJdDQ0a0hkODUwX1lNRTZDRXRSa3hLRUQ2QzUzc2RoTnJGazlwYTFxNEN2MEctNVJNQWw0SUVVR01QTHUyVk5GcU02QkUwN01UQUsxUVRnRU5fbnZoandaMW12RURoUnM2NmxaanRJQVpNSUZwS1R1NVVfYUlaY1JR?oc=5",
+   "resumo_original": "Axia Targets Brazil Data Center Boom With 80-Plus Sites Editora Brasil Energia",
+   "data": "2026-12-15T19:22:06-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "MME assume coordenação de instâncias do CIMCE",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajJmV0RmNjhYY2NtUmtlMVdLakZLZ3htcVNYQXVHRVZGY3RtOWJKcXFuYllWMVVuNW8xMkJzMEhwZHRtRWRaZF9VdmpPQjlQY3hFUGNvOFFkZmhFWlVRbEd6NXl2THpuSmFTSGVUbGFqYVVHV1l1M0RmMzcyY1pDek8tdzAtUW1jaTkwMExfSmJncldiTTJVSGdwcVpTdF9nV2c?oc=5",
+   "resumo_original": "MME assume coordenação de instâncias do CIMCE Editora Brasil Energia",
+   "data": "2026-12-15T12:25:05-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Axia estuda novos projetos de data centers no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWluM3hwU3J1Q0oyMmZndzNRazAzSTk2RmRXRTNpMmoyUVppN2pLdFJnVnZ6TURIVk5ZOWNMNFdEdUZaeW9TLWNqc1lHcWM3dy1SU0FxNTF0ak1YajBQM0ZPeHQ5OWtxV0Fia1hOWS1obFBrcFBfSEZWMzFjcDVEVWxlNkUtYnBVVVdsc0RUZWh2enhVVHF5dElVcGN1Q2lzWXc?oc=5",
+   "resumo_original": "Axia estuda novos projetos de data centers no Brasil Editora Brasil Energia",
+   "data": "2026-12-15T09:40:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "New Tool Calculates Returns On Solar & Battery Systems",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGVUNF83WnI4dm1STTZneTFXVlB2ZVpxWWtiWjVndmNYeElNOUFWRlg5eFFVbGtrODNRTkJLUEpXZ1JQTHhxUDlsZFBHbEZXbWJOdU9kWm8xYlMtcVhKczRCTjFGMnJWbGZYNVY0TDV0bUk2QXZZNG1MN29fNnpROWVQaFB2VVlKZkJFZ0lyTWg2Z19ZNlN6c1dEdjZzS1hSZmc?oc=5",
+   "resumo_original": "New Tool Calculates Returns On Solar & Battery Systems Editora Brasil Energia",
+   "data": "2026-12-15T19:25:34-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Copel anuncia nova subestação de R$ 60 milhões",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTy1tbmQ1WWxlVzcyOWxicXVDbUo3NTR3S2FJWFJtUk4waUhVclVrQXloUFROTUpFRy1LZm90cXU5RG1WaTg2dkV6cXdkWVo4NmRJM0lBdDdxZi14LXctS3ZTVlE0S01vNnZUWmxYbHRQM0xZZ3dISUtJOTkyWFl6Nk1mc2hSMnAweWRmLUFUYkdmSzRRaGRzRU9XZw?oc=5",
+   "resumo_original": "Copel anuncia nova subestação de R$ 60 milhões Editora Brasil Energia",
+   "data": "2026-12-15T10:00:13-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "SLB OneSubsea recebe sexto contrato da ExxonMobil na Guiana",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOF9NOHlUeThibW8zT0Rua1lBTUE4Q21pb3pfUmNxNXRGRElGc1psN210eElkQkJNc2U3WEMxb2J5X25JWTEzaHhOOEUxUTZ5U2dtLW0zeHVQaWtINkIzU3k1cDg1MUt5dm8tMmFNT21mTlpYcFFGMnczU0pBSzdhT3lTRW5Hdm5WMVZXX3dmWnkzTVJIcHpGMWp4OGFCTElCaG1kU01HTjRhclQ4OVRCVlZGZk1lUQ?oc=5",
+   "resumo_original": "SLB OneSubsea recebe sexto contrato da ExxonMobil na Guiana Editora Brasil Energia",
+   "data": "2026-12-15T20:46:39-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "OneBio emite primeiros 71 mil certificados de biometano",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWZPckU2bmdzTlg3SjJUQnZwSzc5WkVBYldydmNyblNVcnY1WHJzUV9lRmFxbFUyZ3RLT19fZkx3NzV6T3ptZnd3ckwyMGNlYWV4clVkc1hiZkJwRGUyWlk1aXNSQWkwS1gtU0lTRTFBRG5IX3BuTEtreFFwYWltTC1XdHNockNLQm9KeVgzVkFNRXpCT2hENFRpSWFHZElOLVdGRzBn?oc=5",
+   "resumo_original": "OneBio emite primeiros 71 mil certificados de biometano Editora Brasil Energia",
+   "data": "2026-12-15T10:39:55-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Tyr Energia apresenta nova marca e reorganiza portfólio",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU1ZNFV3dmZPWWIyOTBqNnZiV1V4dEpITm9WZ3pBT0F5d3FmUDdBN1FJYjh4U2ljZkFDd3pKNEJVMHlMTHhUeHZsV1poZkpGU05RT3lZdFVmandXREk1YTg0VGd2a29HNjhyenFiXy1BVzVOeks1djFnOHhKamJYTmtWbUxydGlsU1k0TWNyRzN2UWo3MExLeTg5M1FZOERuQWRF?oc=5",
+   "resumo_original": "Tyr Energia apresenta nova marca e reorganiza portfólio Editora Brasil Energia",
+   "data": "2026-12-15T10:00:16-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "ANP atualiza Painel Dinâmico de Emissões de GEE com dados de 2025",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVdOOEZfVnhmUXhja1U4OGR5NG9BczY3d0J1Uk9UaHlkYXdEYmQzT2ZMRkppZVpXeDN3SDFEUElLUjItN3hZZFRpelRKUVlRWExQVTFaZVZobTRuRHVLNWpLeHJBZlNvUEFmUF9QYUFYOGowajQ3R2tOSmw5SXdEX0Qtdk1oMGNmWnBvX0d3aTA0MUVneFAwY013N0VyR2RtSGpINGRacC1nVGJudUxn?oc=5",
+   "resumo_original": "ANP atualiza Painel Dinâmico de Emissões de GEE com dados de 2025 Editora Brasil Energia",
+   "data": "2026-12-15T20:46:40-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Campo de Búzios supera a marca de 1 milhão e 300 mil barris/dia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmY0ZGZDTTliYU0yV0ZGVnh1V1dzZEFnM2pLUGI4dFBPeHEwajFMTm1IeEtKSUR2bmh5QmtQX0dJNEQ2MHJ6YjVLUnY0ckZRVzBBbnpzTkpYb3RIdHhUMXEyc0hBY25GS0VDT3F5bmJ1Qk5nRm5DUVNkTmthd3FDSHdjQnFQYXpPQ0ZYTGhVS29nMl9CZU8wWUo0bG9VT2c?oc=5",
+   "resumo_original": "Campo de Búzios supera a marca de 1 milhão e 300 mil barris/dia Editora Brasil Energia",
+   "data": "2026-12-15T20:46:38-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Fazenda e Bird avançam no desenho do 1º leilão do PHBC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ0dqbDNIMzlpZ3ZpRTFoZ044RXZsMFNaXzhIRmkzbTZlZFpEU1lQX2xiZWY2Q1NBWWZKQTNFLUkxZTRTdWxlNnlJbExUWXhuTjJsU3RBSjJXR2x6U2gwNFBZd0t1U2R3cG5TcTlvbG93NERsUW5JdHhaNWJRbmFIMnZqa0RkbGxqRm1pcy1hdUlFZmZQOHBmc2VBRWhMMjBGdzJ3?oc=5",
+   "resumo_original": "Fazenda e Bird avançam no desenho do 1º leilão do PHBC Editora Brasil Energia",
+   "data": "2026-12-15T14:25:08-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Shearwater inicia quarta temporada de sísmica em Pelotas",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmQzdllCVnl4ODlHVFJvZnNOSjlqUEM4dHBPM1NaWFJHLUhKeVIxbTl1djNpdWtzMVRzVkVEMGtJMldURll3UGk5dGJTZWdCTnI4Wjdmb24tekFuc3J2QjBWWkVvYXc4UmJuUjZlRElzQThYSW9nZl9kVFAzQ1VOUkhERG95b0hVa0s1a05OVGMwdlZYYmk4ZThEaE9SdXItaTJV?oc=5",
+   "resumo_original": "Shearwater inicia quarta temporada de sísmica em Pelotas Editora Brasil Energia",
+   "data": "2026-12-15T12:47:10-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Da inovação à prateleira: o desafio é chegar ao mercado",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUE5NV2szQWFSa3ZCY3dLU0VwMTROVlk4bEs1S2ZRTkFPQ1N2VDNxaEJ1emRCdDdKMFl5SUdraXVaWlhCbG9xLVRnaTVHZXIxQzBobjY5SVZselpEcWxyLTVNdFJNT2xDcFpPVmU5OEtQRTVWdVFhdUdsZzczdzNzQTdlNkFzUnV0eW1pV25hLVU4c0RMQ3laMk8tdXQ?oc=5",
+   "resumo_original": "Da inovação à prateleira: o desafio é chegar ao mercado Editora Brasil Energia",
+   "data": "2026-12-15T16:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Petrobras Revives Albacora With US$ 400 M Platform Overhaul",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjI3Tk02SnByYUJWaG9fTjVGY0RXUEE3X1h2VzFha2RpYWpvTmpKN2hSYzdKOXNzTFMzVUVMWkJzZU1zUmRqeHl6MkhJa3BMUTVCV0FtbTlLaWFubG5pRGYzRmpfWTBoaWJ0MWJwOEd3cUpTd3NOcVkxZHFCVmJZTGZkZXNZRExfeDFLSVpna2NMZ1JnT3ZWQ01FUkt5Mm9OZjlOODI2ZzJTUjli?oc=5",
+   "resumo_original": "Petrobras Revives Albacora With US$ 400 M Platform Overhaul Editora Brasil Energia",
+   "data": "2026-12-15T19:20:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Nova ferramenta calcula retorno de sistemas solares e baterias",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0lTbFBIcHVxQll1a0V6VlEwZGRHbTJEZWJOWjB5YlhTUzNlcUkySmx6RzFOR082c1FNd1F1eWVMQm42cEgwM1hQRVFGZEkyNUhLaW1kRXkxUjNlT1YzaGdqZzJPWFNaaEw4aFlrN0dFOFE3WjMwUkNPckpVXzNmWkFxYmxuNi10a3dqN3I5R0p3X1ZGOUR0Zl80SEJvSjNoZEFnNzVWM18?oc=5",
+   "resumo_original": "Nova ferramenta calcula retorno de sistemas solares e baterias Editora Brasil Energia",
+   "data": "2026-12-15T10:00:18-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Exail fornece sensores para veículos submarinos da LD TravOcean",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN1N3V1U1cTR2a3R4VTV1dkVNVTc3V2oxbnNwdHdxU0pOZlh4ZTFCM01aLTlWT3JXRnlSWnRGa1NfdXBJY2ItaUJSLVhoV3F5ckxUelJkcG9iSzdIVGlhQnhYWWcxNFBvR1diRFItVmNsR1V3WENuZjhlZlE4V2Z1UlFRcjZqREktNFpRNU42a3RXR2FiakZya21aUDdWbzVQQlRpMTNOWVVUNXMwbDVuSEhsdE4?oc=5",
+   "resumo_original": "Exail fornece sensores para veículos submarinos da LD TravOcean Editora Brasil Energia",
+   "data": "2026-12-15T20:46:39-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "bp ajusta foco para ter menos custo e mais receita",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVNvel93NWtNMlBCQ0RXQ0FXR0FuWUlrcUdoLWptZ1VsTllkcFg0TWdUbkhrZHRqME1LS2NaTU1qNVdxUUFHRF9ybzhTOXBDdXY1X3FUNG1UaWNzY19SeGhleThZUnRtanZhWmpZTjRERG8xdVhoUDJIWFU2V1FnUGdfV3UzY182U3BBRWVxR3JiMTFBemhpc2FjOE1ZSFM2Y1RF?oc=5",
+   "resumo_original": "bp ajusta foco para ter menos custo e mais receita Editora Brasil Energia",
+   "data": "2026-12-15T19:10:40-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "bp Shifts Focus To Cost Reductions & Higher Returns",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakFWcmlRa0wwRGtSRXpQRE5PMnB6TXVBYmdieWZfdVFyd2s2bkJFYW5PaXdJQnhmZjA3Nm1aUjlTNGRBR2NxdVNlQ3RFWkoxZ245UlJ2ZWprRHU2VUhOSkFOUnNyeGJzMGlKN0ZIYTl2QzA0S3duVmRRR2NsZHdJQTRLb3ZxbE9oTGU4WWg2OE1TQnEzbk8zeHpScDBGUmxJ?oc=5",
+   "resumo_original": "bp Shifts Focus To Cost Reductions & Higher Returns Editora Brasil Energia",
+   "data": "2026-12-15T19:26:27-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Shearwater Launches 4th Pelotas Basin Seismic Campaign",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjV4RmF3WFpkQ2pvNG1ORUV4TTViWkl5OTJZMHRHSmhoZjFZMkl3X2JEb2NiTkpFaG5IZlJXa2hEbmdyUVdlNDNhQWtQZXBDOWVLaFpYS1ZkN1BDb0dDZ1E3WERzU1hIVXhoWGJHaUpXbGdzalV4cGI4TGRQTUpOY2FTX1ZRWTFWeGM3WHVRcHdVUGdnUURKc0Z1SUNOWmxEeXNKNzVNcw?oc=5",
+   "resumo_original": "Shearwater Launches 4th Pelotas Basin Seismic Campaign Editora Brasil Energia",
+   "data": "2026-12-15T19:24:25-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "OneBio Launches Biomethane Certification With 71,000 CGOBs",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0lWVWpxeXUyb2xWZGZyV3lIaUJ1Yl9EaTJDdTZHZmpKaTZIS0RKMVVZYWx5Y2dOaFhBcnhtM0lqakQ3VTE1SFVHZWxRdU1wbzNDLXRxQXZZNjMtcVl3RzdVZE9QWDBnTlk4b1RBX1M5TkxHQXZoYUNjWDFxUGJUa002aU5SZ1N3eUc0N2UyakFTRHh2T1hxVGVwRjBFWmNTdVNrQ1lTMHdPSEU?oc=5",
+   "resumo_original": "OneBio Launches Biomethane Certification With 71,000 CGOBs Editora Brasil Energia",
+   "data": "2026-12-15T19:23:04-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Importação de módulos fotovoltaicos cai 41% no Brasil até setembro, aponta Greener",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/15/importacao-de-modulos-fotovoltaicos-cai-41-no-brasil-ate-setembro-aponta-greener/",
+   "resumo_original": "País importou 7,65 GWp nos primeiros nove meses de 2026, ante 13,06 GWp no mesmo período de 2025. Ritmo de retração diminuiu no terceiro trimestre, enquanto o preço médio dos módulos importados registrou alta de 18% na comparação anual em setembro.",
+   "data": "2026-12-15T16:48:27-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Acesso à rede e contratos de energia definem competitividade de data centers no Brasil",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/15/acesso-a-rede-e-contratos-de-energia-definem-competitividade-de-data-centers-no-brasil/",
+   "resumo_original": "Disponibilidade de conexão e previsibilidade dos custos de eletricidade são determinantes para a avaliação dos ativos por investidores. Expansão da infraestrutura digital abre oportunidades para geradores renováveis e deve estimular a consolidação de empresas de construção e manutenção de redes elétricas, avalia a Advisia Investimentos.",
+   "data": "2026-12-15T14:44:12-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Usina solar de 1,39 MWp vai abastecer rede de eletropostos públicos no Espírito Santo",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/15/usina-solar-de-139-mwp-vai-abastecer-rede-de-eletropostos-publicos-no-espirito-santo/",
+   "resumo_original": "Projeto prevê instalação de pontos de recarga para veículos elétricos na Defensoria Pública e em outras unidades estaduais, utilizando excedentes de geração fotovoltaica do Instituto de Defesa Agropecuária e Florestal (Idaf). Usina em Cariacica tem geração estimada de 2.130 MWh por ano, enquanto a primeira estação deve entrar em operação em 2027.",
+   "data": "2026-12-15T11:52:12-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "“O armazenamento está se tornando um ativo complementar indispensável para a rede elétrica”",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/15/o-armazenamento-esta-se-tornando-um-ativo-complementar-indispensavel-para-a-rede-eletrica/",
+   "resumo_original": "À medida que as redes elétricas em todo o mundo buscam equilibrar a crescente demanda e integrar mais fontes renováveis, os sistemas de armazenamento de energia em baterias (BESS) desempenham um papel cada vez mais importante. A pv magazine conversou com Jerry Lei, presidente para as Américas da fornecedora de BESS JDEnergy, sobre os principais mercados da empresa e os avanços mais recentes na tecnologia de baterias.",
+   "data": "2026-12-15T07:21:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "China Huaneng conclui projeto demonstrativo híbrido eólico-solar offshore resistente a tufões",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/15/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
+   "resumo_original": "A instalação fotovoltaica offshore fixa de 600 kW conta com 960 módulos bifaciais de vidro duplo e deverá gerar 800 MWh por ano. O sistema foi projetado para uma vida útil de pelo menos 25 anos e para suportar ventos de até 183 km/h.",
+   "data": "2026-12-15T07:20:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "AgRadiance usa IA para mapear 284 GW de projetos agrovoltaicos no mundo e lança ferramenta online",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/15/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+   "resumo_original": "A consultoria especializada em agrovoltaica AgRadiance ampliou sua base de dados global, quadruplicando a estimativa da capacidade de projetos agrovoltaicos em operação e planejados mapeados no mundo. A empresa anunciou o volume ao lançar uma ferramenta gratuita de avaliação preliminar de projetos para desenvolvedores do segmento.",
+   "data": "2026-12-15T07:15:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Declaração do G20 defende petróleo e omite renováveis; Brasil não assina",
+   "link": "https://eixos.com.br/internacional/declaracao-do-g20-defende-petroleo-e-omite-renovaveis-brasil-nao-assina/",
+   "resumo_original": "Declaração Doral defende petróleo e diversificação energética com fontes de baixa emissão, mas omite termos como renováveis e transição, cedendo à pressão de Trump O post Declaração do G20 defende petróleo e omite renováveis; Brasil não assina apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T21:11:17-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Etanol brasileiro pode abastecer mercado de SAF — falta ganhar escala",
+   "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/etanol-brasileiro-pode-abastecer-mercado-de-saf-falta-ganhar-escala/",
+   "resumo_original": "Estudo do ICCT aponta que a produção de SAF pela rota ATJ poderá atender a toda a demanda do ProBioQAV até 2035 O post Etanol brasileiro pode abastecer mercado de SAF — falta ganhar escala apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T19:23:30-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Brasil, Canadá e México anunciam parceria para ampliar cooperação em minerais críticos",
+   "link": "https://eixos.com.br/mineracao/brasil-canada-e-mexico-anunciam-parceria-para-ampliar-cooperacao-em-minerais-criticos/",
+   "resumo_original": "Brasil, Canadá e México divulgam nota conjunta com sete eixos de cooperação, de minerais críticos ao combate ao crime organizado, após reunião de Lula, Sheinbaum e Carney. O post Brasil, Canadá e México anunciam parceria para ampliar cooperação em minerais críticos apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T19:01:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Petróleo fecha em queda com expectativas de excedente de oferta global em 2027",
+   "link": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-queda-com-expectativas-de-excedente-de-oferta-global-em-2027/",
+   "resumo_original": "Brent cai 1,90%, a US$ 83,17 o barril, com foco no excesso de oferta global em 2027, enquanto ataques no Oriente Médio têm reação moderada do mercado O post Petróleo fecha em queda com expectativas de excedente de oferta global em 2027 apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T18:56:27-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Argentina e EUA fecham acordos em minerais críticos, energia nuclear, IA e setor espacial",
+   "link": "https://eixos.com.br/internacional/argentina-e-eua-fecham-acordos-em-minerais-criticos-energia-nuclear-ia-e-setor-espacial/",
+   "resumo_original": "Países assinam dois acordos durante a cúpula do G20 para cooperar em hidrocarbonetos, minerais críticos, energia nuclear, IA e espaço. O post Argentina e EUA fecham acordos em minerais críticos, energia nuclear, IA e setor espacial apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T18:01:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Gas Bridge confia que conseguirá gás pela metade do preço para viabilizar projeto de fertilizantes e metanol",
+   "link": "https://eixos.com.br/gas-natural/mercado-de-gas/gas-bridge-confia-que-conseguira-gas-pela-metade-do-preco-para-viabilizar-projeto-de-fertilizantes-e-metanol/",
+   "resumo_original": "Projeto gás-químico na fronteira com Argentina se baseia em preço do gás desvinculado do petróleo e tarifas mais baixas nos gasodutos O post Gas Bridge confia que conseguirá gás pela metade do preço para viabilizar projeto de fertilizantes e metanol apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T17:56:50-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "BP prevê cortar custos em 30% até 2030 e ampliar retorno aos acionistas em nova estratégia",
+   "link": "https://eixos.com.br/empresas/bp-preve-cortar-custos-em-30-ate-2030-e-ampliar-retorno-aos-acionistas-em-nova-estrategia/",
+   "resumo_original": "Despesas operacionais caem de US$ 22 bilhões para cerca de US$ 16 bi até 2030, com dividendos de ao menos 4% ao ano e recompra de ações no fim de 2027 O post BP prevê cortar custos em 30% até 2030 e ampliar retorno aos acionistas em nova estratégia apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T17:12:58-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "É preciso parar as guerras do Irã e da Rússia para voltarmos à normalidade, diz Lula",
+   "link": "https://eixos.com.br/internacional/e-preciso-parar-as-guerras-do-ira-e-da-russia-para-voltarmos-a-normalidadediz-lula/",
+   "resumo_original": "Em discurso na Cúpula do G20, em Miami, Lula cobrou o fim das guerras, criticou a dependência do petróleo e defendeu uma transição energética mais rápida nos países desenvolvidos O post É preciso parar as guerras do Irã e da Rússia para voltarmos à normalidade, diz Lula apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T17:06:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Dois navios são atingidos no Estreito de Ormuz",
+   "link": "https://eixos.com.br/internacional/dois-navios-sao-atingidos-no-estreito-de-ormuz/",
+   "resumo_original": "Metaneiro da Nakilat é atingido por \"objeto não identificado\" e outro navio-tanque leva projétil na rota estratégica para o comércio de óleo e GNL O post Dois navios são atingidos no Estreito de Ormuz apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T17:00:56-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Energia e IA dominam segundo dia de debates no G20; Trump e Lula se reunirão com Xi Jinping",
+   "link": "https://eixos.com.br/internacional/energia-e-ia-dominam-segundo-dia-de-debates-no-g-20-trump-e-lula-se-reunirao-com-xi-jinping/",
+   "resumo_original": "Cúpula de líderes discute inteligência artificial e crise energética, enquanto Trump e Xi Jinping se reúnem em jantar privado e Lula fecha aliança com Canadá e México O post Energia e IA dominam segundo dia de debates no G20; Trump e Lula se reunirão com Xi Jinping apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T16:37:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "G20: Lavrov critica sanções da UE e defende direito de países em definir matriz energética",
+   "link": "https://eixos.com.br/internacional/g20-lavrov-critica-sancoes-da-ue-e-defende-direito-de-paises-em-definir-matriz-energetica/",
+   "resumo_original": "Chanceler russo critica sanções energéticas da União Europeia contra a Rússia e defende o uso de todas as fontes de energia durante a cúpula de líderes O post G20: Lavrov critica sanções da UE e defende direito de países em definir matriz energética apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T16:23:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "António Costa: uso da energia como arma é uma das principais ameaças à abundância energética",
+   "link": "https://eixos.com.br/internacional/antonio-costa-uso-da-energia-como-arma-e-uma-das-principais-ameacas-a-abundancia-energetica/",
+   "resumo_original": "Presidente do Conselho Europeu, António Costa afirmou no G20 que o uso da energia como arma ameaça a abundância energética global e defendeu diversificar fornecedores. O post António Costa: uso da energia como arma é uma das principais ameaças à abundância energética apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T16:17:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Trump defende mais produção de energia e tom otimista sobre IA na cúpula do G20",
+   "link": "https://eixos.com.br/petroleo-e-gas/trump-defende-mais-producao-de-energia-e-tom-otimista-sobre-ia-na-cupula-do-g20/",
+   "resumo_original": "Trump abre o segundo dia da cúpula do G20 pedindo que as maiores economias ampliem a produção de energia e avancem em inteligência artificial, após divergências no primeiro dia O post Trump defende mais produção de energia e tom otimista sobre IA na cúpula do G20 apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T16:02:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Os próximos passos da White Martins no biometano e no GNL",
+   "link": "https://eixos.com.br/gas-natural/mercado-de-gas/os-proximos-passos-da-white-martins-no-biometano-e-no-gnl/",
+   "resumo_original": "Empresa estuda expansão da GásLocal, em meio à chegada de concorrentes no GNL, e avalia novos projetos de biometano O post Os próximos passos da White Martins no biometano e no GNL apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T13:45:30-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Agências reguladoras não são balcão de acomodação política",
+   "link": "https://eixos.com.br/politica/agencias-reguladoras-nao-sao-balcao-de-acomodacao-politica/",
+   "resumo_original": "Com 59 diretorias vagas até 2030 e R$ 30 bilhões perdidos por ano em sonegação no setor de combustíveis, o PL 2.896/2022 pode enfraquecer a fiscalização da ANP, escreve Emerson Kapaz O post Agências reguladoras não são balcão de acomodação política apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T12:04:42-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Reunião de diretoria da ANP – nº 1.197",
+   "link": "https://eixos.com.br/petroleo-e-gas/reuniao-de-diretoria-da-anp-no-1-197/",
+   "resumo_original": "Acompanhe ao vivo a Reunião de Diretoria da ANP nº 1.197, sessão regulatória realizada por videoconferência em 18 de dezembro de 2026, às 09h. O post Reunião de diretoria da ANP – nº 1.197 apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T11:25:50-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Onebio confirma sua primeira emissão de CGOBs com biometano de aterro",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/onebio-confirma-sua-primeira-emissao-de-cgobs-com-biometano-de-aterro/",
+   "resumo_original": "Planta em Paulínia (SP) emitiu mais de 71 mil certificados de garantia de origem e reúne o maior volume habilitado para CGOBs O post Onebio confirma sua primeira emissão de CGOBs com biometano de aterro apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T09:30:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Petrobras recebe mais R$ 9,7 bilhões em subsídios ao diesel e à gasolina",
+   "link": "https://eixos.com.br/petroleo-e-gas/petrobras-recebe-mais-r-97-bilhoes-em-subsidios-ao-diesel-e-a-gasolina/",
+   "resumo_original": "Com repasse na segunda-feira (14/12), montante acumulado recebido pela estatal nos programas de subvenção soma cerca de R$ 28 bilhões em 2026 O post Petrobras recebe mais R$ 9,7 bilhões em subsídios ao diesel e à gasolina apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T08:34:15-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Tesouro certifica condições para emissão de até 10 bilhões de yuans em Panda Bonds",
+   "link": "https://eixos.com.br/internacional/tesouro-certifica-condicoes-para-emissao-de-ate-10-bilhoes-de-yuans-em-panda-bonds/",
+   "resumo_original": "Expectativa é abrir uma nova fonte de recursos para financiar projetos ligados à transição energética O post Tesouro certifica condições para emissão de até 10 bilhões de yuans em Panda Bonds apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T08:12:37-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "O mercado global de petróleo pode voltar a ser superavitário em 2027?",
+   "link": "https://eixos.com.br/newsletters/comece-seu-dia/o-mercado-global-de-petroleo-pode-voltar-a-ser-superavitario-em-2027/",
+   "resumo_original": "Após a maior queda mensal de preços da história, projeções apontam excedente de até 1,3 milhão de barris por dia em 2027 O post O mercado global de petróleo pode voltar a ser superavitário em 2027? apareceu primeiro em agência eixos .",
+   "data": "2026-12-15T07:34:21-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "TSA HOLDING PLANEJA EXPANDIR INSTALAÇÕES EM SÃO GONÇALO E AMPLIAR ATENDIMENTO AO SETOR MARÍTIMO",
+   "link": "https://petronoticias.com.br/tsa-holding-planeja-expandir-instalacoes-em-sao-goncalo-e-ampliar-atendimento-ao-setor-maritimo/",
+   "resumo_original": "A TSA Holding é um grupo brasileiro com sede em São Gonçalo (RJ), focado em soluções integradas de engenharia, logística portuária e operações marítimas/offshore na região da Baía de Guanabara. A empresa avalia que o setor marítimo brasileiro entra em 2027 com perspectivas de crescimento, impulsionado pela demanda por manutenção e modernização da frota nacional […]",
+   "data": "2026-12-16T04:00:43-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "MARINHA DO BRASIL INCORPORA NAVIO MULTIPROPÓSITO OIAPOQUE À SUA FROTA",
+   "link": "https://petronoticias.com.br/marinha-do-brasil-incorpora-navio-multiproposito-oiapoque-a-sua-frota/",
+   "resumo_original": "A Marinha do Brasil (MB) incorporou oficialmente à sua frota o Navio Doca Multipropósito (NDM) “Oiapoque” (G350), nesta terça-feira (15), durante a Mostra de Armamento realizada na Base Naval de Devonport, em Plymouth, no Reino Unido. A cerimônia formalizou a transferência da embarcação da Marinha Real Britânica (Royal Navy) para a força naval brasileira. Após […]",
+   "data": "2026-12-15T20:00:27-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ONEBIO EMITIU SEUS PRIMEIROS CERTIFICADOS DE GARANTIA DE ORIGEM DE BIOMETANO",
+   "link": "https://petronoticias.com.br/onebio-emitiu-seus-primeiros-certificados-de-garantia-de-origem-de-biometano/",
+   "resumo_original": "A planta de purificação de biometano OneBio emitiu seus primeiros 71 mil Certificados de Garantia de Origem de Biometano (CGOBs). Resultado de uma parceria entre a Edge, empresa da Compass, e a Orizon Valorização de Resíduos, a unidade concluiu o registro dos certificados na plataforma oficial da Agência Nacional do Petróleo (ANP). Com isso, passa […]",
+   "data": "2026-12-15T19:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "OMTERRA FORNECERÁ QUATRO TURBINAS A GÁS PARA PROJETOS VENCEDORES DO LEILÃO DE RESERVA DE CAPACIDADE DE 2026",
+   "link": "https://petronoticias.com.br/omterra-fornecera-quatro-turbinas-a-gas-para-projetos-vencedores-do-leilao-de-reserva-de-capacidade-de-2026/",
+   "resumo_original": "A Omterra (antiga Siemens Energy) foi escolhida pela Arxen para fornecer quatro turbinas a gás que serão utilizadas na expansão dos complexos de geração da empresa em São Paulo e no Pará. O contrato, avaliado em mais de R$ 2,5 bilhões (US$ 450 milhões), prevê equipamentos com capacidade instalada conjunta de aproximadamente 1 GW. Na […]",
+   "data": "2026-12-15T18:00:56-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "CAMPO DE BÚZIOS SUPERA PRODUÇÃO MÉDIA DIÁRIA DE 1,3 MILHÃO DE BARRIS DE PETRÓLEO",
+   "link": "https://petronoticias.com.br/campo-de-buzios-supera-producao-media-diaria-de-13-milhao-de-barris-de-petroleo/",
+   "resumo_original": "Um novo recorde histórico para a Petrobrás. A empresa divulgou hoje (15) que o campo de Búzios, no pré-sal da Bacia de Santos, alcançou uma marca inédita, ao superar a produção média diária de 1,3 milhão de barris de petróleo na segunda-feira (14). O resultado foi registrado menos de seis meses depois de o campo […]",
+   "data": "2026-12-15T17:00:46-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ABDAN E EPRI ORGANIZAM EVENTO SOBRE DESENVOLVIMENTO E APLICAÇÕES DE PEQUENOS REATORES MODULARES",
+   "link": "https://petronoticias.com.br/abdan-e-epri-organizam-evento-sobre-desenvolvimento-e-aplicacoes-de-pequenos-reatores-modulares/",
+   "resumo_original": "A Associação Brasileira para o Desenvolvimento de Atividades Nucleares (ABDAN) promoverá, nos dias 26 e 27 de janeiro, um workshop técnico e estratégico dedicado ao desenvolvimento, à implementação e às potenciais aplicações dos Pequenos Reatores Modulares (SMRs) e dos Microrreatores Modulares (MMRs). O encontro, intitulado Powering the Future: Developing an Advanced Nuclear Strategy, terá mentoria […]",
+   "data": "2026-12-15T16:00:22-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "EM NOVA PROVOCAÇÃO A TRUMP, LULA FAZ ACORDO COM MÉXICO E CANADÁ NO FECHAMENTO DO G-20. OS DOIS PAÍSES TAMBÉM SÃO SANCIONADOS",
+   "link": "https://petronoticias.com.br/em-nova-provocacao-a-trump-lula-faz-acordo-com-mexico-e-canada-no-fechamento-do-g-20-os-dois-paises-tambem-sao-sancionados/",
+   "resumo_original": "O melhor Lula pode fazer em sua viagem ao G-20: um acordo com mais dois países vítimas do tarifaço dos Estados Unidos: México e Canadá, uma nova provocação. Os três países acertaram uma atuação conjunta entre as áreas do comércio, minerais críticos e combate ao crime organizado. Ficou marcado uma nova reunião para o ano […]",
+   "data": "2026-12-15T15:00:15-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O PRESIDENTE TRUMP DISSE NO JANTAR EM MAR-A-LAGO QUE ALGUNS LÍDERES PRESENTES NO G-20 “ELE NÃO RESPEITAVA NEM UM POUCO”",
+   "link": "https://petronoticias.com.br/o-presidente-trump-disse-no-jantar-em-mar-a-lago-que-alguns-lideres-presentes-no-g-20-ele-nao-respeitava-nem-um-pouco/",
+   "resumo_original": "O presidente dos EUA, Donald Trump, não mencionou os nomes dos líderes a que se referia, mas foi bem claro em sua declaração no jantar em que foi anfitrião em sua residência de Mar-a-Lago: ‘Há alguns que eu não respeito nem um pouco.’ O presidente chinês, Xi Jinping, que participou em destaque no banquete, deverá […]",
+   "data": "2026-12-15T14:00:35-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A TRACTEBEL ANUNCIA LUCIANA NABARRETE PARA COMANDAR A COMPANHIA NO BRASIL, CHILE E CANADÁ",
+   "link": "https://petronoticias.com.br/a-tractebel-anuncia-luciana-nabarrete-para-comandar-a-companhia-no-brasil-chile-e-canada/",
+   "resumo_original": "A Tractebel, empresa global de engenharia e consultoria do Grupo ENGIE, anuncia Luciana Nabarrete como CEO de suas operações no Brasil, Chile e Canadá. Primeira mulher a ocupar o cargo de CEO da Tractebel no Brasil, a executiva assumiu a função em 1º de outubro, sucedendo Cláudio Maia, que liderou a região por 11 anos […]",
+   "data": "2026-12-15T13:00:11-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "COMPROMISSO DA HYDRO ALUNORTE COM O MEIO AMBIENTE FAZ A EMPRESA INVESTIR EM TECNOLOGIAS E EM DEPÓSITO DE RESÍDUOS",
+   "link": "https://petronoticias.com.br/compromisso-da-hydro-alunorte-com-o-meio-ambiente-faz-a-empresa-investir-em-tecnologias-e-em-deposito-de-residuos/",
+   "resumo_original": "A Hydro investe continuamente no uso da tecnologia para transformar o ambiente industrial, reforçando o compromisso com as pessoas e o meio ambiente, além de gerar mais eficiência produtiva. Na Alunorte, esse compromisso com uma operação responsável, criou as condições para que o Depósito de Resíduos Sólidos 2 (DRS2), em plena operação, já tenha áreas […]",
+   "data": "2026-12-15T12:00:43-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Brasil Mineral",
+   "idioma": "pt",
+   "titulo": "Investimento de canadenses no Brasil cresce 38,8% em 2025",
+   "link": "https://brasilmineral.com.br/noticias/investimento-de-canadenses-no-brasil-cresce-388-em-2025",
+   "resumo_original": "Indústrias extrativas passaram a responder por 42% do estoque canadense no país e superaram o setor financeiro; o Canadá subiu da 13ª para a 11ª posição entre os investidores estrangeiros.",
+   "data": "2026-12-15T18:20:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Brasil Mineral",
+   "idioma": "pt",
+   "titulo": "MPF defende paralisação das atividades da Sigma Lithium",
+   "link": "https://brasilmineral.com.br/noticias/mpf-defende-paralisacao-das-atividades-da-sigma-lithium",
+   "resumo_original": "Parecer no recurso da mineradora pede que volte a valer a suspensão total das licenças de Grota do Cirilo, em Araçuaí e Itinga (MG), até a consulta à Comunidade Quilombola do Baú.",
+   "data": "2026-12-15T18:19:57-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Brasil Mineral",
+   "idioma": "pt",
+   "titulo": "Alcoa obtém parecer favorável na África do Sul para comprar ativos da South32",
+   "link": "https://brasilmineral.com.br/noticias/alcoa-obtem-parecer-favoravel-na-africa-do-sul-para-comprar-ativos-da-south32",
+   "resumo_original": "Comissão de Concorrência recomendou aprovar a compra da fundição Hillside com condições sobre emprego e fornecedores locais; a decisão final cabe ao Tribunal da Concorrência do país.",
+   "data": "2026-12-15T18:19:52-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Brasil Mineral",
+   "idioma": "pt",
+   "titulo": "Axel REE quer iniciar programa de campo ISR de Woolrich em 2027",
+   "link": "https://brasilmineral.com.br/noticias/axel-ree-quer-iniciar-programa-de-campo-isr-de-woolrich-em-2027",
+   "resumo_original": "Mineradora produziu o primeiro carbonato misto de terras raras e obteve as autorizações para testar em campo a recuperação in situ; estudo de viabilidade do Caladão segue em 2027.",
+   "data": "2026-12-15T18:19:47-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Minera Brasil",
+   "idioma": "pt",
+   "titulo": "Vale investiga mais de 5 mil fornecedores por possíveis vínculos com facções criminosas",
+   "link": "https://minerabrasil.com.br/vale-investiga-mais-de-5-mil-fornecedores-por-possiveis-vinculos-com-faccoes-criminosas/2026/12/15/",
+   "resumo_original": "Por Ricardo Lima A Vale está submetendo mais de 5 mil fornecedores a uma análise para identificar possíveis ligações com organizações criminosas brasileiras, em um esforço para reduzir riscos de sanções internacionais e danos à sua reputação. A revisão ocorre após os Estados Unidos classificarem o Primeiro Comando da Capital (PCC) e o Comando Vermelho […]",
+   "data": "2026-12-15T14:28:09-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Minera Brasil",
+   "idioma": "pt",
+   "titulo": "Mineração divide lideranças indígenas e setor produtivo em audiência",
+   "link": "https://minerabrasil.com.br/mineracao-divide-liderancas-indigenas-e-setor-produtivo-em-audiencia/2026/12/15/",
+   "resumo_original": "Por Redação Quando o Senado decidiu escrever as regras para a mineração em terras indígenas, o ponto de partida parecia técnico: como fazer a consulta prévia prevista na Convenção 169 da OIT. A 7ª reunião do Grupo de Trabalho sobre a Regulamentação da Mineração em Terras Indígenas (GTMTI), no dia 8/12, mostrou que a questão […]",
+   "data": "2026-12-15T10:33:06-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Mineração & Sustentabilidade",
+   "idioma": "pt",
+   "titulo": "Jacobina Mineração fecha acordo de energia eólica com a Casa dos Ventos",
+   "link": "https://revistamineracao.com.br/2026/12/15/jacobina-mineracao-acordo-energia-eolica-casa-dos-ventos/",
+   "resumo_original": "A Pan American Silver – Jacobina Mineração firmou um acordo de autoprodução de energia eólica com a Casa dos Ventos para abastecer sua operação de ouro em Jacobina, na Bahia. O contrato prevê o fornecimento de 22 megawatts médios (MW médios) de energia gerada no Complexo Eólico Dom Inocêncio, no Piauí, que tem capacidade instalada […] O post Jacobina Mineração fecha acordo de energia eólica com a Casa dos Ventos apareceu primeiro em Revista Mineração .",
+   "data": "2026-12-15T19:25:55-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Mineração & Sustentabilidade",
+   "idioma": "pt",
+   "titulo": "Rio Tinto vai investir US$ 4 bilhões para ampliar produção de cobre",
+   "link": "https://revistamineracao.com.br/2026/12/15/rio-tinto-vai-investir-us-4-bilhoes-para-ampliar-producao-de-cobre/",
+   "resumo_original": "A mineradora Rio Tinto anunciou um plano de investimento adicional de aproximadamente US$ 4 bilhões para acelerar o crescimento de sua produção de cobre nos próximos anos. A iniciativa faz parte de uma estratégia mais ampla de reorganização financeira que prevê a liberação de cerca de US$ 12 bilhões em capital por meio de venda […] O post Rio Tinto vai investir US$ 4 bilhões para ampliar produção de cobre apareceu primeiro em Revista Mineração .",
+   "data": "2026-12-15T18:51:28-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Trading Sumitomo une-se a fundo britânico em projeto de mina de cobre na Namíbia",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/trading-sumitomo-une-se-a-fundo-britnico-em-projeto-de-mina-de-cobre-na-nambia.ghtml",
+   "resumo_original": "Mina de cobre, metal que vem atingindo cotações recorde pelo aumento da demanda",
+   "data": "2026-12-16T02:12:15-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Parceria entre Edge e Orizon, OneBio emite primeiros certificados de biometano da planta de Paulínia",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/parceria-entre-edge-e-orizon-onebio-emite-primeiros-certificados-de-biometano-da-planta-de-paulinia.ghtml",
+   "resumo_original": "O CGOB é o certificado que comprova a origem do biometano que é adicionado ao gás natural, para fins de descarbonização",
+   "data": "2026-12-15T19:39:11-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Lula e Xi se reúnem e brasileiro destaca interesse em aprofundar relações em minerais críticos e IA",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/15/lula-e-xi-se-reunem-e-brasileiro-destaca-interesse-em-aprofundar-relacoes-em-minerais-criticos-e-ia.ghtml",
+   "resumo_original": "O presidente Luiz Inácio Lula da Silva (PT) se reuniu na tarde desta terça-feira (15) com o presidente da China, Xi Jinping, após o encerramento da sessão de debates dos líderes na cúpula do G20 em Miami. Eles ficaram reunidos por cerca de meia hora no hotel da empresa de Donald Trump, onde a cúpula ocorreu. Lula destacou o interesse brasileiro em aprofundar as relações com a China em áreas como comércio, investimentos, minerais críticos, inteligência artificial, ciência e tecnologia e saúde. O presidente recordou que o comércio bilateral entre Brasil e China atingiu novo recorde em 2026, supe",
+   "data": "2026-12-15T18:37:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo recua com excedente de oferta em foco",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/petroleo-recua-com-excedente-de-oferta-em-foco.ghtml",
+   "resumo_original": "Os contratos futuros do petróleo apresentaram firme queda nesta terça-feira, sendo negociados perto de seus menores níveis em cerca de quatro meses, enquanto investidores esperam um excedente de oferta a partir do ano que vem. O dia novamente foi marcado por um menor volume de negociações, na medida em que se aproxima o fim do ano. A maior percepção de risco nos mercados internacionais também contribuiu para derrubar os preços do petróleo no pregão. No fechamento, o petróleo tipo Brent (referência mundial) com vencimento em fevereiro teve queda de 1,90%, cotado a US$ 83,17 por barril, na Inter",
+   "data": "2026-12-15T17:10:41-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Campo de Búzios supera marca de 1,3 milhão barris de óleo produzidos por dia, diz Petrobras",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/campo-de-buzios-supera-marca-de-13-milhao-barris-de-oleo-produzidos-por-dia-diz-petrobras.ghtml",
+   "resumo_original": "O Campo de Búzios, o pré-sal da Bacia de Santos, superou a marca de 1,3 milhão de barris por dia (b/d) de óleo produzidos na segunda-feira (14). Segundo a Petrobras, o novo patamar foi alcançado menos de seis meses depois de o campo bater 1,2 milhão b/d. O aumento de produção foi impulsionado depois que a plataforma P-78 alcançou a produção de 212 mil barris de petróleo por dia, acima da capacidade nominal da unidade, de 180 mil barris. \"Esse resultado, atingido em 30 de novembro, é a maior produção diária da história da Petrobras em unidades próprias. O recorde anterior era da P-43, em 2006, ",
+   "data": "2026-12-15T15:46:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Dólar à vista hoje avança em dia de volatilidade mais alta e queda do preço do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOemc2TTNHVnVGZ1B2YW1NOF9xQ1JZdVhPczVxZFNGZVVJTUt5Z0RETEt4cDFoWF9KYWdUcHlycGExbDcyN3NvSEFZRHdRTFBabDJ6clJCSlM0MHR3WlVKWU9DSEJGaVZuaTFoaW1LbXNfaW9LZ2RDRkdmLVg0M09fX2U2cGlFYWFQZVNvM3NIT193WlVnRkZYMFJLZUpTaGlRSGFQS3M2LWoyc2dqQjRBZERBZ0dsYXQxdW8xSzNRM2Jad9IB0AFBVV95cUxPY2sxRkx4MTlLek1oQ2xNd0xXSTNDQzJ5QXB4UTJNWTMyRXhHc0VUQ1B6c21vZEJtd1NVT1ZhQjFuXzFoRklnOW14WklsWGtsMk9PUGRyekZ6bG9IUlBBWU9iTW1acWZRelFlMEZ4clluRV9yNkJGZDZsSFAwQWN2aVhhb0oySm1NUkNZYW9Wd0dta2t4WWswR3BFb1BBcXlsWjZGenYxbmZWaG1aaEZ5TW1wVnkyQU1aRlBQYW9xTlFRV08tNXNXVDI1Unk4U2Iw?oc=5",
+   "resumo_original": "Dólar à vista hoje avança em dia de volatilidade mais alta e queda do preço do petróleo Valor Econômico",
+   "data": "2026-12-15T09:37:03-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Endeavour Mining anuncia descoberta estimada de 1,3 milhão de onças de ouro em Burkina Faso",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYzdtbmN3VFhDamNmVHhEazNmVlZUcGRhY1BUbmNLQmZqbnhJZ0Z5a2pfUDR5M0tibFNOSUU3c1JHYWxGMUxja1I3WlhMLWJ2OUJLdGN1WjBNaWJaZ2ExU1Y2UHkwUDU1QzkzOEdaUXAzU2xhU0dudWl4ejdRa1dTNDJYd2xsU1U1RlBhdl85NzZSVG5aWGF0X1YtY0RMVlltcGhLYldjcXRLTzN0aUdHLVZQZ1U2SGlxakRXXzZxdTNkRlRmcjZWdlVUNG45LWY5YjV3a2pzZkdpSmFRcWRQQzVn0gHwAUFVX3lxTFBjWDktSUstbXUyd2NpUDg0emF4NXFDekhneXJhYkx4T1RtMlZiZHVHRXBaM3NBZFc0cl9pVjA3TTNUbU5GYTRhbXZqTHlndGdPYzFUaWpXV29fZkpUcmN3RDRUeC1ld3NnR3hORlJzQXpJaEtZdnVTRk5jcWp1Y2p0UFNMU0sycE9KMmtkcEdoempxdTlmbkpWaEg2TWNaOElMN1FNd2Jwc1g4d1Qta2o1Y2VRRjVSQ2d5MDhmTHRZQ1AwM3B3NGhLb1c0empzY1gwSkY3aXdZbzhSaHAtaXBONUFaWndPRHZZclpLTXVYWg?oc=5",
+   "resumo_original": "Endeavour Mining anuncia descoberta estimada de 1,3 milhão de onças de ouro em Burkina Faso Valor Econômico",
+   "data": "2026-12-15T10:07:56-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Agenda de empresas: Petrobras recebe R$ 9,7 bi em subvenções; Telefônica paga R$ 577,5 milhões em proventos",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNV2RZSEZ5eHN3RWF2MTFQWE1YbFU1SEh2NFoxSzd2UlJxSHJKZ2dxbUxiQmtPMEwwNFRJTUotMHltSlZKZ1ViZDgtMHdSR3ZBN3l0b3FONWdENTN1YWpDR0JUTHI5RVEwOU9SczBraFlpWl9pdlNmMFFDU2Vqc2p0T3FORVQwa3JzS1JXM3FTT0ZwZ0MwenpiQUNNWGp4UjRLM2I4X2VwRkc3UzNlOTM2Y2hQSzYwZDdLdWpxUmM2TFhxNGlQTFdzR1JobUZWQlYwakhwbkFjSVVZSDh6T21Xbkc1R0Ixb2wwUmxrNVJ1aHjSAf8BQVVfeXFMT0dwSDhCc0lGbG8tVVlvZU9rRGViVHhva3R2M0ZjUjhEUUZqU3JkU0RJQ21mV29Yb3Y2MUw5UElCZkhhZVMzVkNLRDRmcGt2QmZPVVBSQ0VNMHhsb0d5RGRQNHJ0QVZrZlBTX3llWlE3Z25SUXlQMDZSZm5NS1dROHlObDd3bjhzOG9wZ0MwQkRUZ2xKOUNHUHVJVGlsOXAtWjduRy1zSHB1V1JTODlDNXNEdFZNbXZOUTZ1YlIzOEswc1J3d09XYzQ0c3M2OWJuZTRQNkRRZmFva0EyM0hUczk4WThvQ0U0SmR1Tmw4b1VTX2h3X2V1X2NuWFk2LU5n?oc=5",
+   "resumo_original": "Agenda de empresas: Petrobras recebe R$ 9,7 bi em subvenções; Telefônica paga R$ 577,5 milhões em proventos Valor Econômico",
+   "data": "2026-12-15T08:06:27-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Segurança de barragens: como a Vale monitora suas estruturas e prepara as comunidades para emergências",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYTlEWkxFMDFKUnVvUzBFbnhxNURndUtXZVF0YmFxVXhoRXdZcWtIeHc5bV9laWltOEJkSC1oQ0U4LWo3R0Y5UnRpMmVPWUxPcG1GUm1wRkEzYVRJaUZtXzE3OWdhYk5Zck1ORmIyQlVvYm1PVEprRlZQQUNoUmk3RnVwY3NHZzdsaGpQS244N3BMRjJhbFVhWVQ2bFZGNE5CUjkxN1Q5OGdxZ1dhNmUyX0xzc1Jyczh1RVZhWDZCQXJub0NsVmVTRUFRWEpydmg0c1VYVjQxOUZRbzN3RTN4ZnB2MkhKVXZGak92M2lkVmxHSGJOVXBnQmI3cDE0UmduTHpN0gGSAkFVX3lxTE1mb01xbWNsbmhESXU5TzY1ZkNPZ1FzcjV3Qnp5U1JOcG5oODNyNFF3N292Qk9Na29PRXhYMU1KaERuM2hHTnlrQkZYZ1AwM3VCWkZEeW5wYXd2Ti15OFVKTjA3R1NKVzI3eGZNMEd2TDlPSkNaSU1PU29BbERPWkxXMk4zSTRvMzFhSDE3UEZ6bEk4TVNvZDhyek12aUFWSEs3a3ZNUjlROXpOMk93N3lDVlRaem9qUGxVY2FwazF1WUg1THY3RnhEZmpfOC1UNTUyaW5sTktlVW5iOXY2Y1JQRmNZdHpRb3ZHUHRzRGtmbzY3RmdIOEdQdGhtRjJmWFhUUzRYOV9rSmJjYW5LMGZCckE?oc=5",
+   "resumo_original": "Segurança de barragens: como a Vale monitora suas estruturas e prepara as comunidades para emergências Valor Econômico",
+   "data": "2026-12-15T07:34:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Regulador britânico determina que Meta permita que agentes de IA concorrentes operem no WhatsApp",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcTA2V2Z6eGpHNXBRUEtmME1qTExRR3htV2hKUm0zekZTSFAwTjg4V1NBc1RnUTYyZFptM21yZms3ZDl1REc3RWgwNWQ0aTRWYU5BQnJDTnNjSG9uQURjWWNJaEhhYnBEQzJnallxRU9aZUpQWHV1S1poRlVoY3pSdVl5UDRPN0YxOWZFTE9rZzNsVHpmWG1lNklfR296aGl4UjY1STlpMjdSbzhpdGZWU3p2QTZlRFlkbGdQVFdKMDZHODBkYk5XOTlCTy03cVUyMk9rX0dCMjJJdEhVY0hSQzJiVThNT0JDSmfSAfgBQVVfeXFMUGsyUzMtRXNxa2k5TjBMeGxLMmVTODV1QlRJOXlFdTRMUHllLXUyQVJTRWJ1ZE1PcDlYU0NQakJ5Z0dIdUxSRk5oY1dsWXcwZ2I0MEVMbndzOW5LZUN4bGVZYmFUa1RvS2RZVzJwVUcwWVBhUWp3eHJfNUJtRWJCRXBBTUZta1pTdHM2SDRZOW9wMk50QkgxdXhGYkk2b01KbUZUSGtQQzRRV0o1RlJVOWxNanVKOVZNOGNxN1RDNjVYdGd4OTAtMjhZU1EyMUpINUlSYzY2LWRidXlaWlFFeDBzV1d6RndHRS1fek4xSjlGeWdLRHFqNzc?oc=5",
+   "resumo_original": "Regulador britânico determina que Meta permita que agentes de IA concorrentes operem no WhatsApp Valor Econômico",
+   "data": "2026-12-15T08:54:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [
+    "Mineração"
+   ],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Furtos de cabos de cobre em usinas solares crescem 50 vezes em três anos, aponta levantamento",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/furtos-de-cabos-de-cobre-em-usinas-solares-crescem-50-vezes-em-tres-anos-aponta-levantamento.shtml",
+   "resumo_original": "A busca por ampliar a produção de energia solar no Brasil passa por uma modalidade importante de pequenos e médios negócios que levam a geração renovável a regiões distantes dos grandes centros e que têm enfrentado um desafio inesperado: o avanço de quadrilhas especializadas no furto de cabos de cobre. Leia mais (12/16/2026 - 04h00)",
+   "data": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "GM e Ford investem em novas baterias para enfrentar liderança chinesa",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/gm-e-ford-investem-em-novas-baterias-para-enfrentar-lideranca-chinesa.shtml",
+   "resumo_original": "Dentro de uma fábrica experimental perto de Detroit, minerais e produtos químicos se misturam em enormes tanques de aço inoxidável para criar uma fórmula secreta que, se tudo der certo, poderá dar à General Motors uma maneira de resistir às turbulências da indústria automobilística global. Leia mais (12/15/2026 - 12h32)",
+   "data": "2026-12-15T12:32:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Governo quer classificar extração de ouro e outros minérios como atividade de proteção ambiental",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/governo-quer-classificar-extracao-de-ouro-e-outros-minerios-como-atividade-de-protecao-ambiental.shtml",
+   "resumo_original": "O governo Luiz Inácio Lula da Silva (PT) quer incluir a mineração de ouro, areia, granito, calcário e até substâncias radioativas em uma lista oficial de atividades econômicas que contribuem para a proteção do meio ambiente . Leia mais (12/15/2026 - 09h00)",
+   "data": "2026-12-15T09:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Reino Unido flexibiliza regras para combustível sustentável de aviação após pressão de aéreas",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/reino-unido-flexibiliza-regras-para-combustivel-sustentavel-de-aviacao-apos-pressao-de-aereas.shtml",
+   "resumo_original": "Ministros do Reino Unido flexibilizaram as regras para combustíveis sustentáveis de aviação após companhias aéreas alertarem que os planos de transição lhes custariam bilhões de libras . Leia mais (12/15/2026 - 04h00)",
+   "data": "2026-12-15T04:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Lula e Xi se reúnem no G-20 e discutem cooperação em minerais críticos e IA",
+   "link": "https://www.estadao.com.br/economia/lula-e-xi-se-reunem-no-g-20-e-discutem-cooperacao-em-minerais-criticos-e-ia/",
+   "resumo_original": "",
+   "data": "2026-12-15T19:04:03-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "IPVA 2027: calculadora mostra se vale a pena pagar à vista. Veja desconto e calendário em Rio, SP e outros estados",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/15/ipva-2027-calculadora-mostra-se-vale-a-pena-pagar-a-vista-veja-desconto-e-calendario-em-rio-sp-e-outros-estados.ghtml",
+   "resumo_original": "Calculadora do IPVA do GLOBO mostra se vale a pena quitar o tributo à vista",
+   "data": "2026-12-15T14:57:23-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Agência de Comunicação - Sinopec divulga suas perspectivas energéticas no Fórum Anual de Pequim e prevê um possível pico na demanda por petróleo antes de 2030",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQTJYQ1NUTDBMU0p4WkJrdTJCbUhKZ2NDdXRaQ1diQVJyVU5OaWdqeTFibk1OYUtzMnFqRTFXUlNCbHRmNGJuQXZmRHJLc1JMUWI0Z3hMQTU2MjNTTUFlZEU5T1FfVm5PLVIwY1FsdlhoUlhFZkJfTFI2UWRwdHFjamhCMnhTMDdsaEprV3pxV3FsSms3QWpxYnJCV05IN2ptLTVGYk50WWtnLWZ1LUpSZW9SRmI4b2swRDlGTUFDc1gyY0tocnNaY2R2SDJ2QWcwMTluZUtRMFVVaG5CMmZUazIwWElBOFg0X01FLWxUZFl4MXRpaDU5U1hURTVxdmE1Y3cxQXRrRnV2UmVKaVFfMU0zVHhhWnNtT09GajVMU2hWMjIyX0k4Q2dn?oc=5",
+   "resumo_original": "Agência de Comunicação - Sinopec divulga suas perspectivas energéticas no Fórum Anual de Pequim e prevê um possível pico na demanda por petróleo antes de 2030 Estadão Blue Studio",
+   "data": "2026-12-16T03:43:51-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Como o projeto de lei das big techs pode rever a ação morosa do Cade, que tanto custa ao Brasil?",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdU5qSXZEUS1UQlpoVHoyaHRoQy1jTDhLLS1maHc1enN3czhVZFN5ejdjb0pNR0NVekNWektKWUIzR3NuV1gtY2dVQnZBSXNhR1BlWjQ2YWlOU0pYZGlDR2QyS0xMQU0zVGVyV3JtdURFWWdIZ2NTLWxrRW0tNzdVX0FFSTBiNVFndklGbGVjN3NkZVBicmVTbmhMRTUtdC0wY3pNTGxFdjRpeWVXYmtMWm80d2dGdmRHYWdmbEtDZGdnQmFucmRKRngtUUxfVHRHTVVsZG9R?oc=5",
+   "resumo_original": "Como o projeto de lei das big techs pode rever a ação morosa do Cade, que tanto custa ao Brasil? Estadão",
+   "data": "2026-12-15T01:16:36-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "G-20: Rascunho de declaração defende combustíveis fósseis e transição energética fica no rodapé",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXRkSW1fTy10Y291ZkIybEdzWll2bGsyUk5SRzMyN3VsTzVCMzhOa0Q1M3dxbjhCNi0tR3hjelB6bWtqQWJJbEVpamY3aHlUQXNHcFpFbElfWDdVY2ZuVHFVZjlMWFBuM1JuTVdjZ0pJVl9rRU5QNVY5UVhCc2ptYV9nTnBiY2ZIMUZidUlDckVVMnRodXlUMTRZa2IzU1AxMHdHNUNlc3BYNTR4MU9YckNWTUJ4VTJnaVMyZVlyblZDb2x6bmg2VUxQMNIB0AFBVV95cUxQMXVKRTk0NThZU1pONVJobkxUUFc5NUpQek5iZV82ZUl6VmVCclJOaWpFV3ZQWUhncmZWWGhIRVM4dXAyNEw4YWtfMUdVem8wRldjcC1VWGNXSWY2bk1wbUNrXy1HS1VKRFE4RnJGTTVUenh5b1FSNEZWV0d3cGhWT2FRenRTemRsb2VwaEp6UTE5aExCMlFmUGR6em9uU2ZqZzRsanJId1JoeVhRbXVDcG1jaF9FNUZPV0FudF92ZGlLdkNibjJDc1pUbHpJSHpu?oc=5",
+   "resumo_original": "G-20: Rascunho de declaração defende combustíveis fósseis e transição energética fica no rodapé Estadão",
+   "data": "2026-12-15T15:48:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanQ5QlFCLVBqbV9JNjBNU09VQjJuVGpoX2tZWk1qeGJnbTkwZVduUG05blllYXFCN0dIaXJJa3Nsc2ZYQ0MxRUFCTk1pTVVGcHRiZS1qaWp5TDlnVy00bzM1cXpIUjgyOENiczhkZ3drd1lHZzNkc2NtZnJzX2VueGZTVVNodDVLXzc0a1Y1cEFzVFdDMnZyWWVna3JvRkd4M0M4M2tDZU50ZE1QX0Jva19JYmF1M3dRczhQS1M3NnpTT25tYmVveGlPSFN2aW5DZUNmbVVtY2E1Zw?oc=5",
+   "resumo_original": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor Estadão",
+   "data": "2026-12-15T06:42:40-03:00"
+  }
+ ]
+}

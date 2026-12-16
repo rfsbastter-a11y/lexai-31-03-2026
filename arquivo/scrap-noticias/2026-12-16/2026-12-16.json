@@ -1,0 +1,720 @@
+{
+ "cabecalho": "Quarta-feira. 184 matérias, com duplicadas agrupadas. CNN Brasil e BNamericas não responderam hoje.",
+ "destaque": {
+  "ids": [
+   38,
+   142,
+   45,
+   0
+  ],
+  "titulo": "Certificados do biometano começam a ser emitidos; ANEEL decide hoje a tarifa de Itaipu",
+  "texto": "A plataforma da ANP para os Certificados de Garantia de Origem do Biometano (CGOB), criados pela Lei 14.993/2024, entrou em operação em 10/12, e as primeiras emissões saíram em 11/12; 11 plantas estão certificadas e a maior usina do país já emitiu 71 mil certificados. Cada CGOB equivale a 100 m³ de biometano, e a meta de 2026 é reduzir em 0,5% as emissões do gás natural. Nesta quarta (16), a ANEEL analisa a tarifa de Itaipu de 2027, 27,7% menor, com efeito de até 2,4% na conta de luz; o PLD mínimo cai 19,2%, para R$ 46,32/MWh. No Cade, a Superintendência-Geral assinou o 118º acordo de leniência."
+ },
+ "itens": [
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "Cade firma o 118º acordo de leniência desde 2003",
+   "resumo": "Assinado pela Superintendência-Geral em 15/12, para identificar e apurar um cartel."
+  },
+  {
+   "ids": [
+    173
+   ],
+   "titulo": "Regulador britânico determina que big tech permita agentes de IA concorrentes no WhatsApp",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    30
+   ],
+   "titulo": "França multa big tech em € 275 milhões por condições opacas em parcerias de publicidade",
+   "resumo": "A autoridade concorrencial francesa viu abuso de posição dominante em publicidade display em redes sociais."
+  },
+  {
+   "ids": [
+    27,
+    28,
+    29
+   ],
+   "titulo": "França: autoridade sem pessoal para buscar casos do DMA; mercado de publicidade em TV mudou; investigação sobre fabricante de chips pode avançar",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Cade apresenta panorama da sua atuação em encontro sobre concorrência em Portugal",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    181
+   ],
+   "titulo": "Artigo: o projeto de lei dos mercados digitais e a duração dos processos no Cade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    16,
+    22
+   ],
+   "titulo": "Oito bancos pagam US$ 408 milhões para encerrar ação por manipulação de taxas de títulos municipais nos EUA",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "EUA: as três maiores distribuidoras de medicamentos são acusadas de dividir o mercado",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "EUA: fabricante de genéricos paga US$ 30 milhões em acordo de fixação de preços com procuradores estaduais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3
+   ],
+   "titulo": "EUA: fabricante de dispositivos médicos terá injunção após condenação antitruste de US$ 382 milhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    2,
+    12
+   ],
+   "titulo": "EUA: disputas entre desenvolvedora de jogos e gigantes de tecnologia sobre lojas de aplicativos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "EUA: varejista online pede suspensão de provas na ação da FTC sobre preços de publicidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4
+   ],
+   "titulo": "EUA: tribunal da Califórnia rejeita tese de 'entidade única' de rede de planos de saúde",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "EUA: pecuaristas e restaurantes defendem ações coletivas por cartel de carne bovina",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "EUA: construtoras de Nova Jersey acusam órgãos públicos de facilitar 'bid shopping'",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    17,
+    20
+   ],
+   "titulo": "EUA: alertas e ações sobre práticas anticoncorrenciais no mercado imobiliário",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    11
+   ],
+   "titulo": "EUA: FCC aprova compra de operadora de satélites por US$ 8 bilhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6,
+    18
+   ],
+   "titulo": "EUA: esporte universitário e NFL em pautas antitruste",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    24,
+    26
+   ],
+   "titulo": "Reino Unido: tribunal da concorrência analisa ações coletivas contra buscador e correio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    25
+   ],
+   "titulo": "Reino Unido: voto divergente pode embasar recurso contra veto a fusão de banda larga",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    158
+   ],
+   "titulo": "África do Sul: comissão recomenda aprovar com condições compra de fundição de alumínio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13,
+    15,
+    14
+   ],
+   "titulo": "Propriedade intelectual e IA em tribunais: decisões de 2026 e sanções por alucinações",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    45,
+    81,
+    32
+   ],
+   "titulo": "Itaipu: ANEEL analisa nesta quarta tarifa 27,7% menor, que pode baixar a conta em até 2,4%",
+   "resumo": "A proposta é de US$ 12,76/kW.mês; o ministro paraguaio vai a Brasília para reunião sobre a tarifa."
+  },
+  {
+   "ids": [
+    36
+   ],
+   "titulo": "Consumo do Paraguai reduz PLD mínimo em 19,2%, para R$ 46,32/MWh em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    33
+   ],
+   "titulo": "Área técnica da ANEEL dá aval para o ONS iniciar cortes automáticos na geração distribuída",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    35
+   ],
+   "titulo": "PL das baterias: relator apresenta dois novos substitutivos e recua em curtailment e adicionalidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    95
+   ],
+   "titulo": "Orçamento da CDE com teto será de R$ 56,5 bilhões em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    43,
+    92
+   ],
+   "titulo": "Demanda instantânea bate recorde de 112,2 GW; reservatórios recuam 0,4 ponto",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    65,
+    83
+   ],
+   "titulo": "ONS projeta reservatórios entre 77% e 95,7% em maio de 2027, mas alerta para atendimento de potência",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    37
+   ],
+   "titulo": "Gasto com importação de energia para a ponta mais que dobra em novembro",
+   "resumo": "Alta de 117% sobre outubro, com energia da Argentina e do Uruguai."
+  },
+  {
+   "ids": [
+    31
+   ],
+   "titulo": "Grupo quer transformar outorga de térmica de 57 MW do leilão emergencial de 2021 em projeto de 1 GW",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    149
+   ],
+   "titulo": "Turbinas a gás serão fornecidas para projetos vencedores do leilão de reserva de capacidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    42
+   ],
+   "titulo": "Negociação de acordo para viabilizar novo leilão do GSF",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    97
+   ],
+   "titulo": "Leilão de baterias: agora a definição está com o BNDES",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    40,
+    62,
+    94,
+    90,
+    89
+   ],
+   "titulo": "Mercado livre: migração em massa, abertura na baixa tensão e agenda para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    77,
+    78,
+    80,
+    82,
+    87,
+    88
+   ],
+   "titulo": "Especial: o que o setor elétrico espera para 2027 (geração, transmissão e distribuição)",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    49,
+    56,
+    100,
+    102,
+    121,
+    41
+   ],
+   "titulo": "Data centers: gás como fonte complementar, acesso à rede e novos projetos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    85
+   ],
+   "titulo": "Associações cobram decisão sobre Angra 3",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    151
+   ],
+   "titulo": "Evento sobre pequenos reatores modulares em janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    39,
+    122
+   ],
+   "titulo": "Solar e baterias: comunidade isolada no Acre e eletropostos públicos no ES",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    120
+   ],
+   "titulo": "Importação de módulos solares cai 41% até setembro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    174,
+    73
+   ],
+   "titulo": "Furtos de cabos em usinas solares crescem 50 vezes em três anos; distribuidora reduz furtos em 20%",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    63,
+    93
+   ],
+   "titulo": "Eficiência energética: custo menor que nova geração e R$ 559 milhões para edifícios",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    64,
+    96
+   ],
+   "titulo": "Rede meteorológica será ampliada em 34% e centro de previsão modernizado",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    55,
+    67
+   ],
+   "titulo": "São Paulo prevê tratar 28% dos resíduos domiciliares em usinas de recuperação energética até 2040",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    110
+   ],
+   "titulo": "Fazenda e Banco Mundial avançam no desenho do primeiro leilão do PHBC",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    104,
+    76,
+    69,
+    74,
+    98,
+    84,
+    107
+   ],
+   "titulo": "Outras notícias do setor: subestação, manutenção eólica, IA em baterias, credenciamento, eventos e cursos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    123,
+    124,
+    125,
+    103,
+    114,
+    71,
+    175
+   ],
+   "titulo": "Internacional e tecnologia: armazenamento, eólica offshore na China, agrovoltaica, emprego em eletricidade e baterias",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    68
+   ],
+   "titulo": "Fabricante abre 358 vagas de estágio em quatro estados",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    38,
+    142,
+    148,
+    106,
+    119,
+    165
+   ],
+   "titulo": "Biometano: plataforma de certificados de origem entra em operação e primeiras emissões saem",
+   "resumo": "A plataforma da ANP começou a operar em 10/12; 11 plantas estão certificadas e a maior usina do país emitiu 71 mil CGOBs. Cada certificado equivale a 100 m³; a meta de 2026 é reduzir 0,5% das emissões do gás natural."
+  },
+  {
+   "ids": [
+    141
+   ],
+   "titulo": "ANP realiza reunião de diretoria nº 1.197",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    34
+   ],
+   "titulo": "ANP autoriza terminal no Nordeste a exportar GNL",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    108
+   ],
+   "titulo": "ANP atualiza painel de emissões de gases de efeito estufa com dados de 2025",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    48
+   ],
+   "titulo": "Comissão da Câmara rejeita visor nas bombas de combustível (PL 2.578)",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    53
+   ],
+   "titulo": "Distribuidora defende independência de empresa de dutos de etanol sob novo controle",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    143,
+    171
+   ],
+   "titulo": "Estatal recebe mais R$ 9,7 bilhões em subvenções ao diesel e à gasolina",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    50,
+    75,
+    109,
+    150,
+    168
+   ],
+   "titulo": "Búzios supera 1,3 milhão de barris por dia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    113
+   ],
+   "titulo": "Revitalização de Albacora custa US$ 400 milhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    66
+   ],
+   "titulo": "Concluída venda de 20% do projeto Orca, no pré-sal",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    111,
+    118
+   ],
+   "titulo": "Começa a quarta campanha de sísmica 3D na Bacia de Pelotas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    127
+   ],
+   "titulo": "Etanol pode abastecer mercado de combustível sustentável de aviação, diz estudo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    177
+   ],
+   "titulo": "Reino Unido flexibiliza regras de combustível sustentável de aviação",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    131
+   ],
+   "titulo": "Projeto de fertilizantes e metanol aposta em gás argentino pela metade do preço",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    139
+   ],
+   "titulo": "Os próximos passos de empresa de gases industriais no biometano e no GNL",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    99
+   ],
+   "titulo": "Investimento de R$ 28 milhões em base de GLP em Goiás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    140
+   ],
+   "titulo": "Artigo: agências reguladoras e a quarentena de dirigentes (PL 2.896/2022)",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    126,
+    182,
+    135,
+    137,
+    136
+   ],
+   "titulo": "G20: declaração defende petróleo e omite renováveis; Brasil não assina",
+   "resumo": "Energia e IA dominaram o segundo dia da cúpula em Miami."
+  },
+  {
+   "ids": [
+    129,
+    145,
+    167,
+    183,
+    169
+   ],
+   "titulo": "Petróleo cai com expectativa de excedente de oferta em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    134
+   ],
+   "titulo": "Dois navios atingidos no Estreito de Ormuz",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    116,
+    117,
+    132
+   ],
+   "titulo": "Petroleira britânica prevê cortar custos em 30% até 2030",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    105,
+    115,
+    146,
+    180
+   ],
+   "titulo": "Outras notícias de óleo e gás: contratos submarinos, sensores, estaleiro e perspectivas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    144
+   ],
+   "titulo": "Tesouro certifica condições para emissão de até 10 bilhões de yuans em títulos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    58,
+    72
+   ],
+   "titulo": "TCE-MG mantém suspenso o licenciamento de projetos de terras raras",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    157
+   ],
+   "titulo": "MPF defende paralisação de mineradora de lítio no Vale do Jequitinhonha",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    176
+   ],
+   "titulo": "Governo quer classificar extração de ouro e outros minérios como atividade de proteção ambiental",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    161
+   ],
+   "titulo": "Mineração em terras indígenas divide lideranças em audiência no Senado",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    128,
+    130
+   ],
+   "titulo": "Brasil, Canadá e México anunciam parceria em minerais críticos; Argentina e EUA fecham acordos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    166,
+    178
+   ],
+   "titulo": "Brasil e China discutem cooperação em minerais críticos e IA",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    86,
+    101
+   ],
+   "titulo": "MME assume a coordenação de instâncias do Conselho de Minerais Críticos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    70
+   ],
+   "titulo": "Brasil tem até 2032 para avançar no processamento de minerais críticos, aponta estudo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    156
+   ],
+   "titulo": "Investimento canadense no Brasil cresce 38,8% em 2025, puxado pela mineração",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    160
+   ],
+   "titulo": "Mineradora investiga mais de 5 mil fornecedores por possíveis vínculos com facções",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    162
+   ],
+   "titulo": "Mineradora fecha acordo de autoprodução de energia eólica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    172
+   ],
+   "titulo": "Segurança de barragens: monitoramento e preparação de comunidades",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    155
+   ],
+   "titulo": "Refinaria de alumina investe em tecnologia e gestão de resíduos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    159,
+    163,
+    164,
+    170
+   ],
+   "titulo": "Internacional: terras raras nos EUA, cobre e ouro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    57
+   ],
+   "titulo": "ANA aprova norma de referência para padronizar contratos de saneamento",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    59,
+    60
+   ],
+   "titulo": "Ferrovia Minas-Rio tem proposta única; Rota 2 de Julho recebe duas propostas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    44,
+    46,
+    47,
+    51,
+    52,
+    54,
+    61
+   ],
+   "titulo": "Infraestrutura: escala 5x2 no transporte, licenciamento portuário, concessões em SP, pedágio digital, aviação, cabotagem e Antaq",
+   "resumo": "Só a manchete está disponível."
+  }
+ ]
+}
