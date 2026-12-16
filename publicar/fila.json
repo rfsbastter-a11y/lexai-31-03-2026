@@ -988,5 +988,14 @@
   "titulo": "ANEEL e medidores inteligentes",
   "texto": "ANEEL define requisitos mínimos dos medidores inteligentes na baixa tensão\n\nA ANEEL publicou no Diário Oficial de 14/12 a Resolução Normativa nº 1.189, que estabelece os requisitos técnicos e operacionais mínimos dos sistemas de medição inteligente usados no faturamento de consumidores do grupo B, como residências e pequenos comércios.\n\n▪️ A norma vale para sistemas cuja aquisição ou contratação comece a partir da publicação; equipamentos já adquiridos não precisam ser trocados só para atendê-la.\n▪️ O medidor deve registrar energia e potência consumidas e injetadas na rede, com apuração em ao menos quatro postos tarifários programáveis e memória de 37 dias em intervalos de 15 minutos.\n▪️ Exige comunicação remota, detecção de interrupções, alarme antifraude e corte e religamento a distância.\n▪️ As distribuidoras devem disponibilizar ao consumidor, em até 24 horas após a coleta, os dados usados no faturamento e o registro das últimas 100 interrupções.\n▪️ A resolução traz diretrizes de segurança cibernética (REN nº 964/2021 e LGPD) e exige interoperabilidade entre fabricantes.\n\nFonte: ANEEL, Resolução Normativa nº 1.189/2026, via eixos (14/12/2026).\nVídeos: Mixkit (licença gratuita).\n\n#MarquesESerra #SetorElétrico #ANEEL #MedidoresInteligentes #Regulação",
   "primeiro_comentario": ""
+ },
+ {
+  "id": "2026-12-16-instagram-escritorio-documento-1",
+  "rede": "instagram-escritorio",
+  "tipo": "documento",
+  "midia_url": "https://raw.githubusercontent.com/rfsbastter-a11y/lexai-31-03-2026/869d111a618100f6ccac795124f51de8459fb14f/arquivo/posts/2026-12-16/glossario-tarifa-hora-certa.pdf",
+  "titulo": "Glossário: Tarifa Hora Certa",
+  "texto": "Glossário Regulatório: Tarifa Hora Certa\n\nA modalidade aprovada pela ANEEL em 11/12 em que o preço da energia varia conforme o horário: postos tarifários, quem entra e quando, Tarifa Plana Temporária e regras para a geração distribuída.\n\nFontes: ANEEL, via pv magazine Brasil, MegaWhat, CanalEnergia e eixos.\n\n#MarquesESerra #GlossárioRegulatório #SetorElétrico #ANEEL #TarifaHoraCerta",
+  "primeiro_comentario": ""
  }
 ]
