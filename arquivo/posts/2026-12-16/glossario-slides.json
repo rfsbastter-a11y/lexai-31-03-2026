@@ -1,0 +1,51 @@
+[
+ {
+  "cover": true,
+  "h": "Glossário Regulatório: Tarifa Hora Certa",
+  "p": "A nova modalidade da ANEEL em que o preço da energia varia conforme o horário do consumo"
+ },
+ {
+  "k": "O conceito",
+  "h": "O preço da energia depende da hora",
+  "p": "A Tarifa Hora Certa é uma modalidade tarifária para consumidores de baixa tensão com preços diferentes ao longo do dia. Ela moderniza a Tarifa Branca, disponível desde 2018 e adotada por cerca de 69 mil unidades. Foi aprovada por unanimidade pela diretoria da ANEEL em 11/12/2026, para incentivar o deslocamento do consumo para os horários de maior disponibilidade de energia."
+ },
+ {
+  "k": "Postos tarifários",
+  "list": [
+   "Dias úteis: três faixas de preço, ponta, intermediária e fora de ponta",
+   "Sábados, domingos e feriados nacionais: a tarifa mais barata vale nas 24 horas",
+   "A ponta, horário de maior consumo, tem a energia mais cara; fora de ponta, a mais barata"
+  ]
+ },
+ {
+  "k": "Quem entra e quando",
+  "list": [
+   "Consumidores de baixa tensão com média de 500 kWh/mês ou mais nos últimos 12 meses: cerca de 5,75 milhões",
+   "Enquadramento automático em três etapas, entre 2028 e 2031",
+   "A distribuidora instala ou adapta o medidor",
+   "Antes da cobrança, ao menos três faturas informativas comparam as duas modalidades"
+  ]
+ },
+ {
+  "k": "Tarifa Plana Temporária",
+  "list": [
+   "Alternativa sem diferença por horário, de 3,4% a 5,2% acima da tarifa convencional, conforme a distribuidora",
+   "Permanência ampliada de dois para três anos, contados do início de cada etapa",
+   "Geração distribuída GD I (art. 26 da Lei nº 14.300/2022) pode optar pela tarifa plana até 31/12/2045"
+  ]
+ },
+ {
+  "k": "Geração distribuída",
+  "list": [
+   "O enquadramento considera a energia recebida da rede antes da compensação dos créditos e a energia injetada",
+   "Créditos usados em outro horário são convertidos pela relação entre as tarifas de energia (TE) de cada faixa",
+   "Novos pedidos ao sistema de compensação, 90 dias após a publicação da norma, e novas estações comerciais de recarga entram obrigatoriamente na tarifa horária, sem opção de saída",
+   "Simulação da ANEEL com 730 mil unidades com GD: 66% teriam aumento em 2028, sem mudança de hábito nem tarifa plana"
+  ]
+ },
+ {
+  "cta": true,
+  "h": "Acompanhe a regulação do setor",
+  "p": "Fontes: ANEEL, reunião da diretoria de 11/12/2026; via pv magazine Brasil, MegaWhat, CanalEnergia e eixos (11 a 15/12/2026)."
+ }
+]
