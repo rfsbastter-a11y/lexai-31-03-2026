@@ -1227,9 +1227,9 @@
     "id": "2026-12-19-linkedin-escritorio-reel-3",
     "rede": "linkedin-escritorio",
     "tipo": "reel",
-    "status": "enviado",
+    "status": "erro",
     "link": "",
-    "erro": "",
+    "erro": "Postiz marcou erro",
     "quando": "2026-12-19T08:33:27.000Z"
   }
 ]
