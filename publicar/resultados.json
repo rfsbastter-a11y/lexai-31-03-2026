@@ -1213,5 +1213,14 @@
     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539965051861127168",
     "erro": "",
     "quando": "2026-12-19T08:07:38.000Z"
+  },
+  {
+    "id": "2026-12-19-linkedin-escritorio-reel-2",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "erro",
+    "link": "",
+    "erro": "Postiz marcou erro",
+    "quando": "2026-12-19T08:25:45.000Z"
   }
 ]
