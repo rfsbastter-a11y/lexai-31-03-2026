@@ -1204,5 +1204,14 @@
     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539962648097046528",
     "erro": "",
     "quando": "2026-12-19T07:56:41.000Z"
+  },
+  {
+    "id": "2026-12-19-linkedin-escritorio-documento-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-19T08:07:38.000Z"
   }
 ]
