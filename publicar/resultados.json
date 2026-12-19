@@ -1231,5 +1231,41 @@
     "link": "",
     "erro": "Postiz marcou erro",
     "quando": "2026-12-19T08:33:27.000Z"
+  },
+  {
+    "id": "2026-12-19-linkedin-escritorio-documento-2",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-19T08:44:15.000Z"
+  },
+  {
+    "id": "2026-12-19-linkedin-escritorio-reel-4",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-19T09:28:10.000Z"
+  },
+  {
+    "id": "2026-12-19-linkedin-escritorio-reel-5",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-19T09:28:50.000Z"
+  },
+  {
+    "id": "2026-12-19-linkedin-escritorio-documento-3",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "tentando",
+    "link": "",
+    "erro": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))",
+    "quando": "2026-12-19T10:27:54.000Z"
   }
 ]
