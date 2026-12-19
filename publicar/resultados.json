@@ -1265,7 +1265,7 @@
     "tipo": "documento",
     "status": "tentando",
     "link": "",
-    "erro": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))",
-    "quando": "2026-12-19T10:27:54.000Z"
+    "erro": "TimeoutExpired(['git', '-C', 'C:\\\\Users\\\\DELL\\\\postiz-fila\\\\repo-midia', 'push', '-q', 'origin', 'HEAD:ms-midia'], 180)",
+    "quando": "2026-12-19T11:15:10.000Z"
   }
 ]
