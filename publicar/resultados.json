@@ -1236,36 +1236,36 @@
     "id": "2026-12-19-linkedin-escritorio-documento-2",
     "rede": "linkedin-escritorio",
     "tipo": "documento",
-    "status": "enviado",
+    "status": "erro",
     "link": "",
-    "erro": "",
+    "erro": "Postiz marcou erro",
     "quando": "2026-12-19T08:44:15.000Z"
   },
   {
     "id": "2026-12-19-linkedin-escritorio-reel-4",
     "rede": "linkedin-escritorio",
     "tipo": "reel",
-    "status": "enviado",
+    "status": "erro",
     "link": "",
-    "erro": "",
+    "erro": "Postiz marcou erro",
     "quando": "2026-12-19T09:28:10.000Z"
   },
   {
     "id": "2026-12-19-linkedin-escritorio-reel-5",
     "rede": "linkedin-escritorio",
     "tipo": "reel",
-    "status": "enviado",
+    "status": "erro",
     "link": "",
-    "erro": "",
+    "erro": "Postiz marcou erro",
     "quando": "2026-12-19T09:28:50.000Z"
   },
   {
     "id": "2026-12-19-linkedin-escritorio-documento-3",
     "rede": "linkedin-escritorio",
     "tipo": "documento",
-    "status": "tentando",
+    "status": "erro",
     "link": "",
-    "erro": "TimeoutExpired(['git', '-C', 'C:\\\\Users\\\\DELL\\\\postiz-fila\\\\repo-midia', 'push', '-q', 'origin', 'HEAD:ms-midia'], 180)",
-    "quando": "2026-12-19T11:15:10.000Z"
+    "erro": "Postiz /posts -> 401: ",
+    "quando": "2026-12-20T22:51:04.000Z"
   }
 ]
