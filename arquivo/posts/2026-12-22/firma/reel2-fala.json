@@ -1,0 +1,235 @@
+{
+ "tema": "escuro",
+ "tag": "Setor Elétrico",
+ "narracao": {
+  "voz": "daniel",
+  "vel": 1.0
+ },
+ "corte": 1.5,
+ "cortina": false,
+ "sfx": false,
+ "fonte": "Fonte: MME, minuta de decreto enviada à Casa Civil em 21/12/2026; Lei nº 15.097/2025; via MegaWhat, eixos e Petronotícias. Proposta sujeita a alterações. Vídeos: Mixkit (licença gratuita).",
+ "cenas": [
+  {
+   "tipo": "fala",
+   "narra": "O Ministério de Minas e Energia enviou à Casa Civil a proposta de decreto que regulamenta a lei das eólicas no mar. É a peça que faltava para as primeiras ofertas de áreas marítimas.",
+   "destaques": [
+    {
+     "kicker": "marco legal",
+     "texto": "LEI 15.097",
+     "na": "lei",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m4234.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m30192.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45625.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44370.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m34101.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m10190.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48525.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m51779.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m8270.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Pela minuta, a Aneel passa a outorgar o uso das áreas da União no mar. O ministério cuida do planejamento e da escolha das áreas, e a EPE, dos estudos técnicos.",
+   "fundo": [
+    {
+     "arquivo": "midia/m4482.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m17972.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6543.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m47181.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44373.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m34104.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m7611.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44392.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Uma declaração única, emitida pelo ministério, substitui as manifestações separadas de cada órgão. Se um órgão não responder, o processo não para automaticamente.",
+   "destaques": [
+    {
+     "kicker": "no lugar de várias",
+     "texto": "DECLARAÇÃO ÚNICA",
+     "na": "declaração",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m7271.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m4234.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m30192.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45625.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44370.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m34101.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m10190.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48525.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Haverá duas modalidades: a oferta permanente, por chamada pública, e a oferta planejada, com análise das áreas mais atrativas e aprovação do CNPE antes da licitação. O texto ainda depende da Casa Civil.",
+   "fundo": [
+    {
+     "arquivo": "midia/m51779.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m8270.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m4482.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m17972.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6543.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m47181.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44373.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m34104.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m7611.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44392.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "narra": "Marques e Serra, Sociedade de Advogados. Siga para acompanhar o setor.",
+   "cta": "Siga para acompanhar o setor",
+   "dur": 3.5
+  }
+ ]
+}
