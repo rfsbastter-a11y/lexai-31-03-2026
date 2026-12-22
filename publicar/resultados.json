@@ -1267,5 +1267,23 @@
     "link": "",
     "erro": "Postiz /posts -> 401: ",
     "quando": "2026-12-20T22:51:04.000Z"
+  },
+  {
+    "id": "2026-12-22-instagram-escritorio-documento-1",
+    "rede": "instagram-escritorio",
+    "tipo": "documento",
+    "status": "erro",
+    "link": "",
+    "erro": "Postiz marcou erro",
+    "quando": "2026-12-22T07:57:12.000Z"
+  },
+  {
+    "id": "2026-12-22-linkedin-escritorio-documento-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "documento",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-22T07:57:52.000Z"
   }
 ]
