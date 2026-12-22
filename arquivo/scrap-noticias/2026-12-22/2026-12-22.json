@@ -595,5 +595,83 @@
    "titulo": "Outras de infraestrutura: energia de resíduos em Suape, terminal em Santos, licenciamento em rodovias e parques",
    "resumo": "Só a manchete está disponível."
   }
- ]
+ ],
+ "traducoes": {
+  "3": {
+   "titulo": "Associação de arbitragem e consumidores trocam acusações em disputa por monopólio",
+   "resumo": "As partes brigam por pedidos de documentos e sanções na ação que acusa a entidade de monopolizar a arbitragem de consumo nos EUA."
+  },
+  "4": {
+   "titulo": "Juiz do caso de buscas do Google permite acesso de empresas de IA generativa",
+   "resumo": "Juiz federal de Washington diz que a obrigação de compartilhar resultados de busca com rivais também alcança empresas de inteligência artificial."
+  },
+  "5": {
+   "titulo": "Médica diz que provas mostrarão que ação por difamação da J&J não tem fundamento",
+   "resumo": ""
+  },
+  "6": {
+   "titulo": "Seguradora é punida por tarjar documentos em disputa antitruste no Texas",
+   "resumo": ""
+  },
+  "7": {
+   "titulo": "Consumidores dizem que alegações de sigilo da T-Mobile sobre a compra da Sprint são insuficientes",
+   "resumo": "Ação coletiva liga aumentos de preço à fusão de US$ 26 bilhões."
+  },
+  "8": {
+   "titulo": "Apple pede rejeição dos pedidos reconvencionais da OpenAI em caso de segredo industrial",
+   "resumo": ""
+  },
+  "9": {
+   "titulo": "As 5 maiores decisões da Suprema Corte de Massachusetts em 2026",
+   "resumo": ""
+  },
+  "10": {
+   "titulo": "Lei de notificação prévia da Califórnia muda estratégias de fusões a partir de 1º de janeiro",
+   "resumo": "Com a lei estadual S.B. 25, muitas empresas que notificam pela lei federal HSR terão de enviar a notificação também ao procurador-geral da Califórnia."
+  },
+  "11": {
+   "titulo": "Diretor jurídico da Uber estaria ocupado demais para depor em ação, diz defesa",
+   "resumo": ""
+  },
+  "12": {
+   "titulo": "Incertezas de avaliação e notificação rondam orientação sobre aquisições reversas de equipes",
+   "resumo": "A visão ampla das agências antitruste dos EUA levanta dúvidas sobre como avaliar essas operações e quando notificá-las."
+  },
+  "13": {
+   "titulo": "Notas da semana em concorrência (21/12/2026)",
+   "resumo": "Senado dos EUA rejeitou indicação à FTC."
+  },
+  "14": {
+   "titulo": "Resumo da semana em concorrência (21/12/2026)",
+   "resumo": "Compra da Hugging Face pela Nvidia passará por análise na UE, mesmo abaixo dos limites de notificação."
+  },
+  "15": {
+   "titulo": "Entrevista com ex-chefe antitruste da CMA britânica",
+   "resumo": ""
+  },
+  "67": {
+   "titulo": "Associação de consumidores de energia pede multas por atrasos em conexões à rede",
+   "resumo": ""
+  },
+  "68": {
+   "titulo": "Seis empresas disputam contrato de embarcação de apoio PSV 3000 da Petrobras",
+   "resumo": ""
+  },
+  "74": {
+   "titulo": "Consumo de combustíveis no Brasil deve chegar a 168 bilhões de litros em 2027",
+   "resumo": ""
+  },
+  "78": {
+   "titulo": "ANP adia para 2027 a decisão sobre a revisão tarifária do transporte de gás",
+   "resumo": ""
+  },
+  "80": {
+   "titulo": "Preço do etanol sobe 10,8% desde agosto e reduz vantagem nos carros flex",
+   "resumo": ""
+  },
+  "84": {
+   "titulo": "Navship lança embarcação de apoio de US$ 87 milhões para a frota da Petrobras",
+   "resumo": ""
+  }
+ }
 }
