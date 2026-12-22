@@ -1,0 +1,599 @@
+{
+ "cabecalho": "Terça-feira. 173 matérias, com duplicadas agrupadas. Mining.com.br e Reuters não responderam hoje.",
+ "destaque": {
+  "ids": [
+   17,
+   100,
+   53,
+   116,
+   36
+  ],
+  "titulo": "MME envia decreto das eólicas offshore à Casa Civil; ANP mantém tarifas de transporte de gás até março",
+  "texto": "O MME enviou à Casa Civil em 21/12 a minuta de decreto que regulamenta a Lei 15.097/2025, das eólicas offshore: a ANEEL passa a outorgar o uso das áreas marítimas da União, o MME emite uma Declaração de Interferência Prévia única e há regras distintas para oferta permanente e planejada. A ANP adiou a revisão tarifária do transporte de gás e manteve as tarifas de 2026 até março. A agência também propõe extinguir a formulação exclusiva de gasolina e diesel até abril de 2027 e abriu consulta sobre o uso voluntário de biodiesel acima da mistura obrigatória."
+ },
+ "itens": [
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "Cade divulga versão em português de relatório sobre remédios ligados a dados em mercados digitais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "Guia H completa 10 anos e Cade seleciona consultor para estudo que dará início à revisão",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Cade abre seleção de consultoria em diversidade e equidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    158
+   ],
+   "titulo": "Presidente do Cade: projeto de mercados digitais é o maior avanço na lei de defesa da concorrência",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    155
+   ],
+   "titulo": "Compra de instituição de ensino deve ser analisada pelo Cade no 1º trimestre de 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    136
+   ],
+   "titulo": "Grupo de trabalho recomenda leilão de novo terminal em Santos com ampla concorrência",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "EUA: lei de notificação prévia da Califórnia muda estratégias a partir de 1º de janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    12
+   ],
+   "titulo": "EUA: incertezas de avaliação e notificação na orientação sobre aquisições reversas de equipes",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4
+   ],
+   "titulo": "EUA: juiz do caso de buscas permite acesso a IA generativa nas medidas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "titulo": "Outras ações nos EUA: monopólio, sanções processuais, privilégio, propriedade intelectual e balanço de tribunais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13,
+    14,
+    15
+   ],
+   "titulo": "Notas da semana e entrevista sobre concorrência internacional",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    151,
+    54
+   ],
+   "titulo": "STF homologa acordo e adia para março de 2027 o início da reforma tributária; efeitos para as empresas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    17,
+    75,
+    100,
+    113,
+    167
+   ],
+   "titulo": "MME envia à Casa Civil o decreto que regulamenta as eólicas offshore",
+   "resumo": "Minuta da Lei 15.097/2025 enviada em 21/12: a ANEEL passa a outorgar o uso das áreas da União no mar; o MME emite uma Declaração de Interferência Prévia única; regras distintas para oferta permanente e planejada, esta com aprovação do CNPE."
+  },
+  {
+   "ids": [
+    18
+   ],
+   "titulo": "Consumo de energia bate recordes e solar atende 45% da demanda no pico",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    25,
+    90,
+    169
+   ],
+   "titulo": "Cortes de geração solar no Nordeste podem chegar a 29% em 2029, estima consultoria",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    26,
+    62,
+    73,
+    87
+   ],
+   "titulo": "EPE prorroga até 8 de janeiro o cadastro de hidrelétricas reversíveis e defende diversificar o armazenamento",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    27,
+    93
+   ],
+   "titulo": "Conta de luz sobe 9,3% em 2026, quase o dobro da inflação, aponta ANEEL",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    24
+   ],
+   "titulo": "Maior oferta de térmicas muda curvas de armazenamento das hidrelétricas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    20
+   ],
+   "titulo": "Duas térmicas têm aval para carregamento de gás natural",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    109
+   ],
+   "titulo": "Leilões de capacidade: o custo de separar baterias e gás por tecnologia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    157
+   ],
+   "titulo": "Repercussão do PL das baterias aprovado na Câmara",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    47
+   ],
+   "titulo": "Comercializadora projeta bandeira verde em janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    99,
+    63,
+    138,
+    146,
+    166
+   ],
+   "titulo": "Investimentos no setor elétrico somam R$ 1,6 trilhão em 16 anos; redes concentram 55% e solar supera eólica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    60
+   ],
+   "titulo": "ANEEL aprova estudos de ampliação de hidrelétrica no Paraná",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    164
+   ],
+   "titulo": "Pedido de anulação de julgamento sobre PCH na ANEEL",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    161
+   ],
+   "titulo": "Rio ainda tem moradores sem energia após temporais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    79,
+    59
+   ],
+   "titulo": "Reservatórios: Sul fecha dezembro com ENA em 224% da MLT; Norte opera com 43,2%",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    67
+   ],
+   "titulo": "Associação de consumidores pede multas por atrasos em conexões à rede",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    72,
+    168
+   ],
+   "titulo": "Eólicas offshore e hidrelétricas: petrolíferas e geradora estrangeira veem oportunidades",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    139,
+    58
+   ],
+   "titulo": "Balanço da gestão do MME e o desafio da política de transição energética",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    48,
+    50,
+    51,
+    61,
+    65,
+    66,
+    85,
+    88,
+    92,
+    160,
+    29
+   ],
+   "titulo": "Empresas do setor: investimentos em subestação, incorporação, recebíveis, debêntures, baterias e complexo solar",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    23,
+    49,
+    64,
+    30,
+    56,
+    71
+   ],
+   "titulo": "Executivos: novas lideranças em empresas do setor",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    46,
+    52
+   ],
+   "titulo": "CVM aprova fechamento de capital de geradora paulista",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    57,
+    89,
+    91,
+    94,
+    95
+   ],
+   "titulo": "Outras: hidrogênio, solar flutuante, armazenamento, prata e Itália",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    16,
+    43,
+    53,
+    78,
+    83,
+    116
+   ],
+   "titulo": "ANP adia revisão tarifária do transporte de gás e mantém as tarifas de 2026 até março",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    31
+   ],
+   "titulo": "Gás: ANP quer plano de adequação de unidade de processamento em janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    36,
+    55
+   ],
+   "titulo": "ANP propõe extinguir a formulação exclusiva de gasolina e diesel até abril de 2027; decisão no 1º trimestre",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    40,
+    70,
+    102,
+    114
+   ],
+   "titulo": "ANP aprova consulta pública sobre uso voluntário de biodiesel acima da mistura obrigatória",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    69,
+    171
+   ],
+   "titulo": "ANP abre consulta sobre entidade administradora do mercado de gás e habilitação provisória de bolsas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    38,
+    103
+   ],
+   "titulo": "ANP terá consulta sobre especificação de etanol para uso aquaviário",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    42,
+    147
+   ],
+   "titulo": "PL prevê cronograma automático para elevar a mistura de biodiesel até 20%",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    34,
+    97
+   ],
+   "titulo": "Setor de combustíveis pede veto a sanções na MP sobre preços",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    22,
+    81,
+    106,
+    111,
+    148
+   ],
+   "titulo": "PPSA vende todos os lotes do 12º leilão spot de petróleo da União",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    156
+   ],
+   "titulo": "Governo prorroga por dois meses o imposto sobre exportação de petróleo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    19
+   ],
+   "titulo": "Comercializadora argentina tem aval para importar 10 milhões de m³ de gás por dia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    76
+   ],
+   "titulo": "Primeiro certificado de biometano emitido no Nordeste",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    96,
+    98
+   ],
+   "titulo": "Diesel verde e política de descarbonização do transporte aéreo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    110,
+    143
+   ],
+   "titulo": "Rede de gás canalizado cresce 3,6% em 2026; estação de gás e biometano para ônibus em Goiânia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    80,
+    86,
+    107
+   ],
+   "titulo": "Preço do etanol acumula alta desde agosto",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    74
+   ],
+   "titulo": "Consumo de combustíveis deve chegar a 168 bilhões de litros em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    41
+   ],
+   "titulo": "Governo identifica redução das manchas de óleo no litoral do Nordeste",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    159,
+    112
+   ],
+   "titulo": "Descomissionamento: retirada de nove plataformas no Ceará até 2031 e campanha no Mar do Norte",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    68,
+    82,
+    84,
+    77
+   ],
+   "titulo": "Contratos de apoio marítimo e logística",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    21,
+    28,
+    141,
+    142,
+    105,
+    119
+   ],
+   "titulo": "Grupos de energia e combustíveis: reorganizações, participações e planos para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    101,
+    104
+   ],
+   "titulo": "Emergência climática: proposta de marco legal e reunião de governadores do Nordeste",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    108,
+    117,
+    135,
+    140,
+    145,
+    165,
+    134,
+    152,
+    154,
+    163
+   ],
+   "titulo": "Petróleo sobe com ataques no Oriente Médio; Ibovespa e dólar",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    115,
+    172
+   ],
+   "titulo": "Internacional: reator nuclear na Argentina e gás natural no Peru",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    122,
+    130
+   ],
+   "titulo": "Projeto de lítio no Jequitinhonha obtém licença ambiental concomitante",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    127
+   ],
+   "titulo": "Projeto de terras raras em MG retoma licenciamento ambiental",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    125,
+    128
+   ],
+   "titulo": "Projeto de níquel e cobalto no Piauí prevê US$ 1,4 bilhão, com obras em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    126
+   ],
+   "titulo": "Projeto de ouro no Maranhão tem valor estimado em US$ 2 bilhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    120
+   ],
+   "titulo": "Minerais críticos: da lista à escolha dos projetos industriais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    131
+   ],
+   "titulo": "SGB acompanha aerolevantamento geofísico em 44 municípios do Piauí",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    132,
+    170
+   ],
+   "titulo": "Terras raras: área mineralizada ampliada e gestora argentina mira projeto no Brasil",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    121,
+    124,
+    129,
+    133,
+    149
+   ],
+   "titulo": "Outras de mineração: inspeção de ferrovias, operação no Pará, evento em Goiânia, descarbonização e Sudeste Asiático",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    123,
+    137,
+    144
+   ],
+   "titulo": "Chile: mina de cobre suspensa após contaminação de rio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    33
+   ],
+   "titulo": "Leilões de rodovias somam R$ 326,6 bilhões de investimento entre 2023 e 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    45,
+    44
+   ],
+   "titulo": "Ferrovias: autorização entre Salvador e São Luís e artigo sobre a Malha Sul",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    37,
+    39,
+    35,
+    32
+   ],
+   "titulo": "Outras de infraestrutura: energia de resíduos em Suape, terminal em Santos, licenciamento em rodovias e parques",
+   "resumo": "Só a manchete está disponível."
+  }
+ ]
+}
