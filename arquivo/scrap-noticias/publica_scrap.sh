@@ -22,7 +22,8 @@ for m in raw["materias"]:
 sp = os.path.join(aqui, "sel", dia + ".json")
 if os.path.exists(sp):
     sel = json.load(open(sp)); raw["selecao"] = sel
-    # Matérias em inglês saem em português (Ronald, 22/12/2026): usa sel["traducoes"][indice] e, na falta, o título/resumo do item da seleção.
+    # Matérias em inglês: título original em inglês e tradução logo abaixo (Ronald, 22/12/2026 18:05Z).
+    # Usa sel["traducoes"][indice] e, na falta, o título/resumo do item da seleção. Campos: titulo (original), traducao, resumo_traducao.
     import re
     EN = {"the","to","for","of","and","in","on","with","says","after","over","by","as","its","from","new","set","seeks","until","since","at","into","amid","will","more","than","up","launches","bid"}
     PT = {"de","da","do","das","dos","em","para","com","que","e","o","a","os","as","no","na","por","ao","se"}
@@ -33,14 +34,12 @@ if os.path.exists(sp):
         for i in it.get("ids", []): grupo.setdefault(i, it)
     for i, m in enumerate(raw["materias"]):
         if m.get("idioma") != "en" and not parece_ingles(m["titulo"]): continue
+        m["idioma"] = "en"
         t = tr.get(str(i)) or tr.get(m["link"]); g = grupo.get(i) or grupo.get(m["link"])
         if not t and not g: continue
         res = (t or {}).get("resumo") or (g or {}).get("resumo", "")
         if res.startswith("Só a manchete"): res = ""
-        m["titulo_original"], m["resumo_en"] = m["titulo"], m.get("resumo_original", "")
-        m["titulo"] = (t or g)["titulo"]; m["resumo_original"] = res
-        if m.get("texto"): m["texto_en"] = m.pop("texto")
-        m["idioma_original"], m["idioma"] = "en", "pt"
+        m["traducao"] = (t or g)["titulo"]; m["resumo_traducao"] = res
 json.dump(raw, open(saida, "w"), ensure_ascii=False, indent=1)
 PY
 git add "$D"/scrap.*
