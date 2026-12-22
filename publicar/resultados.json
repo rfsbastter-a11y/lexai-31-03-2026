@@ -1303,5 +1303,14 @@
     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541054421351260160",
     "erro": "",
     "quando": "2026-12-22T08:16:45.000Z"
+  },
+  {
+    "id": "2026-12-22-instagram-escritorio-reel-2",
+    "rede": "instagram-escritorio",
+    "tipo": "reel",
+    "status": "erro",
+    "link": "",
+    "erro": "Postiz marcou erro",
+    "quando": "2026-12-22T08:26:40.000Z"
   }
 ]
