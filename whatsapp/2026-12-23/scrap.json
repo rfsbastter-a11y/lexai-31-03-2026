@@ -2130,8 +2130,536 @@
   }
  ],
  "selecao": {
-  "cabecalho": "",
-  "itens": [],
+  "cabecalho": "Quarta-feira. 179 matérias, com duplicadas agrupadas. Manchetes em inglês com tradução.",
+  "destaque": {
+   "ids": [
+    113,
+    45,
+    35,
+    111,
+    36
+   ],
+   "titulo": "MME abre consulta sobre exportação de excedentes renováveis e prorroga hidrelétricas; ONS vê R$ 21,2 bi em transmissão",
+   "texto": "O MME publicou em 21/12 três portarias sobre exportação de energia: atualizou a exportação de Energia Vertida Turbinável, harmonizou regras para evitar dupla compensação e abriu consulta de 45 dias sobre exportar excedentes eólicos e solares para reduzir o curtailment. O ministério também prorrogou por 30 anos, até 2057, as concessões de duas grandes hidrelétricas de MG. O ONS aponta necessidade de R$ 21,2 bilhões em obras de transmissão até 2031. A estatal de petróleo estendeu até junho de 2027 o período de apuração da sua política de preços."
+  },
+  "itens": [
+   {
+    "ids": [
+     150
+    ],
+    "titulo": "Cade abre inquérito sobre disputa no mercado de hipismo do Rio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     153
+    ],
+    "titulo": "Distribuidoras de combustíveis disputam investidores com a estatal na bolsa",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     133,
+     136,
+     139
+    ],
+    "titulo": "Fusões e aquisições devem somar US$ 5,6 trilhões em 2026; juros limitam retomada em bens de consumo",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     151,
+     67,
+     28
+    ],
+    "titulo": "Adiamento da reforma tributária para março: impactos nas empresas e efeitos no setor elétrico adiados pela ANEEL",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     157
+    ],
+    "titulo": "Leilão do aeroporto de Brasília sem concorrência",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     20
+    ],
+    "titulo": "Empresas de entrega são acusadas de conluio para dividir mercado",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     18
+    ],
+    "titulo": "Reino Unido: CMA vê problemas concorrenciais em compra de rede de penhores",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5
+    ],
+    "titulo": "EUA: empresa de anestesia vende participações em 10 hospitais em acordo com a FTC",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     8
+    ],
+    "titulo": "EUA: limites à precificação por algoritmos em 2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     1
+    ],
+    "titulo": "EUA: Senado encerra mandato sem votar indicados para o antitruste",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     0,
+     2,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19
+    ],
+    "titulo": "Outras ações e notas antitruste nos EUA: tarifas de cartão, hotéis, aviação, ovos, cannabis e tendências de 2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     45,
+     51,
+     61,
+     90,
+     113,
+     135,
+     141,
+     165,
+     30,
+     31
+    ],
+    "titulo": "MME atualiza regras de exportação de energia e abre consulta de 45 dias sobre excedentes eólicos e solares",
+    "resumo": "Portarias de 21/12: a nº 148 atualiza a exportação de Energia Vertida Turbinável; a nº 147 harmoniza regras para evitar dupla compensação; a nº 952 abre consulta para mitigar o curtailment com exportação."
+   },
+   {
+    "ids": [
+     35,
+     46,
+     62,
+     78,
+     112,
+     144
+    ],
+    "titulo": "MME prorroga por 30 anos concessões de duas grandes hidrelétricas em MG, até 2057",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     34,
+     92,
+     111,
+     164,
+     66,
+     32
+    ],
+    "titulo": "ONS aponta necessidade de R$ 21,2 bilhões em obras de transmissão até 2031",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     33,
+     142,
+     148
+    ],
+    "titulo": "Data centers em SP podem limitar transferência de energia e exigem novas obras, diz ONS",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     52,
+     93,
+     100,
+     161,
+     169
+    ],
+    "titulo": "Decreto das eólicas offshore na Casa Civil: 12 milhas da costa como referência e fila de 130 GW",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     27
+    ],
+    "titulo": "ANEEL: térmica terá de pagar custos de transmissão mesmo sem gerar",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     24
+    ],
+    "titulo": "Disputa de R$ 162 milhões entre geradoras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     25,
+     65,
+     69,
+     58
+    ],
+    "titulo": "Carga deve fechar 2026 com alta de 4,2%; ONS projeta 8,12% em janeiro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     26,
+     60
+    ],
+    "titulo": "El Niño amplia contrastes regionais; Sul com reservatórios em 86,5%",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     48,
+     59,
+     83,
+     64
+    ],
+    "titulo": "ONS atualiza margens de escoamento e publica a 1ª temporada de acesso de 2027; CCEE automatiza liberação de usinas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     54
+    ],
+    "titulo": "Tarifa Hora Certa: horário de consumo poderá alterar a conta",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     88,
+     101,
+     109,
+     102
+    ],
+    "titulo": "Solar chega a 80 GW no Brasil",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     103
+    ],
+    "titulo": "MMGD deve alcançar 73 GW em 2031",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     73,
+     87
+    ],
+    "titulo": "MME conclui estudos sobre pequenos reatores nucleares",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     74
+    ],
+    "titulo": "Setor defende veto a pontos do PLV nº 17/2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     71
+    ],
+    "titulo": "EPE institui remuneração por serviços em leilões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     29,
+     110
+    ],
+    "titulo": "ZPEs aprovam projetos de R$ 202 bilhões, com data center, amônia renovável e e-metanol",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     57
+    ],
+    "titulo": "MME autoriza importação de energia do Paraguai",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     166
+    ],
+    "titulo": "Pedido de anulação de julgamento sobre PCH na ANEEL",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     163
+    ],
+    "titulo": "Moradores do RJ seguem sem energia após temporal",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     23,
+     49,
+     68,
+     86
+    ],
+    "titulo": "Projeto de transmissão de R$ 2,7 bilhões recebe licença do Ibama",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     55,
+     56,
+     63
+    ],
+    "titulo": "Intercâmbios internacionais e nota técnica do CMSE",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     96,
+     147,
+     81,
+     70,
+     94,
+     72,
+     84,
+     154
+    ],
+    "titulo": "Empresas do setor: e-metanol, baterias, reprodução de peixes, manutenção, eventos e ratings",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     104,
+     105,
+     172,
+     176,
+     170,
+     171
+    ],
+    "titulo": "Internacional: armazenamento, data centers, México, Chile e hidrelétricas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     36,
+     130,
+     140,
+     146,
+     149
+    ],
+    "titulo": "Estatal estende até junho de 2027 o período de apuração da política de preços de diesel e gasolina",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     40
+    ],
+    "titulo": "Entidades cobram da ANP o fim de incertezas no gás e a retomada do Gas Release",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     47
+    ],
+    "titulo": "ANP prorroga autorização de unidade de processamento de gás até janeiro de 2027 e exige antecipação de obras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     53,
+     75
+    ],
+    "titulo": "ANP debate regras para apuração e transferência de excedentes de conteúdo local",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     89,
+     99
+    ],
+    "titulo": "Campos atuais entram em declínio em 2029, diz diretor da ANP",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     22,
+     77,
+     97
+    ],
+    "titulo": "Produtora renova contrato de gás de cinco anos com distribuidora baiana",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     91
+    ],
+    "titulo": "Quatro petroleiras vencem leilão de 5 milhões de barris da PPSA",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     39,
+     107
+    ],
+    "titulo": "SAF: mandato deve começar no 2º semestre de 2027; demanda de etanol pode chegar a 4,2 bilhões de litros",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     108,
+     114
+    ],
+    "titulo": "Hidrogênio na UE e guerra fiscal por baterias entre estados",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     131
+    ],
+    "titulo": "Acordo pode render R$ 7 bilhões ao Rio no início de 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     50,
+     76,
+     79,
+     80,
+     98,
+     116,
+     117,
+     120
+    ],
+    "titulo": "Offshore: FPSO, venda de navio, poço em Baúna, projetos submarinos e tubos para Búzios",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     145
+    ],
+    "titulo": "Estação em Goiânia pode abastecer 500 ônibus a gás e biometano por dia",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     82,
+     85
+    ],
+    "titulo": "Uruguai: Justiça suspende exploração offshore e estatal recorre",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     162,
+     174,
+     177
+    ],
+    "titulo": "Internacional: Venezuela, Argentina e México",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     106,
+     132,
+     137,
+     138,
+     134,
+     152,
+     155,
+     156,
+     160,
+     95,
+     115,
+     121,
+     122
+    ],
+    "titulo": "Petróleo sobe com ataques no Estreito de Ormuz; mercado e artigos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     125
+    ],
+    "titulo": "Ouro Preto cobra R$ 60 milhões de mineradora",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     126,
+     167
+    ],
+    "titulo": "Terras raras: projetos em MG retomam licenciamento e empresa negocia mineradora",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     129
+    ],
+    "titulo": "Projeto de lítio recebe licença ambiental em MG",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     168,
+     127,
+     128
+    ],
+    "titulo": "Projetos de ouro, níquel e potássio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     158,
+     143,
+     159
+    ],
+    "titulo": "Ações de mineradoras pressionam a bolsa",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     173,
+     175,
+     178
+    ],
+    "titulo": "Internacional: Peru e Argentina",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     37,
+     38,
+     41,
+     42,
+     43,
+     44
+    ],
+    "titulo": "Infraestrutura: seguros em concessões, transporte aéreo, BR-101, dispute boards e resíduos sólidos",
+    "resumo": "Só a manchete está disponível."
+   }
+  ],
   "traducoes": {
    "0": {
     "titulo": "Bancos pedem ao 2º Circuito que rejeite questões de portadores de cartão sobre tarifas de intercâmbio",
