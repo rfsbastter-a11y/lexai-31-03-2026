@@ -1,0 +1,233 @@
+{
+ "tema": "escuro",
+ "tag": "Petróleo & Gás",
+ "narracao": {
+  "voz": "daniel",
+  "vel": 1.0
+ },
+ "corte": 1.5,
+ "cortina": false,
+ "sfx": false,
+ "fonte": "Fonte: ANP, reunião de diretoria de 21/12/2026 (minuta de revisão da Resolução ANP nº 910/2022); Lei nº 14.993/2024; via eixos, Petronotícias e Agência iNFRA. Proposta sujeita a alterações. Vídeos: Mixkit (licença gratuita).",
+ "cenas": [
+  {
+   "tipo": "fala",
+   "narra": "A ANP abriu consulta pública sobre as novas regras para o uso voluntário de biodiesel puro, ou em mistura acima da obrigatória, que hoje é de quinze por cento.",
+   "destaques": [
+    {
+     "kicker": "mistura obrigatória",
+     "texto": "15%",
+     "na": "quinze",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m1945.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m10158.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35454.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6778.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m15129.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m11937.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m25075.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m99.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "A Lei do Combustível do Futuro trocou a autorização prévia por uma comunicação à agência, em atividades como transporte público, ferrovias, navegação, mineração, geração de energia e agricultura.",
+   "fundo": [
+    {
+     "arquivo": "midia/m27768.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m21530.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48925.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m17927.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m1945.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m10158.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35454.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6778.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m15129.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Pela minuta, o usuário informa o combustível, o percentual de biodiesel e a atividade. Na compra, o aviso deve chegar cinco dias úteis antes da primeira aquisição, e a agência inclui o usuário numa lista pública.",
+   "destaques": [
+    {
+     "kicker": "antes da primeira compra",
+     "texto": "5 DIAS ÚTEIS",
+     "na": "cinco",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m11937.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m25075.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m99.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m27768.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m21530.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48925.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m17927.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m1945.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m10158.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35454.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "O diesel com mais biodiesel deve ser comprado já misturado. A consulta fica aberta por quarenta e cinco dias e terá audiência pública.",
+   "destaques": [
+    {
+     "kicker": "consulta pública",
+     "texto": "45 DIAS",
+     "na": "quarenta",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m6778.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m15129.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m11937.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m25075.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m99.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m27768.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "narra": "Marques e Serra, Sociedade de Advogados. Siga para acompanhar o setor.",
+   "cta": "Siga para acompanhar o setor",
+   "dur": 3.5
+  }
+ ]
+}
