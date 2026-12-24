@@ -1,0 +1,236 @@
+{
+ "tema": "escuro",
+ "tag": "Concorrencial",
+ "narracao": {
+  "voz": "daniel",
+  "vel": 1.0
+ },
+ "corte": 1.5,
+ "cortina": false,
+ "sfx": false,
+ "fonte": "Fonte: CMA (Reino Unido), decisões de 30/09, 08/10 e 23/12/2026 (compromissos em lugar de investigação de fase 2, seção 73 do Enterprise Act 2002); via Law360. Vídeos: Mixkit (licença gratuita).",
+ "cenas": [
+  {
+   "tipo": "fala",
+   "narra": "A autoridade de concorrência do Reino Unido aceitou compromissos para aprovar, sem investigação aprofundada, a compra de uma fabricante e operadora de caixas eletrônicos por uma empresa de transporte de valores.",
+   "fundo": [
+    {
+     "arquivo": "midia/m21911.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45702.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6367.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m18304.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m12823.mp4",
+     "inicio": 5,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m46980.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m24604.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m21780.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m13259.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Na primeira fase da análise, a autoridade viu risco de redução da concorrência na instalação e operação de caixas eletrônicos e na manutenção desses equipamentos.",
+   "fundo": [
+    {
+     "arquivo": "midia/m47017.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m21911.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45702.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6367.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m18304.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m12823.mp4",
+     "inicio": 6,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m46980.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m24604.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Para afastar o risco, a compradora vai vender todo o seu negócio britânico de caixas eletrônicos e de peças. E há uma condição: o comprador desse negócio precisa ser aprovado pela autoridade antes do fechamento.",
+   "destaques": [
+    {
+     "kicker": "remédio estrutural",
+     "texto": "VENDA DO NEGÓCIO",
+     "na": "vender",
+     "dur": 2
+    },
+    {
+     "kicker": "condição",
+     "texto": "COMPRADOR APROVADO ANTES",
+     "na": "aprovado",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m21780.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m13259.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m47017.mp4",
+     "inicio": 6,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m21911.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45702.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6367.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m18304.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m12823.mp4",
+     "inicio": 5,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m46980.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m24604.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "Com a venda, a sobreposição entre as empresas deixa de existir. No Brasil, o CADE usa um instrumento semelhante, o Acordo em Controle de Concentrações.",
+   "destaques": [
+    {
+     "kicker": "no Brasil",
+     "texto": "ACC",
+     "na": "Acordo",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m21780.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m13259.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m47017.mp4",
+     "inicio": 6,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m21911.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45702.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m6367.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m18304.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "narra": "Marques e Serra, Sociedade de Advogados. Siga para acompanhar o setor.",
+   "cta": "Siga para acompanhar o setor",
+   "dur": 3.5
+  }
+ ]
+}
