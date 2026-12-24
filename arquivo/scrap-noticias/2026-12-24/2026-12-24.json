@@ -1,0 +1,581 @@
+{
+ "cabecalho": "Quinta-feira, véspera de Natal. 168 matérias, com duplicadas agrupadas. Manchetes em inglês com tradução.",
+ "destaque": {
+  "ids": [
+   126,
+   103,
+   97,
+   144
+  ],
+  "titulo": "Bandeira verde em janeiro; preços de combustíveis com nova janela até junho; novo ministro em Minas e Energia",
+  "texto": "A ANEEL manteve a bandeira verde para janeiro, sem cobrança adicional na conta de luz. A estatal de petróleo estendeu por até seis meses, até junho de 2027, o período de apuração da política de preços de diesel e gasolina. Rui Costa assume o Ministério de Minas e Energia em janeiro, e associações do setor já listam o curtailment e o gás entre as primeiras demandas. A ANEEL recomendou a renovação da concessão de usinas de uma geradora do RJ, e a ANP abriu consulta pública sobre a regulação de metano."
+ },
+ "itens": [
+  {
+   "ids": [
+    9,
+    28,
+    126,
+    136,
+    142,
+    153
+   ],
+   "titulo": "ANEEL mantém bandeira verde em janeiro, sem cobrança adicional na conta de luz",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    19,
+    31,
+    38,
+    46,
+    50,
+    58,
+    62,
+    81,
+    97,
+    94,
+    87,
+    111
+   ],
+   "titulo": "Rui Costa assume o Ministério de Minas e Energia em janeiro; associações listam curtailment e gás entre as primeiras demandas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    27,
+    42,
+    151
+   ],
+   "titulo": "Reajuste de 2026 de distribuidora do RJ cai para 8,59% após disputa sobre créditos tributários",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    144
+   ],
+   "titulo": "ANEEL recomenda renovação de concessão de usinas de geradora do RJ",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10,
+    29,
+    106,
+    137,
+    143,
+    154,
+    167
+   ],
+   "titulo": "Estatal de petróleo volta à eólica com usina de R$ 1,2 bilhão na Bahia, em parceria com grupo francês",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    132
+   ],
+   "titulo": "Ministério discute exportação de energia solar e eólica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    14,
+    156
+   ],
+   "titulo": "Fitch: baterias terão efeito limitado nos cortes de geração; Brasil atrás do Chile",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    59,
+    70
+   ],
+   "titulo": "Associação propõe dispensar de licença ambiental baterias de até 20 MWh",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    24,
+    32
+   ],
+   "titulo": "EPE abre primeira chamada pública da Pnast e mapeia projetos de transmissão até 2041",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    16
+   ],
+   "titulo": "Transmissoras recolhem R$ 131,5 milhões à CDE em janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    17
+   ],
+   "titulo": "Distribuidora de GLP é autorizada a importar energia do Paraguai",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    39,
+    40,
+    47
+   ],
+   "titulo": "Consumo de eletricidade cresce 4,1% no 3º trimestre e 2,8% em novembro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    41,
+    44,
+    45
+   ],
+   "titulo": "Reservatórios: SE/CO com 61,6%; ONS avalia excedente de energia no Natal",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    48
+   ],
+   "titulo": "Solar chega a 80 GW, mas prevê retração de 34% em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13,
+    18
+   ],
+   "titulo": "Data centers: impasse no Pecém e oportunidades para o Brasil",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    65
+   ],
+   "titulo": "Setor elétrico recebeu R$ 1,6 trilhão entre 2010 e 2025",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    146,
+    158
+   ],
+   "titulo": "Hidrelétricas antigas entram em ciclo de modernização; ampliação de Porto Primavera",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    43,
+    155
+   ],
+   "titulo": "IPCA-15 fecha o ano acima do teto da meta, pressionado por energia elétrica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    49
+   ],
+   "titulo": "STF interrompe julgamento e decisão sobre a reforma será em sessão presencial",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    20,
+    54,
+    76,
+    141,
+    67,
+    83,
+    69,
+    82
+   ],
+   "titulo": "Distribuição e empresas: falha em subestação em SP, operação no Natal, subestações no Rio e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    84,
+    85,
+    163
+   ],
+   "titulo": "Internacional: riscos cibernéticos na Austrália e no Reino Unido; Súper RIGI argentino",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    21,
+    37,
+    77,
+    103,
+    127,
+    145,
+    149
+   ],
+   "titulo": "Estatal estende até junho de 2027 a apuração da política de preços de diesel e gasolina; analistas criticam",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    12,
+    11,
+    90
+   ],
+   "titulo": "Entidades pedem que ANP resolva o Gas Release na 1ª reunião de 2027; incerteza na revisão tarifária do transporte de gás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    102,
+    104
+   ],
+   "titulo": "ANP aprova relatório e abre consulta pública sobre regulação de metano",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    57,
+    105
+   ],
+   "titulo": "ANP delimita Áreas de Interesse Exploratório da União em nove bacias para incentivar sísmica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    63,
+    64
+   ],
+   "titulo": "ANP emite declaração de utilidade pública para terras do Gasoduto Brasil Central",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    60
+   ],
+   "titulo": "ANP prorroga por 30 dias autorização especial de unidade de tratamento de gás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    114
+   ],
+   "titulo": "ANP divulga plano de gestão com metas para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    15,
+    55,
+    96
+   ],
+   "titulo": "Governo atualiza preços de referência do Gás do Povo para 2027, com até R$ 139 em Roraima",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    110
+   ],
+   "titulo": "ICMS do diesel sobe 11,1% a partir de 1º de fevereiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    95,
+    98
+   ],
+   "titulo": "Mais de 100 mil CGOBs emitidos em uma semana; distribuidoras cumprem 97% da meta de CBIOs",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    66,
+    93
+   ],
+   "titulo": "SAF: projetos podem ofertar 4,5 bilhões de litros em 2037",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    80,
+    88,
+    129
+   ],
+   "titulo": "Contrato de 15 anos garante gás a térmica do LRCAP em Pernambuco",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    75
+   ],
+   "titulo": "Arsesp define contrato padrão para biometano",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    78,
+    107
+   ],
+   "titulo": "Nova biorrefinaria de etanol de milho começa a operar em Goiás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    35,
+    36,
+    52,
+    61,
+    100,
+    112,
+    130,
+    160,
+    166
+   ],
+   "titulo": "Estatal contrata FPSO P-88 para revitalizar Albacora, com início previsto para 2031",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    53,
+    68,
+    99,
+    109,
+    133,
+    140
+   ],
+   "titulo": "Estatal conclui compra de participações em Tartaruga Verde e Espadarte",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    22,
+    23,
+    71,
+    108
+   ],
+   "titulo": "Estatal: nova plataforma e diretor de Transição Energética",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    26,
+    33,
+    74,
+    79,
+    92,
+    139,
+    56,
+    161
+   ],
+   "titulo": "Venezuela: acordos de exploração de petróleo e gás com empresas brasileiras e estrangeiras",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    51,
+    72
+   ],
+   "titulo": "Offshore e exploração: venda de navios sísmicos e campanha para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    86,
+    89,
+    128,
+    131,
+    138,
+    147,
+    134,
+    101
+   ],
+   "titulo": "Petróleo recua com tensão EUA-Irã; Wall Street prevê queda em 2027; bolsa e artigos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    165
+   ],
+   "titulo": "Argentina: digitalização da venda de gás em botijão",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    120,
+    121,
+    135,
+    148
+   ],
+   "titulo": "Mineradora assegura direitos sobre cobre e ouro em Carajás em acordo sem pagamento inicial",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    159
+   ],
+   "titulo": "Serviço de inteligência passará a monitorar operações com minerais críticos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    157
+   ],
+   "titulo": "Lítio tenta reconquistar espaço com novos projetos e financiamento",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    124,
+    116,
+    122
+   ],
+   "titulo": "Mineradora de estanho no AM inicia plano de US$ 100 milhões até 2028 e investe em formação",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    115,
+    152,
+    119,
+    123,
+    117
+   ],
+   "titulo": "Retrospectiva 2026 e perspectivas; pesquisa geológica em Roraima; caminhões elétricos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    162,
+    164
+   ],
+   "titulo": "Internacional: créditos de carbono na Argentina e cobre-ouro no Peru",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "Reino Unido: CMA aceita compromissos e aprova compra de operadora de caixas eletrônicos com venda de negócio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "Reino Unido: CMA alerta que negócio de fornecedora de carne bovina pode elevar preços",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "EUA: FTC aprofunda análise de compra de US$ 115 bilhões no setor de óptica para IA",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "EUA: fornecedora cirúrgica abre mão de direitos de distribuição em acordo com a FTC",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "EUA: universidades fecham acordo de US$ 113 milhões em caso sobre bolsas de estudo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    150
+   ],
+   "titulo": "Artigo: IA e aquisições de concorrentes",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4,
+    5,
+    6
+   ],
+   "titulo": "EUA: retrospectivas de 2026 (desporto, fiscalização em Michigan, transportes)",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    34
+   ],
+   "titulo": "Artigo: saneamento e os desafios de uma nova virada de chave",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {
+  "0": {
+   "titulo": "FTC aprofunda análise da compra de US$ 115 bilhões no setor de óptica para IA",
+   "resumo": ""
+  },
+  "1": {
+   "titulo": "Fornecedora de material cirúrgico abre mão de direitos de distribuição em acordo com a FTC",
+   "resumo": ""
+  },
+  "2": {
+   "titulo": "Cornell, Georgetown e Notre Dame fecham acordo de US$ 113 milhões em caso de combinação de bolsas de estudo",
+   "resumo": ""
+  },
+  "3": {
+   "titulo": "Rumo a uma profissão jurídica mais saudável",
+   "resumo": ""
+  },
+  "4": {
+   "titulo": "As principais decisões do direito desportivo em 2026",
+   "resumo": ""
+  },
+  "5": {
+   "titulo": "Ações de fiscalização movimentaram os tribunais de Michigan em 2026",
+   "resumo": ""
+  },
+  "6": {
+   "titulo": "As principais decisões sobre transportes em 2026",
+   "resumo": ""
+  },
+  "7": {
+   "titulo": "CMA aceita remédios na compra da NCR pela Brink's, de US$ 6,6 bilhões",
+   "resumo": ""
+  },
+  "8": {
+   "titulo": "Negócio de fornecedora de carne bovina pode elevar preços, alerta a CMA",
+   "resumo": ""
+  },
+  "52": {
+   "titulo": "Petrobras contrata Yinson para FPSO de Albacora, com início previsto para 2031",
+   "resumo": ""
+  },
+  "59": {
+   "titulo": "Associação de armazenamento pede dispensa de licença ambiental para baterias de até 20 MWh",
+   "resumo": ""
+  },
+  "62": {
+   "titulo": "Rui Costa vai comandar o Ministério de Minas e Energia",
+   "resumo": ""
+  },
+  "63": {
+   "titulo": "ANP libera acesso a terras para o Gasoduto Brasil Central",
+   "resumo": ""
+  },
+  "68": {
+   "titulo": "Petrobras conclui aquisição de Tartaruga Verde e do Módulo III de Espadarte",
+   "resumo": ""
+  },
+  "74": {
+   "titulo": "Shell e Eneva assinam acordos de E&P na Venezuela",
+   "resumo": ""
+  },
+  "166": {
+   "titulo": "Petrobras assina contrato com a Yinson para construir o FPSO P-88",
+   "resumo": ""
+  },
+  "167": {
+   "titulo": "Petrobras e EDF Power Solutions vão desenvolver parque eólico de US$ 212 milhões no Brasil",
+   "resumo": ""
+  }
+ }
+}
