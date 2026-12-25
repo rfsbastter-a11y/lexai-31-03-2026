@@ -1,0 +1,215 @@
+{
+ "tema": "escuro",
+ "tag": "Petróleo & Gás",
+ "narracao": {
+  "voz": "daniel",
+  "vel": 1.0
+ },
+ "corte": 1.5,
+ "cortina": false,
+ "sfx": false,
+ "fonte": "Fonte: ANP, decisão de diretoria de dezembro de 2026; Resolução ANP nº 889/2022; via Petronotícias e Brasil Energia. Vídeos: Mixkit (licença gratuita).",
+ "cenas": [
+  {
+   "tipo": "fala",
+   "narra": "A ANP delimitou as Áreas de Interesse Exploratório da União, regiões onde ainda faltam dados geológicos e geofísicos, em nove bacias sedimentares do país.",
+   "destaques": [
+    {
+     "kicker": "bacias sedimentares",
+     "texto": "9",
+     "na": "nove",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m44370.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35454.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41364.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m12262.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48527.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m43120.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m11937.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m46977.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "São seis bacias no mar, em águas profundas e ultraprofundas da Margem Equatorial e da Margem Leste, e três em terra.",
+   "fundo": [
+    {
+     "arquivo": "midia/m7271.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41402.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44640.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44370.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35454.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41364.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "O objetivo é atrair investimento em levantamentos sísmicos. Nessas áreas, os dados não exclusivos ficam em sigilo por trinta anos, e não por quinze, contados do fim de cada atividade.",
+   "destaques": [
+    {
+     "kicker": "sigilo dos dados",
+     "texto": "30 ANOS",
+     "na": "trinta",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m12262.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48527.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m43120.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m11937.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m46977.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m7271.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41402.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44640.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44370.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "O incentivo vale para aquisição e processamento originais: sísmica três D no mar, e dois D ou três D em terra. O reprocessamento de dados antigos fica fora desta etapa.",
+   "fundo": [
+    {
+     "arquivo": "midia/m35454.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41364.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m12262.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m48527.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m43120.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m11937.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m46977.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m7271.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "narra": "Marques e Serra, Sociedade de Advogados. Siga para acompanhar o setor.",
+   "cta": "Siga para acompanhar o setor",
+   "dur": 3.5
+  }
+ ]
+}
