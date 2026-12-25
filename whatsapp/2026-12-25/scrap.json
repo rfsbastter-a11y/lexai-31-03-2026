@@ -1,0 +1,836 @@
+{
+ "data": "2026-12-25",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 78,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 36,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 7,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 67,
+   "no_periodo": 8,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 11,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Governo formaliza mais 60 dias de imposto sobre petróleo exportado",
+   "link": "https://agenciainfra.com/blog/governo-formaliza-mais-60-dias-de-imposto-sobre-petroleo-exportado/?utm_source=rss&utm_medium=rss&utm_campaign=governo-formaliza-mais-60-dias-de-imposto-sobre-petroleo-exportado",
+   "resumo_original": "da Agência iNFRA O governo federal formalizou nesta quinta-feira (24) a prorrogação do imposto sobre exportações de petróleo por 60 dias. A decisão passa a valer, mais uma vez, por meio de resolução do Gecex (Comitê Executivo de Gestão da Câmara de Comércio Exterior), órgão ligado ao MDIC (Ministerio do Desenvolvimento, Indústria, Comércio e Serviços). […] O post Governo formaliza mais 60 dias de imposto sobre petróleo exportado apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-24T14:53:35-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Retrospectiva 2026: Crédito incentivado e diferentes estratégias de implantação marcam estreia das baterias nos leilões",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/retrospectiva-2026-credito-incentivado-e-diferentes-estrategias-de-implantacao-marcam-estreia-das-baterias-nos-leiloes/",
+   "resumo_original": "A contratação inédita de 3 GW de disponibilidade de potência em sistemas de armazenamento mobilizou R$ 20,4 bilhões em investimentos previstos. Condições diferenciadas de financiamento, formação de uma cadeia local de fornecedores, bônus locacional e aproveitamento de infraestrutura existente foram determinantes para a competitividade dos projetos.",
+   "data": "2026-12-24T12:32:38-03:00",
+   "texto": "Após anos de expectativas, e ainda sob algumas incertezas regulatórias, os primeiros leilões de reserva de capacidade na forma de potência (LRCAP) destinados a sistemas de armazenamento de energia em baterias (BESS) foram finalmente realizados em 2026.\nAlgumas das regras já eram conhecidas desde 2025, como a disponibilidade mínima de potência de 30 MW, a capacidade de entrega durante quatro horas consecutivas e a exigência de funcionalidade de formação de rede ( grid-forming ). Como destacado na retrospectiva de 2025 da pv magazine Brasil , o sinal locacional, destinado a direcionar os empreendimentos para pontos prioritários do sistema elétrico, também já estava previsto.\nAo longo de 2026, novas variáveis foram introduzidas, notadamente a exigência de conteúdo local em parte da contratação, associada à oferta de financiamento incentivado, e a divisão do leilão em duas concorrências. Além disso, o prazo dos contratos foi ampliado de dez para 15 anos, com início do suprimento em agosto de 2028.\nEntre os requisitos técnicos estabelecidos estão ainda a eficiência mínima de 85% no ciclo completo de carga e descarga e o tempo máximo de recarga de seis horas. Os sistemas deverão operar sob o comando do Operador Nacional do Sistema Elétrico (ONS).\nOs dois leilões, realizados em 2 e 4 de dezembro, contrataram 3 GW de disponibilidade de potência , equivalentes a aproximadamente 12 GWh de energia armazenável para atendimento à obrigação contratual, distribuídos em 93 empreendimentos de 20 grupos empresariais. O preço médio ficou em R$ 795,3 mil/MW.ano, com deságio de 53,5% em relação aos preços-teto.\nA primeira concorrência, exclusiva para sistemas com conteúdo nacional, respondeu por 72,5% da potência contratada, com 2,17 GW negociados a um preço médio de R$ 817 mil/MW.ano. A segunda contratou 824 MW, a R$ 738,2 mil/MW.ano, sem restrição quanto à origem dos equipamentos.\nÀs vésperas da primeira concorrência, o Conselho Monetário Nacional (CMN) reduziu de 6,5% para 3% ao ano o custo financeiro do Fundo Clima para sistemas de armazenamento que utilizem packs de baterias produzidos no país, ampliando a competitividade das rotas 2, 3 e 4 de nacionalização estabelecidas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES).\nPela rota 1, os sistemas podem integrar contêineres de baterias importados, atingindo o índice mínimo de conteúdo nacional de 15% por meio da nacionalização de outros componentes do BESS, como sistemas de gerenciamento de energia (EMS) e de conversão de potência (PCS).\nO BNDES poderá financiar até 80% do investimento total dos empreendimentos, com condições diferenciadas conforme a rota de nacionalização . Nas rotas 2, 3 e 4, todo o crédito concedido pelo banco poderá ser coberto por recursos do Fundo Clima, com custo nominal mínimo de 4,34% ao ano, incluindo a remuneração do BNDES.\nNa rota 1, 80% do financiamento do banco poderá contar com recursos do Fundo Clima, com custo nominal mínimo de 7,88% ao ano, e os 20% restantes serão referenciados na Taxa de Longo Prazo (TLP).\nA mudança nas condições de financiamento levou empreendedores a reconsiderarem suas estratégias de contratação de equipamentos, caso da Enerwatt Engenharia, que, por meio da Bessin, foi a maior vencedora dos leilões , com 540 MW de disponibilidade de potência.\nA estratégia original da companhia previa a importação dos contêineres de baterias e a nacionalização de outros componentes dos sistemas em sua própria estrutura industrial na Zona Franca de Manaus, atendendo aos requisitos da rota 1.\nCom a redução dos juros para as rotas de maior adensamento industrial, a Enerwatt passou a considerar também a contratação de fornecedores da rota 2 , anteriormente descartados em função do maior custo dos equipamentos.\nO financiamento incentivado também atraiu vencedores da segunda concorrência, na qual seria possível utilizar sistemas integralmente importados.\nÉ o caso da norueguesa Scatec, que, em parceria com a Vinci Compass, conquistou contratos para 180 MW de disponibilidade de potência em Pernambuco. A empresa manteve a estratégia de adquirir equipamentos nacionalizados para acessar recursos do Fundo Clima, mesmo sem a obrigatoriedade de conteúdo local.\nSem conquistar contratos na primeira concorrência, a companhia revisou, no intervalo de dois dias entre os leilões, as premissas de seu modelo financeiro, incluindo custos de construção, financiamento e riscos tributários, conseguindo reduzir os preços ofertados.\nA oferta de crédito incentivado virou um argumento no debate sobre a competitividade das baterias em relação às usinas termelétricas.\nO LRCAP realizado em 18 de março contratou 18,98 GW de disponibilidade de potência, dos quais cerca de 16,5 GW provenientes de termelétricas e 2,5 GW de hidrelétricas, com preço médio de R$ 2,33 milhões/MW.ano e deságio de 5,52%. Uma segunda concorrência, realizada em 20 de março, contratou outros 501 MW de térmicas a óleo e biodiesel.\nA Associação Brasileira de Soluções de Armazenamento de Energia (Absae) estimou uma economia de R$ 3,1 bilhões por ano apenas com a diferença entre o preço das baterias contratadas na primeira concorrência de dezembro e o preço médio das térmicas negociadas em março.\nAlém disso, uma simulação da Volt Robotics, com dados do sistema elétrico entre janeiro de 2024 e agosto de 2026, indicou que os 3 GW de baterias contratados poderão gerar uma economia operacional adicional de até R$ 1,4 bilhão por ano, com a redução da necessidade de acionamento de térmicas e o aproveitamento de excedentes de geração renovável.\nJá a Associação Brasileira de Geradoras Termelétricas (Abraget) atribuiu os baixos preços das baterias ao crédito subsidiado do BNDES , alegando que as condições de financiamento conferiram aos projetos de armazenamento uma vantagem de 27% no custo de capital em relação aos empreendimentos termelétricos vencedores do leilão de março.\nA associação também questionou a capacidade das baterias de atender a períodos mais prolongados de demanda por potência e de contribuir para a segurança do suprimento em cenários de menor disponibilidade de energia para recarga.\nEm resposta, a Absae argumentou que, mesmo se contratados pelo preço-teto do edital, sem os deságios observados nas concorrências, os sistemas de armazenamento teriam receita fixa 39% inferior à das novas térmicas a gás natural, para atendimento a despachos de até quatro horas.\nUma simulação das consultorias CELA e Watt Capital divulgada pela Associação Brasileira de Energia Solar Fotovoltaica (Absolar), estimou que a substituição dos recursos do Fundo Clima por debêntures incentivadas elevaria em 14,4% a remuneração necessária dos projetos de baterias, preservando a taxa de retorno dos investidores.\nMesmo nesse cenário hipotético, que pressupõe a possibilidade de emissão de debêntures incentivadas para projetos de armazenamento, o custo estimado das baterias seria 72,3% inferior ao das térmicas, quando considerados os custos fixos e variáveis destas últimas, segundo o levantamento.\nAs comparações devem levar em conta as diferenças entre os serviços prestados pelas tecnologias, os custos de operação e a duração dos despachos. No caso das baterias, há ainda uma diferença entre o preço de classificação dos lances, que incorpora a bonificação locacional, e a receita fixa efetivamente recebida pelos projetos.\nAlém de influenciar as estratégias dos participantes dos leilões, as regras de conteúdo local e as condições competitivas de crédito incentivaram uma série de parcerias entre empresas brasileiras e chinesas para a formação de uma oferta nacional de sistemas de armazenamento.\nA corrida pela nacionalização dos BESS acelerou durante o segundo semestre, com diferentes estratégias de industrialização e integração de equipamentos.\nA fabricante chinesa CATL anunciou uma parceria com a brasileira Moura , que avançou no credenciamento de sistemas com packs produzidos no país pela rota 2. A Jinko ESS anunciou um memorando de entendimento com a UCB, enquanto a HyperStrong firmou um acordo com a integradora brasileira YOU.ON .\nA Cornex, por sua vez, estabeleceu uma parceria com a Windey Energy para produção de sistemas na Bahia, com a perspectiva de avançar na nacionalização de etapas de fabricação das baterias.\nA WEG, que anunciou o fornecimento de 3,4 GWh em sistemas de armazenamento para projetos vencedores dos leilões , está investindo R$ 330 milhões na construção de uma fábrica de BESS em Itajaí (SC), com capacidade produtiva prevista de 4 GWh por ano.\nA possibilidade de compensar um maior custo de aquisição dos equipamentos nacionalizados com condições mais favoráveis de financiamento deverá continuar influenciando as negociações entre fornecedores e empreendedores em 2027.\nA oferta de conteúdo local e as condições de financiamento não são as únicas chaves para entender os resultados dos leilões. A localização dos projetos, as tarifas de uso da rede e o aproveitamento de infraestrutura existente também foram determinantes para a competitividade das propostas.\nDos 93 empreendimentos vencedores, 78 (84%) estão localizados em pontos de conexão contemplados pela bonificação locacional, segundo levantamento do CTO da Huawei, Roberto Valer . O mecanismo reduz em 10% o preço considerado para a classificação das propostas, sem reduzir a receita dos empreendimentos.\nEmbora os sistemas contratados devam operar de forma autônoma, a implantação nas proximidades de usinas existentes permitiu aos geradores aproveitar terrenos, acessos, subestações e estruturas de operação e manutenção.\nA Engie, terceira maior vencedora dos leilões, com 300 MW de disponibilidade de potência contratada, vai instalar seus sistemas nos complexos renováveis de Campo Largo e Juazeiro , na Bahia. Além das sinergias com a infraestrutura existente, a companhia contou com a experiência de sua operação de armazenamento no Chile na preparação dos projetos.\nA Neoenergia, que conquistou contratos para 210 MW de disponibilidade de potência, implantará 250 MW de baterias nas proximidades de seus ativos eólicos e solares no Piauí e na Paraíba.\nMas a colocalização com ativos de geração não foi condição indispensável para a competitividade. A Enerwatt viabilizou 18 projetos independentes, concentrados em dois complexos de armazenamento, em Irecê (BA) e Araçuaí (MG), ambos beneficiados pelo bônus locacional.\nA concentração dos empreendimentos possibilitará compartilhar duas subestações, reduzir os custos de implantação e obter ganhos de escala na aquisição de equipamentos. A experiência do próprio grupo em engenharia e construção de infraestrutura elétrica também foi uma vantagem.\nA Scatec, por sua vez, optou por projetos independentes, mesmo diante da necessidade de construir uma nova subestação. A companhia avaliou alternativas associadas a usinas renováveis, mas priorizou os empreendimentos que apresentaram melhores resultados em sua análise econômica e de riscos.\nSuperada a etapa de contratação, permanecem incertezas em relação ao custeio da reserva de capacidade, ao acesso a benefícios fiscais e à disponibilidade dos recursos incentivados necessários para a implantação dos projetos.\nA regra introduzida pela Lei nº 15.269/2025, que atribui exclusivamente aos geradores os custos das baterias contratadas como reserva de capacidade, motivou questionamentos judiciais e pedidos de suspensão dos leilões .\nA alteração desse dispositivo avançou após as concorrências, com a aprovação pela Câmara dos Deputados do Projeto de Lei nº 3.716/2026 , em 16 de dezembro. A proposta, que restabelece para as baterias a regra geral de custeio da reserva de capacidade, segue em tramitação no Senado.\nOutra variável decisiva será a disponibilidade efetiva de recursos do Fundo Clima para projetos de armazenamento em 2027. O orçamento aprovado pelo Congresso em dezembro prevê R$ 44,7 bilhões para o fundo, mas o volume que poderá ser destinado aos empreendimentos de baterias ainda não está definido.\nAlém da disputa por recursos com outros segmentos, o financiamento está sujeito a um limite de R$ 1 bilhão por grupo econômico a cada 12 meses, o que demandará fontes complementares de crédito, especialmente para os maiores vencedores.\nA contratação dos fornecedores, a aprovação dos financiamentos, o licenciamento ambiental e a obtenção dos pareceres de acesso terão de avançar em paralelo, considerando o prazo relativamente curto para implantação dos empreendimentos.\nSe 2026 foi o ano em que a competição entre projetos de baterias demonstrou o potencial de redução dos custos da reserva de capacidade e impulsionou a formação de uma cadeia produtiva nacional, 2027 será o primeiro teste da viabilidade das estratégias industriais, financeiras e de implantação que sustentaram os preços ofertados nos leilões.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Produção de células para BESS em 2026 deve superar em 435 GWh a demanda prevista para 2027",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/producao-de-celulas-para-bess-em-2026-deve-superar-em-435-gwh-a-demanda-prevista-para-2027/",
+   "resumo_original": "Benchmark Mineral Intelligence prevê crescimento de 78% na produção global de células para armazenamento estacionário em 2026, com sinais de acúmulo de estoques na cadeia de fornecimento. Cenário coincide com o período de contratação de equipamentos para os projetos vencedores dos primeiros leilões de baterias do Brasil.",
+   "data": "2026-12-24T10:02:00-03:00",
+   "texto": "A produção global de células destinadas a sistemas de armazenamento de energia em baterias (BESS) deve atingir 1.088 GWh em 2026, um crescimento de 78% em relação ao ano anterior, segundo relatório da consultoria Benchmark Mineral Intelligence. O volume supera em 435 GWh a demanda de 653 GWh projetada para 2027.\nA consultoria considera uma defasagem histórica de um ano entre a produção das células e a instalação dos sistemas. Na comparação equivalente do ano anterior, o excedente foi de aproximadamente 165 GWh.\nEmbora parte dessa diferença possa ser explicada pelos prazos de entrega e transporte, a Benchmark identifica sinais de acúmulo de estoques ao longo da cadeia de fornecimento, entre fabricantes, integradores e desenvolvedores de projetos.\nA China responde por 95% da produção mundial de células para armazenamento estacionário. Entre janeiro e outubro de 2026, o país exportou cerca de 336 GWh em células destinadas a BESS, incluindo aquelas incorporadas a packs e sistemas completos, ante 295 GWh em todo o ano de 2025.\nApesar do aumento das exportações, uma parcela maior da produção chinesa permanece no país.\nPela primeira vez, o segmento de armazenamento estacionário responde pela maior parte do incremento anual da produção global de células de íons de lítio, com participação de 59%, superando o segmento de veículos elétricos.\nO crescimento da oferta também tem sido acompanhado por uma desconcentração do mercado. No primeiro semestre de 2026, a participação dos dez maiores fornecedores de células para armazenamento recuou de 89,7% para 83,3%. Entre os integradores de sistemas, a participação das dez maiores empresas caiu de 77% para 60,2%.\nA CATL manteve a liderança no fornecimento de células, com 22% do mercado, seguida pela HiTHIUM (10,2%) e pela EVE Energy (9%). Entre os integradores, a BYD assumiu a liderança, com 9,1%, seguida pela Sungrow (8,8%) e pela CATL (8%).\nA evolução dos preços, entretanto, permanece sujeita às oscilações no mercado de matérias-primas. Segundo a Benchmark, o preço das células prismáticas de fosfato de ferro-lítio (LFP) de 314 Ah na China subiu 35% entre outubro de 2025 e julho de 2026, passando de US$ 42,9/kWh para US$ 57,8/kWh, em meio à valorização do carbonato de lítio. Desde o pico de meados do ano, o preço da matéria-prima caiu pela metade.\nO cenário de expansão da oferta global e de maior concorrência entre fornecedores coincide com a estruturação dos 93 projetos vencedores dos primeiros leilões de baterias do Brasil , que somam cerca de 3 GW de disponibilidade de potência e R$ 20,4 bilhões em investimentos previstos, com início de suprimento em agosto de 2028.\nParte dos empreendedores ainda está negociando o fornecimento dos equipamentos. A Scatec, por exemplo, prevê definir seu fornecedor no primeiro trimestre de 2027 , enquanto a Bessin, maior vencedora dos leilões, avalia diferentes rotas de nacionalização para reduzir o custo de financiamento de seus projetos.\nEmbora o excedente global de células possa favorecer as negociações comerciais, a competitividade dos equipamentos no Brasil também dependerá das condições de financiamento, do câmbio e dos requisitos de conteúdo nacional. Em novembro, o Conselho Monetário Nacional (CMN) reduziu de 6,5% para 3% ao ano o custo financeiro do Fundo Clima para sistemas com packs de baterias produzidos no país.\nPara 2027, a Benchmark projeta uma desaceleração do crescimento da produção de células para armazenamento, para 16%, enquanto as instalações de sistemas de grande porte devem avançar 54%. A capacidade de absorção dos estoques acumulados será um dos fatores determinantes para a evolução dos preços e dos níveis de utilização das fábricas.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Mercado solar brasileiro entra em nova fase com avanço das baterias e desaceleração da GD",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/mercado-solar-brasileiro-entra-em-nova-fase-com-avanco-das-baterias-e-desaceleracao-da-gd/",
+   "resumo_original": "Balanço da Greener aponta 3 GW de potência contratada nos primeiros leilões de armazenamento, 7,3 GW de novas conexões de geração distribuída e queda de 41% nas importações de módulos até setembro. Mudanças na tarifação e na cadeia de suprimentos devem influenciar as estratégias do setor em 2027.",
+   "data": "2026-12-24T09:08:28-03:00",
+   "texto": "O mercado brasileiro de energia solar encerra 2026 em um momento de transição. O avanço do armazenamento em baterias, a desaceleração das novas instalações de geração distribuída (GD) e a retração das importações de equipamentos indicam mudanças nas condições de negócio e nas estratégias das empresas do setor.\nUm balanço publicado pela consultoria Greener em 21 de dezembro reúne os principais movimentos do ano e aponta que o setor passa a depender cada vez mais da capacidade de integrar geração, armazenamento e consumo de energia. Entre os destaques estão os 3 GW de potência contratada nos primeiros leilões dedicados a baterias, equivalentes a 12 GWh de capacidade energética, os 7,3 GW de novas instalações de GD e a queda de 41% nas importações de módulos fotovoltaicos entre janeiro e setembro.\nOs indicadores refletem um mercado que continua em expansão, mas enfrenta novos desafios. Na geração distribuída, a concorrência e o custo do financiamento pressionam os integradores. No armazenamento, os avanços regulatórios e as primeiras contratações em leilões abrem novas perspectivas. Já na cadeia de suprimentos, a redução dos volumes importados ocorre em paralelo à elevação dos preços dos equipamentos.\nO armazenamento de energia foi um dos destaques de 2026. Em junho, a Agência Nacional de Energia Elétrica (Aneel) publicou a regulamentação dos sistemas de armazenamento, estabelecendo regras para outorga e acesso à rede. Em dezembro, os primeiros leilões dedicados a baterias contrataram 3 GW de potência, distribuídos em 93 projetos, equivalentes a 12 GWh de capacidade energética. Os contratos têm prazo de 15 anos e deságio médio de aproximadamente 53% em relação ao preço-teto, segundo os dados reunidos pela Greener.\nAlém das contratações dos leilões, a consultoria estima que o mercado brasileiro encerre o ano com cerca de 1,2 GWh de capacidade energética contratada em projetos de armazenamento, crescimento de aproximadamente 50% em relação a 2025. Esse indicador se refere ao mercado de BESS acompanhado pela Greener e não deve ser confundido com os 12 GWh associados aos projetos contratados nos leilões.\nO segmento comercial e industrial (C&I) em média tensão permanece como principal aplicação em volume, enquanto os mercados residencial e de microrredes registraram os maiores avanços relativos.\nA oferta de equipamentos também se diversificou. A terceira edição do Catálogo BESS da Greener, publicada em dezembro, reúne mais de 500 modelos de baterias, sistemas de armazenamento, inversores e conversores de potência (PCS), de mais de 110 fabricantes. No levantamento anterior, realizado no fim de 2025, eram pouco mais de 250 modelos mapeados.\nApesar dos avanços, a consolidação do mercado dependerá da evolução dos mecanismos de remuneração dos serviços prestados pelas baterias, das regras de operação e da viabilidade econômica das aplicações.\nA geração distribuída solar alcançou aproximadamente 4,9 milhões de sistemas e 56,6 GW de potência instalada em dezembro de 2026, beneficiando mais de 10 milhões de unidades consumidoras com créditos de energia, segundo os dados apresentados pela Greener. Apesar da ampliação da base instalada, o ritmo de novas conexões perdeu força em relação aos anos anteriores .\nO balanço da consultoria aponta 7,3 GW de novas instalações no ano. Para os integradores, o ambiente foi marcado pela maior concorrência e pelas dificuldades de financiamento. No primeiro semestre, o preço baixo praticado pelos concorrentes foi apontado por 63% das empresas como um dos principais desafios, seguido pelas altas taxas de juros, citadas por 52%.\nO financiamento também perdeu participação nas vendas. Apenas 33% dos sistemas fotovoltaicos comercializados no primeiro semestre foram financiados, a menor proporção da série histórica da Greener. Em 2023, essa participação havia alcançado 53%.\nDiante desse cenário, os integradores ampliam a atuação para além da instalação de novos sistemas. Segundo o levantamento, 85% das empresas já foram procuradas por clientes órfãos, consumidores que precisam de suporte de uma empresa diferente daquela responsável pela instalação original. Serviços de operação e manutenção (O&M), retrofit e pós-venda passam a representar oportunidades de receita sobre a base instalada.\nA diversificação do portfólio também avança. Cerca de 86% dos integradores já oferecem sistemas híbridos e 63% atuam com carregadores para veículos elétricos. Ainda assim, os sistemas híbridos representam apenas 5% das vendas, e a implementação de novas tecnologias aparece como um desafio crescente para as empresas.\nA mudança no perfil do mercado reforça a importância da capacitação técnica e da oferta de soluções complementares, em um ambiente no qual a competitividade depende não apenas do preço do sistema fotovoltaico, mas também da capacidade de atender às necessidades dos consumidores ao longo do tempo.\nA cadeia de suprimentos também passou por mudanças importantes. Entre janeiro e setembro, o Brasil importou 7.650 MWp de módulos fotovoltaicos , volume 41% inferior ao registrado no mesmo período de 2025. No segmento de inversores, a retração foi ainda maior, de 55%.\nA redução dos volumes importados ocorreu em um cenário de elevação dos preços. Em setembro, o preço médio FOB dos módulos chegou a US$ 0,098/Wp, alta de 18% em relação ao mesmo mês de 2025. A mudança de patamar foi associada, entre outros fatores, ao encerramento da devolução de 9% do imposto sobre valor agregado (IVA) nas exportações chinesas de produtos fotovoltaicos, em abril.\nTambém houve alteração no perfil dos equipamentos que chegam ao país. No acumulado de janeiro a setembro, os módulos com potência entre 600 Wp e 700 Wp responderam por 69% do volume importado. Em setembro, essa participação alcançou 89%.\nA combinação de menor volume e preços mais altos exige atenção ao planejamento de compras, à gestão de estoques e à composição dos portfólios de distribuidores e integradores. O comportamento das importações e os custos dos equipamentos devem continuar entre os fatores que influenciam a competitividade dos projetos em 2027.\nA mudança nos sinais de preço da energia é outro movimento com impacto sobre os diferentes segmentos do setor. Com a expansão das fontes solar e eólica, a oferta de energia durante o dia e a necessidade de atendimento à demanda no início da noite ampliam a importância da flexibilidade do sistema elétrico.\nSegundo dados do Operador Nacional do Sistema Elétrico (ONS) reunidos pela Greener, as usinas eólicas e solares deixaram de gerar 35,7 TWh entre janeiro e novembro de 2026 em razão de restrições operativas, o chamado curtailment. No mesmo período de 2025, o volume havia sido de 33,9 TWh.\nA variação dos preços da energia ao longo do dia também evidencia esse descompasso. Em 4 de setembro, por exemplo, o Preço de Liquidação das Diferenças (PLD) permaneceu no piso de R$ 57,31/MWh entre 8h e 13h e alcançou R$ 487,21/MWh no início da noite, segundo a Câmara de Comercialização de Energia Elétrica (CCEE).\nNa baixa tensão, um dos marcos regulatórios do ano foi a aprovação da Tarifa Hora Certa pela Aneel, em 11 de dezembro. A modalidade amplia a diferenciação de preços por horário para cerca de 5,7 milhões de unidades consumidoras, com implantação gradual entre 2028 e 2031 para consumidores com consumo médio mensal a partir de 500 kWh.\nA mudança também terá efeitos sobre a geração distribuída. Novos pedidos de conexão realizados a partir de 90 dias da publicação da norma serão enquadrados automaticamente na modalidade, independentemente do consumo, sem possibilidade de opção pela tarifa plana.\nCom isso, o perfil de consumo ganha ainda mais importância no dimensionamento dos sistemas fotovoltaicos. Soluções híbridas e baterias podem ampliar a capacidade de deslocar o consumo da rede para horários de menor custo, enquanto a gestão de energia passa a integrar de forma mais direta as estratégias comerciais dos integradores.\nOs movimentos de 2026 indicam que o próximo ano será marcado pela adaptação das empresas a novas condições regulatórias, comerciais e operacionais.\nNo armazenamento, a expectativa é de evolução dos modelos de negócio após a regulamentação e as primeiras contratações em leilões. A viabilidade das aplicações dependerá da estrutura de remuneração, dos custos dos equipamentos e das regras para prestação de serviços ao sistema elétrico.\nNa geração distribuída, a diversificação de receitas e a oferta de serviços sobre a base instalada devem ganhar relevância. A preparação para a Tarifa Hora Certa também exigirá maior atenção ao perfil de consumo dos clientes e à adequação das soluções comercializada s.\nA abertura do mercado livre para consumidores comerciais e industriais de baixa tensão, prevista para novembro de 2027, representa outra frente de transformação, com oportunidades relacionadas à comercialização e à gestão de energia.\nNa cadeia de suprimentos, a evolução dos preços internacionais, da tributação e do câmbio continuará influenciando os custos dos equipamentos. A partir de janeiro de 2027, a China também eliminará o benefício fiscal de 6% nas exportações de baterias, medida que poderá pressionar os custos dos sistemas de armazenamento.\nO balanço da Greener aponta para um cenário em que a expansão da geração solar passa a conviver com uma demanda crescente por flexibilidade, eficiência e integração de soluções. Em 2027, a capacidade de combinar geração, armazenamento e gestão do consumo deverá ganhar espaço nas estratégias de empresas e consumidores.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Itália contrata 12 GW de armazenamento em baterias em leilão recorde de capacidade",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+   "resumo_original": "Os sistemas de armazenamento de energia em baterias responderam por cerca de 70% da nova capacidade contratada no leilão do mercado de capacidade da Itália para 2028. No entanto, com os novos critérios de reconhecimento de potência e os preços de contratação, uma bateria de quatro horas no norte do país pode receber quase cinco vezes mais por megawatt do que uma instalada no sul.",
+   "data": "2026-12-24T08:51:00-03:00",
+   "texto": "A operadora do sistema de transmissão italiano, Terna, contratou 35,8 GW de capacidade existente no leilão do mercado de capacidade para 2028 , realizado nos dias 21 e 22 de dezembro. O volume corresponde à capacidade ajustada por fatores de redução, denominada capacità disponibile in probabilità (CDP), equivalente a aproximadamente 57,5 GW de potência nominal.\nO armazenamento em baterias foi um dos grandes vencedores do leilão, com a contratação de 12 GW de potência nominal (4,5 GW de CDP). A Terna atribuiu esse resultado a uma “forte aceleração dos processos de licenciamento”.\nO leilão também contratou 6,4 GW de CDP de projetos recém-licenciados (cerca de 14,4 GW de potência nominal) e 1,9 GW de CDP de origem estrangeira. Em comunicado, a Terna afirmou que o volume de nova capacidade é o maior já registrado em um leilão do mercado de capacidade italiano.\nEm linhas gerais, o mercado de capacidade italiano, administrado pela Terna, funciona como um mecanismo de contratação para garantir a segurança do suprimento. Em vez de remunerar a energia elétrica gerada, paga uma receita fixa anual para que os empreendimentos sejam implantados e estejam disponíveis quando o sistema elétrico precisar deles, por até 15 anos no caso de novos projetos. Os proprietários também mantêm as receitas provenientes da comercialização de energia no mercado livre. O mecanismo é distinto do MACSE , outro importante leilão de armazenamento da Itália.\nComo as baterias não podem descarregar indefinidamente, a Terna aplica fatores de redução à potência nominal dos sistemas para refletir a capacidade firme que podem entregar de forma confiável em situações críticas para a rede. Segundo o sistema de fatores de redução da CDP adotado pela Itália , os 12 GW de potência nominal correspondem a 4,5 GW de capacidade firme, representando cerca de 70% de toda a nova capacidade contratada no leilão.\nO norte da Itália concentrou as contratações, com 21,19 GW de capacidade existente negociados ao preço de € 48 mil (US$ 51.260)/MW.ano. Entre os projetos recém-licenciados, a região contratou 3,86 GW ao preço de € 86 mil/MW.ano.\nA demanda total de 67 GW de CDP foi integralmente atendida, considerando a capacidade já contratada em leilões anteriores por meio de contratos plurianuais, o leilão MACSE de armazenamento para 2028, as fontes renováveis e a geração distribuída.\nOs empreendimentos contratados deverão entrar em operação em 2028, complementando os sistemas de armazenamento em baterias já contratados nos leilões MACSE da Terna (10 GWh para 2028 e 16 GWh para 2029 ). Segundo a operadora, a incorporação de novos sistemas de armazenamento contribui para preparar o parque gerador para absorver a rápida expansão das fontes renováveis impulsionada pelos leilões FerX da Itália .\nA Terna poderá realizar um leilão de ajuste até 30 de junho de 2027, considerando eventuais revisões das projeções de demanda para 2028.\nValeria Viti, sócia do escritório de advocacia PedersoliGattai, afirmou à pv magazine Italia nesta semana que as contestações durante o leilão e as críticas à metodologia de reconhecimento da capacidade poderão resultar em questionamentos judiciais dos resultados.\nAntes da divulgação dos resultados, Matteo Coriglioni, diretor da Aurora Energy Research na Itália, estimava que o norte do país concentraria “uma parcela substancial da nova capacidade de sistemas de armazenamento de energia em baterias (BESS), potencialmente superior a 4 GW, com preços provavelmente no teto do leilão (€ 86 mil/MW.ano)”. Ele também esperava que as demais regiões contratassem volumes menores de nova capacidade, “a preços iguais ou inferiores ao teto estabelecido para a capacidade existente (€ 48 mil/MW.ano)”.\nRiccardo Malavolti , advogado sênior da DLA Piper Italia, afirmou que, considerando os novos coeficientes de reconhecimento de capacidade e os preços de contratação, uma bateria de quatro horas que contrate toda a sua capacidade reconhecida obtém uma receita bruta anual no mercado de capacidade de € 34.400 por MW de potência nominal no norte, ante € 7.350 no sul, quase cinco vezes mais.\nAté o momento, a Zelestra, empresa de desenvolvimento, engenharia, suprimentos e construção (EPC) e operação de ativos de energia renovável, anunciou que conquistou contratos no mercado de capacidade para mais de 1 GW/4 GWh de armazenamento em baterias, distribuídos em cinco projetos.\nA pv magazine Italia também conversou com Malavolti sobre o papel do armazenamento em baterias no leilão de capacidade:\npv magazine Italia: Qual é a sua avaliação sobre o papel dos BESS neste leilão?\nRiccardo Malavolti: Os BESS foram, sem dúvida, os grandes protagonistas desta rodada, com 12 GW de potência nominal contratados, correspondentes a 4,5 GW de CDP, ou aproximadamente 70% da nova capacidade contratada. Entre as primeiras confirmações públicas, destaca-se a Zelestra, que anunciou a conquista de contratos de 15 anos para mais de 1 GW de potência e 4 GWh de capacidade de armazenamento, distribuídos em cinco projetos.\nDo ponto de vista jurídico, acredito que uma das questões mais interessantes nos próximos meses será a compatibilização entre os compromissos assumidos com a Terna e os contratos de tolling , cada vez mais difundidos no setor de armazenamento. Em particular, será fundamental disciplinar o exercício dos direitos de despacho das baterias e a distribuição, entre as partes, das responsabilidades financeiras decorrentes de eventuais descumprimentos das obrigações assumidas no mercado de capacidade.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
+   "link": "https://eixos.com.br/energia-eletrica/apos-estreia-das-baterias-setor-eletrico-mira-leilao-de-hidreletricas-reversiveis-em-2027/",
+   "resumo_original": "Modelo de contratação, regulação e financiamento devem ser alvo de debates nos próximos meses O post Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027 apareceu primeiro em agência eixos .",
+   "data": "2026-12-24T12:00:00-03:00",
+   "texto": "Com o resultado dos primeiros leilões de baterias este mês, o governo e os agentes do setor elétrico voltam as atenções para a próxima fronteira do armazenamento no Brasil: as usinas hidrelétricas reversíveis ( UHRs ). No entanto, o modelo usado no Leilão de Reserva de Capacidade ( LRCAP ) ainda pode precisar de adaptações para destravar os certames para essa fonte.\nA tecnologia já está oficialmente no radar do Ministério de Minas e Energia ( MME ), que indicou que a estreia das UHRs pode ocorrer no segundo semestre de 2027 , condicionada à avaliação técnica da Empresa de Pesquisa Energética ( EPE ) e do Operador Nacional do Sistema Elétrico ( ONS ).\nEspecialistas defendem a necessidade de criação de um produto específico para armazenamento hidráulico de longa duração , a regulamentação de serviços ancilares e a permissão para empilhar receitas no mercado .\nA agência eixos conversou com especialistas sobre os desafios para o primeiro leilão de usinas reversíveis:\nRui Costa assumirá o Ministério de Minas e Energia em janeiro\nANP aprova relatório e abre consulta pública sobre regulação de metano\nEstudo avalia regras diferenciadas por porte da produção, etapa e ambiente operacional na cadeia de petróleo e gás\nUm dos principais entraves está na modelagem do contrato. Nos leilões de baterias todos os projetos seguiram um padrão único, com entrega de 4 horas e potência mínima de 30 megawatt (MW), recebendo apenas receita fixa pela disponibilidade de potência, sem poder buscar outras fontes de remuneração.\nPara as reversíveis, cujas obras civis são complexas e variam de um projeto para outro, esse formato trava a competitividade.\nO chefe de Regulação e Litígio da consultoria PSR , Jairo Terra, aponta que será necessária uma abertura para múltiplas fontes de receita, como a arbitragem de preços no mercado e a prestação de serviços ancilares, para que projetos com diferentes características técnicas possam disputar o mesmo leilão em condições equilibradas.\n“Para destravar o empilhamento de receitas, precisamos de uma regulamentação um pouco mais avançada. Uma fonte possível de receita seriam os serviços ancilares, e esses mercados no Brasil ainda não são bem desenvolvidos. A remuneração desses serviços ainda não está alinhada com as expectativas de um mercado de serviços ancilares. A regulação ainda não chegou lá”, afirma.\nA Associação Brasileira das Empresas Geradoras de Energia Elétrica ( Abrage ) também defende um produto dedicado ao armazenamento hidráulico de longa duração, que reconheça disponibilidade de potência, flexibilidade, reserva operativa e serviços ancilares, com prazos contratuais compatíveis com a vida útil de décadas dos empreendimentos.\nComo as obras de uma usina reversível demandam mais tempo de maturação do que a instalação de baterias químicas, agentes do setor defendem que a confirmação de um leilão em 2027 é necessária para dar previsibilidade aos investimentos .\nNo campo institucional, as diretrizes já começaram a ser estruturadas. As Resoluções nº 7 e nº 8/2026 do Conselho Nacional de Política Energética ( CNPE ) estabeleceram orientações estratégicas para o desenvolvimento e a contratação competitiva das UHRs.\nA Empresa de Pesquisa Energética ( EPE ) também iniciou a preparação das etapas do futuro certame e a Agência Nacional de Águas e Saneamento Básico ( ANA ) atualizou as regras para contemplar a tecnologia, enquanto a Agência Nacional de Energia Elétrica ( Aneel ) avança na regulamentação e no registro de projetos.\nMME, Ibama e BNDES também participam das discussões sobre contratação, licenciamento ambiental e financiamento.\n“Precisamos começar a discussão agora para ter um leilão de capacidade para usinas reversíveis, que têm um tempo de maturação maior, ao lado de novos leilões de baterias e térmicas para dar ao ONS a flexibilidade operativa de que o sistema precisa”, ressalta o diretor de Power & Utilities da Deloitte, Jovanio Santos.\nNa ponta dos empreendedores, já há movimentações para aproveitar os cerca de 110 GW de capacidade hidrelétrica instalada e os reservatórios já existentes no país. A Copel , por exemplo, anunciou sete projetos de reversíveis no Paraná, que somam cerca de 9 GW.\nO diretor da Thymos Capital, André Millions, ressalta ainda a importância do acesso a linhas de crédito com juros reduzidos via BNDES e Fundo Clima. No caso das baterias, esses mecanismos foram voltados para os projetos com contratação nacional.\nSegundo ele, os mecanismos podem ser replicadas nesse mercado. Entretanto, ainda é necessário avaliar se há volume suficiente de fornecedores para dividir a disputa entre produtos com e sem exigência nacional, como ocorreu no caso das baterias, ou manter um leilão único.\nDiferentemente da cadeia de baterias químicas, que ainda está em consolidação no Brasil, as reversíveis utilizam engenharia, construção civil, geotecnia e equipamentos com base industrial já estabelecida no país.\nEsta matéria foi produzida com auxílio de inteligência artificial e revisada por um editor da eixos. Conheça nossos princípios editoriais e nossa política de correções ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Mercado livre de energia entra em 2027 sob expectativa de abertura, mas agentes ainda veem questões pendentes",
+   "link": "https://eixos.com.br/energia-eletrica/mercado-livre-de-energia-entra-em-2027-sob-expectativa-de-abertura-mas-agentes-ainda-veem-questoes-pendentes/",
+   "resumo_original": "Comercializadoras a reformulam produtos e estratégias de mercado para atender novo perfil de consumidor O post Mercado livre de energia entra em 2027 sob expectativa de abertura, mas agentes ainda veem questões pendentes apareceu primeiro em agência eixos .",
+   "data": "2026-12-24T10:00:00-03:00",
+   "texto": "Uma das grandes expectativas do setor elétrico para 2027, a abertura do mercado livre de energia para consumidores de baixa tensão chega ao fim de 2026 ainda com questões pendentes, como a necessidade da conclusão da regulamentação do supridor de última instância (SUI) e do Open Energy pela Agência Nacional de Energia Elétrica ( Aneel ).\nEm paralelo, as comercializadoras preparam mudanças nos modelos de negócios para contemplar o novo perfil dos consumidores e ampliar a educação desses potenciais clientes sobre o tema.\nTodos os consumidores industriais e comerciais poderão migrar para o ambiente de contratação livre a partir de novembro de 2027.\nSerá uma preparação para a abertura total, incluindo consumidores residenciais, prevista para novembro de 2028.\nBaterias a R$ 879, gás a R$ 2.420: o custo de separar as tecnologias nos leilões de capacidade\nBaterias contratadas a R$ 879/kW.ano e térmicas a gás a R$ 2.420/kW.ano: a reserva de mercado por tecnologia no leilão de capacidade custou caro ao consumidor, escreve Erik Rego\nONS define diretrizes para corte automático de geração distribuída\nEsquema Regional de Alívio de Geração (Erag) vaia abranger 3 GW de minigeração em 15 distribuidoras e será acionado como último recurso contra excesso de energia no SIN\nA agência eixos conversou com executivos do setor para entender o que ainda precisa ser resolvido nos próximos meses. Confira abaixo:\nPara executivos do setor, uma das prioridades antes da abertura é a conclusão da regulamentação do supridor de última instância, principalmente os aspectos operacionais e tarifários.\n“Esse período precisa ser utilizado para testar sistemas, consolidar as regras de representação varejista e fortalecer os mecanismos de monitoramento dos agentes”, diz o vice-presidente Institucional e Regulatório do Grupo Delta Energia , Luiz Vianna.\nUm pleito antigo do setor, o SUI é responsável por garantir o fornecimento a um cliente quando uma comercializadora ou um gerador não conseguir honrar um contrato.\nO decreto que regulamentou a abertura para a baixa tensão prevê que o serviço do SUI será prestado pelas distribuidoras até dezembro de 2030.\nOs executivos apontam ainda que o cálculo do Preço de Liquidação das Diferenças ( PLD ) precisa de mudanças. O PLD é a base dos preços negociados e reflete a expectativa do custo da energia no futuro. Depende, entre outros fatores, de condições do sistema, como o risco de escassez hídrica.\nDe acordo com o executivo da Delta, o PLD está desconectado da realidade da operação e o modelo de cálculo precisa ser revisto.\n“Hoje, ainda observamos situações em que o sinal econômico não acompanha adequadamente as condições efetivas de oferta e operação do sistema, o que afeta liquidez, competitividade e decisões de investimento”, afirma Vianna.\nO CEO da Armor , Marcelo Ávila, considera que também é necessário calibrar o produto padrão e o preço de referência.\n“É isso que transforma liberdade de escolha em escolha de verdade. Sem uma referência clara o consumidor pequeno não tem como comparar e aí a escolha vira ruído”, diz Ávila.\nOs comercializadores cobram também o avanço do Open Energy , um mecanismo eletrônico que permitirá que os usuários compartilhem suas informações de faturamento e consumo de energia com comercializadores e demais agentes do mercado livre.\nA Aneel aprovou a regulamentação do Open Energy para a média e a alta tensão em outubro; para a baixa tensão, a agência prevê a adaptação das regras em 2027, levando em conta procedimentos como migração e retorno ao mercado regulado.\nO CEO da Voltera , Alan Henn, considera que a iniciativa será importante tanto para fomentar a concorrência quanto para permitir o desenvolvimento de produtos mais aderentes ao perfil de cada consumidor.\nEm nota, a Aneel disse que está atuando de forma coordenada com as instituições envolvidas na implementação da abertura para viabilizar a migração dos consumidores em conformidade com os prazos e as condições legislativos e normativos.\nExiste um consenso no setor de que é necessário educar os consumidores da baixa tensão sobre esse novo mercado.\nDe acordo com um estudo da McKinsey , 38% das indústrias e 56% dos comércios desconhecem o mercado livre de energia.\n“Órgãos reguladores, órgãos de controle e agentes do setor precisam se unir para educar o consumidor final, porque o consumidor bem informado toma a melhor decisão”, diz o CEO da Tyr Energia, Eduardo Miranda.\nAlém disso, os executivos defendem também que é necessário simplificar a jornada do consumidor.\n“Precisamos de processos digitais, padronizados, ágeis e com responsabilidades muito bem definidas”, afirma o diretor-comercial da Ludfor , Ezequiel Fernandes.\nQuando ocorreu a abertura do mercado livre de energia para a alta e média tensão em janeiro de 2024, a quantidade de consumidores livres dobrou em um ano e meio, indo de 38,5 mil em dezembro de 2023 e 78 mil em junho de 2025, segundo dados da Abraceel.\nDesta vez, os executivos acreditam que haverá uma onda de migração diferente da que ocorreu em 2024.\n“Naquela abertura, tivemos uma combinação de três fatores muito favoráveis: preços baixos de energia, incentivos regulatórios com o desconto na TUSD e uma demanda reprimida de consumidores”, diz Henn.\nIsso decorre do fato de que, na baixa tensão, os incentivos econômicos são menores. Por isso, a velocidade de migrações dependerá de fatores como o preço da energia, a competitividade em relação ao mercado cativo e a capacidade das empresas de desenvolver soluções atrativas.\nVianna, da Delta, lembra ainda que a migração pode não fazer sentido, em um primeiro momento, para consumidores que já estão na geração distribuída ( GD ) compartilhada e se beneficiam de incentivos tarifários.\nCom a diferença do perfil de consumidor, a perspectiva é nos próximos meses as comercializadoras adotem estratégias variadas e adotem serviços diferentes.\nO presidente da Associação Brasileira dos Comercializadores de Energia ( Abraceel ), Rodrigo Ferreira, acredita que algumas comercializadoras podem decidir participar apenas de segmentos da baixa tensão ou se aliar a grandes companhias de varejo.\nA mudança no modelo de atuação das comercializadoras tende a envolver não apenas os produtos oferecidos, mas também o uso de inteligência de dados e automações.\n“Diferentemente do mercado atual, que concentra um número menor de consumidores com volumes individuais mais expressivos, teremos milhões de unidades consumidoras com perfis, necessidades e capacidades de consumo muito diferentes”, afirma Fernandes, da Ludfor.\nNesse sentido,  algumas empresas apostam em plataformas de soluções energéticas, integrando serviços de gestão, eficiência energética, geração solar e sistemas de armazenamento com baterias ( BESS ).\nO CEO da Voltera acredita que um dos papeis das empresas nesse novo contexto será conseguir transmitir a complexidade do mercado em soluções simples e confiáveis.\nA abertura para os clientes de baixa tensão ocorre depois de uma forte crise financeira abalar o segmento nos últimos meses. Pelo menos seis comercializadoras de energia pediram recuperação judicial nos últimos anos.\nEntre os motivos estão os problemas nos modelos de formação de preços, o risco de escassez hídrica e o curtailment ( cortes de geração ), que está levando as usinas a restringirem a oferta de energia no mercado.\nCom isso, a tendência é de encarecimento do crédito e movimentos de fusões e aquisições no mercado livre de energia. Alguns executivos consideram que a crise deve contribuir para o amadurecimento do mercado.\n“Precisamos fortalecer os mecanismos de monitoramento, aprimorar os instrumentos de mitigação de riscos e garantir que os agentes tenham condições financeiras e operacionais de cumprir seus compromissos”, diz o diretor-comercial da Ludfor."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Redata: a conta da indecisão chegou",
+   "link": "https://eixos.com.br/gas-natural/mercado-de-gas/redata-a-conta-da-indecisao-chegou/",
+   "resumo_original": "Incentivos do Redata perdem validade em 31 de dezembro sem regulamentação, e Brasília ainda disputa se o gás natural pode abastecer data centers enquanto o país perde 5 bilhões de dólares em projetos, escreve Rafael Lamastra Jr. O post Redata: a conta da indecisão chegou apareceu primeiro em agência eixos .",
+   "data": "2026-12-24T08:00:00-03:00",
+   "texto": "Em 31 de dezembro vence a parte mais ampla dos incentivos do Redata , o regime tributário criado para atrair data centers ao Brasil. A suspensão de PIS/Pasep, Cofins e IPI termina antes que qualquer empresa tenha conseguido usá-la. A lei foi sancionada em 15 de setembro, mas falta o decreto que a regulamenta. Depois da virada do ano, restará o benefício sobre o Imposto de Importação .\nO decreto está parado porque o governo não decide em que condições o gás natural poderá abastecer esses empreendimentos . Enquanto Brasília discute quem terá o direito de fornecer energia, as potenciais empresas investidores escolhem em que país vão investir.\nSegundo a Brasscom , associação que reúne empresas de tecnologia, o Brasil perdeu cerca de US$ 5 bilhões em projetos de data centers nos últimos seis meses . Foram para México, Chile e Estados Unidos. Outros US$ 10 bilhões podem seguir o mesmo caminho nos próximos três meses. Quem precisa fechar o orçamento de um empreendimento ainda não sabe sequer quais equipamentos terão direito ao incentivo .\nA Fazenda esperava a assinatura do decreto no fim de setembro e queria o gás de fora. O Ministério de Minas e Energia ( MME ) defendia sua inclusão. Quase três meses depois, o decreto ainda não saiu.\nTrabuco mantém secretaria do mercado de carbono com Cristina Reis\nNovo ministro da Fazenda confirma manutenção da Secretaria Extraordinária do Mercado de Carbono sob liderança de Cristina Reis\nANP concluiu na sexta (18/12) as certificações de produtores para emissão de Certificados de Garantia de Origem de Biometano\nA Abegás , como representante das distribuidoras de gás canalizado, defende publicamente a inclusão do gás — inclusive em fóruns com participação do governo. Outros setores defendem suas fontes, com igual direito. E, sem dúvida, a pressão de segmentos interessados em reservar para si esse mercado pesou na demora.\nCabe ao presidente da República arbitrar a disputa, priorizando o interesse do país. E não é do interesse do país permitir que a escolha do fornecedor de energia pese mais do que a decisão de trazer data centers para o Brasil. Quando o investimento vai embora, nenhum gerador brasileiro assina o contrato.\nO presidente da Brasscom, Affonso Nina, considera a discussão sobre o gás secundária no curto prazo e sugere resolver antes a lista de equipamentos.\nJá a Abegás discorda quanto ao peso do gás, porque projetos de grande porte vão exigir energia firme, disponível a qualquer hora, em volumes que a rede nem sempre consegue entregar. É justo que o gás natural possa competir — e cada projeto tem sua particularidade e escolherá as fontes que fazem mais sentido em determinadas condições.\nA União Europeia enfrentou a mesma discussão e chegou a uma regra. Desde 2023, sua taxonomia de finanças sustentáveis admite determinados projetos de geração a gás como atividades de transição, sob critérios técnicos e limites de emissão rigorosos. O Brasil poderia perfeitamente definir os seus critérios.\nO que não faz sentido é transformar a preferência por uma fonte em veto às demais e, com isso, paralisar uma política de investimentos .\nJá se conhece o custo de adiar decisões dessa natureza. Na discussão da Margem Equatorial, faixa do litoral que vai do Rio Grande do Norte ao Amapá, passaram-se 12 anos entre a concessão de um bloco na Bacia da Foz do Amazonas , em 2013, e a licença do Ibama para a Petrobras perfurar um poço exploratório, em outubro de 2025.\nBastou cerca de um ano de perfuração para que houvesse respostas. Em outubro de 2026, a Petrobras anunciou a terceira descoberta de petróleo no mesmo poço. Ainda falta saber se a produção será comercialmente viável .\nSe for, teremos adiado por anos a arrecadação de estados e municípios e as encomendas a estaleiros, fabricantes de equipamentos e empresas de engenharia. Também teremos adiado a carreira de quem poderia ter se formado e trabalhado nessa indústria.\nNa Margem Equatorial , levaram-se 12 anos para autorizar a pergunta. No Redata, a pergunta está feita desde setembro — e uma parte da resposta perde a validade em 31 de dezembro.\nRafael Lamastra Jr. é presidente do Conselho de Administração da Abegás (Associação Brasileira das Empresas Distribuidoras de Gás Canalizado)."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FELIZ NATAL E BOAS FESTAS AOS NOSSOS LEITORES",
+   "link": "https://petronoticias.com.br/feliz-natal-e-boas-festas-aos-nossos-leitores-5/",
+   "resumo_original": "Compartilhar: WhatsApp",
+   "data": "2026-12-24T23:00:21-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "EDGE FECHA CONTRATO DE 15 ANOS PARA FORNECER GÁS NATURAL À TERMELÉTRICA TACAIMBÓ, EM PERNAMBUCO",
+   "link": "https://petronoticias.com.br/edge-fecha-contrato-de-15-anos-para-fornecer-gas-natural-a-termeletrica-tacaimbo-em-pernambuco/",
+   "resumo_original": "A Edge e a Aggreko firmaram um contrato de 15 anos para o fornecimento de gás natural à Usina Termelétrica (UTE) Tacaimbó, no Agreste de Pernambuco. Com capacidade inicial projetada de 92 MW, a unidade terá toda a sua demanda pelo combustível atendida pela Edge, que prevê entregar até 530 mil m³ por dia a […]",
+   "data": "2026-12-24T13:00:46-03:00",
+   "texto": "A Edge e a Aggreko firmaram um contrato de 15 anos para o fornecimento de gás natural à Usina Termelétrica (UTE) Tacaimbó, no Agreste de Pernambuco. Com capacidade inicial projetada de 92 MW, a unidade terá toda a sua demanda pelo combustível atendida pela Edge, que prevê entregar até 530 mil m³ por dia a partir de outubro de 2028.\nPelo acordo, a Aggreko ficará responsável pela construção, operação e manutenção da usina, enquanto a Edge será a fornecedora exclusiva de gás natural durante os 15 anos de vigência do contrato, contados a partir do início do suprimento, previsto para 2028.\nPara a Edge, o novo compromisso faz parte da estratégia de ampliação de sua presença no mercado termelétrico, segmento no qual a companhia intensificou sua atuação ao longo do último ano. O CEO da empresa, Demétrio Magalhães (foto), destaca a importância do gás natural para a matriz elétrica brasileira, especialmente por sua contribuição à flexibilidade e à confiabilidade do sistema.\n“ O segmento termelétrico, pela sua importância para a segurança energética do País, é um dos mercados em que podemos colocar nossos diferenciais competitivos a serviço dos nossos clientes. A parceria com a Aggreko é mais um exemplo da nossa capacidade de combinar diferentes fontes de suprimento e infraestruturas para viabilizar projetos de grande escala, com competitividade, flexibilidade e segurança de abastecimento. Nesse contexto, o Terminal de Regaseificação de São Paulo (TRSP) é um ativo estratégico que, há quase três anos em operação, vem demonstrando sua confiabilidade e reforçando a solidez do nosso portfólio de suprimento ”, afirmou o executivo.\nLocalizado no Porto de Santos e operado pela Edge, o TRSP possui capacidade de regaseificação de até 14 milhões de m³ por dia. O terminal amplia as opções de acesso ao gás natural e oferece à companhia maior flexibilidade e previsibilidade para atender às demandas dos projetos contratados no Leilão de Reserva de Capacidade de 2026 (LRCAP-2026).\nO diretor da Aggreko no Brasil, Marco Contin (foto à esquerda), afirma que o investimento na UTE Tacaimbó reforça a atuação da empresa como produtora independente de energia em larga escala.\n“ Estamos investindo mais de R$ 400 milhões na UTE Tacaimbó I. Vemos os projetos flexíveis a gás como uma das peças centrais para dar confiabilidade e estabilidade à matriz elétrica brasileira. Com o crescimento acelerado de fontes renováveis intermitentes (como a solar), o Sistema Interligado Nacional (SIN) exige térmicas modulares de acionamento ágil para compensar quedas de geração no fim da tarde e picos de demanda “, declarou.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FPSO P-79 ALCANÇOU PICO DE PRODUÇÃO EM MENOS DE OITO MESES DE OPERAÇÃO E PODE TER CAPACIDADE AMPLIADA",
+   "link": "https://petronoticias.com.br/fpso-p-79-alcancou-pico-de-producao-em-menos-de-oito-meses-de-operacao-e-pode-ter-capacidade-ampliada/",
+   "resumo_original": "A plataforma P-79 alcançou na última quarta-feira (23) sua capacidade nominal de produção, de 180 mil barris de petróleo por dia, pouco mais de sete meses após o início da produção. Instalada no campo de Búzios, no pré-sal da Bacia de Santos, a embarcação alcançou o resultado após o início de operação do seu quarto […]",
+   "data": "2026-12-24T10:25:29-03:00",
+   "texto": "A plataforma P-79 alcançou na última quarta-feira (23) sua capacidade nominal de produção, de 180 mil barris de petróleo por dia, pouco mais de sete meses após o início da produção. Instalada no campo de Búzios, no pré-sal da Bacia de Santos, a embarcação alcançou o resultado após o início de operação do seu quarto poço produtor.\nO desempenho superou em mais de dois meses o prazo estabelecido no Plano de Negócios 2027-31 e representa o segundo melhor tempo entre as unidades operadas pela Petrobrás, apenas um dia acima do registrado pela P-76, que chegou ao topo de produção com três poços.\n“ Cada dia importa e antecipar a produção significa gerar valor para a companhia e para a sociedade. Mais do que superar marcas em Búzios 8, estamos consolidando um legado em que os aprendizados de cada projeto fortalecem nossa capacidade de execução e nos preparam para desafios ainda maiores ”, destacou a diretora de Engenharia, Tecnologia e Inovação da Petrobrás, Renata Baruzzi (foto ao lado).\nApesar de ter atingido a capacidade nominal, a P-79 poderá superar esse patamar nos próximos meses. Segundo a diretora de Exploração e Produção da Petrobrás, Sylvia Anjos (foto abaixo, à esquerda), as análises internas para avaliar uma possível ampliação da capacidade produtiva da unidade estão em fase final. A iniciativa está alinhada à estratégia da companhia de aumentar a capacidade de suas plataformas e maximizar o retorno dos investimentos.\n“ Apesar de ter alcançado o topo de produção, a plataforma poderá superar esse limite nos próximos meses. Em linha com a estratégia da de ampliar a capacidade produtiva de suas plataformas e maximizar a geração de valor dos investimentos, estão sendo finalizadas no E&P as análises internas para avaliar o aumento da capacidade de produção da P-79, buscando aproveitar ainda mais o potencial da unidade ”, explicou a diretora.\nA P-79 é a oitava plataforma a entrar em operação em Búzios, maior campo do país em reservas e volume de produção. Além da P-79, operam na área os FPSOs P-74, P-75, P-76, P-77, Almirante Barroso, Almirante Tamandaré e P-78. A P-80 (Búzios 9), que chegou ao campo neste mês, e a P-82 (Búzios 10), a caminho do Brasil, têm início de produção previsto para 2027. Já a P-83 (Búzios 11) está em construção, enquanto a unidade Búzios 12 está em processo de licitação. Ao todo, o campo deverá contar com 12 plataformas do tipo FPSO.\nDescoberto em 2010, o campo fica a 180 km da costa do Rio de Janeiro, em águas ultraprofundas da Bacia de Santos, a mais de 2 mil metros de profundidade. O consórcio responsável pelo desenvolvimento de Búzios é formado pela Petrobrás, operadora do campo, pelas chinesas CNOOC e CNODC e pela PPSA, gestora dos contratos de partilha de produção.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ANP DELIMITA ÁREAS DE INTERESSE EXPLORATÓRIO DA UNIÃO EM NOVE BACIAS SEDIMENTARES",
+   "link": "https://petronoticias.com.br/anp-delimita-areas-de-interesse-exploratorio-da-uniao-em-nove-bacias-sedimentares/",
+   "resumo_original": "A diretoria da Agência Nacional do Petróleo (ANP) aprovou nesta semana a metodologia para avaliar e identificar as Áreas de Interesse Exploratório da União (AIEU), além da delimitação dos espaços resultantes de sua aplicação. A iniciativa tem como objetivo estimular novos investimentos em levantamentos sísmicos, especialmente em regiões de fronteira exploratória, onde ainda há conhecimento […]",
+   "data": "2026-12-24T04:00:13-03:00",
+   "texto": "A diretoria da Agência Nacional do Petróleo (ANP) aprovou nesta semana a metodologia para avaliar e identificar as Áreas de Interesse Exploratório da União (AIEU), além da delimitação dos espaços resultantes de sua aplicação. A iniciativa tem como objetivo estimular novos investimentos em levantamentos sísmicos, especialmente em regiões de fronteira exploratória, onde ainda há conhecimento limitado sobre as formações geológicas.\nA partir da metodologia desenvolvida pela agência, foram delimitadas áreas em nove bacias sedimentares brasileiras, sendo seis marítimas e três terrestres. Na Margem Equatorial, a classificação abrange porções em águas profundas e ultraprofundas, com lâmina d’água superior a 400 metros, das bacias da Foz do Amazonas, Pará-Maranhão, Barreirinhas e Ceará.\nNa Margem Leste, foram incluídas áreas com as mesmas características de profundidade nas bacias de Pelotas e Pernambuco-Paraíba. Já no ambiente terrestre, a delimitação contempla porções das bacias dos Parecis, Paraná e São Francisco.\nAs AIEU correspondem a áreas de interesse da União que apresentam quantidade ou qualidade insuficiente de dados geológicos e geofísicos. Com essa classificação, os dados sísmicos não exclusivos abrangidos pela decisão terão prazo de confidencialidade de 30 anos, em vez dos 15 anos normalmente estabelecidos pela regulamentação. A contagem começa na data de conclusão de cada atividade, após a qual as informações passam a ser de domínio público.\nNas áreas marítimas, o incentivo será destinado à aquisição e ao processamento original de dados sísmicos tridimensionais (3D), capazes de produzir imagens mais detalhadas das estruturas geológicas do subsolo. Nas regiões terrestres, serão contempladas tanto a aquisição e o processamento original de dados bidimensionais (2D) quanto tridimensionais (3D), considerando a contribuição complementar dessas técnicas para o reconhecimento regional das bacias sedimentares e o detalhamento das formações geológicas.\nO benefício está direcionado à produção de novos dados sísmicos e aos produtos resultantes de seu processamento original. O reprocessamento de levantamentos já realizados, embora seja relevante para aprimorar as informações disponíveis, não será incluído nesta primeira etapa da iniciativa.\nA Diretoria também aprovou a aplicação do prazo de confidencialidade de 30 anos às aquisições e aos processamentos que atendam aos critérios de elegibilidade e tenham sido concluídos a partir de 10 de outubro de 2022, data de publicação da Resolução ANP nº 889/2022, desde que realizados nas áreas agora classificadas como AIEU.\n“ Com a implementação das AIEU, a ANP busca estimular um ciclo de novos investimentos em aquisição de dados geofísicos, ampliação do conhecimento da subsuperfície brasileira, redução das incertezas e geração de novas oportunidades exploratórias, criando condições mais favoráveis à perfuração de poços e à potencial descoberta de novas reservas de petróleo e gás natural ”, disse a agência, em comunicado.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "CBMM desenvolve plataforma para avaliar processos produtivos de siderúrgicas clientes",
+   "link": "https://revistaminerios.com.br/plataforma-cbmm-siderurgicas/",
+   "resumo_original": "A CBMM lançou plataforma digital, com o nome de NB.ON, capaz de simular processos produtivos, prever propriedades dos aços e identificar oportunidades de otimização de custos, produtividade, qualidade e sustentabilidade ao longo da cadeia produtiva. A plataforma tem foco em atender clientes da empresa. Segundo José Britti Bacalhau, gerente-executivo de Desenvolvimento de Mercado da CBMM, […] O post CBMM desenvolve plataforma para avaliar processos produtivos de siderúrgicas clientes apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-24T08:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo fecha sem direção única com fluxo relevante por Ormuz apesar de ataques do Irã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/24/petroleo-fecha-sem-direcao-unica-com-fluxo-relevante-por-ormuz-apesar-de-ataques-do-ira.ghtml",
+   "resumo_original": "Os contratos futuros de petróleo encerraram sem direção única nesta quinta-feira, véspera de Natal, em meio à avaliação de que os sucessivos ataques do Irã a embarcações comerciais pouco afetaram o fluxo da commodity pelo Estreito de Ormuz. Embora o presidente dos Estados Unidos, Donald Trump, tenha minimizado a possibilidade de uma nova ofensiva militar contra o Irã no curto prazo, as tensões na região seguem elevadas. No fechamento, o petróleo do tipo Brent, referência mundial, com vencimento em março, subiu 0,17%, a US$ 90,80 por barril, na Intercontinental Exchange (ICE). Já o WTI, referên",
+   "data": "2026-12-24T16:01:58-03:00",
+   "texto": "Os contratos futuros de petróleo encerraram sem direção única nesta quinta-feira, véspera de Natal, em meio à avaliação de que os sucessivos ataques do Irã a embarcações comerciais pouco afetaram o fluxo da commodity pelo Estreito de Ormuz. Embora o presidente dos Estados Unidos, Donald Trump, tenha minimizado a possibilidade de uma nova ofensiva militar contra o Irã no curto prazo, as tensões na região seguem elevadas.\nNo fechamento, o petróleo do tipo Brent, referência mundial, com vencimento em março, subiu 0,17%, a US$ 90,80 por barril, na Intercontinental Exchange (ICE). Já o WTI, referência americana, com entrega prevista para fevereiro, recuou 0,44%, a US$ 80,93 por barril, na New York Mercantile Exchange (Nymex).\nNa quarta-feira, Trump afirmou que o volume de petróleo que passa pela rota marítima no Oriente Médio é maior do que antes da guerra. Dados da consultoria Kpler corroboram a declaração do presidente americano e mostram que o fluxo médio de saída de petróleo pelo estreito está 15% acima do registrado nos 12 meses anteriores ao conflito, segundo a Bloomberg.\nNa avaliação de analistas, a manutenção dos embarques de petróleo em níveis elevados pelo Estreito de Ormuz ajuda a aliviar a pressão sobre as cotações da commodity, embora os riscos para o transporte marítimo persistam. Segundo relatos do Irã, outros três petroleiros pegaram fogo ontem nas proximidades do estreito."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Plataforma P-79 da Petrobras atinge 180 mil bpd e antecipa topo de produção em 2 meses",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/24/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses.ghtml",
+   "resumo_original": "Fabricada na Coreia do Sul, a P-79 é uma das 12 plataformas previstas para o campo de Búzios",
+   "data": "2026-12-24T15:43:12-03:00",
+   "texto": "A Petrobras informou nesta quinta-feira (24) que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na véspera a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade.\nDe acordo com o comunicado da estatal, o topo de produção foi alcançado com a entrada em operação do 4º poço produtor, pouco mais de sete meses após a produção do primeiro óleo.\nO resultado, afirmou a Petrobras, antecipa em mais de dois meses o prazo previsto no Plano de Negócios 2027-31.\n“Esse é o segundo melhor tempo entre as unidades operadas pela Petrobras, apenas um dia a mais que o realizado pela P-76, que alcançou o topo de produção com três poços produtores.”\nDe acordo com a diretora de exploração e produção da Petrobras, Sylvia Anjos, apesar de ter alcançado o topo de produção, a plataforma poderá superar esse limite nos próximos meses.\n“Em linha com a estratégia de ampliar a capacidade produtiva de suas plataformas e maximizar a geração de valor dos investimentos, estão sendo finalizadas no E&P as análises internas para avaliar o aumento da capacidade de produção da P-79, buscando aproveitar ainda mais o potencial da unidade”, afirmou no comunicado.\nA P-79 foi a oitava plataforma a entrar em operação no campo de Búzios, o maior do país em reservas e em volume de produção.\nDescoberto em 2010, o campo está localizado a 180 km da costa do Estado do Rio de Janeiro, em águas ultraprofundas da Bacia de Santos, a mais de 2 mil metros de profundidade."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
+   "resumo_original": "Barril de petróleo",
+   "data": "2026-12-24T14:00:29-03:00",
+   "texto": "O governo federal formalizou a prorrogação por 60 dias da vigência da alíquota de 12% do Imposto de Exportação (IE) sobre o petróleo bruto. A medida consta de resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) e entra em vigor em 1º de janeiro de 2027.\nComo mostrou o Valor , a prorrogação foi aprovada na reunião do Gecex realizada em 16 de dezembro. A vigência da medida terminaria em 31 de dezembro.\nAté novembro, o imposto de exportação gerou R$ 19,4 bilhões aos cofres públicos, segundo dados da Receita Federal.\nA alíquota de 12% vem sendo aplicada desde março deste ano, quando tiveram início os conflitos no Oriente Médio. A medida ajuda a compensar a perda de receitas decorrente das políticas de subsídio aos combustíveis. Esta é a quarta prorrogação da cobrança do tributo."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo tem leve viés de queda com aumento dos estoques e menor risco de novos ataques pelos EUA",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/24/petrleo-tem-leve-vis-de-queda-com-aumento-dos-estoques-e-menor-risco-de-novos-ataques-pelos-eua.ghtml",
+   "resumo_original": "Os contratos futuros de petróleo operam em leve queda nesta quinta-feira, mas em um ritmo menor do que o visto no início do dia, à medida que as preocupações com uma escalada das hostilidades no Oriente Médio diminuíram e um aumento inesperado nos estoques de petróleo dos EUA melhorou o sentimento do mercado. Além disso, a declaração do presidente dos Estados Unidos, Donald Trump, de que não há intenções de um ataque iminente no Irã, também contribuiu para a diminuição da percepção de risco entre os investidores. Próximo às 7h45 (horário de Brasília), o petróleo Brent com entrega para fevereir",
+   "data": "2026-12-24T08:16:27-03:00",
+   "texto": "Os contratos futuros de petróleo operam em leve queda nesta quinta-feira, mas em um ritmo menor do que o visto no início do dia, à medida que as preocupações com uma escalada das hostilidades no Oriente Médio diminuíram e um aumento inesperado nos estoques de petróleo dos EUA melhorou o sentimento do mercado. Além disso, a declaração do presidente dos Estados Unidos, Donald Trump, de que não há intenções de um ataque iminente no Irã, também contribuiu para a diminuição da percepção de risco entre os investidores.\nPróximo às 7h45 (horário de Brasília), o petróleo Brent com entrega para fevereiro operava em queda de 0,08%, cotado a US$ 90,59 por barril, na ICE. O WTI com vencimento no mesmo mês recuava 0,27%, a US$ 81,09, na Nymex.\nNo entanto, as ameaças ao fornecimento de petróleo do Oriente Médio persistem, após novos ataques a embarcações comerciais no Estreito de Ormuz e em suas proximidades, além de alegações do grupo Houthi sobre ataques à infraestrutura energética da Arábia Saudita no início desta semana.\nOs estoques comerciais de petróleo dos EUA subiram 828 mil barris, atingindo 423,3 milhões de barris na semana encerrada em 18 de dezembro, segundo dados divulgados na quarta-feira pela Administração de Informações sobre Energia (EIA, na sigla em inglês). Analistas consultados pelo The Wall Street Journal esperavam uma queda de 1 milhão de barris.\nOs estoques de gasolina subiram pela sétima semana consecutiva, enquanto os estoques de destilados aumentaram 1,7 milhão de barris. A produção de petróleo nos EUA permaneceu em um nível recorde de 14,2 milhões de barris por dia.\nA retomada dos embarques de petróleo a partir do Golfo Pérsico e o aumento dos estoques nos EUA podem limitar novos ganhos nos preços do petróleo, apesar dos riscos geopolíticos persistentes, avaliaram analistas do MUFG na quarta-feira.\nO Brent acumula uma alta de cerca de 50% este ano, uma vez que as interrupções prolongadas nas exportações de petróleo do Oriente Médio desafiaram as expectativas anteriores de um excedente global de oferta, observaram os analistas.\nA EIA estima que os estoques globais de petróleo estejam aumentando a uma taxa superior a 1,2 milhão de barris por dia neste trimestre, após quedas que, em média, superaram 2 milhões de barris por dia nos dois trimestres anteriores. A agência prevê que os estoques cresçam a um ritmo mais acelerado, de 3,4 milhões de barris por dia, no primeiro semestre do próximo ano, à medida que rotas alternativas de exportação e uma maior capacidade de oleodutos favorecem a recuperação da produção no Oriente Médio."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Aneel mantém bandeira verde e conta de luz segue sem cobrança adicional em janeiro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/aneel-mantm-bandeira-verde-e-conta-de-luz-segue-sem-cobrana-adicional-em-janeiro.ghtml",
+   "resumo_original": "Melhores condições de geração de eletricidade vão permitir a bandeira verde no início de 2027",
+   "data": "2026-12-23T22:57:03-03:00",
+   "texto": "A Agência Nacional de Energia Elétrica (Aneel) informou nesta quarta-feira (23) que vai manter a bandeira tarifária verde em vigor em janeiro. Com isso, o ano de 2027 terá início sem cobrança adicional nas contas de luz, devido às melhores condições de geração no país.\nSegundo a agência reguladora, \"o volume atual de chuvas e os níveis dos reservatórios da usinas hidrelétricas do país permitem que a bandeira verde, que está em vigor desde outubro, permaneça acionada no mês de janeiro.\"\nCriado em 2015, o sistema de bandeiras tarifárias permite aos consumidores acompanhar, mês a mês, as condições de geração de energia no Brasil e os custos associados ao seu fornecimento.\nO mecanismo reflete o custo variável da produção de energia, considerando fatores como a disponibilidade de recursos hídricos e a necessidade de acionamento de fontes de geração mais caras, como as usinas termelétricas.\nNa prática, a bandeira verde não implica cobrança adicional na conta de luz. Já as bandeiras amarela e vermelha, esta última dividida em dois patamares, sinalizam condições menos favoráveis de geração e resultam em acréscimos nas faturas.\nO modelo também reduziu os impactos financeiros nas distribuidoras. Antes, as empresas arcavam com os custos da geração mais cara por meses, que só eram repassados às contas de luz nos reajustes tarifários anuais, com incidência de juros."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petrobras diz que plataforma P-79 atingiu topo de produção em dois meses",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-plataforma-p-79-atingiu-topo-de-producao-em-dois-meses.shtml",
+   "resumo_original": "A Petrobras informou nesta quinta-feira (24) que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na quarta-feira (23) a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade. Leia mais (12/24/2026 - 15h29)",
+   "data": "2026-12-24T15:29:00-03:00",
+   "texto": "São Paulo | Reuters A Petrobras informou nesta quinta-feira (24) que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na quarta-feira (23) a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade.\nDe acordo com o comunicado da estatal, o topo de produção foi alcançado com a entrada em operação do quarto poço produtor, pouco mais de sete meses após a produção do primeiro óleo.\nO resultado, afirmou a Petrobras, antecipa em mais de dois meses o prazo previsto no Plano de Negócios 2027-31.\n\"Esse é o segundo melhor tempo entre as unidades operadas pela Petrobras, apenas um dia a mais que o realizado pela P-76, que alcançou o topo de produção com três poços produtores\", informou a petrolífera.\nDe acordo com a diretora de Exploração e Produção da Petrobras, Sylvia Anjos, apesar de ter alcançado o topo de produção, a plataforma poderá superar esse limite nos próximos meses.\n\"Em linha com a estratégia de ampliar a capacidade produtiva de suas plataformas e maximizar a geração de valor dos investimentos, estão sendo finalizadas no E&P as análises internas para avaliar o aumento da capacidade de produção da P-79, buscando aproveitar ainda mais o potencial da unidade\", afirmou.\nA P-79 foi a oitava plataforma a entrar em operação no campo de Búzios, o maior do país em reservas e em volume de produção.\nDescoberto em 2010, o campo está localizado a 180 km da costa do Estado do Rio de Janeiro, em águas ultraprofundas da Bacia de Santos, a mais de 2.000 metros de profundidade."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+   "resumo_original": "O governo Lula oficializou nesta quinta-feira (24) a prorrogação por mais 60 dias do imposto de 12% sobre as exportações de petróleo . Até novembro, segundo dados da Receita Federal , a arrecadação já rendeu R$ 19,4 bilhões aos cofres federais. A medida foi publicada em Diário Oficial e entra em vigor em 1º de janeiro de 2027. Leia mais (12/24/2026 - 11h23)",
+   "data": "2026-12-24T11:23:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nO governo Lula oficializou nesta quinta-feira (24) a prorrogação por mais 60 dias do imposto de 12% sobre as exportações de petróleo . Até novembro, segundo dados da Receita Federal , a arrecadação já rendeu R$ 19,4 bilhões aos cofres federais. A medida foi publicada em Diário Oficial e entra em vigor em 1º de janeiro de 2027.\nA cobrança havia sido prorrogada em novembro , quando o governo decidiu manter a tributação até o fim deste ano sob a justificativa de que persistiam os efeitos dos conflitos no Oriente Médio e de que era necessário assegurar o abastecimento interno de combustíveis, sobretudo de diesel.\nSegundo os dados mais recentes da Receita Federal, somente em novembro, a arrecadação foi de R$ 3,6 bilhões.\nA nova prorrogação foi aprovada pelo Gecex (Comitê-Executivo de Gestão da Câmara de Comércio Exterior) em reunião realizada no último dia 16. A resolução publicada nesta quinta não informa a expectativa de arrecadação adicional com a medida.\nO imposto foi instituído em março deste ano como parte de um pacote de medidas para conter a alta dos preços dos combustíveis no Brasil provocada pela guerra no Irã, que pressionou as cotações internacionais do petróleo .\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nNa ocasião, o governo zerou as alíquotas de PIS e Cofins sobre o óleo diesel e anunciou o pagamento de subsídios a produtores e importadores do combustível. A expectativa era reduzir em R$ 0,64 o preço do litro do diesel nas bombas.\nO governo cortou a subvenção ao diesel importado, mas manteve os redutores sobre o produto nacional e também sobre a gasolina até 31 de dezembro.\nA cobrança foi instituída por meio de medida provisória que perdeu a validade em julho. Desde então, o governo tem recorrido a resoluções do Gecex para manter a tributação, inicialmente apresentada como temporária.\nAs prorrogações foram alvo de críticas do IBP (Instituto Brasileiro do Petróleo e Gás), que reúne as principais petroleiras com atuação no país. A entidade tentou brecar a tributação por meio de resolução na Justiça, mas não teve sucesso.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/24/governo-prorroga-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.ghtml",
+   "resumo_original": "Incerteza. Diesel é afetado por demanda, cotações de petróleo e dólar.",
+   "data": "2026-12-24T12:14:44-03:00",
+   "texto": "O governo federal prorrogou por mais sessenta dias a vigência da alíquota de 12% do imposto sobre exportação de petróleo. Criada em março de 2026, a medida foi tomada para conter a alta do preço do diesel em meio à disparada nos preços do combustível causada pelas tensões no Oriente Médio entre Irã e Estados Unidos.\nIPCA-15: Prévia da inflação do ano dá pistas de como ficarão os preços em 2027, dizem economistas Fim de linha? Projeto de lei propõe retirar de circulação notas de R$ 50, R$ 100 e R$ 200; entenda\nO governo vem prorrogando a cobrança por meio de resoluções do Comitê Executivo de Gestão da Câmara de Comércio Exterior (Gecex). Em novembro deste ano, o governo já tinha prorrogado a cobrança até o final deste ano.\nA maior parte do imposto é paga por petroleiras privadas porque, embora a Petrobras seja a maior produtora do óleo no Brasil, ela consome boa parte da sua produção internamente. Nos últimos meses, a indústria do petróleo tem intensificado a articulação em Brasília para barrar a prorrogação da cobrança.\nO Instituto Brasileiro de Petróleo, Gás e Biocombustíveis (IBP) enviou ofícios ao ministro de Minas e Energia, Alexandre Silveira, afirmando que o tributo perdeu a justificativa regulatória porque o país produz quase o dobro de sua capacidade de refino.\nDe acordo com dados da Receita Federal compilados pelo setor, a cobrança onerou a indústria em cerca de R$ 16 bilhões entre março e agosto deste ano. Essa cobrança teve papel central no esforço de ajuste fiscal realizado pelo governo. A legislação aprovada no final deste ano também deixa esse recurso fora, até 2030, do cálculo de despesas atreladas à Receita Corrente Líquida, utilizada para o piso da saúde, por exemplo."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Mesmo com calorão, conta de luz não terá cobrança extra em janeiro",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/24/mesmo-com-calorao-conta-de-luz-nao-tera-cobranca-extra-em-janeiro.ghtml",
+   "resumo_original": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "data": "2026-12-24T09:02:22-03:00",
+   "texto": "Mesmo com o calorão previsto para este verão devido ao fenômeno El Niño , o mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica ( Aneel ) manteve a bandeira tarifária verde pelo quarto mês seguido.\n'Gato solar': Expansão irregular tem custo de até R$ 4 bilhões e impacta conta de luz Tarifa Hora Certa: Área técnica da Aneel propõe tarifa de energia por horário para 5,7 milhões de consumidores a partir de 2028\nSegundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país, que torna menos necessário a geração de energia termelétrica, mais cara.\n\"O volume atual de chuvas e os níveis dos reservatórios das usinas hidrelétricas do país permitem que a bandeira verde, que está em vigor desde outubro, permaneça acionada no mês de janeiro\", explica a agência.\nPara se ter uma ideia que pode vir pela frente ainda este mês e em janeiro no quesito calor, a cidade do Rio atingiu 36ºC de índice de calor às 21h de quarta-feira , mais de dez graus acima do considerado normal para uma noite de verão (entre 23ºC e 31ºC) .\nEstudo aponta: Energia armazenada em baterias pode trazer benefício de pelo menos R$ 5,5 bilhões ao sistema elétrico\nA quentura é reflexo do nível de calor 5, atingido pela primeira vez. O estágio foi acionado após o registro de índices de calor extremos, acima de 44°C, entre 15h e 17h, sendo o pico às 16h, com 45ºC. O protocolo também considera a previsão ou a ocorrência de mais dois dias com índices superiores a 40°C por pelo menos quatro horas diárias.\nCriado em 2015 pela Aneel, o sistema de bandeiras tarifárias reflete os custos variáveis da geração de energia elétrica. Divididas em cores, as bandeiras indicam quanto está custando para o SIN gerar a energia usada nas residências, em estabelecimentos comerciais e nas indústrias.\nAs cores das bandeiras tarifárias são definidas a partir da previsão de variação do custo da energia em cada mês. Quando a conta de luz é calculada pela bandeira verde, não há nenhum acréscimo. Quando são aplicadas as bandeiras vermelha ou amarela, a conta sofre acréscimos de acordo com o consumo de cada cliente.\nNa bandeira amarela , com condições de geração menos favoráveis, a tarifa sofre acréscimo de R$ 1,88 para cada 100 quilowatt-hora (kWh) consumidos; Na bandeira vermelha Patamar 1 , com condições mais custosas de geração, a tarifa sofre acréscimo de R$ 4,46 para cada 100 quilowatt-hora kWh consumidos; Na bandeira vermelha Patamar 2, as condições de geração são ainda mais custosas, e a tarifa sofre acréscimo de R$ 7,87 para cada 100 quilowatt-hora kWh consumidos."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2NBdGRRQ3ZWRlN0NmJRTGpmVHhIRDA5aHRENUFsOXRBdDlZdkVuSlYxSWZISjREYk93bGdpUFVNTHhzR2pJMkI3eHpvUkF6UkIteVJqQ1ptQ1BBcm1jSkh0enNic1NJN3YyT0RNcGY4cUFuZXVTQkFtOGhpVjl6bkhvenp0Q2NwTFA5WkNrUUhxdnhmb0haMGh0VWdESHhrQjYyWUl4MVI1WE5FQnVvV0FwVlFpWUp0bUZPemZSRnR3a2RTODZjNDVxbHhNdThCZGRwcUUxVktOR3hGYktKQXE0dzk4TkstMTBydV93?oc=5",
+   "resumo_original": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA Estadão",
+   "data": "2026-12-24T12:33:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5",
+   "resumo_original": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia Estadão",
+   "data": "2026-12-24T11:00:21-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTg1VWdtM3RJXy0xaFRxRzV3cEFFcnNQamJLMkRBY09fQVo5TENfTTdCTDlaZ3dwaGxMdkVWSmI1d1JiVVZNYi1FNWVQVDVyQ1puRloxOU5vNG0zTlhVcngwWFNMbndDSVB1TTRlN25XWXlEeEt5eFlkdm5JdWo0Y3JoZVg0V0F5TTd2QklOakVrQXU1QmVVNGdqeXExcnQ0dW9fYmt3MVNjbE9LZ2p6TjBvTHMzVUNQZWxKazJJYU5fX1Y2?oc=5",
+   "resumo_original": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters Estadão",
+   "data": "2026-12-24T03:49:18-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJTMEgzQ1RHbzVkX1g2dlFZNlp1U2hTaVpDRHVnNk53X0ROM1VYQjEyUlUxTkdiajJoaHZPaEtmTVdiNzRPOUlZZEFPVFlGa0NDR3FMYl9EUjF3VkVXOXV3d2lEeDNBYUpKckgxc2VqbGNldWpVc21BWFZUekhzU19pTmx1T183d2JCMjhDUnBVTjE1NW1TdXpmU293Mlo3NGxrbk1oVFhFX0ZVRlE?oc=5",
+   "resumo_original": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz Estadão",
+   "data": "2026-12-24T05:30:37-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYUtISHNObEh0b2VkSUhtRXdoR3N4MHRlUy1FOEVoLW52Y3Y2dkFROGVLeXVtVVY3UlA1cHJ5a1FWV2NwVjdid0puZC1HRUV6UmVMdDRWNmhySEdSbHNZLW1KME1wX0tES0daSkp1WnNRSGpEam5DbHVkcVJJam9QQ3hfcDM5eWZ2QzBkenRiMnlncmZZYXoyX3huNmh6OG51M0hUSVktOTRqS095eWd3bWs1Y3JzemdvRFRyRldscHBMOXJ5MVRfeG1rb2pKZw?oc=5",
+   "resumo_original": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas Estadão",
+   "data": "2026-12-24T11:48:49-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUVYwUXZxRGJLcjh3TC1namVjVEdwRzRILTBWLXRhT3JVOHlRcVJyd25NUFRrM1dpT0M4cG5SQjgwQk0zY2kxYkFBZFF2bDhuc0NTYkFlaVpyUnJhTk52UlFNVmo3M1ZhRXdFcmllRTVUVE1CNlNtTkVOY0trRkRtZlZkSXlLSjFwaHJJMFZiWTRqNmRSRkpEdGVOa0Rwd1NYQ3AtbFZ2NTZfdWVQakhYdDd6bHpjcE1KYTYyZE9sT3hzVXRYNDVPZlN0WXFRclhtNm9qWGNmbkdmSzJPajFsUGJBazB5R3pw?oc=5",
+   "resumo_original": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário Estadão",
+   "data": "2026-12-24T05:53:50-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjVZZE9aa2ozZGpTYXM0d2V2OEFtUUdsNktNV3hiSUYyRy1NYVB3Y1N3S29WUlJkOUMzdTRfeDdpOE9xNnpJOWZBMklZcEgyZ21kbkxJSGllR3RuMUpKR2ZMOEJnQlNQX1JIQmxBaTR5TTN2aWUyTEQ1cnl5NGFadFJ0Rkl2RWl2MTBFa3MzV0xfSlIyTXp2c2p1NnBXQ3o0NnNoOVR5ai13aEszdjdNeExBaENhR3BIeG4waG03MDNTbC1vcUdKcDFOcUtzVzdGc0ZrSUFDaw?oc=5",
+   "resumo_original": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego Estadão",
+   "data": "2026-12-24T06:08:50-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaEFsR0hvZEMxZk13WDRKb18yZVZHbzdVZmxPN0h4bGFocGYxYlk3c2N6TjB6MndOekdkaHpIZjlFQ1Q2MTdnSk16U0doRzk0MmhsM21oUFpJRlpONVg4RWtLSzZ5WXYyX1pZbzVyZlh1U18teG5INUNBNUpjaGc3MjEtWnpqQ1N4R2xJa1BnTF9INXVlMU5XUXctSkl1b21hbk1hazg4OTZxZXVENlFSTEw5ZXBTZmNnU3JPSlA2ODZDRnU5?oc=5",
+   "resumo_original": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar CNN Brasil",
+   "data": "2026-12-24T16:48:24-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Governo prorroga imposto de exportação de petróleo por dois meses",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcV9KYndTUWpTaC0yQlZmWURPQ2ExdDZGN3Y4WXYtQ0l0QlFPcHd0UF9aSi1pNVVtQkZUWlNCMVFfR29ueFJscHREOWJwblo5OElEeGlBaUhtTTVjOVRMa00wUlU0dkhoOE9XM1RKTVY5dEhCZkdEdUlYNmRxSlpBOEdyeGZLY2FoNTh5Y3ZGSDJhTGlRSVBxUHVZTkVTYTUyV1ZFcWZqTlFDWFk0QkpHZ3JJWTdmY1ZhUnAzcExfWUwxZw?oc=5",
+   "resumo_original": "Governo prorroga imposto de exportação de petróleo por dois meses CNN Brasil",
+   "data": "2026-12-24T08:20:54-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Plataforma P-79 alcança topo de produção com 180 mil barris por dia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTklzVUE5d2hhMDRKVXAteHNIcFBUVW5ON1ZxODY3Zk8wbG9VblNPcHFxRVRrWExpX2pWXzlXd2QyUWtIU3NHVmlhLTl6UlRNWUFrWlE3UjVZVWNMODhma2dhNkFsOG1pS29LNXFhYk5oWEtxUl85UFp0TGxlM3VMQ1pmckJpejV0a3RGSUdGbUlQdnRkVHNjVFBwZUNicE5zSXJaQlFR?oc=5",
+   "resumo_original": "Plataforma P-79 alcança topo de produção com 180 mil barris por dia CNN Brasil",
+   "data": "2026-12-24T14:25:29-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo volta a tombar e cai 6% no fechamento, seguindo cessar-fogo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVNNaFEwYVZGeEwybHYtdGl3ZjRxWnc5OXIxZ19odzJTc2VlWWxJN3BpS2NxdGMwZm9DRUQyZUlCYUlnUjhyVk9Uc0JHNjJyTlFValpwWW5kY3AtMkZGOHJnUmxWT0xzQXJjMFgyQnFSRi1rOExTeXBIS29DeF9HUzFnMnpNMUh5ZWxZZWNR?oc=5",
+   "resumo_original": "Petróleo volta a tombar e cai 6% no fechamento, seguindo cessar-fogo CNN Brasil",
+   "data": "2026-12-24T12:20:35-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "ONS prevê alta de 8,1% na demanda por energia do sistema interligado em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV09RSEVjbkJkeXpzTThMbjE1aE5HZUg5NjhzamdVYmRHTm1XeTBaNFptUFFnNkNET1NGdHRFRmdmVFRlSHZmMnVwZzlDeHFfdnVFRVU2LWtyTFJyWGZxdGxSVEgwcGw0SmVETnRaS2V3eV9CdkJhbmJVRUx3dW5Fa2Q2S1ZNS0xNY0VaMlF0RS1GYlFId3BKRzF3MU92M2ZYYWYwZUU5NUpUVDd3OEd4T0lMMA?oc=5",
+   "resumo_original": "ONS prevê alta de 8,1% na demanda por energia do sistema interligado em janeiro CNN Brasil",
+   "data": "2026-12-24T16:50:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Petrobras e EDF power solutions firmam parceria para implantação de usina eólica na Bahia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR29yMG1wVDJIN21kaGNyNXdjQ2huOTFxOEV5ODhPcGhuWmtmX0lNZUxWdF9MX2dmU19uYnRYakJjQmU3bG5TMDFLQThLN1lPdzB2MFk1aEZtRHdvVXk5MjV5RlEzSmlYakhZVlNGS2J3ZWZfUFFhMENnVFdrUkdoM2Qza2JYRkNSV2NpWTFMdUlOOVNhSXJURUJTdGVDYUVKbTN3aFYxak0wdGVHTXhBVEE2Sk9MdndaWHZrbkdaZW1mQ2cyLTVV?oc=5",
+   "resumo_original": "Petrobras e EDF power solutions firmam parceria para implantação de usina eólica na Bahia BNamericas",
+   "data": "2026-12-24T09:29:11-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Ampliação da biorrefinaria de etanol de milho Luís Eduardo Magalhães (BA)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGFLYzhCb1p6QVhINkxQYnRHSm5jbVlfVXJodHFnb1NTaVFBZmRmSFVvMXNzZ0tTamFVdnowbUd2OGw5VGVIdjRPZmxJTF9oQTRfaTVnbWpqQXo1cE1iM0xjNVhpdUZ5MDV0VXZFX3o3bHpiSDRZM3JrdU9ZdVNaWDV1MmJNT2RiM2ZZbVZaZE9YOW5NRU5qdDhzTUN1YTJTcTk3VV9pVFczZXpabEE2a1Zfb1FpY3c?oc=5",
+   "resumo_original": "Ampliação da biorrefinaria de etanol de milho Luís Eduardo Magalhães (BA) BNamericas",
+   "data": "2026-12-24T18:52:31-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Rede, CO2 e edificações: MME põe três propostas do setor elétrico em debate",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenlBU2FpWlhOSktPdWNjanU2UmlQX1F3akxkaXctYjJRZzl6dmh5ckN1Y2xvOUhtclRUcGZpOGphY0FCMVozQlJ0VkFFYzFJN2YzQjZNNWt2a3RZNFpsLXUwQXN1dV95VWxBOVY1eGRaWUwzOVpJWkpodG43YUJmMUkxWGQycDY2RUZ0RGhDaFFIbFk4Z2ZhazlTNHN6bWF0UjhqN0ZPUVdSdDFlMHBVY2hn?oc=5",
+   "resumo_original": "Rede, CO2 e edificações: MME põe três propostas do setor elétrico em debate BNamericas",
+   "data": "2026-12-24T10:32:01-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Ampliação da Usina Hidrelétrica Porto Primavera",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbG80a0hfQnpRNDhLLVN6MVFHY0N5V2ZDNFdHdC16dFNBY00xc2JlbW5mWVZZOUFhSTdINnc5ZDRnUWRkNEZTYVgtMlRqTWJxUjlRVk1jZHpUeTFWZllneW1JTV9UN2U0a2xKUWR0b0J2Zm5SZmJ1bVZyYW9nVnBqVlM3TU9WYmVPMGt1YUwtSkRTbjZZV3VB?oc=5",
+   "resumo_original": "Ampliação da Usina Hidrelétrica Porto Primavera BNamericas",
+   "data": "2026-12-23T22:59:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "O que pode travar US$61bi em investimentos em mineração em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSlUtU0tldlZGSFlKS3FXN0tFWWppOXVORXNrc2w0WlVsS0c0TlJ4YVhYS1VOdEFmczZvcm5tbG5HN2Z5bWx1aU9rcmdtX2gyXzVwdDFjU3ZTTW5Qb1ZuUDNOQ3F2SlB6aTY5bFNYUUFkUDdJXzVOUmZNNHFGUmk5ZkJIQXJnMFY3RXpaTzJINDVLS2ZaNlBNOFpfRTA0NVBDcjdj?oc=5",
+   "resumo_original": "O que pode travar US$61bi em investimentos em mineração em 2027 BNamericas",
+   "data": "2026-12-24T09:29:11-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Um data center, inúmeras apólices: como o seguro cobre obra e operação",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGxjekcyYmFrcDMybl9Fdkg2M3BzXzFTNXZrb0xlQXhtcDVETzZZb25NbGg5VkN6cDZ5OS16SjBtSkJHVmEtbDJseXg1ZmtOaWRjTGRqNXhUT001czhKLXFVWnMwSHhFN3FJQjZJbzBjcGRwVlNoX2thOXBETUxITVI5LUZNX1lNemFpQzYzZHYtM2R3MUhUTlR0Yy1OU3NvUUFicFF2SEdqSFZodTZr?oc=5",
+   "resumo_original": "Um data center, inúmeras apólices: como o seguro cobre obra e operação BNamericas",
+   "data": "2026-12-24T08:28:18-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Enap pré-qualificará empresas para manutenção de refinaria chilena de 116 mil b/d",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlhlR1lKZWZKZ0NIYXRkdWE4eEpoc2Y1RDZNTy1ldF9Gd0RIX2tsVlZBczF1dHdFeW42WThzb1VrdGU4d1pJWFJ2UXd3Q2hsdzBWZ0pROTBHT21EalFHa09xb3VPZ2kxN29OVldJU1EwdHlqQldvTi1QZU9QeW1QZ2hyYkM4RTRTSFBKcFVZYnhVUjU3VHQyRE5FSktuS2tNcWdvbmNOR2hUWnFpdF9SZnJnckwzNXFFQUNj?oc=5",
+   "resumo_original": "Enap pré-qualificará empresas para manutenção de refinaria chilena de 116 mil b/d BNamericas",
+   "data": "2026-12-24T13:33:52-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Extensão do fechamento de Los Bronces, no Chile, pressiona a recuperação do cobre em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc1JTRUVZRmVQX0Y4UnQxSmlhQzZSMnRCdXdncXVaN3kycHRoRURxV2luUFZTYkN1SDBSYTRzQ1B1cTYtdUZ2T0NJem5CZHJqMkRjRF9CUnBrSlFuaHZkV0pDM1lKcDR5YUxUWEFGWUp2LWJ5Ri1UdWRTdHMzQUdzWTkxSnNQTW5sc2tZbUQ5OEhqMWdFSTRCTFpHNV9sUjVyOXNteWpodTdrdmpzdzg0eHdya2lINDR2V29zYk1fY0x1RDQ?oc=5",
+   "resumo_original": "Extensão do fechamento de Los Bronces, no Chile, pressiona a recuperação do cobre em 2027 BNamericas",
+   "data": "2026-12-24T11:33:51-03:00"
+  }
+ ],
+ "selecao": {
+  "cabecalho": "Sexta-feira, Natal. 42 matérias, com duplicadas agrupadas.",
+  "destaque": {
+   "ids": [
+    0,
+    11,
+    17
+   ],
+   "titulo": "Imposto de exportação de petróleo prorrogado até março; ANP delimita áreas para incentivar sísmica",
+   "texto": "O governo formalizou a prorrogação por 60 dias, de 1º de janeiro a 1º de março, do imposto de 12% sobre a exportação de petróleo. A ANP delimitou as Áreas de Interesse Exploratório da União em nove bacias (seis no mar e três em terra), onde dados sísmicos não exclusivos terão sigilo de 30 anos. A bandeira tarifária de janeiro segue verde, e o ONS prevê alta de 8,1% na demanda do SIN no mês."
+  },
+  "itens": [
+   {
+    "ids": [
+     17,
+     21,
+     25
+    ],
+    "titulo": "ANEEL mantém bandeira verde em janeiro, sem cobrança adicional na conta de luz",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     33
+    ],
+    "titulo": "ONS prevê alta de 8,1% na demanda do sistema interligado em janeiro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     1,
+     5,
+     3,
+     23
+    ],
+    "titulo": "Baterias estreiam no setor elétrico; próximo passo é o leilão de hidrelétricas reversíveis em 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     6
+    ],
+    "titulo": "Mercado livre entra em 2027 sob expectativa de abertura, com questões pendentes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     36
+    ],
+    "titulo": "MME põe em debate três propostas do setor elétrico: rede, CO2 e edificações",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     24,
+     7
+    ],
+    "titulo": "Gargalo de transmissão pode ameaçar a corrida por data centers; impasse no Redata",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     9
+    ],
+    "titulo": "Contrato de 15 anos garante gás natural a térmica em Pernambuco",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     34,
+     37
+    ],
+    "titulo": "Usina eólica na Bahia e ampliação de Porto Primavera",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     2,
+     4
+    ],
+    "titulo": "Internacional: produção de células para baterias e leilão recorde de 12 GW de armazenamento na Itália",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     0,
+     15,
+     19,
+     20,
+     30
+    ],
+    "titulo": "Governo prorroga por 60 dias, até 1º de março, o imposto de 12% sobre exportação de petróleo",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     11
+    ],
+    "titulo": "ANP delimita Áreas de Interesse Exploratório da União em nove bacias para incentivar sísmica",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     10,
+     14,
+     18,
+     31
+    ],
+    "titulo": "Plataforma P-79 atinge 180 mil barris por dia e antecipa o pico de produção",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     35
+    ],
+    "titulo": "Ampliação de biorrefinaria de etanol de milho na Bahia",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     13,
+     16,
+     32,
+     22,
+     28,
+     27
+    ],
+    "titulo": "Petróleo oscila com Ormuz e estoques; bolsas e dividendos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     40
+    ],
+    "titulo": "Chile: refinaria pré-qualifica empresas para manutenção",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     38
+    ],
+    "titulo": "O que pode travar US$ 61 bilhões em investimentos em mineração em 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     41
+    ],
+    "titulo": "Chile: extensão de paralisação de mina pressiona a recuperação do cobre em 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     12
+    ],
+    "titulo": "Produtora de nióbio desenvolve plataforma para avaliar processos de siderúrgicas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     39
+    ],
+    "titulo": "Seguros em obras e operação de data centers",
+    "resumo": "Só a manchete está disponível."
+   }
+  ],
+  "traducoes": {}
+ }
+}
