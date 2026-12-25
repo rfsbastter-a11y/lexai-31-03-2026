@@ -1,0 +1,168 @@
+{
+ "cabecalho": "Sexta-feira, Natal. 42 matérias, com duplicadas agrupadas.",
+ "destaque": {
+  "ids": [
+   0,
+   11,
+   17
+  ],
+  "titulo": "Imposto de exportação de petróleo prorrogado até março; ANP delimita áreas para incentivar sísmica",
+  "texto": "O governo formalizou a prorrogação por 60 dias, de 1º de janeiro a 1º de março, do imposto de 12% sobre a exportação de petróleo. A ANP delimitou as Áreas de Interesse Exploratório da União em nove bacias (seis no mar e três em terra), onde dados sísmicos não exclusivos terão sigilo de 30 anos. A bandeira tarifária de janeiro segue verde, e o ONS prevê alta de 8,1% na demanda do SIN no mês."
+ },
+ "itens": [
+  {
+   "ids": [
+    17,
+    21,
+    25
+   ],
+   "titulo": "ANEEL mantém bandeira verde em janeiro, sem cobrança adicional na conta de luz",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    33
+   ],
+   "titulo": "ONS prevê alta de 8,1% na demanda do sistema interligado em janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1,
+    5,
+    3,
+    23
+   ],
+   "titulo": "Baterias estreiam no setor elétrico; próximo passo é o leilão de hidrelétricas reversíveis em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6
+   ],
+   "titulo": "Mercado livre entra em 2027 sob expectativa de abertura, com questões pendentes",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    36
+   ],
+   "titulo": "MME põe em debate três propostas do setor elétrico: rede, CO2 e edificações",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    24,
+    7
+   ],
+   "titulo": "Gargalo de transmissão pode ameaçar a corrida por data centers; impasse no Redata",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "Contrato de 15 anos garante gás natural a térmica em Pernambuco",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    34,
+    37
+   ],
+   "titulo": "Usina eólica na Bahia e ampliação de Porto Primavera",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    2,
+    4
+   ],
+   "titulo": "Internacional: produção de células para baterias e leilão recorde de 12 GW de armazenamento na Itália",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0,
+    15,
+    19,
+    20,
+    30
+   ],
+   "titulo": "Governo prorroga por 60 dias, até 1º de março, o imposto de 12% sobre exportação de petróleo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    11
+   ],
+   "titulo": "ANP delimita Áreas de Interesse Exploratório da União em nove bacias para incentivar sísmica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10,
+    14,
+    18,
+    31
+   ],
+   "titulo": "Plataforma P-79 atinge 180 mil barris por dia e antecipa o pico de produção",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    35
+   ],
+   "titulo": "Ampliação de biorrefinaria de etanol de milho na Bahia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13,
+    16,
+    32,
+    22,
+    28,
+    27
+   ],
+   "titulo": "Petróleo oscila com Ormuz e estoques; bolsas e dividendos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    40
+   ],
+   "titulo": "Chile: refinaria pré-qualifica empresas para manutenção",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    38
+   ],
+   "titulo": "O que pode travar US$ 61 bilhões em investimentos em mineração em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    41
+   ],
+   "titulo": "Chile: extensão de paralisação de mina pressiona a recuperação do cobre em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    12
+   ],
+   "titulo": "Produtora de nióbio desenvolve plataforma para avaliar processos de siderúrgicas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    39
+   ],
+   "titulo": "Seguros em obras e operação de data centers",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {}
+}

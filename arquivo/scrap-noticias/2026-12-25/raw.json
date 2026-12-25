@@ -1,0 +1,649 @@
+{
+ "data": "2026-12-25",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 78,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 36,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 7,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 67,
+   "no_periodo": 8,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 11,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Governo formaliza mais 60 dias de imposto sobre petróleo exportado",
+   "link": "https://agenciainfra.com/blog/governo-formaliza-mais-60-dias-de-imposto-sobre-petroleo-exportado/?utm_source=rss&utm_medium=rss&utm_campaign=governo-formaliza-mais-60-dias-de-imposto-sobre-petroleo-exportado",
+   "resumo_original": "da Agência iNFRA O governo federal formalizou nesta quinta-feira (24) a prorrogação do imposto sobre exportações de petróleo por 60 dias. A decisão passa a valer, mais uma vez, por meio de resolução do Gecex (Comitê Executivo de Gestão da Câmara de Comércio Exterior), órgão ligado ao MDIC (Ministerio do Desenvolvimento, Indústria, Comércio e Serviços). […] O post Governo formaliza mais 60 dias de imposto sobre petróleo exportado apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-24T14:53:35-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Retrospectiva 2026: Crédito incentivado e diferentes estratégias de implantação marcam estreia das baterias nos leilões",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/retrospectiva-2026-credito-incentivado-e-diferentes-estrategias-de-implantacao-marcam-estreia-das-baterias-nos-leiloes/",
+   "resumo_original": "A contratação inédita de 3 GW de disponibilidade de potência em sistemas de armazenamento mobilizou R$ 20,4 bilhões em investimentos previstos. Condições diferenciadas de financiamento, formação de uma cadeia local de fornecedores, bônus locacional e aproveitamento de infraestrutura existente foram determinantes para a competitividade dos projetos.",
+   "data": "2026-12-24T12:32:38-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Produção de células para BESS em 2026 deve superar em 435 GWh a demanda prevista para 2027",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/producao-de-celulas-para-bess-em-2026-deve-superar-em-435-gwh-a-demanda-prevista-para-2027/",
+   "resumo_original": "Benchmark Mineral Intelligence prevê crescimento de 78% na produção global de células para armazenamento estacionário em 2026, com sinais de acúmulo de estoques na cadeia de fornecimento. Cenário coincide com o período de contratação de equipamentos para os projetos vencedores dos primeiros leilões de baterias do Brasil.",
+   "data": "2026-12-24T10:02:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Mercado solar brasileiro entra em nova fase com avanço das baterias e desaceleração da GD",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/mercado-solar-brasileiro-entra-em-nova-fase-com-avanco-das-baterias-e-desaceleracao-da-gd/",
+   "resumo_original": "Balanço da Greener aponta 3 GW de potência contratada nos primeiros leilões de armazenamento, 7,3 GW de novas conexões de geração distribuída e queda de 41% nas importações de módulos até setembro. Mudanças na tarifação e na cadeia de suprimentos devem influenciar as estratégias do setor em 2027.",
+   "data": "2026-12-24T09:08:28-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Itália contrata 12 GW de armazenamento em baterias em leilão recorde de capacidade",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/24/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+   "resumo_original": "Os sistemas de armazenamento de energia em baterias responderam por cerca de 70% da nova capacidade contratada no leilão do mercado de capacidade da Itália para 2028. No entanto, com os novos critérios de reconhecimento de potência e os preços de contratação, uma bateria de quatro horas no norte do país pode receber quase cinco vezes mais por megawatt do que uma instalada no sul.",
+   "data": "2026-12-24T08:51:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
+   "link": "https://eixos.com.br/energia-eletrica/apos-estreia-das-baterias-setor-eletrico-mira-leilao-de-hidreletricas-reversiveis-em-2027/",
+   "resumo_original": "Modelo de contratação, regulação e financiamento devem ser alvo de debates nos próximos meses O post Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027 apareceu primeiro em agência eixos .",
+   "data": "2026-12-24T12:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Mercado livre de energia entra em 2027 sob expectativa de abertura, mas agentes ainda veem questões pendentes",
+   "link": "https://eixos.com.br/energia-eletrica/mercado-livre-de-energia-entra-em-2027-sob-expectativa-de-abertura-mas-agentes-ainda-veem-questoes-pendentes/",
+   "resumo_original": "Comercializadoras a reformulam produtos e estratégias de mercado para atender novo perfil de consumidor O post Mercado livre de energia entra em 2027 sob expectativa de abertura, mas agentes ainda veem questões pendentes apareceu primeiro em agência eixos .",
+   "data": "2026-12-24T10:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Redata: a conta da indecisão chegou",
+   "link": "https://eixos.com.br/gas-natural/mercado-de-gas/redata-a-conta-da-indecisao-chegou/",
+   "resumo_original": "Incentivos do Redata perdem validade em 31 de dezembro sem regulamentação, e Brasília ainda disputa se o gás natural pode abastecer data centers enquanto o país perde 5 bilhões de dólares em projetos, escreve Rafael Lamastra Jr. O post Redata: a conta da indecisão chegou apareceu primeiro em agência eixos .",
+   "data": "2026-12-24T08:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FELIZ NATAL E BOAS FESTAS AOS NOSSOS LEITORES",
+   "link": "https://petronoticias.com.br/feliz-natal-e-boas-festas-aos-nossos-leitores-5/",
+   "resumo_original": "Compartilhar: WhatsApp",
+   "data": "2026-12-24T23:00:21-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "EDGE FECHA CONTRATO DE 15 ANOS PARA FORNECER GÁS NATURAL À TERMELÉTRICA TACAIMBÓ, EM PERNAMBUCO",
+   "link": "https://petronoticias.com.br/edge-fecha-contrato-de-15-anos-para-fornecer-gas-natural-a-termeletrica-tacaimbo-em-pernambuco/",
+   "resumo_original": "A Edge e a Aggreko firmaram um contrato de 15 anos para o fornecimento de gás natural à Usina Termelétrica (UTE) Tacaimbó, no Agreste de Pernambuco. Com capacidade inicial projetada de 92 MW, a unidade terá toda a sua demanda pelo combustível atendida pela Edge, que prevê entregar até 530 mil m³ por dia a […]",
+   "data": "2026-12-24T13:00:46-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FPSO P-79 ALCANÇOU PICO DE PRODUÇÃO EM MENOS DE OITO MESES DE OPERAÇÃO E PODE TER CAPACIDADE AMPLIADA",
+   "link": "https://petronoticias.com.br/fpso-p-79-alcancou-pico-de-producao-em-menos-de-oito-meses-de-operacao-e-pode-ter-capacidade-ampliada/",
+   "resumo_original": "A plataforma P-79 alcançou na última quarta-feira (23) sua capacidade nominal de produção, de 180 mil barris de petróleo por dia, pouco mais de sete meses após o início da produção. Instalada no campo de Búzios, no pré-sal da Bacia de Santos, a embarcação alcançou o resultado após o início de operação do seu quarto […]",
+   "data": "2026-12-24T10:25:29-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ANP DELIMITA ÁREAS DE INTERESSE EXPLORATÓRIO DA UNIÃO EM NOVE BACIAS SEDIMENTARES",
+   "link": "https://petronoticias.com.br/anp-delimita-areas-de-interesse-exploratorio-da-uniao-em-nove-bacias-sedimentares/",
+   "resumo_original": "A diretoria da Agência Nacional do Petróleo (ANP) aprovou nesta semana a metodologia para avaliar e identificar as Áreas de Interesse Exploratório da União (AIEU), além da delimitação dos espaços resultantes de sua aplicação. A iniciativa tem como objetivo estimular novos investimentos em levantamentos sísmicos, especialmente em regiões de fronteira exploratória, onde ainda há conhecimento […]",
+   "data": "2026-12-24T04:00:13-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "CBMM desenvolve plataforma para avaliar processos produtivos de siderúrgicas clientes",
+   "link": "https://revistaminerios.com.br/plataforma-cbmm-siderurgicas/",
+   "resumo_original": "A CBMM lançou plataforma digital, com o nome de NB.ON, capaz de simular processos produtivos, prever propriedades dos aços e identificar oportunidades de otimização de custos, produtividade, qualidade e sustentabilidade ao longo da cadeia produtiva. A plataforma tem foco em atender clientes da empresa. Segundo José Britti Bacalhau, gerente-executivo de Desenvolvimento de Mercado da CBMM, […] O post CBMM desenvolve plataforma para avaliar processos produtivos de siderúrgicas clientes apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-24T08:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo fecha sem direção única com fluxo relevante por Ormuz apesar de ataques do Irã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/24/petroleo-fecha-sem-direcao-unica-com-fluxo-relevante-por-ormuz-apesar-de-ataques-do-ira.ghtml",
+   "resumo_original": "Os contratos futuros de petróleo encerraram sem direção única nesta quinta-feira, véspera de Natal, em meio à avaliação de que os sucessivos ataques do Irã a embarcações comerciais pouco afetaram o fluxo da commodity pelo Estreito de Ormuz. Embora o presidente dos Estados Unidos, Donald Trump, tenha minimizado a possibilidade de uma nova ofensiva militar contra o Irã no curto prazo, as tensões na região seguem elevadas. No fechamento, o petróleo do tipo Brent, referência mundial, com vencimento em março, subiu 0,17%, a US$ 90,80 por barril, na Intercontinental Exchange (ICE). Já o WTI, referên",
+   "data": "2026-12-24T16:01:58-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Plataforma P-79 da Petrobras atinge 180 mil bpd e antecipa topo de produção em 2 meses",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/24/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses.ghtml",
+   "resumo_original": "Fabricada na Coreia do Sul, a P-79 é uma das 12 plataformas previstas para o campo de Búzios",
+   "data": "2026-12-24T15:43:12-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
+   "resumo_original": "Barril de petróleo",
+   "data": "2026-12-24T14:00:29-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo tem leve viés de queda com aumento dos estoques e menor risco de novos ataques pelos EUA",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/24/petrleo-tem-leve-vis-de-queda-com-aumento-dos-estoques-e-menor-risco-de-novos-ataques-pelos-eua.ghtml",
+   "resumo_original": "Os contratos futuros de petróleo operam em leve queda nesta quinta-feira, mas em um ritmo menor do que o visto no início do dia, à medida que as preocupações com uma escalada das hostilidades no Oriente Médio diminuíram e um aumento inesperado nos estoques de petróleo dos EUA melhorou o sentimento do mercado. Além disso, a declaração do presidente dos Estados Unidos, Donald Trump, de que não há intenções de um ataque iminente no Irã, também contribuiu para a diminuição da percepção de risco entre os investidores. Próximo às 7h45 (horário de Brasília), o petróleo Brent com entrega para fevereir",
+   "data": "2026-12-24T08:16:27-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Aneel mantém bandeira verde e conta de luz segue sem cobrança adicional em janeiro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/aneel-mantm-bandeira-verde-e-conta-de-luz-segue-sem-cobrana-adicional-em-janeiro.ghtml",
+   "resumo_original": "Melhores condições de geração de eletricidade vão permitir a bandeira verde no início de 2027",
+   "data": "2026-12-23T22:57:03-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petrobras diz que plataforma P-79 atingiu topo de produção em dois meses",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-plataforma-p-79-atingiu-topo-de-producao-em-dois-meses.shtml",
+   "resumo_original": "A Petrobras informou nesta quinta-feira (24) que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na quarta-feira (23) a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade. Leia mais (12/24/2026 - 15h29)",
+   "data": "2026-12-24T15:29:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+   "resumo_original": "O governo Lula oficializou nesta quinta-feira (24) a prorrogação por mais 60 dias do imposto de 12% sobre as exportações de petróleo . Até novembro, segundo dados da Receita Federal , a arrecadação já rendeu R$ 19,4 bilhões aos cofres federais. A medida foi publicada em Diário Oficial e entra em vigor em 1º de janeiro de 2027. Leia mais (12/24/2026 - 11h23)",
+   "data": "2026-12-24T11:23:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/24/governo-prorroga-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.ghtml",
+   "resumo_original": "Incerteza. Diesel é afetado por demanda, cotações de petróleo e dólar.",
+   "data": "2026-12-24T12:14:44-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Mesmo com calorão, conta de luz não terá cobrança extra em janeiro",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/24/mesmo-com-calorao-conta-de-luz-nao-tera-cobranca-extra-em-janeiro.ghtml",
+   "resumo_original": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "data": "2026-12-24T09:02:22-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2NBdGRRQ3ZWRlN0NmJRTGpmVHhIRDA5aHRENUFsOXRBdDlZdkVuSlYxSWZISjREYk93bGdpUFVNTHhzR2pJMkI3eHpvUkF6UkIteVJqQ1ptQ1BBcm1jSkh0enNic1NJN3YyT0RNcGY4cUFuZXVTQkFtOGhpVjl6bkhvenp0Q2NwTFA5WkNrUUhxdnhmb0haMGh0VWdESHhrQjYyWUl4MVI1WE5FQnVvV0FwVlFpWUp0bUZPemZSRnR3a2RTODZjNDVxbHhNdThCZGRwcUUxVktOR3hGYktKQXE0dzk4TkstMTBydV93?oc=5",
+   "resumo_original": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA Estadão",
+   "data": "2026-12-24T12:33:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5",
+   "resumo_original": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia Estadão",
+   "data": "2026-12-24T11:00:21-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTg1VWdtM3RJXy0xaFRxRzV3cEFFcnNQamJLMkRBY09fQVo5TENfTTdCTDlaZ3dwaGxMdkVWSmI1d1JiVVZNYi1FNWVQVDVyQ1puRloxOU5vNG0zTlhVcngwWFNMbndDSVB1TTRlN25XWXlEeEt5eFlkdm5JdWo0Y3JoZVg0V0F5TTd2QklOakVrQXU1QmVVNGdqeXExcnQ0dW9fYmt3MVNjbE9LZ2p6TjBvTHMzVUNQZWxKazJJYU5fX1Y2?oc=5",
+   "resumo_original": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters Estadão",
+   "data": "2026-12-24T03:49:18-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJTMEgzQ1RHbzVkX1g2dlFZNlp1U2hTaVpDRHVnNk53X0ROM1VYQjEyUlUxTkdiajJoaHZPaEtmTVdiNzRPOUlZZEFPVFlGa0NDR3FMYl9EUjF3VkVXOXV3d2lEeDNBYUpKckgxc2VqbGNldWpVc21BWFZUekhzU19pTmx1T183d2JCMjhDUnBVTjE1NW1TdXpmU293Mlo3NGxrbk1oVFhFX0ZVRlE?oc=5",
+   "resumo_original": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz Estadão",
+   "data": "2026-12-24T05:30:37-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYUtISHNObEh0b2VkSUhtRXdoR3N4MHRlUy1FOEVoLW52Y3Y2dkFROGVLeXVtVVY3UlA1cHJ5a1FWV2NwVjdid0puZC1HRUV6UmVMdDRWNmhySEdSbHNZLW1KME1wX0tES0daSkp1WnNRSGpEam5DbHVkcVJJam9QQ3hfcDM5eWZ2QzBkenRiMnlncmZZYXoyX3huNmh6OG51M0hUSVktOTRqS095eWd3bWs1Y3JzemdvRFRyRldscHBMOXJ5MVRfeG1rb2pKZw?oc=5",
+   "resumo_original": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas Estadão",
+   "data": "2026-12-24T11:48:49-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUVYwUXZxRGJLcjh3TC1namVjVEdwRzRILTBWLXRhT3JVOHlRcVJyd25NUFRrM1dpT0M4cG5SQjgwQk0zY2kxYkFBZFF2bDhuc0NTYkFlaVpyUnJhTk52UlFNVmo3M1ZhRXdFcmllRTVUVE1CNlNtTkVOY0trRkRtZlZkSXlLSjFwaHJJMFZiWTRqNmRSRkpEdGVOa0Rwd1NYQ3AtbFZ2NTZfdWVQakhYdDd6bHpjcE1KYTYyZE9sT3hzVXRYNDVPZlN0WXFRclhtNm9qWGNmbkdmSzJPajFsUGJBazB5R3pw?oc=5",
+   "resumo_original": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário Estadão",
+   "data": "2026-12-24T05:53:50-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjVZZE9aa2ozZGpTYXM0d2V2OEFtUUdsNktNV3hiSUYyRy1NYVB3Y1N3S29WUlJkOUMzdTRfeDdpOE9xNnpJOWZBMklZcEgyZ21kbkxJSGllR3RuMUpKR2ZMOEJnQlNQX1JIQmxBaTR5TTN2aWUyTEQ1cnl5NGFadFJ0Rkl2RWl2MTBFa3MzV0xfSlIyTXp2c2p1NnBXQ3o0NnNoOVR5ai13aEszdjdNeExBaENhR3BIeG4waG03MDNTbC1vcUdKcDFOcUtzVzdGc0ZrSUFDaw?oc=5",
+   "resumo_original": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego Estadão",
+   "data": "2026-12-24T06:08:50-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaEFsR0hvZEMxZk13WDRKb18yZVZHbzdVZmxPN0h4bGFocGYxYlk3c2N6TjB6MndOekdkaHpIZjlFQ1Q2MTdnSk16U0doRzk0MmhsM21oUFpJRlpONVg4RWtLSzZ5WXYyX1pZbzVyZlh1U18teG5INUNBNUpjaGc3MjEtWnpqQ1N4R2xJa1BnTF9INXVlMU5XUXctSkl1b21hbk1hazg4OTZxZXVENlFSTEw5ZXBTZmNnU3JPSlA2ODZDRnU5?oc=5",
+   "resumo_original": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar CNN Brasil",
+   "data": "2026-12-24T16:48:24-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Governo prorroga imposto de exportação de petróleo por dois meses",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcV9KYndTUWpTaC0yQlZmWURPQ2ExdDZGN3Y4WXYtQ0l0QlFPcHd0UF9aSi1pNVVtQkZUWlNCMVFfR29ueFJscHREOWJwblo5OElEeGlBaUhtTTVjOVRMa00wUlU0dkhoOE9XM1RKTVY5dEhCZkdEdUlYNmRxSlpBOEdyeGZLY2FoNTh5Y3ZGSDJhTGlRSVBxUHVZTkVTYTUyV1ZFcWZqTlFDWFk0QkpHZ3JJWTdmY1ZhUnAzcExfWUwxZw?oc=5",
+   "resumo_original": "Governo prorroga imposto de exportação de petróleo por dois meses CNN Brasil",
+   "data": "2026-12-24T08:20:54-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Plataforma P-79 alcança topo de produção com 180 mil barris por dia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTklzVUE5d2hhMDRKVXAteHNIcFBUVW5ON1ZxODY3Zk8wbG9VblNPcHFxRVRrWExpX2pWXzlXd2QyUWtIU3NHVmlhLTl6UlRNWUFrWlE3UjVZVWNMODhma2dhNkFsOG1pS29LNXFhYk5oWEtxUl85UFp0TGxlM3VMQ1pmckJpejV0a3RGSUdGbUlQdnRkVHNjVFBwZUNicE5zSXJaQlFR?oc=5",
+   "resumo_original": "Plataforma P-79 alcança topo de produção com 180 mil barris por dia CNN Brasil",
+   "data": "2026-12-24T14:25:29-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo volta a tombar e cai 6% no fechamento, seguindo cessar-fogo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVNNaFEwYVZGeEwybHYtdGl3ZjRxWnc5OXIxZ19odzJTc2VlWWxJN3BpS2NxdGMwZm9DRUQyZUlCYUlnUjhyVk9Uc0JHNjJyTlFValpwWW5kY3AtMkZGOHJnUmxWT0xzQXJjMFgyQnFSRi1rOExTeXBIS29DeF9HUzFnMnpNMUh5ZWxZZWNR?oc=5",
+   "resumo_original": "Petróleo volta a tombar e cai 6% no fechamento, seguindo cessar-fogo CNN Brasil",
+   "data": "2026-12-24T12:20:35-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "ONS prevê alta de 8,1% na demanda por energia do sistema interligado em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV09RSEVjbkJkeXpzTThMbjE1aE5HZUg5NjhzamdVYmRHTm1XeTBaNFptUFFnNkNET1NGdHRFRmdmVFRlSHZmMnVwZzlDeHFfdnVFRVU2LWtyTFJyWGZxdGxSVEgwcGw0SmVETnRaS2V3eV9CdkJhbmJVRUx3dW5Fa2Q2S1ZNS0xNY0VaMlF0RS1GYlFId3BKRzF3MU92M2ZYYWYwZUU5NUpUVDd3OEd4T0lMMA?oc=5",
+   "resumo_original": "ONS prevê alta de 8,1% na demanda por energia do sistema interligado em janeiro CNN Brasil",
+   "data": "2026-12-24T16:50:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Petrobras e EDF power solutions firmam parceria para implantação de usina eólica na Bahia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR29yMG1wVDJIN21kaGNyNXdjQ2huOTFxOEV5ODhPcGhuWmtmX0lNZUxWdF9MX2dmU19uYnRYakJjQmU3bG5TMDFLQThLN1lPdzB2MFk1aEZtRHdvVXk5MjV5RlEzSmlYakhZVlNGS2J3ZWZfUFFhMENnVFdrUkdoM2Qza2JYRkNSV2NpWTFMdUlOOVNhSXJURUJTdGVDYUVKbTN3aFYxak0wdGVHTXhBVEE2Sk9MdndaWHZrbkdaZW1mQ2cyLTVV?oc=5",
+   "resumo_original": "Petrobras e EDF power solutions firmam parceria para implantação de usina eólica na Bahia BNamericas",
+   "data": "2026-12-24T09:29:11-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Ampliação da biorrefinaria de etanol de milho Luís Eduardo Magalhães (BA)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGFLYzhCb1p6QVhINkxQYnRHSm5jbVlfVXJodHFnb1NTaVFBZmRmSFVvMXNzZ0tTamFVdnowbUd2OGw5VGVIdjRPZmxJTF9oQTRfaTVnbWpqQXo1cE1iM0xjNVhpdUZ5MDV0VXZFX3o3bHpiSDRZM3JrdU9ZdVNaWDV1MmJNT2RiM2ZZbVZaZE9YOW5NRU5qdDhzTUN1YTJTcTk3VV9pVFczZXpabEE2a1Zfb1FpY3c?oc=5",
+   "resumo_original": "Ampliação da biorrefinaria de etanol de milho Luís Eduardo Magalhães (BA) BNamericas",
+   "data": "2026-12-24T18:52:31-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Rede, CO2 e edificações: MME põe três propostas do setor elétrico em debate",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenlBU2FpWlhOSktPdWNjanU2UmlQX1F3akxkaXctYjJRZzl6dmh5ckN1Y2xvOUhtclRUcGZpOGphY0FCMVozQlJ0VkFFYzFJN2YzQjZNNWt2a3RZNFpsLXUwQXN1dV95VWxBOVY1eGRaWUwzOVpJWkpodG43YUJmMUkxWGQycDY2RUZ0RGhDaFFIbFk4Z2ZhazlTNHN6bWF0UjhqN0ZPUVdSdDFlMHBVY2hn?oc=5",
+   "resumo_original": "Rede, CO2 e edificações: MME põe três propostas do setor elétrico em debate BNamericas",
+   "data": "2026-12-24T10:32:01-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Ampliação da Usina Hidrelétrica Porto Primavera",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbG80a0hfQnpRNDhLLVN6MVFHY0N5V2ZDNFdHdC16dFNBY00xc2JlbW5mWVZZOUFhSTdINnc5ZDRnUWRkNEZTYVgtMlRqTWJxUjlRVk1jZHpUeTFWZllneW1JTV9UN2U0a2xKUWR0b0J2Zm5SZmJ1bVZyYW9nVnBqVlM3TU9WYmVPMGt1YUwtSkRTbjZZV3VB?oc=5",
+   "resumo_original": "Ampliação da Usina Hidrelétrica Porto Primavera BNamericas",
+   "data": "2026-12-23T22:59:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "O que pode travar US$61bi em investimentos em mineração em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSlUtU0tldlZGSFlKS3FXN0tFWWppOXVORXNrc2w0WlVsS0c0TlJ4YVhYS1VOdEFmczZvcm5tbG5HN2Z5bWx1aU9rcmdtX2gyXzVwdDFjU3ZTTW5Qb1ZuUDNOQ3F2SlB6aTY5bFNYUUFkUDdJXzVOUmZNNHFGUmk5ZkJIQXJnMFY3RXpaTzJINDVLS2ZaNlBNOFpfRTA0NVBDcjdj?oc=5",
+   "resumo_original": "O que pode travar US$61bi em investimentos em mineração em 2027 BNamericas",
+   "data": "2026-12-24T09:29:11-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Um data center, inúmeras apólices: como o seguro cobre obra e operação",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGxjekcyYmFrcDMybl9Fdkg2M3BzXzFTNXZrb0xlQXhtcDVETzZZb25NbGg5VkN6cDZ5OS16SjBtSkJHVmEtbDJseXg1ZmtOaWRjTGRqNXhUT001czhKLXFVWnMwSHhFN3FJQjZJbzBjcGRwVlNoX2thOXBETUxITVI5LUZNX1lNemFpQzYzZHYtM2R3MUhUTlR0Yy1OU3NvUUFicFF2SEdqSFZodTZr?oc=5",
+   "resumo_original": "Um data center, inúmeras apólices: como o seguro cobre obra e operação BNamericas",
+   "data": "2026-12-24T08:28:18-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Enap pré-qualificará empresas para manutenção de refinaria chilena de 116 mil b/d",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlhlR1lKZWZKZ0NIYXRkdWE4eEpoc2Y1RDZNTy1ldF9Gd0RIX2tsVlZBczF1dHdFeW42WThzb1VrdGU4d1pJWFJ2UXd3Q2hsdzBWZ0pROTBHT21EalFHa09xb3VPZ2kxN29OVldJU1EwdHlqQldvTi1QZU9QeW1QZ2hyYkM4RTRTSFBKcFVZYnhVUjU3VHQyRE5FSktuS2tNcWdvbmNOR2hUWnFpdF9SZnJnckwzNXFFQUNj?oc=5",
+   "resumo_original": "Enap pré-qualificará empresas para manutenção de refinaria chilena de 116 mil b/d BNamericas",
+   "data": "2026-12-24T13:33:52-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Extensão do fechamento de Los Bronces, no Chile, pressiona a recuperação do cobre em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc1JTRUVZRmVQX0Y4UnQxSmlhQzZSMnRCdXdncXVaN3kycHRoRURxV2luUFZTYkN1SDBSYTRzQ1B1cTYtdUZ2T0NJem5CZHJqMkRjRF9CUnBrSlFuaHZkV0pDM1lKcDR5YUxUWEFGWUp2LWJ5Ri1UdWRTdHMzQUdzWTkxSnNQTW5sc2tZbUQ5OEhqMWdFSTRCTFpHNV9sUjVyOXNteWpodTdrdmpzdzg0eHdya2lINDR2V29zYk1fY0x1RDQ?oc=5",
+   "resumo_original": "Extensão do fechamento de Los Bronces, no Chile, pressiona a recuperação do cobre em 2027 BNamericas",
+   "data": "2026-12-24T11:33:51-03:00"
+  }
+ ]
+}
