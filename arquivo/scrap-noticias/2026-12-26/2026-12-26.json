@@ -1,0 +1,79 @@
+{
+ "cabecalho": "Sábado. 12 matérias, dia de pouca publicação após o Natal.",
+ "destaque": {
+  "ids": [
+   6,
+   5
+  ],
+  "titulo": "Bandeira verde em janeiro; transmissão é gargalo para data centers",
+  "texto": "A bandeira tarifária de janeiro segue verde, sem custo extra na conta de luz. Reportagem aponta o gargalo de transmissão como risco para a atração de data centers ao Brasil. O dia teve poucas publicações por causa do feriado."
+ },
+ "itens": [
+  {
+   "ids": [
+    6,
+    9
+   ],
+   "titulo": "ANEEL mantém bandeira verde em janeiro, sem cobrança adicional na conta de luz",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "Gargalo de transmissão pode ameaçar a corrida brasileira por data centers",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4
+   ],
+   "titulo": "Fabricante nacional de motores aposta na fabricação de baterias para armazenamento",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "Brasil recomenda que empresa francesa de eólicas repare danos ambientais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "Estatal de petróleo reverte ciclo de desinvestimentos e volta a setores estratégicos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3
+   ],
+   "titulo": "Petróleo em queda e juros nos EUA movem as bolsas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "Ações de produtora de alumínio dependem de negócio com grandes mineradoras, diz análise",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "Terras raras: como funciona a operação da mina ao óxido na Austrália e na Malásia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0,
+    11
+   ],
+   "titulo": "Outras notas: escavadeiras e eficiência de aviões",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {}
+}

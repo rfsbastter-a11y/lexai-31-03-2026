@@ -1,0 +1,345 @@
+{
+ "data": "2026-12-26",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 35,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 7,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 34,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 6,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A EMPRESA CHINESA XCMG LANÇOU NO BRASIL MAIS DUAS ESCAVADEIRAS DE ÚLTIMA GERAÇÃO PARA TODO TIPO DE SERVIÇO DE ENGENHARIA",
+   "link": "https://petronoticias.com.br/a-empresa-chinesa-xcmg-lancou-no-brasil-mais-duas-escaveiras-de-ultima-geracao-para-todo-tipo-de-servico-de-engenharia/",
+   "resumo_original": "Líder no segmento de máquinas pesadas na China, terceira maior fabricante mundial do setor e pioneira na introdução de caminhões elétricos no Brasil, a XCMG Brasil lança no mercado nacional as escavadeiras XE60G e XE80G, modelos que combinam tecnologia e aprimoramentos voltados à produtividade e à experiência do operador. Projetados para atender a diferentes aplicações, […]",
+   "data": "2026-12-26T04:00:47-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "FELIZ NATAL E BOAS FESTAS AOS NOSSOS LEITORES",
+   "link": "https://petronoticias.com.br/feliz-natal-e-boas-festas-aos-nossos-leitores-5/",
+   "resumo_original": "Compartilhar: WhatsApp",
+   "data": "2026-12-24T23:00:21-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Da mina ao óxido: como funciona a operação de terras raras da Lynas na Austrália e na Malásia",
+   "link": "https://revistaminerios.com.br/lynas-cadeia-terras-raras/",
+   "resumo_original": "A Meteoric, responsável pelo projeto Caldeira, no Sul de Minas Gerais, foi adquirida pela Lynas Rare Earths, uma das poucas mineradoras com produção integrada de terras raras fora China. A companhia australiana opera uma mina e uma planta de concentração em Mt Weld, na Austrália, uma unidade de processamento em Kagorlie, também na Austrália, e […] O post Da mina ao óxido: como funciona a operação de terras raras da Lynas na Austrália e na Malásia apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-25T08:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2NBdGRRQ3ZWRlN0NmJRTGpmVHhIRDA5aHRENUFsOXRBdDlZdkVuSlYxSWZISjREYk93bGdpUFVNTHhzR2pJMkI3eHpvUkF6UkIteVJqQ1ptQ1BBcm1jSkh0enNic1NJN3YyT0RNcGY4cUFuZXVTQkFtOGhpVjl6bkhvenp0Q2NwTFA5WkNrUUhxdnhmb0haMGh0VWdESHhrQjYyWUl4MVI1WE5FQnVvV0FwVlFpWUp0bUZPemZSRnR3a2RTODZjNDVxbHhNdThCZGRwcUUxVktOR3hGYktKQXE0dzk4TkstMTBydV93?oc=5",
+   "resumo_original": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA Estadão",
+   "data": "2026-12-25T16:26:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5",
+   "resumo_original": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia Estadão",
+   "data": "2026-12-25T12:36:06-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTg1VWdtM3RJXy0xaFRxRzV3cEFFcnNQamJLMkRBY09fQVo5TENfTTdCTDlaZ3dwaGxMdkVWSmI1d1JiVVZNYi1FNWVQVDVyQ1puRloxOU5vNG0zTlhVcngwWFNMbndDSVB1TTRlN25XWXlEeEt5eFlkdm5JdWo0Y3JoZVg0V0F5TTd2QklOakVrQXU1QmVVNGdqeXExcnQ0dW9fYmt3MVNjbE9LZ2p6TjBvTHMzVUNQZWxKazJJYU5fX1Y2?oc=5",
+   "resumo_original": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters Estadão",
+   "data": "2026-12-25T10:23:03-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJTMEgzQ1RHbzVkX1g2dlFZNlp1U2hTaVpDRHVnNk53X0ROM1VYQjEyUlUxTkdiajJoaHZPaEtmTVdiNzRPOUlZZEFPVFlGa0NDR3FMYl9EUjF3VkVXOXV3d2lEeDNBYUpKckgxc2VqbGNldWpVc21BWFZUekhzU19pTmx1T183d2JCMjhDUnBVTjE1NW1TdXpmU293Mlo3NGxrbk1oVFhFX0ZVRlE?oc=5",
+   "resumo_original": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz Estadão",
+   "data": "2026-12-25T22:06:20-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZEZnT1hxRjFEQWZabmJiZnptN29CeWtIbV9fM0NfZWRBOTBMNXFaNWtCSVVET1hibGhENERVSmw2dmtWOXpMeGxwcDRmR1ZHUDl1ZWJNeHNrbS1fLVhJTE5tQWNSXzFrZ1BJd040WlFQTk9mM1BQTGRhNGJySDJ1anpULUJzME5vUmFqN0xsYTdrQ2Y1UjdmelBNdlZRbTF2ZmRybXZ2UkFpb3N4aUc1SURhSldQMW9UenI4dS12M0haQlFwaDR0MkdZd1M2NjA2MVc5SWQyWXltbU0wcDVGbnNHWDR1dGxSQXEySFJzTWZPejRFdERF?oc=5",
+   "resumo_original": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial Estadão",
+   "data": "2026-12-25T22:25:51-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Brasil recomenda que empresa francesa de eólicas repare danos ao meio ambiente",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRW1aN2RSekN0UFJiTmpNbDRoM1lZSWs1QnBkWlcxUE1PZzdtSDc0b2Y4ZDRjN1hHaGJLcUZLSHhUMFRLSFdJeUZMamQ5b3BrRjNoWVNSalNuajhDTVFjcTlVNm5fVm9JQ2dNRUpMWXo0RmdMbmxsNEVCODBtem5xeHFXRFlRemgwLUFaT2VkeFpfZTREcmdtcmhMVXNRVWEtdDlJQTFodTBhcDFQZ0tDSWhZY3lSZWphcUtqcUVZal84Z0JxeXU5WW1QUUlGQdIB0wFBVV95cUxQSm9zb3hQVV9Pd2ExcjZkaFhWRzUtbDBxNVFoLUJyMXRvMVhXeFBzOWplTzR3SUFDeXdzU3hCM3BvWEZrdklKS09UN0Z3c2VYdGdVQkRZMTBVYTVpRlRaUkVlSk5TVW1ibFA0dGpoa3hWWVBiVFlHSHVqcGp6RFBMUHNKbVd6aW8zWlNUZnI1YzROYmZBV3VZTDR4XzlWTGVqeHFDdWFvRkt0NFFlQ1E5Z1VOM2E0RTZwcmJNQkRFaFdwYlZXRVFSTmZYeVZLSEhNVlRr?oc=5",
+   "resumo_original": "Brasil recomenda que empresa francesa de eólicas repare danos ao meio ambiente Estadão",
+   "data": "2026-12-25T05:30:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Aneel mantém bandeira verde e segura conta de luz sem custo extra em janeiro",
+   "link": "https://movimentoeconomico.com.br/geral/redacao/2026/12/25/aneel-mantem-bandeira-verde-e-segura-conta-de-luz-sem-custo-extra-em-janeiro/",
+   "resumo_original": "Considerando níveis dos reservatórios das hidrelétricas, Anaeel mantém bandeira verde na tarifa da conta de luz, sem cobrança de custo extra e alivia bolso dos consumidores em janeiro.",
+   "data": "2026-12-25T05:12:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Sob Lula, Petrobras reverte ciclo de desinvestimentos e volta a setores estratégicos",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnRMN2FLeG9MRVg5MWZueWlBN0RyYzB0SVpVSG5abmRpSGdOdDZUU25QOTQ3akRoT0RSWDhvZ2FrSE8yMmtJbElJMVlqSTg2LWlsVXRiNWhUa3BBZHloWEdwb3RsT21KeHhnNThwRzJBN3RaR2RiMjNXanJTOVM4ekpvNzFfTFM5dmdIbWxFZVQ4dFBNZEdUaEVnZW9oMGRSaUlOYnRldXJlUXlQeUVlUkg3SXZFSnprLU1lWUN6VjRFMG80SFIwRjRzdHNRa2xWLThEcVZEQzItZw?oc=5",
+   "resumo_original": "Sob Lula, Petrobras reverte ciclo de desinvestimentos e volta a setores estratégicos CNN Brasil",
+   "data": "2026-12-25T04:00:57-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Será que uma reformulação radical das asas dos aviões poderia reduzir drasticamente o consumo de combustível?",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObXcyV3RPNXFtYk9wQ2J3WUxjR2FEcHQ2SlJDWUtWRjVaQVBZWHZjZEtXRGVWblFFajFLM3lWTmttYWdSOEpDTEJZR01vd3k3ZEU0YllyYkVoZUc2OUExNmVYQmZZOGNZeG1YZnRST0M5UVAzSmVoVVAteWFmRUNiRjVKOTUybXpJblZyRXJPWXB1RXFkaTl2LWhCN0RKTXJ4ZWlXUlRjdllZWVp1dExMcV9QN3RCTjJHTXJlbDFVMnJBWlJlVUs3aVFOYmZQemdYVHhfRGs2SkxMMjJiRExN?oc=5",
+   "resumo_original": "Será que uma reformulação radical das asas dos aviões poderia reduzir drasticamente o consumo de combustível? CNN Brasil",
+   "data": "2026-12-25T18:10:07-03:00"
+  }
+ ]
+}
