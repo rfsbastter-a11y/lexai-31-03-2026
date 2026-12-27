@@ -1,0 +1,480 @@
+{
+ "data": "2026-12-27",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 85,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Poder360 (CADE)",
+   "idioma": "pt",
+   "titulo": "30 órgãos do governo Lula usam nuvens de Amazon, Google ou Microsoft",
+   "link": "https://www.poder360.com.br/poder-governo/30-orgaos-do-governo-lula-usam-nuvens-de-amazon-google-ou-microsoft/",
+   "resumo_original": "Levantamento do Poder360 identifica 5 instituições que armazenam ou processam informações fora do território nacional",
+   "data": "2026-12-26T06:00:30-03:00",
+   "texto": "Levantamento do Poder360 identifica 5 instituições que armazenam ou processam informações fora do território nacional\nO governo do presidente Luiz Inácio Lula da Silva (PT) utiliza a infraestrutura tecnológica de 3 big techs (Amazon, Google e Microsoft) em pelo menos 30 órgãos federais, incluindo 21 ministérios. Os dados são de levantamento do Poder360 a partir de respostas obtidas via LAI (Lei de Acesso à Informação).\nOs serviços das 3 companhias são utilizados para o armazenamento e o processamento de dados públicos, a hospedagem de sistemas governamentais e o desenvolvimento de aplicações de IA (inteligência artificial). Embora parte das informações esteja armazenada em território brasileiro, as empresas têm sede nos Estados Unidos e estão submetidas à legislação norte-americana, o que permite que dados sob seu controle sejam alvo de determinações legais das autoridades daquele país.\nDas 63 instituições federais incluídas na apuração, 44 apresentaram respostas. Dessas, 68% declararam utilizar serviços de pelo menos uma das 3 empresas norte-americanas.\nO levantamento foi consolidado depois de o Senado aprovar novas regras de concorrência para os mercados digitais e da publicação de um decreto do governo Lula que estabelece restrições ao armazenamento de informações governamentais em infraestrutura externa.\nA Microsoft é a empresa com maior presença na administração pública federal entre as instituições pesquisadas, seguida pela Amazon. O levantamento identificou também a utilização de serviços da chinesa Huawei e da norte-americana Oracle.\nUm mesmo órgão pode utilizar mais de uma empresa. Dos 30 que recorrem às 3 gigantes norte-americanas, 24 declararam utilizar as plataformas AWS (Amazon Web Services), Microsoft Azure ou Google Cloud. Os outros 6 utilizam serviços em nuvem da Microsoft, como ferramentas de armazenamento de documentos e comunicação institucional.\nAs informações fornecidas pelos órgãos referem-se a determinados serviços e sistemas, não necessariamente à totalidade das bases de dados sob responsabilidade de cada instituição.\nA presença dessas empresas na estrutura do governo vai além dos serviços administrativos. Sistemas relacionados ao Enem (Exame Nacional do Ensino Médio) e ao Sisu (Sistema de Seleção Unificada), por exemplo, utilizam a infraestrutura da Amazon.\nA Controladoria Geral da União também recorre à AWS para operar sistemas relacionados à transparência pública, à auditoria e ao acesso à informação. A Anatel (Agência Nacional de Telecomunicações), por sua vez, utiliza tecnologias da Microsoft e do Google em aplicações de IA.\nOs serviços são contratados diretamente pelos órgãos ou por intermédio de outras empresas, como as estatais Serpro (Serviço Federal de Processamento de Dados) e Dataprev (Empresa de Tecnologia e Informações da Previdência).\nLeia na tabela abaixo quais empresas os órgãos de governo usam (clique aqui para abrir em uma nova aba):\nA preocupação com a soberania digital, entretanto, não se restringe à localização dos servidores. A instalação de data centers no Brasil não impede, por si só, que as empresas responsáveis pela infraestrutura estejam submetidas à legislação de seus países de origem.\nEm 23 de março de 2018, durante o 1º mandato de Donald Trump (Partido Republicano), os Estados Unidos aprovaram o Cloud Act ( Clarifying Lawful Overseas Use of Data Act ). A legislação determina que provedores sujeitos à jurisdição norte-americana cumpram exigências legais de fornecimento de informações sob sua posse, custódia ou controle, independentemente do local em que estejam armazenadas.\nNa prática, informações brasileiras mantidas em servidores instalados no próprio país podem ser alcançadas por determinações de autoridades dos EUA, desde que estejam sob o controle dessas empresas e sejam cumpridos os requisitos legais aplicáveis.\nA legislação não estabelece acesso automático ou irrestrito aos dados. A possibilidade de fornecimento das informações depende das circunstâncias jurídicas de cada solicitação e do controle efetivamente exercido pelas companhias sobre elas.\nA dependência de fornecedores estrangeiros também expõe os serviços públicos brasileiros a possíveis interrupções operacionais e aos efeitos de decisões empresariais, judiciais e governamentais tomadas no exterior.\nUma das iniciativas do governo Lula para ampliar a autonomia tecnológica do país foi formalizada em 12 de novembro de 2024, quando o Ministério da Gestão e da Inovação em Serviços Públicos firmou acordos com o Serpro e a Dataprev para implementar a chamada Nuvem de Governo.\nO objetivo era ampliar o controle estatal sobre as informações da administração pública federal, especialmente aquelas protegidas por sigilos legais.\nO modelo adotado, contudo, não excluiu a participação de fornecedores estrangeiros. A Dataprev estabeleceu contratos com Amazon, Huawei e Oracle para implementar a iniciativa. O Serpro também firmou acordos com essas 3 companhias e com o Google.\nA estratégia consiste em instalar as tecnologias dessas empresas nos centros de processamento de dados das próprias estatais. Segundo o governo, a administração dos ambientes pelas empresas públicas permite maior controle sobre as informações. Tanto o Serpro quanto a Dataprev entraram na fila para serem privatizados em 2020, no governo Bolsonaro, mas o processo foi cancelado em abril de 2023 .\nEnquanto desenvolvia iniciativas para ampliar a soberania sobre os dados governamentais, o Brasil também avançava na regulamentação das plataformas digitais.\nO Supremo Tribunal Federal ampliou as hipóteses de responsabilização das plataformas digitais por conteúdos publicados por terceiros em 26 de junho de 2025, ao declarar parcialmente inconstitucional o artigo 19 do Marco Civil da Internet.\nCerca de 3 meses depois, em 17 de setembro, Lula sancionou o ECA Digital (Estatuto Digital da Criança e do Adolescente). A legislação, em vigor desde 17 de março de 2026, estabelece obrigações para as empresas de tecnologia quanto à proteção de crianças e adolescentes no ambiente digital.\nAs iniciativas do Executivo avançaram também na área de infraestrutura tecnológica. Em 15 de setembro de 2026, o presidente sancionou o Redata (Regime Especial de Tributação para Serviços de Datacenter), que concede benefícios fiscais a empresas que instalem ou ampliem centros de processamento de dados no Brasil.\nOs efeitos da concentração de serviços em um número reduzido de empresas ficaram evidentes em 12 de novembro de 2026, quando uma falha global nos sistemas da Microsoft afetou empresas, governos e serviços públicos em mais de 70 países, segundo o Financial Times .\nNo Brasil, a instabilidade levou o presidente do STF e do Conselho Nacional de Justiça, Edson Fachin, a suspender os prazos processuais com vencimento em 12 e 13 de novembro em todo o território nacional. A Microsoft anunciou o restabelecimento dos serviços em 14 de novembro, depois de aproximadamente 36 horas de instabilidade.\nA autonomia tecnológica brasileira também se tornou motivo de divergência nas relações comerciais entre Brasil e Estados Unidos.\nEm 25 de novembro, depois de o governo Trump propor novas tarifas sobre aeronaves e açúcar brasileiros , o Palácio do Planalto alegou que os norte-americanos utilizam medidas comerciais para pressionar o Brasil a modificar suas regras relacionadas ao Pix e ao comércio digital.\nEm nota oficial , o governo brasileiro disse que não cederia às pressões e não rejeitou a adoção de medidas de reciprocidade.\nEnquanto a soberania digital era discutida, Lula assinou, em 9 de dezembro, o Decreto 13.201 de 2026 , publicado no Diário Oficial da União no dia seguinte.\nA medida instituiu a Política de Governança de Dados do Poder Executivo Federal e estabeleceu restrições à hospedagem e ao processamento de informações governamentais em infraestrutura externa, inclusive internacional.\nA norma reconhece os dados governamentais como ativos estratégicos para a soberania nacional. O uso de ambientes externos será permitido mediante o cumprimento simultâneo de 3 condições:\nA medida, porém, não proíbe a contratação de empresas privadas de computação em nuvem. No entanto, estabelece limites para o tipo de informação que poderá ser armazenado e processado nessas plataformas.\nAs restrições serão aplicadas aos contratos firmados depois de 180 dias da publicação do decreto, em junho de 2027. O prazo poderá ser prorrogado pela Secretaria de Governo Digital.\nEm 15 de dezembro, durante entrevista a jornalistas depois da cúpula do G20, em Miami (EUA), Lula voltou a defender a regulamentação das empresas de tecnologia e manifestou interesse no desenvolvimento de uma inteligência artificial nacional: “Quero uma inteligência artificial que fale a linguagem do povo brasileiro” .\nNo mesmo dia, o presidente da República interino, Geraldo Alckmin (PSB), sancionou a Lei 15.588 de 2026 , que instituiu a Cide-Digital, contribuição de 5% incidente sobre receitas de determinados serviços prestados por grandes empresas da economia digital. A cobrança terá início em abril de 2027.\nUm dia depois, o Senado aprovou, por 39 votos a 34, o PL 4.675 de 2025 , de autoria do Executivo, que amplia os poderes do Cade na fiscalização da concorrência nos mercados digitais. O texto permite que o órgão imponha obrigações específicas a empresas com faturamento bruto anual superior a R$ 50 bilhões no mundo ou a R$ 5 bilhões no Brasil, desde que atendidos outros critérios relacionados ao poder de mercado dessas companhias.\nEntre as medidas estipuladas, estão a proibição de práticas que favoreçam os próprios produtos em detrimento de concorrentes, a ampliação da transparência dos serviços e a facilitação da transferência de dados pelos usuários. A proposta não trata da moderação de conteúdos publicados nas redes sociais.\nO levantamento do Poder360 revela, porém, que o avanço das iniciativas de regulamentação das big techs se dá enquanto a própria administração pública federal utiliza tecnologias fornecidas por essas mesmas empresas.\nO Poder360 iniciou em 10 de novembro de 2026 o envio de pedidos via LAI para identificar os fornecedores de computação em nuvem utilizados pela administração pública federal, os intermediários das contratações, os sistemas e as bases de dados hospedados, a localização dos centros de processamento e os contratos vigentes.\nEm dezembro, a apuração foi ampliada para incluir instituições dos Poderes Legislativo e Judiciário, órgãos de controle e entidades responsáveis pelo processamento de informações financeiras, fiscais e previdenciárias da população brasileira.\nForam encaminhados questionamentos específicos ao Banco Central, à Receita Federal e ao INSS sobre o armazenamento e o processamento dos dados do Pix, das declarações do Imposto de Renda de pessoas físicas e jurídicas e dos benefícios de aposentados e pensionistas. O Serpro e a Dataprev também foram consultados.\nForam registradas respostas de 44 das 63 instituições incluídas no levantamento. Outras 16 permaneciam sem resposta registrada, uma havia prorrogado o prazo e duas estavam com a situação dos pedidos em verificação.\nEntre os órgãos que ainda não responderam está o Ministério da Gestão e da Inovação em Serviços Públicos, responsável pela implementação da Nuvem de Governo.\nA Lei de Acesso à Informação estabelece prazo de até 20 dias para resposta quando não for possível conceder acesso imediato às informações. O período pode ser prorrogado por mais 10 dias, mediante justificativa.\nA Secom (Secretaria de Comunicação Social da Presidência da República) prorrogou o prazo para 28 de dezembro. Parte das solicitações encaminhadas em dezembro ainda está sujeita aos prazos legais.\nNem todas as instituições que responderam forneceram integralmente as informações solicitadas. A Secretaria de Relações Institucionais disse não ter contratos próprios de computação em nuvem, mas não esclareceu se utiliza serviços disponibilizados por outros órgãos federais. A Ancine (Agência Nacional do Cinema) restringiu o acesso a parte das informações sob a justificativa de segurança da informação.\nPara a contabilização dos fornecedores, foram considerados somente os serviços declarados em uso pelas instituições. Plataformas exclusivamente experimentais ou contratadas, mas ainda não utilizadas, foram excluídas da contagem.\nO Poder360 continuará acompanhando os pedidos, cobrará respostas das instituições que descumprirem os prazos legais e recorrerá às instâncias competentes nos casos em que as informações forem negadas ou fornecidas de forma incompleta. O levantamento será atualizado conforme o recebimento de novas respostas."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Lula confirma Gilberto Kassab no Ministério das Cidades",
+   "link": "https://agenciainfra.com/blog/lula-confirma-gilberto-kassab-no-ministerio-das-cidades/?utm_source=rss&utm_medium=rss&utm_campaign=lula-confirma-gilberto-kassab-no-ministerio-das-cidades",
+   "resumo_original": "da Agência iNFRA O presidente Lula confirmou em transmissão ao vivo neste sábado (26) que o presidente do PSD, Gilberto Kassab, assumirá o Ministério das Cidades. Ele ressaltou que o partido, assim como outros de centro, terá obrigação de compor a base do governo em votações no Congresso Nacional. “Se o partido não votar com […] O post Lula confirma Gilberto Kassab no Ministério das Cidades apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-26T13:14:48-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Novo ministério dará agilidade a projetos estratégicos no governo, diz Lula",
+   "link": "https://agenciainfra.com/blog/novo-ministerio-dara-agilidade-a-projetos-estrategicos-no-governo-diz-lula/?utm_source=rss&utm_medium=rss&utm_campaign=novo-ministerio-dara-agilidade-a-projetos-estrategicos-no-governo-diz-lula",
+   "resumo_original": "da Agência iNFRA O presidente Lula disse neste sábado (26) que a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania, ligada à Presidência da República, terá como objetivo dar agilidade à implementação de decisões tomadas pelo governo. Ele exemplificou temas como transição energética, minerais críticos, economia verde e economia digital. “Nós temos um […] O post Novo ministério dará agilidade a projetos estratégicos no governo, diz Lula apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-26T12:09:10-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "INSTALADA COM SUCESSO DEPOIS DE QUASE DUAS HORAS E MEIA A TAMPA INFERIOR DO VASO DE CONTENÇÃO DA USINA NUCLEAR BAILONG, NO SUL DA CHINA",
+   "link": "https://petronoticias.com.br/instalada-com-sucesso-depois-de-quase-duas-horas-e-meia-a-tampa-inferior-do-vaso-de-contencao-da-usina-nuclear-bailong-no-sul-china/",
+   "resumo_original": "A tampa inferior do vaso de contenção foi içada e instalada no local da unidade 2 da usina nuclear de Bailong, na Região Autônoma de Guangxi Zhuang, no sul da China, anunciou a State Power Investment Corporation. A operação de instalação da tampa inferior foi concluída em 9 de dezembro e durou 2 horas e […]",
+   "data": "2026-12-27T04:00:21-03:00",
+   "texto": "A tampa inferior do vaso de contenção foi içada e instalada no local da unidade 2 da usina nuclear de Bailong, na Região Autônoma de Guangxi Zhuang, no sul da China, anunciou a State Power Investment Corporation. A operação de instalação da tampa inferior foi concluída em 9 de dezembro e durou 2 horas e 28 minutos, segundo a empresa. “ O grande tamanho do componente e os altos requisitos de precisão para a instalação impuseram demandas significativas à organização da construção, ao suporte técnico e à gestão de segurança e qualidade” , afirmou a SPIC. A empresa afirmou que a colocação bem-sucedida da tampa inferior do vaso de contenção “ marca o início pleno da construção da estrutura principal do edifício do reator da unidade 2 “. O vaso de contenção de aço é composto por cinco módulos: a tampa inferior, o primeiro anel cilíndrico, o segundo anel cilíndrico, o terceiro anel cilíndrico e a vedação superior. A tampa inferior é a base do vaso de contenção de aço, com um diâmetro interno superior a 39 metros e uma altura de 11,5 metros. É constituída por 64 chapas de aço em forma de arco soldadas entre si. O peso total de içamento foi de cerca de 850 toneladas, incluindo colunas curtas de suporte, pinos, placas de fixação e penetrações.\nA construção da Fase I (unidades 1 e 2) da usina de Bailong foi uma das aprovações para 11 novos reatores concedidas pelo Conselho de Estado da China em agosto de 2024. A SPIC planeja construir dois reatores de água pressurizada CAP1000 – a versão chinesa do Westinghouse AP1000 – como a primeira fase da usina. Um investimento de cerca de 40 bilhões de yuans (US$ 5,6 bilhões) está previsto para as duas unidades, cuja construção deve levar 56 meses. Os trabalhos de escavação para a fundação da ilha nuclear da unidade 1 começaram no final de dezembro de 2024. O primeiro concreto da unidade 1 foi lançado em 22 de dezembro de 2025, seguido pelo da unidade 2 em 27 de setembro deste ano. A usina de Bailong está planejada para ter seis unidades, com uma capacidade instalada total de 8,62 GWe e um investimento total de aproximadamente 120 bilhões de yuans. A primeira fase do projeto adota o modelo CAP1000, com cada unidade tendo uma capacidade de 1,25 GW. Quatro reatores CAP1400 (Guohe One), de maior porte, estão previstos para serem construídos no local em fases posteriores. Após a conclusão e entrada em operação da primeira fase do projeto, espera-se que ele gere cerca de 20 bilhões de quilowatts-hora de eletricidade por ano, o que equivale a reduzir o consumo padrão de carvão em cerca de 6 milhões de toneladas e as emissões de dióxido de carbono em cerca de 16 milhões de toneladas por ano.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "SOBE O SOM DO TIC-TAC DO RELÓGIO QUE MARCA O TEMPO DA INVASÃO DOS ESTADOS UNIDOS EM CUBA",
+   "link": "https://petronoticias.com.br/sobe-o-som-do-tic-tac-do-relogio-que-marca-o-tempo-da-invasao-dos-estados-unidos-em-cuba/",
+   "resumo_original": "O Ballet dos aviões de guerra dos Estados Unidos está fazendo os últimos movimentos dos ensaios para a estreia da Ópera que definirá o fim da ditadura sanguinária dos Castro que sobrevive sob regime de extrema violência, injustiça e maldade há 67 anos. Em todo este período, apenas quem compõem as lideranças das forças armadas […]",
+   "data": "2026-12-26T15:53:40-03:00",
+   "texto": "O Ballet dos aviões de guerra dos Estados Unidos está fazendo os últimos movimentos dos ensaios para a estreia da Ópera que definirá o fim da ditadura sanguinária dos Castro que sobrevive  sob regime de extrema violência, injustiça e maldade há 67 anos. Em todo este período, apenas quem compõem as lideranças das forças armadas cubanas e a própria família Castro, se sentiram aliviados, vivendo sob a bandeia dos ricos do capitalismo-socialista-comunista. São eles os donos da GAESA, a empresa criada para ficar com 30% de qualquer dólar que entre em Cuba, logo desviados para as conas secretas dos bancos do Panamá.  Diversas aeronaves de reabastecimento aéreo da Força Aérea dos EUA se deslocaram em direção à Flórida entre as 16h do dia 25 de dezembro e as 2h do dia 26 de dezembro (horário da Flórida), de acordo com imagens em timelapse publicadas pelo Flightradar24. O deslocamento coincide com o desvio de voos para Miami para “operações especiais.”\nO embaixador dos EUA na ONU, Mike Waltz , disse no X  que o regime cubano está “mais isolado diplomaticamente do que nunca”. Ele contrastou isso com um jogo de beisebol ao qual Barack Obama compareceu com Raúl Castro dez anos atrás. Segundo Waltz, o regime usou a resolução anual contra o embargo por décadas para “ encobrir seus crimes” e culpar os Estados Unidos por seus fracassos. Hoje, observou ele, o general é acusado da morte de quatro membros da organização Irmãos ao Resgate. Waltz afirmou que 63 países se recusaram a apoiar a resolução do regime contra o embargo. O congressista republicano Carlos  Giménez também escreveu no X “Que aconteça o que tiver que acontecer e viva a Cuba Livre!”\nEnquanto isso, Miguel Diaz-Canel continua dizer que quem entrar em Cuba vivewrá um verdadeiro Inferno na Terra. Dificilmente será um inferno pior do que aquele que os próprios cubanos enfrentam desde Fidel Castro.  Díaz-Canel , por sua vez, mantém as forças armadas em alerta máximo durante o feriado “para evitar qualquer tipo de surpresa “. Os soldados dormem mal há dias, temendo a invasão. Antes da batalha, diante da força do oponente, estão temerosos, nervosos. Na sexta-feira (23), o líder cubano visitou quartéis de bombeiros, tanques de resgate e uma companhia militar, segundo o jornal oficial Granma, e elogiou o trabalho “heróico” dos membros das FAR (Forças Armadas Revolucionárias) e do Ministério do Interior (MININT). No sábado, ele viajou para Santa Clara para participar da sessão da Assembleia Municipal do Poder Popular, que analisou o orçamento de 2027.\nUma base expedicionária da Marinha dos EUA e um navio de guerra foram avistados na costa de Cuba. O presidente Donald Trump afirmou que decidiria nas próximas semanas se ordenaria uma operação militar contra o regime cubano.   A base militar flutuante foi identificada como o USS Hershel “Woody” Williams (ESB-4) pela plataforma de rastreamento de movimentos militares GeoAntillas, que compartilhou imagens do navio, mostrando helicópteros do Corpo de Fuzileiros Navais dos EUA em seu convés. O navio havia partido de Jacksonville, Flórida, e navegava ao largo da costa norte de Cuba, em águas próximas à região centro-leste, informou o GeoAntillas. Foi dele que saíram os helicópteros e os Seals que capturaram o ditador Nicolás Maduro , na Venezuela, no dia 3 de janeiro.   A mesma plataforma reportou  a presença do USS Minneapolis-Saint Paul , um navio de combate litorâneo da classe Freedom da Marinha dos Estados Unidos, também ao norte de Cuba. Tanto a base expedicionária quanto o navio de combate estavam localizados ao largo da costa de Puerto Padre, Las Tunas.\nDois dias antes de os navios serem avistados na costa cubana, os Estados Unidos anunciaram o envio de centenas de soldados, em sua maioria fuzileiros navais, para a Base Naval de Guantánamo. O Comando Sul (SOUTHCOM) descreveu uma “ série de eventos marítimos e anfíbios “, incluindo interdição marítima, resgate de pessoal e evacuação de feridos. Um oficial do Departamento de Defesa classificou a operação como “rotineira”, embora tenha acrescentado que o Pentágono estava “pronto para executar qualquer missão ” ordenada pelo Comandante-em-Chefe Donald Trump.\nMatar ou capturar altos funcionários do regime estão entre as opções que os EUA estão considerando em relação a Cuba. O presidente dos EUA está explorando novas opções para promover mudanças políticas em Cuba, o que levou autoridades americanas a desenvolver propostas que vão desde matar ou capturar altos funcionários do regime até destruir armas no país. Segundo fontes, as negociações ainda estão em fase inicial. Trump ainda não decidiu se recorrerá à força militar, e vários de seus assessores recomendam cautela. O ocupante da Casa Branca sugeriu uma operação rápida, semelhante à que levou à captura do ditador venezuelano Nicolás Maduro . Ele também poderia lançar uma campanha de pressão mais prolongada. A ex-candidata à\npresidência dos EUA, Hillary Clinton, disse que “Eles vão agir contra Cuba. Em algum momento nas próximas duas a quatro semanas” , mas não especificou se se referia a uma operação militar ou a mais pressão econômica.\nOs legisladores republicanos Jerry Moran e os democratas Jim McGovern e Jonathan Jackson rejeitaram a ideia de que o regime cubano represente uma ameaça aos Estados Unidos e se manifestaram contra qualquer possível ação militar. ” Não há indicação de que Cuba represente uma ameaça iminente aos Estados Unidos . Até que se demonstre que Cuba ameaça diretamente a segurança dos americanos, nenhuma ação militar deve ser tomada.” O Comando Sul dos Estados Unidos anunciou que está realizando “ uma série de exercícios de treinamento marítimo e anfíbio no Caribe, inclusive nas proximidades da base naval americana na Baía de Guantánamo “, na costa sudeste de Cuba, sem fornecer detalhes sobre seu escopo ou duração.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "CHEGOU NA BAÍA DA ILHA GRANDE A PRIMEIRA DAS QUATRO USINAS TÉRMICAS FLUTUANTES DA TURQUIA",
+   "link": "https://petronoticias.com.br/chegou-na-baia-da-ilha-grande-a-primeira-das-quatro-usinas-termicas-flutuantes-da-turquia/",
+   "resumo_original": "A primeira das quatro usinas termelétricas turcas chegou a Baía de Seétiba neste 26 de dezembro. Para lembrar, o Governo do Estado do Riode Janeiro autorizou em 2022 a instalação de quatro usinas termelétricas na Baia de Sepetiba, na Zona Oeste do Rio. Contudo, o projeto classificado pelo Instituto Estadual do Ambiente (Inea) como de […]",
+   "data": "2026-12-26T14:55:59-03:00",
+   "texto": "A primeira das quatro usinas termelétricas turcas chegou a Baía de Seétiba neste 26 de dezembro. Para lembrar, o Governo do Estado do Riode Janeiro  autorizou em 2022  a instalação de quatro usinas termelétricas na Baia de Sepetiba, na Zona Oeste do Rio. Contudo, o projeto classificado pelo Instituto Estadual do Ambiente ( I nea) como de alto potencial poluidor, não teve nenhum estudo de impacto ambiental. A ideia da empresa turca Karpowership (KPS) é instalar quatro termelétricas a gás sobre balsas que flutuariam na baía. Essas estruturas seriam abastecidas por uma embarcação de armazenamento e regaseificação de gás. O gás líquido trazido por outras embarcações seria convertido à forma gasosa antes de ser distribuído.\nAlém das usinas, mais 36 torres de transmissão também seriam instaladas, sendo que sete delas teriam que ser fincadas no leito marinho da baía. O complexo terá capacidade para produzir 560 megawatts de energia, quase a metade de Angra II.  A rede de transmissão teria quase 15 quilômetros de extensão. Parte de toda essa estrutura seria instalada em áreas de Manguezal e Mata Atlântica protegida por lei. Em nota, a Karpowership explicou que o projeto de geração de energia “ atende aos mais rigorosos requisitos ambientais brasileiros e internacionais” . A empresa disse ainda que as operações dos navios com usinas termelétricas “ têm certificações emitidas por entidades reconhecidas internacionalmente”\nOrçado em R$ 3,1 Bilhões , o projeto recebeu um tratamento especial por parte do Governo do  Rio de Janeiro. O Inea autorizou a instalação de todas as torres de transmissão em terra firme ou na Baia de Sepetiba. E outras etapas do licenciamento. Apesar de ser um projeto de potencial impacto ambiental, a empresa responsável pediu às autoridades do estado que o empreendimento fosse dispensado de qualquer estudo de impacto ambiental. A KPS entende que o projeto não deveria ter um estudo de impacto ambiental por se tratar de um empreendimento ainda  inédito no país. Segundo a empresa, não existe legislação específica ou tradição de licenciamento para esse tipo de projeto.\nO navio transportador  que chegou a Baía da Ilha Grande é da COSCO Shipping Heavy Transport ,   o ZHI YUAN KOU , de bandeira chinesa, China Tipo: Heavy Load Carrier / Semi- submersível – navio que afunda o convés para a carga flutuar para cima dele195m x 41m, construído em 2012. Ele é feito justamente para carregar coisas gigantes inteiras, sem desmontar. O equipamento enorme que se vê em cima dele é a KARADENIZ POWERSHIP FILIZ SULTAN – KPS-61É,  uma usina termelétrica flutuante – Powership, da empresa turca Karpowership / Karadeniz Holding . Saiu da Holanda no dia 4 de dezembro confirma, conforme diz uma documentação de controle: A central flutuante Karadeniz Powership Filiz Sultan chegou de Curaçao a bordo do navio chinês de carga pesada Zhi Yuan Kou. Na Baía de Caracas os tanques de lastro foram enchidos, o convés afundou 11 metros e a central flutuou para fora.  Ela foi enviada do Brasil a bordo do Zhi Yuan Kou , flutuou na Baía de Caracas depois que o navio lastrar para baixo, e foi rebocada para Willemstad. De propulsão própria – por isso precisa do Zhi Yuan Kou para viajar – Ela estava no Brasil, foi levada para Curaçao para ficar algumas semanas aguardando.  O destino final dela é a Venezuela – a Karpowership fechou contrato para 200 MW em 2 Powerships no Lago Maracaibo, e a Filiz Sultan é a primeira delas vessels.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ÓRIGO ENERGIA E A DAHUA TECHNOLOGY FORMAM REDE DE PROTEÇÃO E SEGURANÇA EM PARQUES SOLARES PARA EVITAR ROUBOS E DESTRUIÇÃO",
+   "link": "https://petronoticias.com.br/a-origo-energia-e-a-dahua-technology-formam-rede-de-protecao-e-seguranca-em-parques-solares-para-evitar-roubos-e-destruicao/",
+   "resumo_original": "A Órigo Energia e a Dahua Technology anunciam os resultados consolidados de um projeto em larga escala focado na proteção e otimização de parques solares. Por meio de um investimento estratégico de R$16 milhões na implantação de sistemas inteligentes de videomonitoramento, as companhias ampliaram a proteção de um patrimônio nacional avaliado em R$1,5 bilhão. Além […]",
+   "data": "2026-12-26T13:00:17-03:00",
+   "texto": "A Órigo Energia e a Dahua Technology anunciam os resultados consolidados de um projeto em larga escala focado na proteção e otimização de parques solares. Por meio de um investimento estratégico de R$16 milhões na implantação de sistemas inteligentes de videomonitoramento, as companhias ampliaram a proteção de um patrimônio nacional avaliado em R$1,5 bilhão. Além da segurança física, a iniciativa transformou o fluxo de despesas da operação, gerando uma economia de R$44,4 milhões por ano em custos operacionais (OPEX) a partir da desmobilização de 143 dos 161 postos de vigilância presencial, reduzindo as despesas mensais com segurança em aproximadamente 89%. A magnitude da operação da Órigo ilustra o tamanho do desafio. A empresa opera hoje mais de 420 fazendas solares distribuídas em 12 estados brasileiros e no Distrito Federal. Com 830 MWp de capacidade instalada no segundo trimestre de 2026, a companhia atende a cerca de 93 mil residências e empresas. Devido à localização predominantemente rural das fazendas, marcadas por perímetros extensos e vegetação alta, surgiu a necessidade de uma solução mais eficiente contra furtos de cabos e invasões, além de um modelo mais inteligente para o gerenciamento de inspeções e manutenções em campo. oS prejuízos estimados em R$ 1,2 milhão, considerando os furtos evitados e interrompidos e a preservação de ativos.  A eficiência no dia a dia também foi ampliada: com a inteligência artificial supervisionando as plantas, a Órigo registrou uma queda de aproximadamente 50% na necessidade de deslocamentos presenciais para inspeções e manutenções, o que representou uma economia média de de 32 horas mensais economizadas por colaborador nas equipes de campo. Davi Girão , Diretor de Operações, da Órigo Energia, disse que “A segurança das nossas fazendas é parte essencial da estratégia de eficiência e continuidade operacional da Órigo. Em uma operação com mais de 420 fazendas solares distribuídas pelo país, cada ocorrência pode representar perdas financeiras, danos aos ativos e interrupções na geração de energia. Ao integrar inteligência artificial e monitoramento remoto à gestão das usinas, ampliamos nossa capacidade de antecipar riscos, responder rapidamente às ocorrências e reduzir custos operacionais. Os resultados mostram que o investimento em tecnologia vai além da proteção patrimonial e se consolida como uma decisão estratégica para aumentar a produtividade dos ativos, fortalecer a eficiência do negócio e garantir maior confiabilidade à nossa operação. “ O sistema atua com câmeras térmicas e câmeras do tipo Speed dome com analíticos embarcados e a tecnologia Smart Tracking, que detecta movimentações suspeitas em cenários extremos, emitindo alertas imediatos às operadores e autoridades policiais. Segundo dados da Associação Brasileira de Distribuidores de Energia Elétrica (Abrade), o volume de cabos furtados no Brasil atingiu 975 toneladas em 2025, praticamente o triplo das 300 toneladas registradas em 2024. Desde a estabilização da central, a tecnologia contribuiu para evitar ou interromper 12 ocorrências de furto. O município de Franca (SP) é um dos maiores exemplos de sucesso. Na unidade o novo sistema preveniu três invasões e permitiu a interrupção de um furto em andamento, culminando na prisão dos infratores e na recuperação dos bens. Para além das questões de segurança patrimonial, o sistema de monitoramento também contribui para a detecção precoce de focos de incêndio e queimadas ao redor dos parques, permitindo respostas mais rápidas e reduzindo o risco de danos aos ativos. Somando a inibição de furtos ao controle ágil de incêndios, a tecnologia garantiu a preservação de 160 horas de geração elétrica, tempo que seria perdido por indisponibilidade operacional em 2026. Os ganhos de eficiência operacional também se refletem na dimensão ambiental do projeto. Com a redução de aproximadamente 50% nas visitas presenciais de inspeção e manutenção. Compartilhar: WhatsApp Tweet Share 0 LinkedIn 0\nA Órigo Energia e a Dahua Technology anunciam os resultados consolidados de um projeto em larga escala focado na proteção e otimização de parques solares. Por meio de um investimento estratégico de R$16 milhões na implantação de sistemas inteligentes de videomonitoramento, as companhias ampliaram a proteção de um patrimônio nacional avaliado em R$1,5 bilhão. Além da segurança física, a iniciativa transformou o fluxo de despesas da operação, gerando uma economia de R$44,4 milhões por ano em custos operacionais (OPEX) a partir da desmobilização de 143 dos 161 postos de vigilância presencial, reduzindo as despesas mensais com segurança em aproximadamente 89%. A magnitude da operação da Órigo ilustra o tamanho do desafio. A empresa opera hoje mais de 420 fazendas solares distribuídas em 12 estados brasileiros e no Distrito Federal. Com 830 MWp de capacidade instalada no segundo trimestre de 2026, a companhia atende a cerca de 93 mil residências e empresas. Devido à localização predominantemente rural das fazendas, marcadas por perímetros extensos e vegetação alta, surgiu a necessidade de uma solução mais eficiente contra furtos de cabos e invasões, além de um modelo mais inteligente para o gerenciamento de inspeções e manutenções em campo. oS prejuízos estimados em R$ 1,2 milhão, considerando os furtos evitados e interrompidos e a preservação de ativos.  A eficiência no dia a dia também foi ampliada: com a inteligência artificial supervisionando as plantas, a Órigo registrou uma queda de aproximadamente 50% na necessidade de deslocamentos presenciais para inspeções e manutenções, o que representou uma economia média de de 32 horas mensais economizadas por colaborador nas equipes de campo.\nDavi Girão , Diretor de Operações, da Órigo Energia, disse que “A segurança das nossas fazendas é parte essencial da estratégia de eficiência e continuidade operacional da Órigo. Em uma operação com mais de 420 fazendas solares distribuídas pelo país, cada ocorrência pode representar perdas financeiras, danos aos ativos e interrupções na geração de energia. Ao integrar inteligência artificial e monitoramento remoto à gestão das usinas, ampliamos nossa capacidade de antecipar riscos, responder rapidamente às ocorrências e reduzir custos operacionais. Os resultados mostram que o investimento em tecnologia vai além da proteção patrimonial e se consolida como uma decisão estratégica para aumentar a produtividade dos ativos, fortalecer a eficiência do negócio e garantir maior confiabilidade à nossa operação. “\nO sistema atua com câmeras térmicas e câmeras do tipo Speed dome com analíticos embarcados e a tecnologia Smart Tracking, que detecta movimentações suspeitas em cenários extremos, emitindo alertas imediatos às operadores e autoridades policiais. Segundo dados da Associação Brasileira de Distribuidores de Energia Elétrica (Abrade), o volume de cabos furtados no Brasil atingiu 975 toneladas em 2025, praticamente o triplo das 300 toneladas registradas em 2024. Desde a estabilização da central, a tecnologia contribuiu para evitar ou interromper 12 ocorrências de furto. O município de Franca (SP) é um dos maiores exemplos de sucesso. Na unidade o novo sistema preveniu três invasões e permitiu a interrupção de um furto em andamento, culminando na prisão dos infratores e na recuperação dos bens.\nPara além das questões de segurança patrimonial, o sistema de monitoramento também contribui para a detecção precoce de focos de incêndio e queimadas ao redor dos parques, permitindo respostas mais rápidas e reduzindo o risco de danos aos ativos. Somando a inibição de furtos ao controle ágil de incêndios, a tecnologia garantiu a preservação de 160 horas de geração elétrica, tempo que seria perdido por indisponibilidade operacional em 2026. Os ganhos de eficiência operacional também se refletem na dimensão ambiental do projeto. Com a redução de aproximadamente 50% nas visitas presenciais de inspeção e manutenção.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A EMPRESA CHINESA XCMG LANÇOU NO BRASIL MAIS DUAS ESCAVADEIRAS DE ÚLTIMA GERAÇÃO PARA TODO TIPO DE SERVIÇO DE ENGENHARIA",
+   "link": "https://petronoticias.com.br/a-empresa-chinesa-xcmg-lancou-no-brasil-mais-duas-escaveiras-de-ultima-geracao-para-todo-tipo-de-servico-de-engenharia/",
+   "resumo_original": "Líder no segmento de máquinas pesadas na China, terceira maior fabricante mundial do setor e pioneira na introdução de caminhões elétricos no Brasil, a XCMG Brasil lança no mercado nacional as escavadeiras XE60G e XE80G, modelos que combinam tecnologia e aprimoramentos voltados à produtividade e à experiência do operador. Projetados para atender a diferentes aplicações, […]",
+   "data": "2026-12-26T04:00:47-03:00",
+   "texto": "Líder no segmento de máquinas pesadas na China, terceira maior fabricante mundial do setor e pioneira na introdução de caminhões elétricos no Brasil, a XCMG Brasil lança no mercado nacional as escavadeiras XE60G e XE80G, modelos que combinam tecnologia e aprimoramentos voltados à produtividade e à experiência do operador. Projetados para atender a diferentes aplicações, os novos equipamentos integram o portfólio da multinacional chinesa e oferecem recursos para operações de escavação, movimentação de materiais e preparação de terrenos. As atualizações de projeto contemplam desde o desempenho dos sistemas mecânicos e hidráulicos até melhorias na cabine, com foco em ergonomia, visibilidade e facilidade de operação.  Desenvolvida para oferecer versatilidade em operações que exigem precisão, mobilidade e desempenho, a escavadeira XE60G é equipada com motor Kubota V2607 e sistemas hidráulicos de alta performance. Entre as principais evoluções em relação à geração anterior está o aumento da capacidade do tanque de combustível, de 110 para 130 litros, proporcionando maior autonomia operacional. A força de tração também foi ampliada de 50,5 kN para 70 kN, favorecendo o deslocamento e o desempenho em diferentes condições de trabalho. A velocidade de deslocamento passou por ajustes, com redução da velocidade máxima de 4,2 km/h para 3,9 km/h, mantendo a segunda faixa em 2,4 km/h. Essa configuração contribui para reduzir o desgaste dos componentes de giro e deslocamento.\nCom largura total de 2.000 mm e raio de giro traseiro de 1.700 mm, a XE60G apresenta dimensões que favorecem sua movimentação em espaços mais restritos. As esteiras com sapatas de 400 mm também contribuem para sua adaptação a diferentes condições de terreno. Seu alcance máximo de escavação é de 6.130 mm, com profundidade máxima de 3.830 mm. A cabine recebeu uma série de melhorias voltadas ao conforto e à praticidade. Entre elas estão o painel touchscreen de sete polegadas, com controles integrados, assento com regulagem de suspensão, porta-copos, entrada USB e pedais de deslocamento ampliados e dobráveis. O controle analógico com acionamento por toque e conexão Bluetooth permite, entre outras funções, atender chamadas e ajustar o volume do sistema de áudio.\nOutro destaque é a estrutura de acesso à cabine, com caixa de braço basculante, que amplia o espaço para entrada e saída do operador. A cabine conta ainda com certificações ROPS e OPG, que reforçam os requisitos de proteção estrutural. As melhorias também alcançam a manutenção. O compartimento do motor possui abertura total, facilitando inspeções e intervenções técnicas. A abertura de abastecimento foi ampliada em 13%, e os filtros de combustível e óleo receberam suportes dedicados, recursos que contribuem para simplificar as rotinas de manutenção. A XE60G disponibiliza três modos de operação: Economia (E), Potência/Eficiência (P) e Rompimento (B), este último indicado para trabalhos com martelo hidráulico. A seleção permite adequar o funcionamento da máquina às características de cada atividade.\nEquipada com motor Yanmar 4TNV98-ZCSXGC e sistema hidráulico de alta eficiência, com bomba de êmbolo, a XE80G reúne características voltadas à precisão, agilidade e produtividade nas operações de escavação e movimentação de terra. O modelo passou por uma atualização de design externo, que conferiu aparência mais robusta à máquina. Entre os destaques técnicos está sua potência, de 44,8 kW a 2.000 rpm. Segundo a\nfabricante, o equipamento apresenta a maior potência entre máquinas concorrentes da mesma classe de peso, mantendo o torque do modelo anterior. Com largura total de 2.265 mm, raio de giro traseiro de 1.840 mm e sapatas de esteira de 450 mm, a XE80G oferece estabilidade e capacidade de operação em rampas de até 35°. Seu alcance máximo de escavação é de 6.260 mm, enquanto a profundidade máxima chega a 4.020 mm. A lâmina niveladora\ntambém teve suas dimensões ampliadas. A cabine recebeu aprimoramentos importantes para a segurança e a ergonomia. Uma das principais evoluções é a redução de 25% das áreas cegas, ampliando o campo de visão do operador. Os faróis de LED oferecem luminosidade até três vezes superior à das lâmpadas halógenas, favorecendo a visibilidade em condições de baixa iluminação.\nO espaço interno também foi revisto: a distância disponível para a cabeça do operador passou de 24 cm para 32 cm, proporcionando mais conforto, especialmente para profissionais de maior estatura. O ambiente conta ainda com espaços de armazenamento, porta-copos e suporte para celular. A caixa de apoio reversível facilita o embarque e o desembarque, enquanto o pedal dobrável ergonômico torna as operações de deslocamento mais confortáveis. Outro recurso é o painel touchscreen de sete polegadas, que reúne informações e comandos relacionados ao funcionamento da máquina, incluindo temperatura da água, temperatura e nível do óleo hidráulico, ar-condicionado e rádio. O painel multifuncional de controle, protegido contra poeira e água, concentra ainda comandos de câmera, velocidade de deslocamento, limpadores e iluminação.  Com as escavadeiras XE60G e XE80G, a XCMG Brasil reforça seu compromisso em oferecer equipamentos que aliam tecnologia, desempenho e versatilidade para atender às necessidades de diferentes setores da economia. A presença da empresa em segmentos estratégicos, como construção civil, infraestrutura, mineração e agronegócio, demonstra a importância de disponibilizar soluções que contribuam para a produtividade, a segurança e a eficiência das operações.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Justiça chilena determina prorrogação da paralisação de mina de cobre da Anglo American",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/26/justia-chilena-determina-prorrogao-da-paralisao-de-mina-de-cobre-da-anglo-american.ghtml",
+   "resumo_original": "Um tribunal ambiental chileno determinou neste sábado (26) a prorrogação da paralisação da mina de cobre Los Bronces, da Anglo American, até 15 de janeiro. O órgão regulador ambiental do Chile havia ordenado a suspensão das operações da mina no sábado (19) anterior, após obter autorização judicial, em decorrência de descargas em um rio que abastece parte da capital, Santiago. A Anglo American, que não respondeu imediatamente a um pedido de comentário feito fora do horário comercial, afirmou na quinta-feira (24) que a paralisação permitiria mais tempo para a realização de trabalhos corretivos n",
+   "data": "2026-12-26T19:44:11-03:00",
+   "texto": "Um tribunal ambiental chileno determinou neste sábado (26) a prorrogação da paralisação da mina de cobre Los Bronces, da Anglo American, até 15 de janeiro.\nO órgão regulador ambiental do Chile havia ordenado a suspensão das operações da mina no sábado (19) anterior, após obter autorização judicial, em decorrência de descargas em um rio que abastece parte da capital, Santiago.\nA Anglo American, que não respondeu imediatamente a um pedido de comentário feito fora do horário comercial, afirmou na quinta-feira (24) que a paralisação permitiria mais tempo para a realização de trabalhos corretivos no sistema de gestão de águas da mina.\nAnteriormente, a companhia havia informado que nevascas recordes na região e o posterior derretimento da neve provocaram diversas descargas provenientes da unidade de produção de cátodos nas últimas semanas.\nA Anglo American afirmou que avaliará oportunamente os impactos sobre a produção de cobre e os custos, bem como eventuais processos judiciais e administrativos decorrentes do episódio."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/26/ft-preos-do-petrleo-devem-cair-em-2027-com-retomada-de-exportaes-do-oriente-mdio.ghtml",
+   "resumo_original": "Petróleo tem maior cotação em dois meses",
+   "data": "2026-12-26T08:59:49-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/concorrencia-chinesa-pressiona-industria-nacional-e-sera-desafio-para-lula-4.shtml",
+   "resumo_original": "A concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva ( PT ) em seu quarto mandato. Leia mais (12/26/2026 - 23h00)",
+   "data": "2026-12-26T23:00:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nA concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva ( PT ) em seu quarto mandato.\nEntrando a preços muito baixos em território nacional, itens como calçados, roupas, pneus e brinquedos reduzem a participação de mercado das empresas instaladas em solo nacional, ameaçando empregos e arrecadação.\nOferecem, por outro lado, opções mais baratas para uma população cada dia mais acostumada a comprar todo tipo de mercadoria a preços baixos, e muitas vezes por meio de plataformas online como Mercado Livre, Shein , Shopee e AliExpress.\nPressionado, o governo busca se equilibrar. Persegue uma estratégia de estímulo à indústria, mas evita medidas impopulares, a exemplo da \"taxa das blusinhas\" , que podem restringir bens de consumo e aumentar a inflação .\nO déficit comercial de produtos manufaturados com a China aumentou cerca de 36% em dois anos e atingiu US$ 68,5 bilhões em 2025, segundo dados do Iedi (Instituto de Estudos para o Desenvolvimento Industrial).\nAo mesmo tempo, um levantamento da Secretaria de Comércio Exterior , do Ministério da Indústria, mostra que o número de pedidos de investigação antidumping cresceu 170% entre o período de 2023 a 2025 e o triênio imediatamente anterior. Cerca de 44% têm a China como alvo.\nQuatro em cada dez medidas antidumping hoje em vigor miram a China –os setores mais atingidos são metais, plásticos, borrachas e produtos químicos.\nA reportagem da Folha pediu à embaixada da China no Brasil, por email, um posicionamento sobre o tema do dumping e do impacto sobre a indústria nacional, mas não obteve resposta.\nEssa discussão não se restringe ao Brasil. Em junho deste ano, as medidas de restrição de importações impostas por países-membros da OMC (Organização Mundial do Comércio) atingiram 21,3% do comércio mundial , o maior nível da série histórica. Das medidas antidumping em vigor, 36% atingem a China.\n\"À medida que vários países adotam medidas de defesa comercial num determinado setor, é natural que o mercado brasileiro passe a ser destino dessas importações. A indústria brasileira sente o impacto e busca medidas de defesa comercial\", afirma a secretária de Comércio Exterior do Mdic, Tatiana Prazeres.\nAnalistas apontam a desaceleração da economia chinesa e o alto nível de capacidade ociosa da China como alguns dos fatores que explicam o aumento na busca por outros mercados. Para se manterem em atividade, fábricas chinesas exportam a preços baixos, muitas vezes com margem negativa.\nUm estudo da OCDE (Organização para a Cooperação e Desenvolvimento Econômico) afirma que 60% dos ganhos da indústria chinesa no mercado global de produtos manufaturados foram impulsionados por subsídios governamentais, ante cerca de 22% do restante do mundo.\nA indústria nacional pede ao governo Lula, que se elegeu em 2022 prometendo reindustrializar o país, uma conciliação entre as políticas de desenvolvimento industrial e de proteção comercial.\n\"Não posso, enquanto crio incentivos para produção interna, permitir que a indústria seja inundada com produtos que entram aqui a custos adulterados, e a gente sem qualquer mecanismo para controlar\", diz Fabrício Silveira, superintendente de Política Industrial da CNI (Confederação Nacional da Indústria).\nO governo federal trabalha com a CNI em propostas de aprimoramento das políticas de defesa comercial . Acelerar a aplicação de barreiras antidumping e calibrar os critérios de aplicação da intervenção por força de interesse público, instrumento que permite suspender medidas antidumping em vigor, são algumas das medidas em discussão.\nNesta terça (22), foi lançada uma consulta pública pedindo sugestões aos setores para modernizar o decreto antidumping.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nA adoção de novas barreiras comerciais contra os produtos chineses não é unanimidade entre empresários e economistas, pelo menos não com a intensidade que pede uma parte do setor privado.\nJosé Ricardo Roriz, presidente da Abiplast (Associação Brasileira da Indústria do Plástico), critica o que vê como ênfase das medidas em matérias-primas. Segundo ele, isso encarece os produtos acabados e, paradoxalmente, expõe a indústria de maior valor agregado à competição com produtos chineses.\nEm agosto, por exemplo, o governo federal atendeu à Braskem, gigante do setor petroquímico em dificuldade financeira, e renovou a alíquota do imposto de importação de seis tipos diferentes de resinas de plásticos de interesse da empresa.\n\"Você protege os produtos de menor valor agregado e deixa produtos mais sofisticados, que geram empregos de melhor qualidade, sem proteção nenhuma\", diz Roriz.\nA economista Sandra Rios, professora da PUC-RJ, diz que a agressividade da China mudou o debate global sobre políticas de proteção comercial, mas que a falta de transparência dos subsídios chineses, e as próprias regras da OMC, dão margem para arbitrariedade na aplicação das medidas antidumping.\n\"É preciso tomar cuidado com os efeitos dessas medidas\", diz. \"Uma empresa monopolista ou oligopolista tem um poder grande de aumentar seus preços após ser beneficiada pela medida antidumping. Isso vai prejudicar os setores que vêm em seguida [na cadeia de valor].\"\nO consultor e ex-secretário de Comércio Exterior Welber Barral diz que, no cenário atual, as tarifas e medidas antidumping têm efeito paliativo. \"Tem um efeito imediato, de três, quatro, cinco meses, e depois os preços vão lá embaixo [outra vez], compensando a tarifa\", diz.\nEle cita o acordo celebrado entre europeus e chineses como uma alternativa. O acordo prevê, entre outros compromissos, uma autocontenção das exportações chinesas de automóveis à União Europeia, ao passo que garante o fluxo de insumos essenciais à indústria, como minerais e autopeças.\n\"Os chineses promoveram um processo de diversificação produtiva no qual ninguém consegue competir com eles\", diz o secretário de Política Industrial do Mdic, Uallace Moreira Lima, citando setores como painéis fotovoltaicos, indústria química, aerogeradores e aço.\nEle defende que o Brasil aproveite o momento por meio de uma estratégia chamada in-out-in (dentro, fora e dentro outra vez, em inglês), que preconiza a inserção nas cadeias de valor globais, mas buscando desenvolver capacidades internas e agregação de valor na indústria nacional.\nO secretário cita a exigência de conteúdo local no leilão de baterias , em dezembro, como um exemplo positivo e defende uma revisão dos pontos da Lei de Liberdade Econômica que dificultam exigências de compras públicas e a implementação de barreiras comerciais.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Quanto vale a Mega da Virada 2026? Veja a bolada que será sorteada pela Caixa",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/27/quanto-vale-a-mega-da-virada-2026-veja-a-bolada-que-sera-sorteada-pela-caixa.ghtml",
+   "resumo_original": "Mega-Sena da Virada 2026 vai sortear prêmio estimado em R$ 1 bilhão",
+   "data": "2026-12-27T04:00:01-03:00",
+   "texto": "O prêmio estimado da Mega da Virada 2026 é de R$ 1 bilhão , o maior valor da história da Caixa Econômica Federal . Como o prêmio não acumula, caso ninguém acerte a sena, o valor será dividido entre os ganhadores da quina (cinco acertos) e, se necessário, entre as faixas seguintes. A aposta mínima do sorteio custa R$ 6. As apostas para a 18ª edição do concurso especial já estão valendo e poderão ser realizadas até as 22h de 31 de dezembro. O sorteio está previsto para as 11h de 1º de janeiro, no Espaço da Sorte, na Avenida Paulista, em São Paulo.\nMega da Virada 2026: sorteio será em outro dia? Saiba quando apostar e concorrer a R$ 1 bilhão\nO prêmio estimado da Mega da Virada 2026 é de R$ 1 bilhão , o maior valor da história das loterias no Brasil.\nChatGPT, Gemini ou Claude? Guia interativo compara preços e serviços de 11 chats de IA; confira FGTS: Caixa libera calendário do saque-aniversário de 2027. Confira as datas\nO número que mais saiu na história da Mega da Virada é o 10 , sorteado em cinco das 16 edições realizadas até agora. Veja quantas vezes cada dezena apareceu no concurso especial de fim de ano:\n10 e 33 (5 vezes) 05 (4 vezes) 03, 17, 20, 32, 34, 36, 41, 56 e 58 (3 vezes) 01, 02, 04, 11, 12, 18, 21, 22, 24, 29, 35, 37, 38, 40, 42, 46, 50, 51, 53, 57 e 59 (2 vezes) 06, 09, 13, 14, 15, 16, 23, 25, 27, 30, 31, 43, 45, 47, 48, 49, 52 e 55 (1 vez)\nEm 16 edições da Mega da Virada, desde a primeira, em 2009, dez números entre os 60 possíveis nunca foram sorteados .\nNa edição do ano passado, o número 19 foi sorteado pela primeira vez no concurso especial. Já em 2023, duas dezenas estrearam na Mega da Virada: 21 e 48.\nFim da escala 6x1: calculadora do GLOBO mostra quanto vai valer sua hora extra com a jornada 5x2\nMega da Virada 2025: 09 –13 – 21 – 32 – 33 – 59 Mega da Virada 2024: 01 – 17 – 19 – 29 – 50 – 57 Mega da Virada 2023: 21 – 24 – 33 – 41 – 48 – 56 Mega da Virada 2022: 04 – 05 – 10 – 34 – 58 – 59 Mega da Virada 2021: 12 – 15 – 23 – 32 – 33 – 46 Mega da Virada 2020: 17 – 20 – 22 – 35 – 41 – 42 Mega da Virada 2019: 03 – 35 – 38 – 40 – 57 – 58 Mega da Virada 2018: 05 – 10 – 12 – 18 – 25 – 33 Mega da Virada 2017: 03 – 06 – 10 – 17 – 34 – 37 Mega da Virada 2016: 05 – 11 – 22 – 24 – 51 – 53 Mega da Virada 2015: 02 – 18 – 31 – 42 – 51 – 56 Mega da Virada 2014: 01 – 05 – 11 – 16 – 20 – 56 Mega da Virada 2013: 20 – 30 – 36 – 38 – 47 – 53 Mega da Virada 2012: 14 – 32 – 33 – 36 – 41 – 52 Mega da Virada 2011: 03 – 04 – 29 – 36 – 45 – 55 Mega da Virada 2010: 02 – 10 – 34 – 37 – 43 – 50 Mega da Virada 2009: 10 – 27 – 40 – 46 – 49 – 58\nDesde a criação do concurso especial, a Mega da Virada já premiou 135 apostas que acertaram as seis dezenas. Em todas as edições houve mais de um ganhador. O recorde de apostas vencedoras foi registrado em 2018, quando 52 bilhetes dividiram o prêmio. Em 2017, outras 17 apostas acertaram as seis dezenas.\nOs jogos podem ser feitos pelo aplicativo Loterias Caixa, pelo site oficial das Loterias Caixa, nas casas lotéricas de todo o país ou, no caso de clientes do banco, pelo internet banking. O apostador pode marcar de 6 a 20 números entre os 60 disponíveis no volante ou optar pela Surpresinha, quando o sistema escolhe as dezenas automaticamente.\nTambém é possível participar por meio de bolões. O próprio volante permite formar um grupo, e as lotéricas oferecem cotas de bolões organizados, com a possibilidade de cobrança de uma taxa de serviço adicional de até 35% sobre o valor da cota.\nPasso 1. Para apostar pelo site da Caixa, é preciso fazer um login no site, após preencher um cadastro com dados pessoais.\nPasso 2. Em seguida, o apostador seleciona o produto \"Mega da Virada\" e preenche o volante virtual (também há a possibilidade do preenchimento aleatório pelo próprio sistema e da compra de cotas em bolões) com a quantidade de números desejada. Na mesma página, também é possível selecionar a modalidade Surpresinha, na qual os números são escolhidos aleatóriamente e só são revelados após o pagamento.\nPasso 3. Após selecionar o produto desejado, é preciso ir até a área de \"Carrinho\", localizada no canto superior direito do site, para conferir a aposta reservada.\nPasso 4. Por fim, basta finalizar o pagamento, que pode ser feito com cartão de crédito ou Pix.\nA aposta simples , com seis dezenas, custa R$ 6 e é a opção mais acessível. À medida que o apostador escolhe mais números, o valor da aposta aumenta consideravelmente. Um jogo com 20 dezenas , por exemplo, custa R$ 232.560 .\nAs chances de ganhar variam conforme a quantidade de números marcados . Com a aposta mínima, a probabilidade de acertar as seis dezenas é de uma em mais de 50 milhões, segundo a Caixa. Já com 20 números, a chance sobe para uma em 1.292.\nDiferentemente dos concursos regulares da Mega-Sena, a Mega da Virada não acumula . Se ninguém acertar as seis dezenas, o prêmio é distribuído para os acertadores da faixa seguinte, e assim sucessivamente, garantindo que todo o valor seja pago.\nO montante do prêmio é formado principalmente pela arrecadação das apostas do próprio concurso, além de valores acumulados ao longo do ano em outros sorteios da Caixa.\nO sorteio da Mega da Virada 2026 será realizado às 11h de 1º de janeiro, com transmissão ao vivo pelo canal da Caixa no YouTube e pela página das Loterias Caixa no Facebook.\nApós o concurso, os números sorteados e o rateio do prêmio ficam disponíveis no site da instituição .\nOs prêmios podem ser resgatados nas agências da Caixa . Valores a partir de R$ 10 mil são pagos em até dois dias úteis após a apresentação do ganhador. É necessário apresentar o bilhete premiado ou comprovante da aposta, além de documento com foto e CPF. A Caixa recomenda que o vencedor identifique o bilhete no verso antes de sair de casa. O prazo para resgate é de 90 dias; após esse período, o valor é repassado ao Fies.\nA expectativa de R$ 1 bilhão supera todos os concursos anteriores. Até hoje, o maior prêmio foi o de 2024, que pagou R$ 635,4 milhões. Desde então, a Mega da Virada vem quebrando recordes sucessivos, consolidando-se como o sorteio mais aguardado do calendário das loterias brasileiras."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2NBdGRRQ3ZWRlN0NmJRTGpmVHhIRDA5aHRENUFsOXRBdDlZdkVuSlYxSWZISjREYk93bGdpUFVNTHhzR2pJMkI3eHpvUkF6UkIteVJqQ1ptQ1BBcm1jSkh0enNic1NJN3YyT0RNcGY4cUFuZXVTQkFtOGhpVjl6bkhvenp0Q2NwTFA5WkNrUUhxdnhmb0haMGh0VWdESHhrQjYyWUl4MVI1WE5FQnVvV0FwVlFpWUp0bUZPemZSRnR3a2RTODZjNDVxbHhNdThCZGRwcUUxVktOR3hGYktKQXE0dzk4TkstMTBydV93?oc=5",
+   "resumo_original": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA Estadão",
+   "data": "2026-12-26T18:14:52-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTg1VWdtM3RJXy0xaFRxRzV3cEFFcnNQamJLMkRBY09fQVo5TENfTTdCTDlaZ3dwaGxMdkVWSmI1d1JiVVZNYi1FNWVQVDVyQ1puRloxOU5vNG0zTlhVcngwWFNMbndDSVB1TTRlN25XWXlEeEt5eFlkdm5JdWo0Y3JoZVg0V0F5TTd2QklOakVrQXU1QmVVNGdqeXExcnQ0dW9fYmt3MVNjbE9LZ2p6TjBvTHMzVUNQZWxKazJJYU5fX1Y2?oc=5",
+   "resumo_original": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters Estadão",
+   "data": "2026-12-26T22:24:17-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYUtISHNObEh0b2VkSUhtRXdoR3N4MHRlUy1FOEVoLW52Y3Y2dkFROGVLeXVtVVY3UlA1cHJ5a1FWV2NwVjdid0puZC1HRUV6UmVMdDRWNmhySEdSbHNZLW1KME1wX0tES0daSkp1WnNRSGpEam5DbHVkcVJJam9QQ3hfcDM5eWZ2QzBkenRiMnlncmZZYXoyX3huNmh6OG51M0hUSVktOTRqS095eWd3bWs1Y3JzemdvRFRyRldscHBMOXJ5MVRfeG1rb2pKZw?oc=5",
+   "resumo_original": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas Estadão",
+   "data": "2026-12-26T03:03:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Eólicas offshore: o Brasil avança na regulamentação, mas perde projetos",
+   "link": "https://movimentoeconomico.com.br/geral/redacao/2026/12/26/eolicas-offshore-o-brasil-avanca-na-regulamentacao-mas-perde-projetos/",
+   "resumo_original": "Para o Nordeste, a regulamentação da geração eólica offshore é especialmente relevante",
+   "data": "2026-12-26T04:57:00-03:00",
+   "texto": "Quase dois anos depois da sanção do Marco Legal das Eólicas Offshore (Lei 15.097, de janeiro de 2025), o Brasil dá mais um passo para viabilizar a exploração da energia dos ventos em alto-mar. Na segunda-feira (21), o Ministério de Minas e Energia (MME) encaminhou à Casa Civil a minuta do decreto que regulamenta a atividade e estabelece as condições para as primeiras ofertas de áreas marítimas destinadas à geração de energia elétrica.\nO avanço ocorre, porém, em meio à retração das expectativas de investimento. Em outubro de 2025, o Ibama contabilizava 104 projetos de parques eólicos offshore em licenciamento ambiental, somando cerca de 247 gigawatts (GW) de potência prevista. No levantamento de 2 de dezembro, eram 56 empreendimentos, com 126,9 GW: uma redução de quase 49% na capacidade projetada. Os números, porém, indicam que o Brasil precisa dar maior previsibilidade a essa atividade econômica.\nA proposta de decreto estabelece as regras para que as empresas obtenham o direito de instalar parques eólicos em áreas marítimas da União. Caberá à Agência Nacional de Energia Elétrica (Aneel) conceder esse direito. O texto também define os procedimentos para a oferta dessas áreas e simplifica a análise dos possíveis conflitos com outras atividades econômicas desenvolvidas no mar, como pesca, navegação e exploração de petróleo, reunindo em um único documento as manifestações dos diferentes órgãos públicos envolvidos.\nPara o Nordeste, a regulamentação é especialmente relevante. A região concentra 54,9 GW em projetos em licenciamento, cerca de 43% do total nacional. O Ceará lidera na região, com 30,9 GW, seguido por Rio Grande do Norte, Maranhão e Piauí. No país, o Rio Grande do Sul segue na frente, com 47,4 GW.\nA exploração dos ventos em alto-mar é uma oportunidade de desenvolvimento industrial para a região. Pode atrair fabricantes de equipamentos, estimular a indústria naval, fortalecer a infraestrutura portuária e criar empregos de alta qualificação.\nSeria equivocado, porém, supor que a regulamentação, por si só, garantirá esses investimentos. A geração offshore exige aportes bem superiores aos da eólica terrestre. Sua viabilidade depende das condições de financiamento, da infraestrutura de transmissão e, sobretudo, de demanda capaz de remunerar esses investimentos. Nesse contexto, a atração de indústrias eletrointensivas e o desenvolvimento da cadeia do hidrogênio de baixo carbono podem ajudar a formar esse mercado.\nO desafio do Brasil, portanto, vai além de regulamentar uma nova fonte de energia. Exige uma política industrial e energética integrada, capaz de transformar vantagens naturais em competitividade econômica.\nA Kroma Energia iniciou a operação comercial do Complexo Colinas, em Brejão e Garanhuns, no Agreste de Pernambuco. Com investimento de R$ 420 milhões, o empreendimento reúne 210 mil módulos fotovoltaicos, tem capacidade instalada de 130 MWp e geração suficiente para abastecer cerca de 140 mil residências. Financiado pelo Banco do Nordeste (BNB), o complexo integra uma parceria público-privada (PPP) com a Compesa para o fornecimento de energia renovável às operações da companhia de saneamento.\nO Tribunal de Justiça de São Paulo (TJSP) reformou integralmente a condenação da fabricante paraense de sorvetes Flamboyant em ação movida pela multinacional Unilever, proprietária da marca Kibon. Por três votos a dois, a 2ª Câmara Reservada de Direito Empresarial rejeitou os pedidos da multinacional, afastando as indenizações por danos morais e materiais, as multas e as restrições à comercialização dos produtos e ao uso das embalagens e dos freezers questionados. A Flamboyant foi representada pelo escritório Escobar Advocacia.\nKroma ativa usina solar de R$ 420 milhões em Pernambuco e mira baterias em 2027\nPetrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões"
+  }
+ ],
+ "selecao": {
+  "cabecalho": "Domingo. 16 matérias, com ruído e política descartados.",
+  "destaque": {
+   "ids": [
+    15,
+    9
+   ],
+   "titulo": "Eólicas offshore avançam na regulamentação; petróleo deve cair em 2027",
+   "texto": "Reportagem aponta que o Brasil avança na regulamentação das eólicas offshore, mas perde projetos. Análise do FT projeta queda dos preços do petróleo em 2027 com a retomada das exportações do Oriente Médio. Chegou à Baía da Ilha Grande a primeira de quatro usinas térmicas flutuantes."
+  },
+  "itens": [
+   {
+    "ids": [
+     15
+    ],
+    "titulo": "Eólicas offshore: Brasil avança na regulamentação, mas perde projetos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     13
+    ],
+    "titulo": "Gargalo de transmissão pode ameaçar a corrida brasileira por data centers",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     3
+    ],
+    "titulo": "Instalada a tampa inferior do vaso de contenção de usina nuclear",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5
+    ],
+    "titulo": "Chega à Baía da Ilha Grande a primeira de quatro usinas térmicas flutuantes",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     6
+    ],
+    "titulo": "Parques solares ganham rede de segurança contra roubos",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     9,
+     12
+    ],
+    "titulo": "Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     8
+    ],
+    "titulo": "Chile: paralisação de mina de cobre é prorrogada",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     0
+    ],
+    "titulo": "30 órgãos federais usam serviços de nuvem de três grandes empresas de tecnologia",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     10
+    ],
+    "titulo": "Concorrência chinesa pressiona a indústria nacional",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     7
+    ],
+    "titulo": "Fabricante chinesa lança escavadeiras no Brasil",
+    "resumo": "Só a manchete está disponível."
+   }
+  ],
+  "traducoes": {}
+ }
+}
