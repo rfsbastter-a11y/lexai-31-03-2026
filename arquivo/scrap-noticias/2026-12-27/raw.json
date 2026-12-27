@@ -1,0 +1,385 @@
+{
+ "data": "2026-12-27",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 85,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Poder360 (CADE)",
+   "idioma": "pt",
+   "titulo": "30 órgãos do governo Lula usam nuvens de Amazon, Google ou Microsoft",
+   "link": "https://www.poder360.com.br/poder-governo/30-orgaos-do-governo-lula-usam-nuvens-de-amazon-google-ou-microsoft/",
+   "resumo_original": "Levantamento do Poder360 identifica 5 instituições que armazenam ou processam informações fora do território nacional",
+   "data": "2026-12-26T06:00:30-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Lula confirma Gilberto Kassab no Ministério das Cidades",
+   "link": "https://agenciainfra.com/blog/lula-confirma-gilberto-kassab-no-ministerio-das-cidades/?utm_source=rss&utm_medium=rss&utm_campaign=lula-confirma-gilberto-kassab-no-ministerio-das-cidades",
+   "resumo_original": "da Agência iNFRA O presidente Lula confirmou em transmissão ao vivo neste sábado (26) que o presidente do PSD, Gilberto Kassab, assumirá o Ministério das Cidades. Ele ressaltou que o partido, assim como outros de centro, terá obrigação de compor a base do governo em votações no Congresso Nacional. “Se o partido não votar com […] O post Lula confirma Gilberto Kassab no Ministério das Cidades apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-26T13:14:48-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Novo ministério dará agilidade a projetos estratégicos no governo, diz Lula",
+   "link": "https://agenciainfra.com/blog/novo-ministerio-dara-agilidade-a-projetos-estrategicos-no-governo-diz-lula/?utm_source=rss&utm_medium=rss&utm_campaign=novo-ministerio-dara-agilidade-a-projetos-estrategicos-no-governo-diz-lula",
+   "resumo_original": "da Agência iNFRA O presidente Lula disse neste sábado (26) que a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania, ligada à Presidência da República, terá como objetivo dar agilidade à implementação de decisões tomadas pelo governo. Ele exemplificou temas como transição energética, minerais críticos, economia verde e economia digital. “Nós temos um […] O post Novo ministério dará agilidade a projetos estratégicos no governo, diz Lula apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-26T12:09:10-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "INSTALADA COM SUCESSO DEPOIS DE QUASE DUAS HORAS E MEIA A TAMPA INFERIOR DO VASO DE CONTENÇÃO DA USINA NUCLEAR BAILONG, NO SUL DA CHINA",
+   "link": "https://petronoticias.com.br/instalada-com-sucesso-depois-de-quase-duas-horas-e-meia-a-tampa-inferior-do-vaso-de-contencao-da-usina-nuclear-bailong-no-sul-china/",
+   "resumo_original": "A tampa inferior do vaso de contenção foi içada e instalada no local da unidade 2 da usina nuclear de Bailong, na Região Autônoma de Guangxi Zhuang, no sul da China, anunciou a State Power Investment Corporation. A operação de instalação da tampa inferior foi concluída em 9 de dezembro e durou 2 horas e […]",
+   "data": "2026-12-27T04:00:21-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "SOBE O SOM DO TIC-TAC DO RELÓGIO QUE MARCA O TEMPO DA INVASÃO DOS ESTADOS UNIDOS EM CUBA",
+   "link": "https://petronoticias.com.br/sobe-o-som-do-tic-tac-do-relogio-que-marca-o-tempo-da-invasao-dos-estados-unidos-em-cuba/",
+   "resumo_original": "O Ballet dos aviões de guerra dos Estados Unidos está fazendo os últimos movimentos dos ensaios para a estreia da Ópera que definirá o fim da ditadura sanguinária dos Castro que sobrevive sob regime de extrema violência, injustiça e maldade há 67 anos. Em todo este período, apenas quem compõem as lideranças das forças armadas […]",
+   "data": "2026-12-26T15:53:40-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "CHEGOU NA BAÍA DA ILHA GRANDE A PRIMEIRA DAS QUATRO USINAS TÉRMICAS FLUTUANTES DA TURQUIA",
+   "link": "https://petronoticias.com.br/chegou-na-baia-da-ilha-grande-a-primeira-das-quatro-usinas-termicas-flutuantes-da-turquia/",
+   "resumo_original": "A primeira das quatro usinas termelétricas turcas chegou a Baía de Seétiba neste 26 de dezembro. Para lembrar, o Governo do Estado do Riode Janeiro autorizou em 2022 a instalação de quatro usinas termelétricas na Baia de Sepetiba, na Zona Oeste do Rio. Contudo, o projeto classificado pelo Instituto Estadual do Ambiente (Inea) como de […]",
+   "data": "2026-12-26T14:55:59-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ÓRIGO ENERGIA E A DAHUA TECHNOLOGY FORMAM REDE DE PROTEÇÃO E SEGURANÇA EM PARQUES SOLARES PARA EVITAR ROUBOS E DESTRUIÇÃO",
+   "link": "https://petronoticias.com.br/a-origo-energia-e-a-dahua-technology-formam-rede-de-protecao-e-seguranca-em-parques-solares-para-evitar-roubos-e-destruicao/",
+   "resumo_original": "A Órigo Energia e a Dahua Technology anunciam os resultados consolidados de um projeto em larga escala focado na proteção e otimização de parques solares. Por meio de um investimento estratégico de R$16 milhões na implantação de sistemas inteligentes de videomonitoramento, as companhias ampliaram a proteção de um patrimônio nacional avaliado em R$1,5 bilhão. Além […]",
+   "data": "2026-12-26T13:00:17-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A EMPRESA CHINESA XCMG LANÇOU NO BRASIL MAIS DUAS ESCAVADEIRAS DE ÚLTIMA GERAÇÃO PARA TODO TIPO DE SERVIÇO DE ENGENHARIA",
+   "link": "https://petronoticias.com.br/a-empresa-chinesa-xcmg-lancou-no-brasil-mais-duas-escaveiras-de-ultima-geracao-para-todo-tipo-de-servico-de-engenharia/",
+   "resumo_original": "Líder no segmento de máquinas pesadas na China, terceira maior fabricante mundial do setor e pioneira na introdução de caminhões elétricos no Brasil, a XCMG Brasil lança no mercado nacional as escavadeiras XE60G e XE80G, modelos que combinam tecnologia e aprimoramentos voltados à produtividade e à experiência do operador. Projetados para atender a diferentes aplicações, […]",
+   "data": "2026-12-26T04:00:47-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Justiça chilena determina prorrogação da paralisação de mina de cobre da Anglo American",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/26/justia-chilena-determina-prorrogao-da-paralisao-de-mina-de-cobre-da-anglo-american.ghtml",
+   "resumo_original": "Um tribunal ambiental chileno determinou neste sábado (26) a prorrogação da paralisação da mina de cobre Los Bronces, da Anglo American, até 15 de janeiro. O órgão regulador ambiental do Chile havia ordenado a suspensão das operações da mina no sábado (19) anterior, após obter autorização judicial, em decorrência de descargas em um rio que abastece parte da capital, Santiago. A Anglo American, que não respondeu imediatamente a um pedido de comentário feito fora do horário comercial, afirmou na quinta-feira (24) que a paralisação permitiria mais tempo para a realização de trabalhos corretivos n",
+   "data": "2026-12-26T19:44:11-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/26/ft-preos-do-petrleo-devem-cair-em-2027-com-retomada-de-exportaes-do-oriente-mdio.ghtml",
+   "resumo_original": "Petróleo tem maior cotação em dois meses",
+   "data": "2026-12-26T08:59:49-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/concorrencia-chinesa-pressiona-industria-nacional-e-sera-desafio-para-lula-4.shtml",
+   "resumo_original": "A concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva ( PT ) em seu quarto mandato. Leia mais (12/26/2026 - 23h00)",
+   "data": "2026-12-26T23:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Quanto vale a Mega da Virada 2026? Veja a bolada que será sorteada pela Caixa",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/27/quanto-vale-a-mega-da-virada-2026-veja-a-bolada-que-sera-sorteada-pela-caixa.ghtml",
+   "resumo_original": "Mega-Sena da Virada 2026 vai sortear prêmio estimado em R$ 1 bilhão",
+   "data": "2026-12-27T04:00:01-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2NBdGRRQ3ZWRlN0NmJRTGpmVHhIRDA5aHRENUFsOXRBdDlZdkVuSlYxSWZISjREYk93bGdpUFVNTHhzR2pJMkI3eHpvUkF6UkIteVJqQ1ptQ1BBcm1jSkh0enNic1NJN3YyT0RNcGY4cUFuZXVTQkFtOGhpVjl6bkhvenp0Q2NwTFA5WkNrUUhxdnhmb0haMGh0VWdESHhrQjYyWUl4MVI1WE5FQnVvV0FwVlFpWUp0bUZPemZSRnR3a2RTODZjNDVxbHhNdThCZGRwcUUxVktOR3hGYktKQXE0dzk4TkstMTBydV93?oc=5",
+   "resumo_original": "Dow Jones sobe em dia de petróleo em queda e apostas mais fortes em alta dos juros nos EUA Estadão",
+   "data": "2026-12-26T18:14:52-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTg1VWdtM3RJXy0xaFRxRzV3cEFFcnNQamJLMkRBY09fQVo5TENfTTdCTDlaZ3dwaGxMdkVWSmI1d1JiVVZNYi1FNWVQVDVyQ1puRloxOU5vNG0zTlhVcngwWFNMbndDSVB1TTRlN25XWXlEeEt5eFlkdm5JdWo0Y3JoZVg0V0F5TTd2QklOakVrQXU1QmVVNGdqeXExcnQ0dW9fYmt3MVNjbE9LZ2p6TjBvTHMzVUNQZWxKazJJYU5fX1Y2?oc=5",
+   "resumo_original": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters Estadão",
+   "data": "2026-12-26T22:24:17-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYUtISHNObEh0b2VkSUhtRXdoR3N4MHRlUy1FOEVoLW52Y3Y2dkFROGVLeXVtVVY3UlA1cHJ5a1FWV2NwVjdid0puZC1HRUV6UmVMdDRWNmhySEdSbHNZLW1KME1wX0tES0daSkp1WnNRSGpEam5DbHVkcVJJam9QQ3hfcDM5eWZ2QzBkenRiMnlncmZZYXoyX3huNmh6OG51M0hUSVktOTRqS095eWd3bWs1Y3JzemdvRFRyRldscHBMOXJ5MVRfeG1rb2pKZw?oc=5",
+   "resumo_original": "Amapá sofre com briga entre CV e PCC e petróleo pode fortalecer nova rota de cocaína via Guianas Estadão",
+   "data": "2026-12-26T03:03:57-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Eólicas offshore: o Brasil avança na regulamentação, mas perde projetos",
+   "link": "https://movimentoeconomico.com.br/geral/redacao/2026/12/26/eolicas-offshore-o-brasil-avanca-na-regulamentacao-mas-perde-projetos/",
+   "resumo_original": "Para o Nordeste, a regulamentação da geração eólica offshore é especialmente relevante",
+   "data": "2026-12-26T04:57:00-03:00"
+  }
+ ]
+}

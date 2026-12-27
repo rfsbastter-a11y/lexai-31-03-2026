@@ -1,0 +1,85 @@
+{
+ "cabecalho": "Domingo. 16 matérias, com ruído e política descartados.",
+ "destaque": {
+  "ids": [
+   15,
+   9
+  ],
+  "titulo": "Eólicas offshore avançam na regulamentação; petróleo deve cair em 2027",
+  "texto": "Reportagem aponta que o Brasil avança na regulamentação das eólicas offshore, mas perde projetos. Análise do FT projeta queda dos preços do petróleo em 2027 com a retomada das exportações do Oriente Médio. Chegou à Baía da Ilha Grande a primeira de quatro usinas térmicas flutuantes."
+ },
+ "itens": [
+  {
+   "ids": [
+    15
+   ],
+   "titulo": "Eólicas offshore: Brasil avança na regulamentação, mas perde projetos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13
+   ],
+   "titulo": "Gargalo de transmissão pode ameaçar a corrida brasileira por data centers",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3
+   ],
+   "titulo": "Instalada a tampa inferior do vaso de contenção de usina nuclear",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "Chega à Baía da Ilha Grande a primeira de quatro usinas térmicas flutuantes",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6
+   ],
+   "titulo": "Parques solares ganham rede de segurança contra roubos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9,
+    12
+   ],
+   "titulo": "Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "Chile: paralisação de mina de cobre é prorrogada",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "30 órgãos federais usam serviços de nuvem de três grandes empresas de tecnologia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "Concorrência chinesa pressiona a indústria nacional",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "Fabricante chinesa lança escavadeiras no Brasil",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {}
+}
