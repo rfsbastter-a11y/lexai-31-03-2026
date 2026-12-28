@@ -1,0 +1,494 @@
+{
+ "data": "2026-12-28",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 1,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Ranking dos Empreendedores com Parques Offshore | 2026 | Gráfico",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanpWSE12a2lVc2Y2bXJ0UkZQMWdYV0YyTDB6d1hMLUJsaFR2QmprSDJqVDJUUHRMM3MxVmY2QUNRZ205aDdHTEN1RHVCd0xWd3hFQS01RlNNVjRLSkRTR1hOejRvZUdxcHdJSk9jOUdxcHY5bmVtcjl6TjZrWFl3UWhvbV9rbUdzaHRnV3U3bVotdXN0R2duY3NaSFJPZk9xUG1CanYta2hEeEpubjlkZ1c4cjVUU1QwQzlMcXhjSHZjZzZFZEszcw?oc=5",
+   "resumo_original": "Ranking dos Empreendedores com Parques Offshore | 2026 | Gráfico Editora Brasil Energia",
+   "data": "2026-12-27T23:53:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "EDGE APOSTA EM EXPANSÃO DO MERCADO OFF-GRID E NOVOS NEGÓCIOS DE GÁS NATURAL EM 2027",
+   "link": "https://petronoticias.com.br/edge-aposta-em-expansao-do-mercado-off-grid-e-novos-negocios-de-gas-natural-em-2027/",
+   "resumo_original": "Após três anos de estruturação, consolidação e expansão, a Edge chega a 2027 com uma plataforma de negócios diversificada e planos de ampliar sua atuação no mercado livre de gás natural, no biometano, nas soluções off-grid para a indústria, na mobilidade pesada e no fornecimento para geração termelétrica. É o que afirma o CEO da […]",
+   "data": "2026-12-28T04:00:37-03:00",
+   "texto": "Após três anos de estruturação, consolidação e expansão, a Edge chega a 2027 com uma plataforma de negócios diversificada e planos de ampliar sua atuação no mercado livre de gás natural, no biometano, nas soluções off-grid para a indústria, na mobilidade pesada e no fornecimento para geração termelétrica. É o que afirma o CEO da companhia, Demétrio Magalhães (foto), nosso entrevistado de hoje (28) na série especial Perspectivas 2027 . O executivo demonstra especial otimismo com o mercado off-grid, que permite levar gás natural a regiões não atendidas pela malha de gasodutos. “ A possibilidade de dissociar a expansão do consumo de gás natural da expansão física da malha de gasodutos muda significativamente a dimensão do mercado endereçável no Brasil ”, declarou. Magalhães defende ainda avanços regulatórios, maior harmonização das regras entre as esferas de governo e medidas que estimulem o desenvolvimento da demanda, ampliando a competitividade e o acesso à molécula no país.\nComo a sua empresa atravessou o ano de 2026? Tudo saiu dentro do que estava sendo esperado?\n2026 foi um ano extraordinário. Encerramos o que gosto de chamar de nossa primeira trilogia. Se 2024 foi o ano da construção das bases da companhia e 2025 o da consolidação das nossas capacidades operacionais e comerciais, 2026 foi um ano de expansão em que demonstramos o potencial de geração de valor do nosso modelo de negócios.\nQuando criamos a Edge, há três anos, tínhamos uma convicção muito clara de que o mercado brasileiro de gás natural estava diante de uma transformação estrutural e de que havia espaço para uma companhia capaz de acelerar esse processo. Hoje, ao olharmos para o que construímos nesse período, vemos aquela visão materializada e superamos as nossas expectativas iniciais.\nNo mercado livre de gás natural, consolidamos nossa liderança em número de clientes, com uma carteira de mais de 80 empresas distribuídas por 11 estados brasileiros. Construímos um portfólio diversificado de suprimento, combinando gás doméstico e internacional, que nos permite oferecer aos nossos clientes soluções cada vez mais competitivas, com segurança, flexibilidade e previsibilidade.\nUm dos grandes protagonistas dessa trajetória é o Terminal de Regaseificação de GNL de São Paulo, o TRSP, em Santos. Ao longo desses três anos, o terminal consolidou-se como um ativo estratégico para a segurança energética do país e uma plataforma de desenvolvimento de novos negócios para a Edge, ampliando significativamente nossa capacidade de conectar a oferta global de gás natural à demanda brasileira.\nNo biometano, inauguramos oficialmente a OneBio, em Paulínia (SP), a maior planta de purificação de biometano do Brasil. Temos investido tanto na infraestrutura de produção quanto na construção de um mercado consumidor para essa molécula. Neste ano, assinamos nosso segundo contrato com a Unilever e emitimos mais de 71 mil Certificados de Garantia de Origem de Biometano (CGOB) da planta.\nUma das conquistas que mais nos orgulhamos foi o avanço na democratização do acesso ao gás natural. Historicamente, a geografia de consumo do gás no Brasil esteve fortemente condicionada à disponibilidade de gasodutos. Estamos ajudando a mudar essa realidade. Desde o primeiro trimestre, iniciamos nossa operação off-grid com a LD Celulose, no Triângulo Mineiro. Hoje, fornecemos 120 mil metros cúbicos de gás natural por dia a esse cliente, em um contrato de oito anos, por meio de uma operação logística que percorre mais de 700 quilômetros a partir do nosso terminal em Santos. Avançamos também em projetos estruturantes com a Compagas e a SCGÁS e assinamos um Memorando de Entendimento para o desenvolvimento do Conecta RS, no Porto de Rio Grande.\nEssa mesma lógica de desenvolvimento de novos mercados nos levou à mobilidade pesada, uma das fronteiras mais promissoras para o crescimento do consumo de gás natural no Brasil. Em parceria com o Grupo Nimofast, estamos desenvolvendo o projeto GreenTech Logística Integrada, que busca viabilizar o GNL como alternativa competitiva ao diesel no transporte rodoviário de longa distância. A previsão é iniciar a operação com 60 caminhões no primeiro trimestre de 2027, alcançar 160 veículos até o final do ano. E esse é apenas o primeiro passo de uma ambição muito grande que temos pela frente.\nAvançamos também em nossa estratégia de atuação no segmento de geração termelétrica, anunciamos recentemente o contrato de fornecimento para a Aggreko, ampliando a diversidade de mercados atendidos pela Edge e reforçando a versatilidade da infraestrutura e do portfólio de suprimento que construímos.\nTalvez o aspecto mais relevante desse balanço seja a complementaridade entre todos esses negócios. Cada nova fonte de suprimento amplia nossa capacidade de atender diferentes mercados e cada novo mercado que desenvolvemos aumenta o potencial de geração de valor do nosso portfólio. Essa foi uma das principais premissas estratégicas que orientaram a criação da Edge.\nEncerramos, portanto, nossa primeira trilogia com uma companhia maior, mais diversificada e mais robusta do que aquela que imaginávamos há três anos. E, curiosamente, com uma percepção ainda maior do tamanho da oportunidade que temos pela frente. Se nesses primeiros três anos demonstramos o que a Edge é capaz de construir, os próximos serão dedicados a dar escala a tudo aquilo que construímos.\nO ano de 2026 foi impactado pela Copa do Mundo, pelas eleições e também por diversas medidas políticas e governamentais referentes à indústria. De que forma isso impactou, negativa ou positivamente, o andamento dos negócios?\nSe olharmos para essa primeira trilogia da Edge, veremos que construímos a companhia em um período de significativa turbulência, tanto no cenário internacional quanto no doméstico. Ao longo desses três anos, convivemos com conflitos geopolíticos, volatilidade nos mercados globais de energia, incertezas macroeconômicas e transformações importantes na própria indústria.\nDesde a nossa concepção, uma das principais premissas estratégicas foi desenvolver uma plataforma de negócios capaz de gerar valor nos mais diversos cenários de mercado. A diversificação das fontes de suprimento, o acesso ao mercado internacional de GNL, a infraestrutura própria, a complementaridade dos diferentes segmentos de consumo e uma carteira de contratos de longo prazo são elementos que, combinados, conferem uma resiliência muito significativa ao nosso negócio.\nEssa estrutura nos permite administrar riscos, preservar a competitividade das soluções que oferecemos aos nossos clientes e, inclusive, capturar oportunidades que surgem em momentos de maior volatilidade.\nNesse sentido, 2026 foi mais uma demonstração da robustez desse modelo. Mesmo diante de um cenário particularmente dinâmico, mantivemos o ritmo de crescimento, avançamos em investimentos estratégicos e abrimos novas frentes de negócios.\nNo campo regulatório, certamente tem muito ainda para ser feito, mas tivemos diversos avanços importantes. Posso destacaria, por exemplo, os avanços relacionados ao biometano, especialmente a regulamentação dos Certificados de Garantia de Origem de Biometano (CGOB).\nSempre tivemos clareza de que não teríamos controle sobre os cenários de mercado que encontraríamos ao longo dessa jornada. O que estava ao nosso alcance era construir uma companhia preparada para prosperar em qualquer um deles. E acredito que essa seja uma das grandes conquistas desses primeiros três anos da Edge.\nSe fosse consultado, quais seriam suas sugestões (ao Congresso, ao governo ou ao mercado) para melhorar o ambiente de negócios?\nQuando olho para o mercado brasileiro de gás natural, o que mais me chama a atenção é a dimensão das oportunidades que ainda temos pela frente. O Brasil reúne uma combinação muito interessante de disponibilidade de recursos energéticos, diversidade de fontes de suprimento e um enorme potencial de expansão do consumo.\nAcredito que uma das grandes agendas da nossa indústria para os próximos anos seja justamente a ampliação do acesso ao gás natural e o desenvolvimento de novos mercados consumidores. Nesse sentido, é importante reconhecer o trabalho que vem sendo desenvolvido pela ANP e pelos demais órgãos reguladores na construção de um ambiente de negócios mais aberto e competitivo. A continuidade dessa agenda, com segurança jurídica, previsibilidade regulatória e respeito às particularidades dos diferentes elos da cadeia, é fundamental para estimular novos investimentos e ampliar as oportunidades de desenvolvimento da indústria.\nDurante muito tempo, a discussão sobre o desenvolvimento da indústria de gás no Brasil esteve muito concentrada na oferta. Vejo uma oportunidade extraordinária de dedicarmos a mesma energia ao desenvolvimento da demanda. Existe um universo de consumidores, regiões e aplicações para os quais o gás natural pode representar uma alternativa energética extremamente competitiva.\nSob a perspectiva regulatória, vejo também uma oportunidade de avançarmos na harmonização das regras entre as diferentes esferas de governo, respeitando suas respectivas competências, de forma a criar condições mais favoráveis à expansão do mercado livre e ao desenvolvimento de novos modelos de negócios.\nNesse contexto, a competitividade da infraestrutura de gás natural desempenha um papel fundamental. Quanto mais competitivos for ao longo de toda a cadeia, maior será o universo de aplicações economicamente viáveis para o gás natural. E a expansão da demanda, por sua vez, favorece uma maior utilização da infraestrutura existente. É um círculo virtuoso de competitividade, escala e crescimento que temos uma grande oportunidade de acelerar no Brasil.\nA mobilidade pesada é um excelente exemplo. Temos uma matriz de transporte de cargas predominantemente rodoviária e uma oportunidade relevante de substituir parte do consumo de diesel por GNC e GNL, combinando ganhos de competitividade e redução de emissões. O mesmo vale para a expansão do atendimento industrial em regiões ainda não alcançadas pela malha de gasodutos e para as oportunidades no segmento de geração de energia.\nSão frentes nas quais a atuação coordenada entre o poder público, os agentes reguladores e a iniciativa privada podem contribuir significativamente para transformar o potencial de consumo em demanda efetiva, criando condições para novos investimentos em infraestrutura e ampliando o acesso a essa fonte de energia.\nNa Edge, temos procurado contribuir ativamente para essa agenda, investindo em infraestrutura, desenvolvendo novos modelos de negócios e construindo, em conjunto com nossos clientes e parceiros, soluções que ampliem as possibilidades de utilização do gás natural no país.\nTenho uma visão muito otimista sobre o futuro dessa indústria. Acredito que uma das maiores contribuições que podemos dar ao desenvolvimento do mercado brasileiro de gás seja a nossa própria capacidade, enquanto indústria, de criar novos mercados, viabilizar novos consumos e tornar essa fonte de energia cada vez mais acessível e competitiva.\nQuais são as perspectivas de negócios de sua empresa para 2027?\nSou muito otimista com as perspectivas da Edge para 2027 e, sobretudo, para os próximos anos. Encerramos essa primeira trilogia com uma plataforma de negócios sólida, diversificada e resiliente, com diversas avenidas de crescimento já estabelecidas e com significativo potencial de geração de valor.\nA expansão do mercado livre de gás natural, o desenvolvimento do mercado de biometano, as soluções off-grid para a indústria, a mobilidade pesada e o fornecimento de gás para a geração termelétrica representam oportunidades importantes de crescimento. E o mais interessante é que, em todas essas frentes, ainda temos muito potencial a explorar.\nTenho uma convicção particularmente forte em relação ao mercado off-grid. A possibilidade de dissociar a expansão do consumo de gás natural da expansão física da malha de gasodutos muda significativamente a dimensão do mercado endereçável no Brasil.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ASSOCIAÇÃO PEDE AGILIDADE PARA PUBLICAÇÃO DO DECRETO DAS EÓLICAS OFFSHORE",
+   "link": "https://petronoticias.com.br/associacao-pede-agilidade-para-publicacao-do-decreto-das-eolicas-offshore/",
+   "resumo_original": "O Ministério de Minas e Energia encaminhou à Casa Civil o decreto que regulamenta o marco legal das eólicas offshore. Para Roberta Cox, Presidente da Coalizão Eólica Marinha (CEM), “O mercado aguardava ansioso por este decreto desde a sanção da Lei das eólicas offshore em 10 de janeiro de 2025 e recebe com muito entusiasmo […]",
+   "data": "2026-12-27T13:00:41-03:00",
+   "texto": "O Ministério de Minas e Energia encaminhou à Casa Civil o decreto que regulamenta o marco legal das eólicas offshore. Para Roberta Cox, Presidente da Coalizão Eólica Marinha (CEM), “O mercado aguardava ansioso por este decreto desde a sanção da Lei das eólicas offshore em 10 de janeiro de 2025 e recebe com muito entusiasmo o envio do texto à Casa Civil pelo MME. Nos últimos anos, vimos empresas redirecionarem capital para mercados que resolveram antes o desenho regulatório, caso da Colômbia, que saiu na frente na América Latina com sua primeira rodada de áreas no Caribe (425 MW adjudicados à CIP). Este envio chega num momento importante e decisivo porque grandes grupos estão definindo o orçamento já para o próximo ano. E há mutas empresas interessadas neste tema: “É fundamental que o decreto não demore a sair e que tenhamos acesso à íntegra do texto final, mas os indicativos divulgados pelo MME são muito positivos: mostram disposição do governo de regulamentar e abrir acesso às áreas marinhas para estudos de viabilidade, em linha com o que o presidente Lula tem defendido no G20 ao destacar nossa matriz elétrica limpa, muito acima de outras economias .”\nA Coalizão Eólica Marinha é uma iniciativa lançada no Brasil em abril de 2026 para estruturar, dar transparência e destravar o desenvolvimento da energia eólica offshore no país. Liderada pela presidente Roberta Cox, a coalizão reúne empresas, entidades setoriais e parceiros internacionais — com participação fundadora do Conselho Global de Energia Eólica (GWEC) e nomes como Ocean Winds, Mingyang, Windar e Ocêanica.  Ela atua junto ao governo apoiando o poder público na construção de um marco regulatório previsível, no licenciamento ambiental, no planejamento espacial marinho e na definição de regras para cessão de áreas de estudo e leilões. Busca qualificar o debate público, ampliar a transparência e aproximar a sociedade civil sobre os impactos e usos do mar.\nNeste contexto, Roberta Cox diz que “O que nos anima especialmente são os sinais operacionais da minuta: concentrar a outorga de uso de bens da União na Aneel, manter o planejamento e a definição locacional no MME e estruturar o PUG Offshore na EPE dão a governança que o setor cobrava. A criação da DIP única: com consulta simultânea, três cenários claros e cláusula para evitar que a ausência de manifestação paralise automaticamente o processo, ataca um dos maiores gargalos de prazo. Também vemos como avanço a convivência entre oferta permanente e oferta planejada, além de regras para participações governamentais, sanções, PD&I e destinação de áreas terrestres da União. Agora, o foco é garantir celeridade na Casa Civil e clareza nos atos infralegais para transformar esse sinal em investimentos reais no Brasil.”\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "INSTALADA COM SUCESSO DEPOIS DE QUASE DUAS HORAS E MEIA A TAMPA INFERIOR DO VASO DE CONTENÇÃO DA USINA NUCLEAR BAILONG, NO SUL DA CHINA",
+   "link": "https://petronoticias.com.br/instalada-com-sucesso-depois-de-quase-duas-horas-e-meia-a-tampa-inferior-do-vaso-de-contencao-da-usina-nuclear-bailong-no-sul-china/",
+   "resumo_original": "A tampa inferior do vaso de contenção foi içada e instalada no local da unidade 2 da usina nuclear de Bailong, na Região Autônoma de Guangxi Zhuang, no sul da China, anunciou a State Power Investment Corporation. A operação de instalação da tampa inferior foi concluída em 9 de dezembro e durou 2 horas e […]",
+   "data": "2026-12-27T04:00:21-03:00",
+   "texto": "A tampa inferior do vaso de contenção foi içada e instalada no local da unidade 2 da usina nuclear de Bailong, na Região Autônoma de Guangxi Zhuang, no sul da China, anunciou a State Power Investment Corporation. A operação de instalação da tampa inferior foi concluída em 9 de dezembro e durou 2 horas e 28 minutos, segundo a empresa. “ O grande tamanho do componente e os altos requisitos de precisão para a instalação impuseram demandas significativas à organização da construção, ao suporte técnico e à gestão de segurança e qualidade” , afirmou a SPIC. A empresa afirmou que a colocação bem-sucedida da tampa inferior do vaso de contenção “ marca o início pleno da construção da estrutura principal do edifício do reator da unidade 2 “. O vaso de contenção de aço é composto por cinco módulos: a tampa inferior, o primeiro anel cilíndrico, o segundo anel cilíndrico, o terceiro anel cilíndrico e a vedação superior. A tampa inferior é a base do vaso de contenção de aço, com um diâmetro interno superior a 39 metros e uma altura de 11,5 metros. É constituída por 64 chapas de aço em forma de arco soldadas entre si. O peso total de içamento foi de cerca de 850 toneladas, incluindo colunas curtas de suporte, pinos, placas de fixação e penetrações.\nA construção da Fase I (unidades 1 e 2) da usina de Bailong foi uma das aprovações para 11 novos reatores concedidas pelo Conselho de Estado da China em agosto de 2024. A SPIC planeja construir dois reatores de água pressurizada CAP1000 – a versão chinesa do Westinghouse AP1000 – como a primeira fase da usina. Um investimento de cerca de 40 bilhões de yuans (US$ 5,6 bilhões) está previsto para as duas unidades, cuja construção deve levar 56 meses. Os trabalhos de escavação para a fundação da ilha nuclear da unidade 1 começaram no final de dezembro de 2024. O primeiro concreto da unidade 1 foi lançado em 22 de dezembro de 2025, seguido pelo da unidade 2 em 27 de setembro deste ano. A usina de Bailong está planejada para ter seis unidades, com uma capacidade instalada total de 8,62 GWe e um investimento total de aproximadamente 120 bilhões de yuans. A primeira fase do projeto adota o modelo CAP1000, com cada unidade tendo uma capacidade de 1,25 GW. Quatro reatores CAP1400 (Guohe One), de maior porte, estão previstos para serem construídos no local em fases posteriores. Após a conclusão e entrada em operação da primeira fase do projeto, espera-se que ele gere cerca de 20 bilhões de quilowatts-hora de eletricidade por ano, o que equivale a reduzir o consumo padrão de carvão em cerca de 6 milhões de toneladas e as emissões de dióxido de carbono em cerca de 16 milhões de toneladas por ano.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Escolha entre pagar IPTU a IPVA à vista ou a prazo depende dos descontos; veja o que vale a pena",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/escolha-entre-pagar-iptu-a-ipva-a-vista-ou-a-prazo-depende-dos-descontos-veja-o-que-vale-a-pena.shtml",
+   "resumo_original": "Com a chegada do novo ano e o fim das festas, os consumidores começam a se preocupar com as despesas típicas do período, como o IPTU (Imposto sobre a Propriedade Predial e Territorial Urbana) e o IPVA (Imposto sobre a Propriedade de Veículos Automotores). Para algumas famílias, entram na conta também os custos de rematrícula e material escolar. Leia mais (12/27/2026 - 23h00)",
+   "data": "2026-12-27T23:00:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nCom a chegada do novo ano e o fim das festas, os consumidores começam a se preocupar com as despesas típicas do período, como o IPTU (Imposto sobre a Propriedade Predial e Territorial Urbana) e o IPVA (Imposto sobre a Propriedade de Veículos Automotores). Para algumas famílias, entram na conta também os custos de rematrícula e material escolar.\nCom a necessidade de se organizar financeiramente para esses pagamentos, surge a dúvida sobre o que compensa mais: quitar as contas à vista, aproveitando descontos, ou parcelar os valores, com a possibilidade de deixar o dinheiro rendendo em uma aplicação financeira.\nO planejador financeiro CFP pela Planejar Luiz Guilherme Hartmann diz que o primeiro critério para decidir é avaliar o desconto oferecido. Se ele for significativo e o consumidor tiver dinheiro disponível, a recomendação é pagar à vista. Caso contrário, parcelar pode ser mais vantajoso.\n\"O tamanho do desconto importa, porque ele precisa superar o que o dinheiro renderia se ficasse aplicado\", diz o especialista.\nO segundo critério é o fluxo de caixa. Hartmann afirma que o pagamento à vista não pode descapitalizar o consumidor.\n\"Não adianta pagar o IPTU à vista pelo desconto e depois atrasar outro boleto ou não conseguir pagar a fatura do cartão, que tem juros bem maiores que os de qualquer parcelamento de imposto\", afirma.\nPara saber se o desconto oferecido no pagamento à vista compensa mais do que deixar o dinheiro aplicado, Hartmann recomenda fazer a comparação com um investimento de baixo risco, como o Tesouro Selic ou um CDB de um grande banco que pague 100% do CDI. Ele adiciona que é preciso considerar o rendimento líquido —já descontado o Imposto de Renda .\nEm aplicações de até dez dias, a alíquota do IR é de 22,5% sobre os rendimentos. Como o prazo para pagar essas despesas costuma ser curto, esse desconto no ganho da aplicação deve entrar na conta.\nUm cuidado importante é não calcular os juros como se todo o valor do imposto permanecesse aplicado até o fim do parcelamento. Como as prestações são pagas mês a mês, o saldo investido diminui ao longo do período, assim como os rendimentos.\nNas simulações a seguir, a comparação considera um consumidor que tem o valor total do imposto disponível no primeiro vencimento e pode escolher entre pagar à vista —com desconto— ou parcelar e manter o dinheiro restante aplicado.\nPara um IPVA de R$ 3.200, o pagamento à vista em janeiro, com desconto de 3%, custa R$ 3.104. A economia de R$ 96, mantida aplicada até maio, chega a R$ 99,23.\nJá quem parcela o imposto em cinco vezes de R$ 640 termina o período com R$ 54,06 em rendimentos. Na comparação, a opção à vista deixa cerca de R$ 45 a mais no bolso do consumidor.\nNo caso de um IPTU de R$ 2.000, o desconto de 3% reduz o pagamento à vista para R$ 1.940 em fevereiro. Os R$ 60 economizados, aplicados até novembro, chegam a R$ 64,64.\nNo parcelamento em dez vezes sem juros, o saldo mantido na aplicação ao longo dos meses resulta em R$ 78,16. Nesse cenário, parcelar deixa cerca de R$ 13,50 a mais do que pagar à vista.\nHartmann afirma que o cálculo considera a alíquota de 22,5% de Imposto de Renda sobre todo o rendimento, o que torna a estimativa conservadora. Isso porque o dinheiro que permanece aplicado por mais de 180 dias passa a ser tributado em 20%, o que favorece um pouco mais a opção pelo parcelamento.\nValor disponível: o consumidor tem o total do imposto no primeiro vencimento e mantém aplicado o dinheiro que não utiliza para pagar as parcelas.\nInvestimento: Tesouro Selic ou CDB que pague 100% do CDI, ambos com liquidez diária.\nCDI: 13,65% ao ano, equivalente a aproximadamente 1,07% ao mês.\nRendimento líquido considerado: 0,83% ao mês, descontado o IR de 22,5%.\nIPVA de São Paulo em 2027: desconto de 3% para pagamento à vista em janeiro ou parcelamento em cinco vezes, de janeiro a maio. Exemplo de veículo avaliado em R$ 80 mil, com alíquota de 4%, e imposto de R$ 3.200.\nIPTU de São Paulo: desconto de 3% para pagamento à vista ou parcelamento em dez vezes sem juros, a partir de fevereiro. Valor ilustrativo de R$ 2.000.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nRodrigo Simões, economista e professor da Faculdade do Comércio, diz que, como são previsíveis, as despesas de início de ano devem entrar no planejamento financeiro com antecedência.\nA recomendação do especialista é calcular quanto será necessário para pagar IPVA, IPTU, matrícula e material escolar, e reservar o valor aos poucos, ao longo do ano.\nUma forma de fazer isso, segundo Simões, é somar os gastos previstos e dividir o total por 12. Se as despesas chegarem a R$ 6.000, por exemplo, o consumidor deve guardar R$ 500 por mês, de preferência em uma conta ou aplicação separada do dinheiro usado no dia a dia.\nO planejamento também ajuda a evitar o uso de crédito caro . Leonardo Brito, economista e professor do IBnapratica, afirma que, mesmo quando não cobra juros, o parcelamento no cartão compromete o limite e a renda dos meses seguintes.\nAntes de optar por essa modalidade, Brito afirma que o consumidor precisa verificar se as prestações cabem no orçamento e considerar o desconto oferecido no pagamento à vista.\nPara quem já entrou no rotativo, a orientação do professor é interromper o uso do cartão, evitar pagar apenas o valor mínimo e procurar alternativas com juros menores. Brito recomenda ainda levantar todas as dívidas, comparar opções de crédito e negociar diretamente com o banco.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/concorrencia-chinesa-pressiona-industria-nacional-e-sera-desafio-para-lula-4.shtml",
+   "resumo_original": "A concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva ( PT ) em seu quarto mandato. Leia mais (12/26/2026 - 23h00)",
+   "data": "2026-12-26T23:00:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nA concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva ( PT ) em seu quarto mandato.\nEntrando a preços muito baixos em território nacional, itens como calçados, roupas, pneus e brinquedos reduzem a participação de mercado das empresas instaladas em solo nacional, ameaçando empregos e arrecadação.\nOferecem, por outro lado, opções mais baratas para uma população cada dia mais acostumada a comprar todo tipo de mercadoria a preços baixos, e muitas vezes por meio de plataformas online como Mercado Livre, Shein , Shopee e AliExpress.\nPressionado, o governo busca se equilibrar. Persegue uma estratégia de estímulo à indústria, mas evita medidas impopulares, a exemplo da \"taxa das blusinhas\" , que podem restringir bens de consumo e aumentar a inflação .\nO déficit comercial de produtos manufaturados com a China aumentou cerca de 36% em dois anos e atingiu US$ 68,5 bilhões em 2025, segundo dados do Iedi (Instituto de Estudos para o Desenvolvimento Industrial).\nAo mesmo tempo, um levantamento da Secretaria de Comércio Exterior , do Ministério da Indústria, mostra que o número de pedidos de investigação antidumping cresceu 170% entre o período de 2023 a 2025 e o triênio imediatamente anterior. Cerca de 44% têm a China como alvo.\nQuatro em cada dez medidas antidumping hoje em vigor miram a China –os setores mais atingidos são metais, plásticos, borrachas e produtos químicos.\nA reportagem da Folha pediu à embaixada da China no Brasil, por email, um posicionamento sobre o tema do dumping e do impacto sobre a indústria nacional, mas não obteve resposta.\nEssa discussão não se restringe ao Brasil. Em junho deste ano, as medidas de restrição de importações impostas por países-membros da OMC (Organização Mundial do Comércio) atingiram 21,3% do comércio mundial , o maior nível da série histórica. Das medidas antidumping em vigor, 36% atingem a China.\n\"À medida que vários países adotam medidas de defesa comercial num determinado setor, é natural que o mercado brasileiro passe a ser destino dessas importações. A indústria brasileira sente o impacto e busca medidas de defesa comercial\", afirma a secretária de Comércio Exterior do Mdic, Tatiana Prazeres.\nAnalistas apontam a desaceleração da economia chinesa e o alto nível de capacidade ociosa da China como alguns dos fatores que explicam o aumento na busca por outros mercados. Para se manterem em atividade, fábricas chinesas exportam a preços baixos, muitas vezes com margem negativa.\nUm estudo da OCDE (Organização para a Cooperação e Desenvolvimento Econômico) afirma que 60% dos ganhos da indústria chinesa no mercado global de produtos manufaturados foram impulsionados por subsídios governamentais, ante cerca de 22% do restante do mundo.\nA indústria nacional pede ao governo Lula, que se elegeu em 2022 prometendo reindustrializar o país, uma conciliação entre as políticas de desenvolvimento industrial e de proteção comercial.\n\"Não posso, enquanto crio incentivos para produção interna, permitir que a indústria seja inundada com produtos que entram aqui a custos adulterados, e a gente sem qualquer mecanismo para controlar\", diz Fabrício Silveira, superintendente de Política Industrial da CNI (Confederação Nacional da Indústria).\nO governo federal trabalha com a CNI em propostas de aprimoramento das políticas de defesa comercial . Acelerar a aplicação de barreiras antidumping e calibrar os critérios de aplicação da intervenção por força de interesse público, instrumento que permite suspender medidas antidumping em vigor, são algumas das medidas em discussão.\nNesta terça (22), foi lançada uma consulta pública pedindo sugestões aos setores para modernizar o decreto antidumping.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nA adoção de novas barreiras comerciais contra os produtos chineses não é unanimidade entre empresários e economistas, pelo menos não com a intensidade que pede uma parte do setor privado.\nJosé Ricardo Roriz, presidente da Abiplast (Associação Brasileira da Indústria do Plástico), critica o que vê como ênfase das medidas em matérias-primas. Segundo ele, isso encarece os produtos acabados e, paradoxalmente, expõe a indústria de maior valor agregado à competição com produtos chineses.\nEm agosto, por exemplo, o governo federal atendeu à Braskem, gigante do setor petroquímico em dificuldade financeira, e renovou a alíquota do imposto de importação de seis tipos diferentes de resinas de plásticos de interesse da empresa.\n\"Você protege os produtos de menor valor agregado e deixa produtos mais sofisticados, que geram empregos de melhor qualidade, sem proteção nenhuma\", diz Roriz.\nA economista Sandra Rios, professora da PUC-RJ, diz que a agressividade da China mudou o debate global sobre políticas de proteção comercial, mas que a falta de transparência dos subsídios chineses, e as próprias regras da OMC, dão margem para arbitrariedade na aplicação das medidas antidumping.\n\"É preciso tomar cuidado com os efeitos dessas medidas\", diz. \"Uma empresa monopolista ou oligopolista tem um poder grande de aumentar seus preços após ser beneficiada pela medida antidumping. Isso vai prejudicar os setores que vêm em seguida [na cadeia de valor].\"\nO consultor e ex-secretário de Comércio Exterior Welber Barral diz que, no cenário atual, as tarifas e medidas antidumping têm efeito paliativo. \"Tem um efeito imediato, de três, quatro, cinco meses, e depois os preços vão lá embaixo [outra vez], compensando a tarifa\", diz.\nEle cita o acordo celebrado entre europeus e chineses como uma alternativa. O acordo prevê, entre outros compromissos, uma autocontenção das exportações chinesas de automóveis à União Europeia, ao passo que garante o fluxo de insumos essenciais à indústria, como minerais e autopeças.\n\"Os chineses promoveram um processo de diversificação produtiva no qual ninguém consegue competir com eles\", diz o secretário de Política Industrial do Mdic, Uallace Moreira Lima, citando setores como painéis fotovoltaicos, indústria química, aerogeradores e aço.\nEle defende que o Brasil aproveite o momento por meio de uma estratégia chamada in-out-in (dentro, fora e dentro outra vez, em inglês), que preconiza a inserção nas cadeias de valor globais, mas buscando desenvolver capacidades internas e agregação de valor na indústria nacional.\nO secretário cita a exigência de conteúdo local no leilão de baterias , em dezembro, como um exemplo positivo e defende uma revisão dos pontos da Lei de Liberdade Econômica que dificultam exigências de compras públicas e a implementação de barreiras comerciais.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Ex-JLL cria casa para assessorar fusões e aquisições em hotéis",
+   "link": "https://www.estadao.com.br/economia/coluna-da-broad/ex-jll-cria-casa-para-assessorar-fusoes-e-aquisicoes-em-hoteis/",
+   "resumo_original": "",
+   "data": "2026-12-27T06:00:00-03:00",
+   "texto": "Depois de 18 anos à frente dos negócios de hotéis da multinacional JLL no Brasil e na América do Sul, Ricardo Mader está partindo para uma nova empreitada no setor, por um caminho independente mais uma vez: decidiu criar uma assessoria de fusões e aquisições hoteleiras, um ramo próspero no exterior e em ampliação no País, mas que ainda engatinha por aqui e tem poucos profissionais com experiência para lidar com as especificidades de todas as pontas envolvidas nos empreendimentos.\nMader é um dos principais nomes no setor, tem mais de 40 anos de atuação como consultor na área de hotéis e chegou à JLL depois de ter a sua empresa anterior, do mesmo ramo, comprada pela multinacional americana. Lá, foi responsável por expandir a área no Brasil e em países vizinhos.\nNo currículo, ele carrega atuação em negócios emblemáticos, como a venda do resort Costa do Sauípe, feita pelo fundo de pensão do Banco do Brasil (Previ) ao grupo dono do Rio Quente, além da negociação do Hilton Morumbi, em São Paulo, de um fundo para a gestora HSI.\nMais recentemente, também esteve por trás da compra feita pelo BTG de três hotéis que eram do grupo americano Host Hotels & Resorts.A Mader Real Estate Advisors já nasce com uma equipe de nove profissionais. Todos oriundos da JLL, uma vez que o grupo americano decidiu descontinuar a área de hotéis, como parte de uma reestruturação global.\nOutra herança será uma carteira de ao menos 12 hotéis na área de gestão (asset managment), para assessorar proprietários de empreendimentos a acompanhar - e melhorar- a performance da bandeira operadora. Nessa lista, estão nomes como o Holiday Inn do Anhembi, recém-reformado, com mais de 700 quartos, e o Hilton Copacabana.\nA nova empreitada chega em bom momento. Após o baque da pandemia, o mercado hoteleiro já consolidou uma recuperação e está hoje com níveis mais saudáveis. Enquanto os indicadores operacionais melhoram, na outra ponta o avanço de novos projetos ainda é lento, devido ao elevado custo dos juros, o que abre uma oportunidade para negociação de ativos maduros.“Nunca houve tanto interesse de investidores institucionais no setor. Perceberam que é um negócio resiliente”, afirma Mader. O próprio caso do BTG retrata o auge das transações. Fundos ligados ao banco também compraram 18 hotéis que eram da francesa Accor no País, num negócio de R$ 1,7 bilhão.\nNova área de governança da Petrobras poderá ser comitê ou gerência, diz fonte\nIbovespa sobe 2,6% com especulação por equipe econômica; Petrobras quebra sequência de quedas\nPF errou ao mencionar diretor da Petrobras como suspeito, diz empresa\nPortonave conclui ciclo de R$ 2 bilhões e chega ao 20º ano de operação"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Com o calorão, veja sete dicas para economizar na conta de luz sem abrir mão do ar-condicionado",
+   "link": "https://oglobo.globo.com/economia/defesa-do-consumidor/noticia/2026/12/28/com-o-calorao-veja-sete-dicas-para-economizar-na-conta-de-luz-sem-abrir-mao-do-ar-condicionado.ghtml",
+   "resumo_original": "Saiba como não deixar o ar-condicionado ser o vilão da temporada",
+   "data": "2026-12-28T04:00:00-03:00",
+   "texto": "O calorão intensificado pelo fenômeno El Niño desde o início do verão tem levado as pessoas a manterem o ar-condicionado ligado por mais tempo que o habitual, aumentando o consumo de energia e o valor da conta de luz. Mesmo com a Agência Nacional de Energia Elétrica (Aneel) mantendo a bandeira tarifária verde para o próximo mês , é preciso tomar cuidado para não deixar as contas no vermelho na tentativa de não derreter até o fim da estação.\n'Gato solar': Expansão irregular tem custo de até R$ 4 bilhões e impacta conta de luz Tarifa Hora Certa: Área técnica da Aneel propõe tarifa de energia por horário para 5,7 milhões de consumidores a partir de 2028\nPara ajudar o brasileiro nessa tarefa árdua de equilibrar gasto com energia e alívio na temperatura, o GLOBO reuniu sete dicas para deixar todo mundo fesquinho e sem supresa no fim do mês. Confira abaixo:\n1. Mantenha a limpeza e a manutenção em dia: filtros sujos dificultam a circulação do ar e aumentam o consumo de energia. Segundo especialistas, o ideal é limpá-los uma vez por mês ou a cada 15 dias em locais com muita poeira. Além disso, a recomendação é que se faça uma manutenção especializada pelo menos uma vez por ano e desligue o aparelho durante a faxina para evitar o acúmulo de sujeira.\n2. Regule a temperatura adequadamente: claro que em momentos de altas temperaturas como o que estamos vivendo a vontade é de levar a temperatura ao negativo, mas colocar o ar-condicionado na temperatura mínima não faz com que o ambiente esfrie mais rapidamente. Manter o aparelho entre 23ºC e 25ºC é o recomendado pelos especialistas para garantir um conforto térmico sem aumentar desnecessariamente o consumo de energia.\n3. Escolha a potência adequada: na hora de escolher o aparelho, é importante verificar se a quantidade de BTUs, que indica a capacidade de refrigeração do ar-condicionado, é adequada ao tamanho do cômodo. Um equipamento com capacidade insuficiente precisará trabalhar mais para atingir a temperatura desejada.\n4. Prefira aparelhos mais eficientes: na hora da compra, segundo os especialistas, pode ser interessante priorizar modelos com tecnologia inverter, que ajustam o funcionamento do compressor conforme a necessidade de refrigeração. É importante conferir a etiqueta de eficiência energética do Inmetro, dando preferência aos aparelhos de classificação A, aqueles que estão entre os mais eficientes energeticamente.\nTambém é necessário verificar se possuem o Selo Procel, certificação concedida pelo Programa Nacional de Conservação de Energia Elétrica (Procel) que identifica os equipamentos que se destacam pela eficiência energética em sua categoria.\n1 de 15 Engenheira Julia Guimaraes com a sobrinha Talia, de 1 ano e 6 meses, na Praia de Ipanema. — Foto: Márcia Foletto / Agência O Globo\n2 de 15 Rio entra em nível 5 de calor. Na foto, a praia de Ipanema. — Foto: Marcia Foletto / Agência O Globo\n3 de 15 Rio entra em nível 5 de calor. Na foto, a praia de Ipanema. — Foto: Marcia Foletto / Agência O Globo\n4 de 15 Praia do Arpoador com águas caribenhas. — Foto: Marcia Foletto / Agência O Globo\n5 de 15 Avenida Presidente Vargas - Candelária — Foto: Marcelo Theobald / Agência O Globo\n6 de 15 Quinta da Boa Vista — Foto: Marcelo Theobald / Agência O Globo\n7 de 15 Calor no início do Verão no Rio no dia 25, durante o Natal - Lagoa — Foto: Alexandre Cassiano\n8 de 15 Praia da Urca lotada por conta do calor que faz na cidade — Foto: Marcelo Theobald / Agência O Globo\n9 de 15 PRAÇA MAUÁ - MUSEU DO AMANHÃ. — Foto: Marcelo Theobald / Agência O Globo\n10 de 15 Onda de calor no Rio de Janeiro. Praia do Arpoador lota por conta do calor. — Foto: Alexandre Cassiano / Agência O Globo\n12 de 15 Onda de calor no Rio de Janeiro. — Foto: Alexandre Cassiano / Agência O Globo\n13 de 15 Praia do Arpoador lotada no dia de calor do Rio de Janeiro. — Foto: Giampaolo Braga\n14 de 15 Pessoas aproveitam o mar da Praia do Arpoador — Foto: Giampaolo Braga\n15 de 15 Arpoador lotado com pessoas esperando o por do sol — Foto: Giampaolo Braga\n5. Mantenha o ambiente fechado e protegido do sol: feche bem as portas e janelas para evitar a entrada de ar quente e a saída do ar refrigerado. Utilize cortinas, persianas ou películas de proteção solar nos vidros para reduzir o aquecimento do ambiente.\n6. Escolha bem o local de instalação: evite instalar o aparelho próximo a fontes de calor ou em locais inadequados à circulação do ar. Nos modelos split, a unidade externa deve ficar em um espaço bem ventilado e, preferencialmente, protegido da exposição excessiva ao sol.\n7. Desligue o aparelho ao sair do ambiente: evite manter o ar-condicionado ligado em cômodos vazios por longos períodos para evitar esquecimentos, utilize a função timer, que permite programar o desligamento automático do equipamento."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Quanto vale a Mega da Virada 2026? Veja a bolada que será sorteada pela Caixa",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/27/quanto-vale-a-mega-da-virada-2026-veja-a-bolada-que-sera-sorteada-pela-caixa.ghtml",
+   "resumo_original": "Mega-Sena da Virada 2026 vai sortear prêmio estimado em R$ 1 bilhão",
+   "data": "2026-12-27T04:00:01-03:00",
+   "texto": "O prêmio estimado da Mega da Virada 2026 é de R$ 1 bilhão , o maior valor da história da Caixa Econômica Federal . Como o prêmio não acumula, caso ninguém acerte a sena, o valor será dividido entre os ganhadores da quina (cinco acertos) e, se necessário, entre as faixas seguintes. A aposta mínima do sorteio custa R$ 6. As apostas para a 18ª edição do concurso especial já estão valendo e poderão ser realizadas até as 22h de 31 de dezembro. O sorteio está previsto para as 11h de 1º de janeiro, no Espaço da Sorte, na Avenida Paulista, em São Paulo.\nMega da Virada 2026: sorteio será em outro dia? Saiba quando apostar e concorrer a R$ 1 bilhão\nO prêmio estimado da Mega da Virada 2026 é de R$ 1 bilhão , o maior valor da história das loterias no Brasil.\nChatGPT, Gemini ou Claude? Guia interativo compara preços e serviços de 11 chats de IA; confira FGTS: Caixa libera calendário do saque-aniversário de 2027. Confira as datas\nO número que mais saiu na história da Mega da Virada é o 10 , sorteado em cinco das 16 edições realizadas até agora. Veja quantas vezes cada dezena apareceu no concurso especial de fim de ano:\n10 e 33 (5 vezes) 05 (4 vezes) 03, 17, 20, 32, 34, 36, 41, 56 e 58 (3 vezes) 01, 02, 04, 11, 12, 18, 21, 22, 24, 29, 35, 37, 38, 40, 42, 46, 50, 51, 53, 57 e 59 (2 vezes) 06, 09, 13, 14, 15, 16, 23, 25, 27, 30, 31, 43, 45, 47, 48, 49, 52 e 55 (1 vez)\nEm 16 edições da Mega da Virada, desde a primeira, em 2009, dez números entre os 60 possíveis nunca foram sorteados .\nNa edição do ano passado, o número 19 foi sorteado pela primeira vez no concurso especial. Já em 2023, duas dezenas estrearam na Mega da Virada: 21 e 48.\nFim da escala 6x1: calculadora do GLOBO mostra quanto vai valer sua hora extra com a jornada 5x2\nMega da Virada 2025: 09 –13 – 21 – 32 – 33 – 59 Mega da Virada 2024: 01 – 17 – 19 – 29 – 50 – 57 Mega da Virada 2023: 21 – 24 – 33 – 41 – 48 – 56 Mega da Virada 2022: 04 – 05 – 10 – 34 – 58 – 59 Mega da Virada 2021: 12 – 15 – 23 – 32 – 33 – 46 Mega da Virada 2020: 17 – 20 – 22 – 35 – 41 – 42 Mega da Virada 2019: 03 – 35 – 38 – 40 – 57 – 58 Mega da Virada 2018: 05 – 10 – 12 – 18 – 25 – 33 Mega da Virada 2017: 03 – 06 – 10 – 17 – 34 – 37 Mega da Virada 2016: 05 – 11 – 22 – 24 – 51 – 53 Mega da Virada 2015: 02 – 18 – 31 – 42 – 51 – 56 Mega da Virada 2014: 01 – 05 – 11 – 16 – 20 – 56 Mega da Virada 2013: 20 – 30 – 36 – 38 – 47 – 53 Mega da Virada 2012: 14 – 32 – 33 – 36 – 41 – 52 Mega da Virada 2011: 03 – 04 – 29 – 36 – 45 – 55 Mega da Virada 2010: 02 – 10 – 34 – 37 – 43 – 50 Mega da Virada 2009: 10 – 27 – 40 – 46 – 49 – 58\nDesde a criação do concurso especial, a Mega da Virada já premiou 135 apostas que acertaram as seis dezenas. Em todas as edições houve mais de um ganhador. O recorde de apostas vencedoras foi registrado em 2018, quando 52 bilhetes dividiram o prêmio. Em 2017, outras 17 apostas acertaram as seis dezenas.\nOs jogos podem ser feitos pelo aplicativo Loterias Caixa, pelo site oficial das Loterias Caixa, nas casas lotéricas de todo o país ou, no caso de clientes do banco, pelo internet banking. O apostador pode marcar de 6 a 20 números entre os 60 disponíveis no volante ou optar pela Surpresinha, quando o sistema escolhe as dezenas automaticamente.\nTambém é possível participar por meio de bolões. O próprio volante permite formar um grupo, e as lotéricas oferecem cotas de bolões organizados, com a possibilidade de cobrança de uma taxa de serviço adicional de até 35% sobre o valor da cota.\nPasso 1. Para apostar pelo site da Caixa, é preciso fazer um login no site, após preencher um cadastro com dados pessoais.\nPasso 2. Em seguida, o apostador seleciona o produto \"Mega da Virada\" e preenche o volante virtual (também há a possibilidade do preenchimento aleatório pelo próprio sistema e da compra de cotas em bolões) com a quantidade de números desejada. Na mesma página, também é possível selecionar a modalidade Surpresinha, na qual os números são escolhidos aleatóriamente e só são revelados após o pagamento.\nPasso 3. Após selecionar o produto desejado, é preciso ir até a área de \"Carrinho\", localizada no canto superior direito do site, para conferir a aposta reservada.\nPasso 4. Por fim, basta finalizar o pagamento, que pode ser feito com cartão de crédito ou Pix.\nA aposta simples , com seis dezenas, custa R$ 6 e é a opção mais acessível. À medida que o apostador escolhe mais números, o valor da aposta aumenta consideravelmente. Um jogo com 20 dezenas , por exemplo, custa R$ 232.560 .\nAs chances de ganhar variam conforme a quantidade de números marcados . Com a aposta mínima, a probabilidade de acertar as seis dezenas é de uma em mais de 50 milhões, segundo a Caixa. Já com 20 números, a chance sobe para uma em 1.292.\nDiferentemente dos concursos regulares da Mega-Sena, a Mega da Virada não acumula . Se ninguém acertar as seis dezenas, o prêmio é distribuído para os acertadores da faixa seguinte, e assim sucessivamente, garantindo que todo o valor seja pago.\nO montante do prêmio é formado principalmente pela arrecadação das apostas do próprio concurso, além de valores acumulados ao longo do ano em outros sorteios da Caixa.\nO sorteio da Mega da Virada 2026 será realizado às 11h de 1º de janeiro, com transmissão ao vivo pelo canal da Caixa no YouTube e pela página das Loterias Caixa no Facebook.\nApós o concurso, os números sorteados e o rateio do prêmio ficam disponíveis no site da instituição .\nOs prêmios podem ser resgatados nas agências da Caixa . Valores a partir de R$ 10 mil são pagos em até dois dias úteis após a apresentação do ganhador. É necessário apresentar o bilhete premiado ou comprovante da aposta, além de documento com foto e CPF. A Caixa recomenda que o vencedor identifique o bilhete no verso antes de sair de casa. O prazo para resgate é de 90 dias; após esse período, o valor é repassado ao Fies.\nA expectativa de R$ 1 bilhão supera todos os concursos anteriores. Até hoje, o maior prêmio foi o de 2024, que pagou R$ 635,4 milhões. Desde então, a Mega da Virada vem quebrando recordes sucessivos, consolidando-se como o sorteio mais aguardado do calendário das loterias brasileiras."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5",
+   "resumo_original": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia Estadão",
+   "data": "2026-12-27T07:00:03-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJTMEgzQ1RHbzVkX1g2dlFZNlp1U2hTaVpDRHVnNk53X0ROM1VYQjEyUlUxTkdiajJoaHZPaEtmTVdiNzRPOUlZZEFPVFlGa0NDR3FMYl9EUjF3VkVXOXV3d2lEeDNBYUpKckgxc2VqbGNldWpVc21BWFZUekhzU19pTmx1T183d2JCMjhDUnBVTjE1NW1TdXpmU293Mlo3NGxrbk1oVFhFX0ZVRlE?oc=5",
+   "resumo_original": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz Estadão",
+   "data": "2026-12-27T21:44:40-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjVZZE9aa2ozZGpTYXM0d2V2OEFtUUdsNktNV3hiSUYyRy1NYVB3Y1N3S29WUlJkOUMzdTRfeDdpOE9xNnpJOWZBMklZcEgyZ21kbkxJSGllR3RuMUpKR2ZMOEJnQlNQX1JIQmxBaTR5TTN2aWUyTEQ1cnl5NGFadFJ0Rkl2RWl2MTBFa3MzV0xfSlIyTXp2c2p1NnBXQ3o0NnNoOVR5ai13aEszdjdNeExBaENhR3BIeG4waG03MDNTbC1vcUdKcDFOcUtzVzdGc0ZrSUFDaw?oc=5",
+   "resumo_original": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego Estadão",
+   "data": "2026-12-27T04:41:43-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZEZnT1hxRjFEQWZabmJiZnptN29CeWtIbV9fM0NfZWRBOTBMNXFaNWtCSVVET1hibGhENERVSmw2dmtWOXpMeGxwcDRmR1ZHUDl1ZWJNeHNrbS1fLVhJTE5tQWNSXzFrZ1BJd040WlFQTk9mM1BQTGRhNGJySDJ1anpULUJzME5vUmFqN0xsYTdrQ2Y1UjdmelBNdlZRbTF2ZmRybXZ2UkFpb3N4aUc1SURhSldQMW9UenI4dS12M0haQlFwaDR0MkdZd1M2NjA2MVc5SWQyWXltbU0wcDVGbnNHWDR1dGxSQXEySFJzTWZPejRFdERF?oc=5",
+   "resumo_original": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial Estadão",
+   "data": "2026-12-27T07:38:19-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Com mais etanol nos postos, país pode ter sobra de gasolina para exportar até 2036",
+   "link": "https://movimentoeconomico.com.br/economia/combustivel/2026/12/27/com-mais-etanol-nos-postos-pais-pode-ter-sobra-de-gasolina-para-exportar-ate-2036/",
+   "resumo_original": "O Brasil ainda compra gasolina no exterior para abastecer a frota, mas mais etanol nos postos pode inverter essa conta. Se a procura pelo biocombustível crescer, o país pode ter gasolina de sobra para exportar a partir de 2029, com excedente de até 2,5 bilhões de litros no horizonte de dez anos, de acordo com […]",
+   "data": "2026-12-27T05:19:00-03:00",
+   "texto": "O Brasil ainda compra gasolina no exterior para abastecer a frota, mas mais etanol nos postos pode inverter essa conta. Se a procura pelo biocombustível crescer, o país pode ter gasolina de sobra para exportar a partir de 2029 , com excedente de até 2,5 bilhões de litros no horizonte de dez anos, de acordo com caderno da Empresa de Pesquisa Energética (EPE) publicado na terça-feira ( 22 ).\nO etanol ocupa o lugar da gasolina A , o combustível puro que sai das refinarias, antes da mistura obrigatória. Pelas contas da EPE, o biocombustível pode substituir 2 bilhões de litros desse derivado, o equivalente a 59% do que o país importa em média por ano. Nos cenários de maior consumo de etanol, a produção nacional de gasolina A passa a superar a demanda.\nO excedente só aparece se o consumo de etanol crescer bastante. O país usou 37 bilhões de litros do biocombustível em 2025 , e a EPE projetou três caminhos até 2036 , com 4,7 bilhões , 9 bilhões e 12,8 bilhões a mais do que numa situação em que a oferta fica no nível de 2025.\nNo caminho mais modesto, o Brasil ainda teria déficit de 2,6 bilhões de litros de gasolina A em 2036. No intermediário, a sobra seria de 0,1 bilhão , e só no mais alto ela chega aos 2,5 bilhões .\nDois movimentos já aumentam o espaço do etanol no mercado de combustíveis. O primeiro é a mistura obrigatória de 32% de etanol anidro na gasolina dos postos, em vigor desde agosto , que ampliou a procura pelo biocombustível e reforçou o incentivo para as usinas destinarem mais cana a ele, de acordo com o 3º Levantamento da Safra de Cana-de-Açúcar 2026/27 da Companhia Nacional de Abastecimento (Conab) , divulgado também na terça-feira (22).\nA fabricação de açúcar no país deve cair 4,4% nesta safra, para 42,23 milhões de toneladas . Em São Paulo , onde se concentra a queda, a Conab cita o menor teor de açúcar da cana e o envio de mais matéria-prima ao etanol em algumas usinas.\nO segundo movimento é o milho . O etanol feito do grão deve somar 12,88 bilhões de litros na safra 2026/27 , 26,3% a mais que na anterior, e Mato Grosso responde pela maior parte do aumento. Somados cana e milho, a produção do país chega a 41,43 bilhões de litros , alta de 10,4% .\nCom o etanol no lugar da gasolina comprada lá fora, o país gastaria de R$ 4 bilhões a R$ 11 bilhões a menos com a importação do combustível em 2036, a depender do cenário. Para a EPE, o ganho vem não só da importação evitada, mas também da venda da gasolina que sobrar. O caderno ressalva que nem todo o volume deslocado pelo etanol corresponde a compras externas evitadas.\nA conta parte da produção de gasolina projetada no Plano Decenal de Expansão de Energia (PDE) 2036 , o planejamento oficial do setor de energia para a próxima década. Com essa base, o Brasil segue dependente da gasolina importada até 2028 em qualquer cenário. A virada só aparece a partir de 2029, e apenas nos cenários médio e alto.\nNa avaliação da EPE, os estímulos aos biocombustíveis beneficiam a economia como um todo e contribuem para a segurança do abastecimento e para o saldo das contas com o exterior. O caderno associa os resultados a iniciativas do setor e a políticas públicas como o RenovaBio e a Lei do Combustível do Futuro .\nA procura maior por etanol também movimenta a cadeia produtiva dos biocombustíveis e os setores ligados a ela. Na projeção mais alta, a atividade econômica cresce R$ 132,8 bilhões em 2036, o equivalente a 0,84% do Produto Interno Bruto (PIB) previsto para aquele ano. O número de empregos diretos e indiretos aumenta em 1,402 milhão , ou 0,96% do total.\nNo cenário intermediário, o ganho é de R$ 93,2 bilhões e 983 mil vagas, e no mais modesto cai para R$ 44,6 bilhões e 512 mil . A renda gerada vai de R$ 10,1 bilhões a R$ 27,8 bilhões . Em proporção, o emprego é o efeito mais forte, e a troca da gasolina importada, o mais fraco, de acordo com a EPE.\nAs contas usam a projeção de referência do PDE 2036 para a economia, com crescimento médio do PIB de 2,5% ao ano entre 2027 e 2031 e de 2,6% entre 2032 e 2036. Os técnicos usaram as mesmas taxas para projetar a renda e o emprego.\nO cálculo foi feito com a Matriz Insumo Produto (MIP) do Instituto Brasileiro de Geografia e Estatística (IBGE) , uma tabela que registra o que cada setor da economia compra dos outros e vende a eles. A versão usada é a de 2015 , publicada em 2016 . As projeções de consumo vêm de outro estudo da EPE, o Cenários de Oferta de Etanol e Demanda do Ciclo Otto 2027-2036 , sobre os motores movidos a gasolina e a etanol.\nA EPE ressalta que os números são estimativas em ordem de grandeza e não pretendem ser exatos. O cálculo supõe que a relação entre os preços do etanol e da gasolina não mude, e a matriz não separa as fábricas de biocombustíveis das refinarias de petróleo, o que se soma à margem de erro.\nFicam de fora outros usos do etanol como energia, entre eles o combustível sustentável de aviação (SAF) , os barcos e navios e os aviões agrícolas, que devem consumir cerca de 3 bilhões de litros em 2036 no cenário médio. O documento informa ainda que não representa a posição do Ministério de Minas e Energia (MME) nem do Conselho Nacional de Política Energética (CNPE) .\nNo Nordeste , a produção de etanol deve chegar a 3,59 bilhões de litros na safra 2026/27, somados cana e milho, 17,1% a mais que na anterior, pelo levantamento da Conab. O etanol feito de cana na região soma 2,16 bilhões de litros , alta de 5,5% .\nO combustível de milho cresce mais rápido no Nordeste, com 1,43 bilhão de litros , 40,45% acima da safra passada. O Maranhão segue como principal produtor regional, com 1,1 bilhão de litros de etanol, resultado associado sobretudo ao grão, de acordo com a companhia.\nNa Bahia , o processamento de milho e sorgo começou no oeste do estado e soma 470 milhões de litros nesta safra. Com ele, o etanol baiano chega a 903,86 milhões de litros , alta de 157,46% .\nLeia mais: Fábrica de e-metanol de R$ 2 bilhões no Maranhão recebe autorização da União"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Assistência 24 horas na viagem: como acionar e o que o seguro cobre",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUURiY21WWUhxWmhuNXFyN2pEWm1jQ0I1V1ZWdWQxbFBfODZVZWF3dW5NVnBZQkdselpab0laZVVCWTlOZjgwM0pEQWxLLTNHME8wSDBrZFJ2Y0ZBMmxEZm1xSHhLbGRleW0tT0ZObURqR0I4TElKaDFiUlpjempzX3ZoRUdFOTJIeFNXYThCanlkS2lqdUNoeWFaOHFEc2swVjVrTExDQ1dNeFZIdmlrZXI1NkQ5ZU5TcGJuZzFuclRqcklpcGdj?oc=5",
+   "resumo_original": "Assistência 24 horas na viagem: como acionar e o que o seguro cobre CNN Brasil",
+   "data": "2026-12-27T12:00:53-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHl5dm9fbU5jQXhOYVlsZVI4NGRUeGpDX0E0RGZsakhoTVZqenFqVWdWYktSdFFYQi1ubkR0WWdXWFFON1hHTmJBVm1Bb3dhUjhoYW9kMjhmV2hwRV94SDI3LUNqUld1Tlktd09HSW1HQ1JYTXZET1FJYlNORE5fZGt4a1pDZTVJUmFSckZ3bmJPTU5hZHBXWE1DMW9Wa3RTWXpXcTVqSXQ4RzZFd2ZmY2NHbFJkdDJkMFJN?oc=5",
+   "resumo_original": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026 CNN Brasil",
+   "data": "2026-12-28T04:30:00-03:00"
+  }
+ ],
+ "selecao": {
+  "cabecalho": "Segunda-feira. 16 matérias, semana de festas.",
+  "destaque": {
+   "ids": [
+    2,
+    15,
+    13
+   ],
+   "titulo": "Setor cobra decreto das eólicas offshore; leilões somam quase R$ 100 bi em 2026",
+   "texto": "Associação do setor pede agilidade na publicação do decreto das eólicas offshore, que está na Casa Civil. Balanço aponta que os leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos em 2026. Estudo indica que, com mais etanol nos postos, o país pode ter sobra de gasolina para exportar até 2036."
+  },
+  "itens": [
+   {
+    "ids": [
+     2
+    ],
+    "titulo": "Associação pede agilidade na publicação do decreto das eólicas offshore",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     15
+    ],
+    "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos em 2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     10
+    ],
+    "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     0
+    ],
+    "titulo": "Ranking dos empreendedores com parques offshore em 2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     9
+    ],
+    "titulo": "Fabricante nacional aposta na fabricação de baterias para armazenamento",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     3
+    ],
+    "titulo": "Instalada a tampa inferior do vaso de contenção de usina nuclear",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     1
+    ],
+    "titulo": "Distribuidora de gás aposta no mercado off-grid em 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     13
+    ],
+    "titulo": "Com mais etanol nos postos, país pode ter sobra de gasolina para exportar até 2036",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     11,
+     12
+    ],
+    "titulo": "Mercados: petróleo, bolsas e ações de produtora de alumínio",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5
+    ],
+    "titulo": "Concorrência chinesa pressiona a indústria nacional",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     6
+    ],
+    "titulo": "Nova assessoria de fusões e aquisições no setor hoteleiro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     7
+    ],
+    "titulo": "Dicas para economizar na conta de luz no calor",
+    "resumo": "Só a manchete está disponível."
+   }
+  ],
+  "traducoes": {}
+ }
+}
