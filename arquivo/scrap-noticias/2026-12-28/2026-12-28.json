@@ -1,0 +1,100 @@
+{
+ "cabecalho": "Segunda-feira. 16 matérias, semana de festas.",
+ "destaque": {
+  "ids": [
+   2,
+   15,
+   13
+  ],
+  "titulo": "Setor cobra decreto das eólicas offshore; leilões somam quase R$ 100 bi em 2026",
+  "texto": "Associação do setor pede agilidade na publicação do decreto das eólicas offshore, que está na Casa Civil. Balanço aponta que os leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos em 2026. Estudo indica que, com mais etanol nos postos, o país pode ter sobra de gasolina para exportar até 2036."
+ },
+ "itens": [
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "Associação pede agilidade na publicação do decreto das eólicas offshore",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    15
+   ],
+   "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "Ranking dos empreendedores com parques offshore em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "Fabricante nacional aposta na fabricação de baterias para armazenamento",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3
+   ],
+   "titulo": "Instalada a tampa inferior do vaso de contenção de usina nuclear",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Distribuidora de gás aposta no mercado off-grid em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13
+   ],
+   "titulo": "Com mais etanol nos postos, país pode ter sobra de gasolina para exportar até 2036",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    11,
+    12
+   ],
+   "titulo": "Mercados: petróleo, bolsas e ações de produtora de alumínio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "Concorrência chinesa pressiona a indústria nacional",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6
+   ],
+   "titulo": "Nova assessoria de fusões e aquisições no setor hoteleiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "Dicas para economizar na conta de luz no calor",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {}
+}

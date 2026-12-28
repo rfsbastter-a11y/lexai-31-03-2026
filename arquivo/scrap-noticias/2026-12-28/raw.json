@@ -1,0 +1,385 @@
+{
+ "data": "2026-12-28",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 1,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 4,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Ranking dos Empreendedores com Parques Offshore | 2026 | Gráfico",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanpWSE12a2lVc2Y2bXJ0UkZQMWdYV0YyTDB6d1hMLUJsaFR2QmprSDJqVDJUUHRMM3MxVmY2QUNRZ205aDdHTEN1RHVCd0xWd3hFQS01RlNNVjRLSkRTR1hOejRvZUdxcHdJSk9jOUdxcHY5bmVtcjl6TjZrWFl3UWhvbV9rbUdzaHRnV3U3bVotdXN0R2duY3NaSFJPZk9xUG1CanYta2hEeEpubjlkZ1c4cjVUU1QwQzlMcXhjSHZjZzZFZEszcw?oc=5",
+   "resumo_original": "Ranking dos Empreendedores com Parques Offshore | 2026 | Gráfico Editora Brasil Energia",
+   "data": "2026-12-27T23:53:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "EDGE APOSTA EM EXPANSÃO DO MERCADO OFF-GRID E NOVOS NEGÓCIOS DE GÁS NATURAL EM 2027",
+   "link": "https://petronoticias.com.br/edge-aposta-em-expansao-do-mercado-off-grid-e-novos-negocios-de-gas-natural-em-2027/",
+   "resumo_original": "Após três anos de estruturação, consolidação e expansão, a Edge chega a 2027 com uma plataforma de negócios diversificada e planos de ampliar sua atuação no mercado livre de gás natural, no biometano, nas soluções off-grid para a indústria, na mobilidade pesada e no fornecimento para geração termelétrica. É o que afirma o CEO da […]",
+   "data": "2026-12-28T04:00:37-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "ASSOCIAÇÃO PEDE AGILIDADE PARA PUBLICAÇÃO DO DECRETO DAS EÓLICAS OFFSHORE",
+   "link": "https://petronoticias.com.br/associacao-pede-agilidade-para-publicacao-do-decreto-das-eolicas-offshore/",
+   "resumo_original": "O Ministério de Minas e Energia encaminhou à Casa Civil o decreto que regulamenta o marco legal das eólicas offshore. Para Roberta Cox, Presidente da Coalizão Eólica Marinha (CEM), “O mercado aguardava ansioso por este decreto desde a sanção da Lei das eólicas offshore em 10 de janeiro de 2025 e recebe com muito entusiasmo […]",
+   "data": "2026-12-27T13:00:41-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "INSTALADA COM SUCESSO DEPOIS DE QUASE DUAS HORAS E MEIA A TAMPA INFERIOR DO VASO DE CONTENÇÃO DA USINA NUCLEAR BAILONG, NO SUL DA CHINA",
+   "link": "https://petronoticias.com.br/instalada-com-sucesso-depois-de-quase-duas-horas-e-meia-a-tampa-inferior-do-vaso-de-contencao-da-usina-nuclear-bailong-no-sul-china/",
+   "resumo_original": "A tampa inferior do vaso de contenção foi içada e instalada no local da unidade 2 da usina nuclear de Bailong, na Região Autônoma de Guangxi Zhuang, no sul da China, anunciou a State Power Investment Corporation. A operação de instalação da tampa inferior foi concluída em 9 de dezembro e durou 2 horas e […]",
+   "data": "2026-12-27T04:00:21-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Escolha entre pagar IPTU a IPVA à vista ou a prazo depende dos descontos; veja o que vale a pena",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/escolha-entre-pagar-iptu-a-ipva-a-vista-ou-a-prazo-depende-dos-descontos-veja-o-que-vale-a-pena.shtml",
+   "resumo_original": "Com a chegada do novo ano e o fim das festas, os consumidores começam a se preocupar com as despesas típicas do período, como o IPTU (Imposto sobre a Propriedade Predial e Territorial Urbana) e o IPVA (Imposto sobre a Propriedade de Veículos Automotores). Para algumas famílias, entram na conta também os custos de rematrícula e material escolar. Leia mais (12/27/2026 - 23h00)",
+   "data": "2026-12-27T23:00:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/concorrencia-chinesa-pressiona-industria-nacional-e-sera-desafio-para-lula-4.shtml",
+   "resumo_original": "A concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva ( PT ) em seu quarto mandato. Leia mais (12/26/2026 - 23h00)",
+   "data": "2026-12-26T23:00:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Ex-JLL cria casa para assessorar fusões e aquisições em hotéis",
+   "link": "https://www.estadao.com.br/economia/coluna-da-broad/ex-jll-cria-casa-para-assessorar-fusoes-e-aquisicoes-em-hoteis/",
+   "resumo_original": "",
+   "data": "2026-12-27T06:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Com o calorão, veja sete dicas para economizar na conta de luz sem abrir mão do ar-condicionado",
+   "link": "https://oglobo.globo.com/economia/defesa-do-consumidor/noticia/2026/12/28/com-o-calorao-veja-sete-dicas-para-economizar-na-conta-de-luz-sem-abrir-mao-do-ar-condicionado.ghtml",
+   "resumo_original": "Saiba como não deixar o ar-condicionado ser o vilão da temporada",
+   "data": "2026-12-28T04:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Quanto vale a Mega da Virada 2026? Veja a bolada que será sorteada pela Caixa",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/27/quanto-vale-a-mega-da-virada-2026-veja-a-bolada-que-sera-sorteada-pela-caixa.ghtml",
+   "resumo_original": "Mega-Sena da Virada 2026 vai sortear prêmio estimado em R$ 1 bilhão",
+   "data": "2026-12-27T04:00:01-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHBCcWN5cGd0MlRVRl9JbzFoc2hJWkhpSVNIMlpNSkw5VVVIZHg5djlfVjdfVEVuYU5wYjM0MHZ4VEdpZm1IdVB6WHRsWElFaHAyZHJCMUJtSGVwVEcxdDdxdVBVaDFydmliRERQLU1RR1ZfUmR3Vm0wWDFIZ2JyRW1lM3dEeWtkS3llMUZpcGN0MHgtR1ZncUFodVV1YUF5?oc=5",
+   "resumo_original": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia Estadão",
+   "data": "2026-12-27T07:00:03-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJTMEgzQ1RHbzVkX1g2dlFZNlp1U2hTaVpDRHVnNk53X0ROM1VYQjEyUlUxTkdiajJoaHZPaEtmTVdiNzRPOUlZZEFPVFlGa0NDR3FMYl9EUjF3VkVXOXV3d2lEeDNBYUpKckgxc2VqbGNldWpVc21BWFZUekhzU19pTmx1T183d2JCMjhDUnBVTjE1NW1TdXpmU293Mlo3NGxrbk1oVFhFX0ZVRlE?oc=5",
+   "resumo_original": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz Estadão",
+   "data": "2026-12-27T21:44:40-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjVZZE9aa2ozZGpTYXM0d2V2OEFtUUdsNktNV3hiSUYyRy1NYVB3Y1N3S29WUlJkOUMzdTRfeDdpOE9xNnpJOWZBMklZcEgyZ21kbkxJSGllR3RuMUpKR2ZMOEJnQlNQX1JIQmxBaTR5TTN2aWUyTEQ1cnl5NGFadFJ0Rkl2RWl2MTBFa3MzV0xfSlIyTXp2c2p1NnBXQ3o0NnNoOVR5ai13aEszdjdNeExBaENhR3BIeG4waG03MDNTbC1vcUdKcDFOcUtzVzdGc0ZrSUFDaw?oc=5",
+   "resumo_original": "Bolsas europeias hoje: ofensiva dos EUA sobre chips pesa na tecnologia, mas petróleo dá fôlego Estadão",
+   "data": "2026-12-27T04:41:43-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZEZnT1hxRjFEQWZabmJiZnptN29CeWtIbV9fM0NfZWRBOTBMNXFaNWtCSVVET1hibGhENERVSmw2dmtWOXpMeGxwcDRmR1ZHUDl1ZWJNeHNrbS1fLVhJTE5tQWNSXzFrZ1BJd040WlFQTk9mM1BQTGRhNGJySDJ1anpULUJzME5vUmFqN0xsYTdrQ2Y1UjdmelBNdlZRbTF2ZmRybXZ2UkFpb3N4aUc1SURhSldQMW9UenI4dS12M0haQlFwaDR0MkdZd1M2NjA2MVc5SWQyWXltbU0wcDVGbnNHWDR1dGxSQXEySFJzTWZPejRFdERF?oc=5",
+   "resumo_original": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial Estadão",
+   "data": "2026-12-27T07:38:19-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Movimento Econômico",
+   "idioma": "pt",
+   "titulo": "Com mais etanol nos postos, país pode ter sobra de gasolina para exportar até 2036",
+   "link": "https://movimentoeconomico.com.br/economia/combustivel/2026/12/27/com-mais-etanol-nos-postos-pais-pode-ter-sobra-de-gasolina-para-exportar-ate-2036/",
+   "resumo_original": "O Brasil ainda compra gasolina no exterior para abastecer a frota, mas mais etanol nos postos pode inverter essa conta. Se a procura pelo biocombustível crescer, o país pode ter gasolina de sobra para exportar a partir de 2029, com excedente de até 2,5 bilhões de litros no horizonte de dez anos, de acordo com […]",
+   "data": "2026-12-27T05:19:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Assistência 24 horas na viagem: como acionar e o que o seguro cobre",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUURiY21WWUhxWmhuNXFyN2pEWm1jQ0I1V1ZWdWQxbFBfODZVZWF3dW5NVnBZQkdselpab0laZVVCWTlOZjgwM0pEQWxLLTNHME8wSDBrZFJ2Y0ZBMmxEZm1xSHhLbGRleW0tT0ZObURqR0I4TElKaDFiUlpjempzX3ZoRUdFOTJIeFNXYThCanlkS2lqdUNoeWFaOHFEc2swVjVrTExDQ1dNeFZIdmlrZXI1NkQ5ZU5TcGJuZzFuclRqcklpcGdj?oc=5",
+   "resumo_original": "Assistência 24 horas na viagem: como acionar e o que o seguro cobre CNN Brasil",
+   "data": "2026-12-27T12:00:53-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHl5dm9fbU5jQXhOYVlsZVI4NGRUeGpDX0E0RGZsakhoTVZqenFqVWdWYktSdFFYQi1ubkR0WWdXWFFON1hHTmJBVm1Bb3dhUjhoYW9kMjhmV2hwRV94SDI3LUNqUld1Tlktd09HSW1HQ1JYTXZET1FJYlNORE5fZGt4a1pDZTVJUmFSckZ3bmJPTU5hZHBXWE1DMW9Wa3RTWXpXcTVqSXQ4RzZFd2ZmY2NHbFJkdDJkMFJN?oc=5",
+   "resumo_original": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026 CNN Brasil",
+   "data": "2026-12-28T04:30:00-03:00"
+  }
+ ]
+}
