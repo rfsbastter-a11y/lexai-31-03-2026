@@ -1398,8 +1398,8 @@
     "id": "2026-12-25-linkedin-escritorio-reel-1",
     "rede": "linkedin-escritorio",
     "tipo": "reel",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543489419161436160",
     "erro": "",
     "quando": "2026-12-29T01:32:40.000Z"
   },
@@ -1416,8 +1416,8 @@
     "id": "2026-12-28-linkedin-escritorio-documento-1",
     "rede": "linkedin-escritorio",
     "tipo": "documento",
-    "status": "enviado",
-    "link": "",
+    "status": "publicado",
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543489586254073856",
     "erro": "",
     "quando": "2026-12-29T01:33:41.000Z"
   }
