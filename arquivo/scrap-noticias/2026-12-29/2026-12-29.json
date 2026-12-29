@@ -1,0 +1,388 @@
+{
+ "cabecalho": "Terça-feira. 119 matérias, com duplicadas agrupadas e ruído descartado. Manchetes em inglês com tradução.",
+ "destaque": {
+  "ids": [
+   4,
+   9,
+   8,
+   0
+  ],
+  "titulo": "CMSE mira potência das grandes hidrelétricas; Aneel revoga 18 outorgas e adia regras do mercado livre",
+  "texto": "O CMSE criou em 23/12 um grupo de trabalho, com prazo de um ano, para estudar a ampliação da potência e da flexibilidade da binacional (14 mil MW) e recomendou diretrizes de vazão para a usina do Xingu (11.233 MW). A Aneel revogou as outorgas de 18 usinas (17 solares e uma térmica) por atrasos e falta de financiamento, adiou para maio a simplificação da migração ao mercado livre e prevê orçamento 44% maior em 2027. A ANP aprovou seus planos de fiscalização para 2027 e as metas individuais de CGOBs para 29 empresas."
+ },
+ "itens": [
+  {
+   "ids": [
+    4,
+    28,
+    32
+   ],
+   "titulo": "CMSE cria grupo de trabalho para ampliar potência da binacional e recomenda diretrizes de vazão para usina do Xingu",
+   "resumo": "Reunião extraordinária de 23/12: o grupo tem um ano para levar propostas ao CNPE; em 09/12 o comitê antecipou 12 térmicas a gás (1,8 GW a partir de agosto de 2027)."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "Aneel revoga outorgas de 18 usinas (17 solares e uma térmica) por atrasos e falta de financiamento",
+   "resumo": "Projetos na BA, CE, MG e SP; parte por pedido voluntário, parte como penalidade por descumprimento de prazos."
+  },
+  {
+   "ids": [
+    8,
+    12
+   ],
+   "titulo": "Aneel adia para maio a simplificação da migração ao mercado livre e o registro antecipado de contratos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0
+   ],
+   "titulo": "Aneel prevê orçamento 44% maior para suas atividades em 2027: R$ 180,58 milhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1,
+    22
+   ],
+   "titulo": "MME estende prazos das consultas sobre déficit de flexibilidade e cálculo de emissões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    26
+   ],
+   "titulo": "MME abre consulta sobre eficiência energética em edificações",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    57
+   ],
+   "titulo": "Governo abre consulta para exportar excedentes de energia solar e eólica",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    17,
+    33,
+    36
+   ],
+   "titulo": "Bandeira verde em janeiro abre 2027, com mudanças previstas no setor",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6,
+    30,
+    49,
+    20,
+    39
+   ],
+   "titulo": "Calor leva o país a recordes de consumo; ONS prevê carga 8,1% maior em janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7,
+    110
+   ],
+   "titulo": "Aneel nega declaração de utilidade pública para subestação de data center no Ceará",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    14,
+    25,
+    58
+   ],
+   "titulo": "Data centers mobilizam legislativos de 20 estados; infraestrutura precisa acompanhar",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10,
+    11
+   ],
+   "titulo": "MME prorroga concessão de PCH por 30 anos; hidrelétrica regulariza dívida e destrava renovação",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5
+   ],
+   "titulo": "Cade aprova aquisição de R$ 51,7 bilhões no setor de equipamentos de energia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    2,
+    3
+   ],
+   "titulo": "Negócios: compra de gestora de energia e controle de produtoras de biometano no RS",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    105
+   ],
+   "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    55
+   ],
+   "titulo": "Retrospectiva 2026: cerco regulatório à geração distribuída",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    19,
+    23
+   ],
+   "titulo": "Hidrogênio verde vive momento de cautela; inovação em energia soma R$ 13 bilhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    51
+   ],
+   "titulo": "Pedido de revisão do leilão de sistemas isolados de 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    52
+   ],
+   "titulo": "Justiça determina restabelecimento de energia no RJ",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13,
+    15,
+    24,
+    31,
+    27,
+    41,
+    29,
+    53,
+    18,
+    21,
+    54,
+    97,
+    111,
+    113,
+    56
+   ],
+   "titulo": "Empresas do setor: eólicas na Paraíba, financiamentos, debêntures, eficiência energética e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    59,
+    60
+   ],
+   "titulo": "Internacional: armazenamento térmico na China e ânodos impressos em 3D",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    47,
+    64,
+    107,
+    109,
+    50
+   ],
+   "titulo": "ANP aprova planos de fiscalização para 2027; PGA mira mais perfuração e reposição de reservas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    61,
+    62,
+    42,
+    37
+   ],
+   "titulo": "ANP fixa metas individuais de CGOBs para 29 empresas; primeira aposentadoria de CGOB no país",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    63
+   ],
+   "titulo": "O que é a entidade administradora do mercado de gás e quem são os candidatos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    66,
+    65
+   ],
+   "titulo": "E&P em 2026: recorde de produção e enfraquecimento exploratório; espaço para nova onda de M&A em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    46
+   ],
+   "titulo": "Distribuição de royalties bate recorde de US$ 1,74 bilhão em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    34,
+    67,
+    92
+   ],
+   "titulo": "Campo de Bacalhau retoma produção",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    45
+   ],
+   "titulo": "Plataforma P-79 atinge 180 mil barris por dia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    38,
+    48,
+    44
+   ],
+   "titulo": "Finanças: pré-pagamento de dívidas e dividendos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    35,
+    40,
+    101
+   ],
+   "titulo": "Offshore: acordos em Trinidad e Tobago, contrato de OBN na África e táxi aéreo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    90,
+    93,
+    100,
+    103,
+    104,
+    106,
+    108
+   ],
+   "titulo": "Petróleo oscila após ataque dos EUA a Cuba, com impacto limitado nos preços",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    86,
+    80
+   ],
+   "titulo": "Projeto de ferro no RN recebe licença prévia, com investimento de R$ 2,5 bilhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    77
+   ],
+   "titulo": "BID Invest avalia financiamento de até US$ 415 milhões para projeto de níquel no Piauí",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    85
+   ],
+   "titulo": "SGB disponibiliza dados aerogeofísicos de mais de 10 mil km² em Goiás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    94
+   ],
+   "titulo": "Brasil e outros oito produtores ampliam dependência da China para exportar minerais críticos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    112
+   ],
+   "titulo": "Mineradora garante direitos minerários de cobre em Carajás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    79,
+    89,
+    82,
+    88,
+    81,
+    78,
+    95,
+    96
+   ],
+   "titulo": "Mineração: ouro em MG, recorde de exportação de níquel, nióbio e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    83,
+    117,
+    84,
+    87,
+    115,
+    118
+   ],
+   "titulo": "Internacional: cobre no Chile, Peru, Austrália e Canadá",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    91
+   ],
+   "titulo": "Banco Central autoriza fusão entre administradoras de consórcio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    114,
+    116
+   ],
+   "titulo": "Fusões: produtora de cobre mexicana mira Nasdaq; retrospectiva de M&A em telecom",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    16
+   ],
+   "titulo": "Artigo: infraestrutura e energia como bases do crescimento",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    102
+   ],
+   "titulo": "Dicas para economizar na conta de luz no calor",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {
+  "33": {
+   "titulo": "Bandeira verde abre 2027 enquanto o mercado de energia enfrenta mudanças",
+   "resumo": ""
+  },
+  "38": {
+   "titulo": "Raízen vai pré-pagar US$ 528 milhões em dívida reestruturada",
+   "resumo": ""
+  },
+  "46": {
+   "titulo": "Distribuição de royalties bate recorde de US$ 1,74 bilhão em 2026",
+   "resumo": ""
+  }
+ }
+}
