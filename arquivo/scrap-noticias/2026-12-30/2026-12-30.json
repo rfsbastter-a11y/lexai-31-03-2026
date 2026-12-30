@@ -1,0 +1,411 @@
+{
+ "cabecalho": "Quarta-feira. 119 matérias, com duplicadas agrupadas e ruído descartado. Manchetes em inglês com tradução.",
+ "destaque": {
+  "ids": [
+   17,
+   36,
+   11,
+   14
+  ],
+  "titulo": "Inflexibilidade térmica prorrogada; metas do biometano; encargos e PLD para 2027",
+  "texto": "O MME prorrogou até 31/12/2027, pela Portaria Normativa 150/2026, o mecanismo que permite às termelétricas reduzir a geração inflexível em períodos de sobreoferta. A ANP fixou as metas individuais do mandato de biometano para 29 agentes (0,5% em 2026, 104.556 CGOBs). Os encargos de geração devem passar de R$ 13 bilhões em 2027, e a CCEE projeta PLD médio perto do piso. O curtailment chegou a 35,4 TWh em 2026."
+ },
+ "itens": [
+  {
+   "ids": [
+    17,
+    33,
+    66
+   ],
+   "titulo": "MME prorroga até 31/12/2027 o mecanismo de redução da inflexibilidade de térmicas",
+   "resumo": "Portaria Normativa 150/2026 (DOU extra de 28/12) estende por um ano a vigência, sem mudar as regras."
+  },
+  {
+   "ids": [
+    11
+   ],
+   "titulo": "Encargos de geração devem custar mais de R$ 13 bilhões à conta de luz em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    14
+   ],
+   "titulo": "CCEE projeta PLD médio próximo ao piso regulatório em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    13
+   ],
+   "titulo": "Tarifa da energia de usinas nucleares pode cair até 19,5% em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    18,
+    2
+   ],
+   "titulo": "Descomissionamento nuclear poderá usar seguros e fianças; potencial para ampliar a indústria nuclear",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5,
+    31
+   ],
+   "titulo": "Aneel cobra reforço das distribuidoras para eventos extremos no verão; calor deixa 40 mil sem energia no RJ",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9
+   ],
+   "titulo": "O que muda na disputa por acesso à transmissão em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "Termelétricas do LRCap cobram regulamentação do transporte de gás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    19
+   ],
+   "titulo": "Aneel muda área responsável pelo registro de contratos regulados",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    52,
+    55
+   ],
+   "titulo": "MME prorroga consultas sobre emissões de CO2 e flexibilidade operativa do SIN",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    25,
+    30,
+    35
+   ],
+   "titulo": "EPE: chamada de projetos, R$ 690 bilhões em financiamento à transição e oferta de etanol de até 58,6 bilhões de litros em 2036",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    56,
+    16
+   ],
+   "titulo": "Curtailment chega a 35,4 TWh em 2026, e sobreoferta passa a liderar os cortes",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7,
+    28
+   ],
+   "titulo": "Térmica no Pará alcança 786 MW liberados para operação comercial",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6,
+    23,
+    61
+   ],
+   "titulo": "Grupo amplia participação em distribuidora do Amazonas e aguarda aval da Aneel",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Comercializadora alerta para risco de falência e busca aporte",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3,
+    27,
+    43,
+    49,
+    108
+   ],
+   "titulo": "Geradora eleva previsão de investimentos para até R$ 15 bilhões em 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    46,
+    32
+   ],
+   "titulo": "ONS prevê alta de 8% na demanda em janeiro; Sul com 86,5% nos reservatórios",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    24,
+    75,
+    89,
+    96
+   ],
+   "titulo": "Morre Altino Ventura Filho, um dos grandes planejadores do setor elétrico",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    111
+   ],
+   "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8,
+    54,
+    26,
+    29,
+    38,
+    40,
+    48,
+    57,
+    101,
+    115
+   ],
+   "titulo": "Empresas e mercado: incentivo fiscal para solar no RN, debêntures, baterias e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    58,
+    59,
+    60
+   ],
+   "titulo": "Internacional: solar plug-in nos EUA, módulos bifaciais e agrivoltaico",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    36,
+    45,
+    4,
+    39
+   ],
+   "titulo": "ANP fixa metas de CGOBs: estatal responde por 62%; primeiras operações com certificados",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    41
+   ],
+   "titulo": "ANP aprova planos de fiscalização para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    12
+   ],
+   "titulo": "ANP renova autorização especial para venda de gás do Rota 1",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    15
+   ],
+   "titulo": "PPSA terá remuneração descontada das receitas de petróleo da União",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    37
+   ],
+   "titulo": "ANP aprova cessão de 20% de ativos entre petroleiras",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    87,
+    102,
+    99
+   ],
+   "titulo": "Subvenção aos combustíveis soma R$ 52,1 bilhões em 2026; governo planeja retirar gradualmente subsídio à gasolina",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    53
+   ],
+   "titulo": "Brasil bate recorde de exportação de petróleo em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    42,
+    65,
+    76,
+    90,
+    110,
+    113
+   ],
+   "titulo": "Décima plataforma de Búzios chega ao campo",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    70,
+    88
+   ],
+   "titulo": "Campo de Mero supera 800 mil barris por dia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    62
+   ],
+   "titulo": "Bacalhau retoma produção após parada de um mês",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    64,
+    63,
+    107
+   ],
+   "titulo": "Sergipe: estocagem subterrânea de gás e descomissionamento de 26 plataformas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    44,
+    51,
+    71,
+    67,
+    47,
+    50
+   ],
+   "titulo": "Empresas: gás, GNL, apoio offshore, licenciamento e dividendos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    86,
+    92,
+    105,
+    85,
+    93
+   ],
+   "titulo": "Petróleo oscila com ataques em Ormuz; troca recorde com a China",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    117,
+    114
+   ],
+   "titulo": "Internacional: Venezuela e Chile",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    0,
+    104
+   ],
+   "titulo": "Cade recomenda aprovação com restrições de arranjos de ligas de futebol; alerta para contrato de 50 anos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    91
+   ],
+   "titulo": "Área técnica do Cade arquiva investigação no mercado de vales-benefício",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    98,
+    94
+   ],
+   "titulo": "Fusões e aquisições superam US$ 5,1 trilhões em 2026; em infraestrutura, queda",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    78,
+    79
+   ],
+   "titulo": "Projeto de areia propante na Bahia; ONU alerta para escassez de areia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    112
+   ],
+   "titulo": "Empresa de cibersegurança negocia compra de mineradora de terras raras em MG",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    82,
+    81,
+    84
+   ],
+   "titulo": "Níquel bate recorde de exportação; fundos de ouro dobram negociação; planta de ouro reativada em MG",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    116,
+    118
+   ],
+   "titulo": "Internacional: minerais críticos e cobre",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    21
+   ],
+   "titulo": "Setor produtivo pede sanção da não incidência do AFRMM até 2032",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    22
+   ],
+   "titulo": "ANTT: mortes em rodovias concedidas caem 41,4% no Natal",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    97
+   ],
+   "titulo": "Dicas para gastar menos com ar-condicionado",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {
+  "41": {
+   "titulo": "ANP aprova planos de fiscalização do setor regulado para 2027",
+   "resumo": ""
+  },
+  "43": {
+   "titulo": "Axia eleva previsão de investimentos de 2027 para US$ 2,3-2,6 bilhões",
+   "resumo": ""
+  },
+  "46": {
+   "titulo": "ONS prevê alta de 8% na demanda de energia em janeiro",
+   "resumo": ""
+  },
+  "47": {
+   "titulo": "Prio anuncia pagamento de US$ 202 milhões em dividendos",
+   "resumo": ""
+  },
+  "50": {
+   "titulo": "Petrobras e EDF vão construir parque eólico de 167,4 MW na Bahia",
+   "resumo": ""
+  }
+ }
+}
