@@ -1,0 +1,223 @@
+{
+ "tema": "escuro",
+ "tag": "Petróleo & Gás",
+ "narracao": {
+  "voz": "daniel",
+  "vel": 1.0
+ },
+ "corte": 1.5,
+ "cortina": false,
+ "sfx": false,
+ "fonte": "Fonte: ANP, metas anuais individuais do Programa Nacional de Incentivo ao Biometano (dezembro de 2026); Lei nº 14.993/2024; via eixos e Brasil Energia. Vídeos: Mixkit (licença gratuita).",
+ "cenas": [
+  {
+   "tipo": "fala",
+   "narra": "A ANP aprovou as metas individuais do Programa Nacional de Incentivo ao Biometano. Vinte e nove produtores e importadores de gás natural terão de cumprir o mandato.",
+   "destaques": [
+    {
+     "kicker": "agentes obrigados",
+     "texto": "29",
+     "na": "Vinte",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m44923.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m14708.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35854.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m32824.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m9688.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m8394.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41396.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m17675.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44922.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "A obrigação vem da Lei do Combustível do Futuro. Neste primeiro ciclo, a meta é que meio por cento do gás consumido seja descarbonizado com biometano.",
+   "fundo": [
+    {
+     "arquivo": "midia/m45782.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44923.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m14708.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35854.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m32824.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m9688.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m8394.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41396.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "A comprovação é feita com certificados de garantia de origem do biometano. Cada empresa compra e dá baixa nos certificados emitidos pelos produtores.",
+   "destaques": [
+    {
+     "kicker": "certificados de origem",
+     "texto": "CGOB",
+     "na": "certificados",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m17675.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44922.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45782.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44923.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m14708.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m35854.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m32824.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m9688.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "narra": "A meta deste ano será cobrada junto com a do próximo ciclo, que o ministério propôs elevar para um por cento.",
+   "destaques": [
+    {
+     "kicker": "meta proposta",
+     "texto": "1%",
+     "na": "elevar",
+     "dur": 2
+    }
+   ],
+   "fundo": [
+    {
+     "arquivo": "midia/m8394.mp4",
+     "inicio": 1,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m41396.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m17675.mp4",
+     "inicio": 3,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44922.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m45782.mp4",
+     "inicio": 2,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    },
+    {
+     "arquivo": "midia/m44923.mp4",
+     "inicio": 4,
+     "credito": "Vídeo: Mixkit · licença gratuita Mixkit"
+    }
+   ]
+  },
+  {
+   "tipo": "fim",
+   "narra": "Marques e Serra, Sociedade de Advogados. Siga para acompanhar o setor.",
+   "cta": "Siga para acompanhar o setor",
+   "dur": 3.5
+  }
+ ]
+}
