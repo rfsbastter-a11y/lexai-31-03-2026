@@ -1456,5 +1456,23 @@
     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543948644207554560",
     "erro": "",
     "quando": "2026-12-30T07:57:34.000Z"
+  },
+  {
+    "id": "2026-12-30-instagram-escritorio-reel-1",
+    "rede": "instagram-escritorio",
+    "tipo": "reel",
+    "status": "erro",
+    "link": "",
+    "erro": "Postiz marcou erro",
+    "quando": "2026-12-30T08:11:38.000Z"
+  },
+  {
+    "id": "2026-12-30-linkedin-escritorio-reel-1",
+    "rede": "linkedin-escritorio",
+    "tipo": "reel",
+    "status": "enviado",
+    "link": "",
+    "erro": "",
+    "quando": "2026-12-30T08:11:44.000Z"
   }
 ]
