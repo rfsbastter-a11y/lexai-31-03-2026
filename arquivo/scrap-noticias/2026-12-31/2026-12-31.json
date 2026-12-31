@@ -1,0 +1,338 @@
+{
+ "cabecalho": "Quinta-feira, 31/12. 106 matérias, com duplicadas agrupadas e ruído descartado. Manchetes em inglês com tradução.",
+ "destaque": {
+  "ids": [
+   7,
+   56,
+   18,
+   2
+  ],
+  "titulo": "Governança do novo modelo de preços; bunker com 30% de biodiesel; carga deve subir 8,5% em janeiro",
+  "texto": "O MME publicou em 29/12 duas portarias com as regras de governança dos modelos computacionais do setor: CCEE, EPE e ONS têm até 28/04/2027 para apresentar acordo de desenvolvimento conjunto, e o substituto do Newave e do Decomp deve entrar em uso em janeiro de 2028. A ANP autorizou, em caráter especial, a venda de bunker com até 30% de biodiesel. O ONS elevou para 8,5% a alta prevista da carga em janeiro, e a Aneel recalculou os prêmios de risco hidrológico para 2027."
+ },
+ "itens": [
+  {
+   "ids": [
+    7,
+    31,
+    98
+   ],
+   "titulo": "MME define governança dos modelos de preço: CCEE, EPE e ONS têm até 28/04 para acordo sobre o substituto do Newave",
+   "resumo": "Duas portarias no DOU extra de 29/12 regulamentam a Resolução CNPE 1/2024; novo modelo previsto para janeiro de 2028, se os testes forem satisfatórios."
+  },
+  {
+   "ids": [
+    2
+   ],
+   "titulo": "Aneel recalcula prêmios de risco hidrológico para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    17,
+    95
+   ],
+   "titulo": "LRCAP de março muda estrutura de preços; leilões de 2026 somam mais de R$ 600 bilhões em custos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    22
+   ],
+   "titulo": "Aneel retifica homologação de tarifas com o adiamento da reforma tributária",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    36,
+    100
+   ],
+   "titulo": "Aneel anuncia novo procedimento para declarar operação em teste e comercial de usinas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    23,
+    35
+   ],
+   "titulo": "MME propõe eficiência mínima para refrigeradores comerciais",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    6,
+    47,
+    48
+   ],
+   "titulo": "Consumidores livres cobram compensação por erros de medição das distribuidoras",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9,
+    19,
+    46,
+    78,
+    37
+   ],
+   "titulo": "Aneel cobra explicações e inicia fiscalização após interrupções prolongadas no Rio",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10
+   ],
+   "titulo": "Distribuidora gaúcha pede flexibilização de indicador até 2031",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    18,
+    86,
+    20
+   ],
+   "titulo": "ONS eleva para 8,5% a alta prevista da carga em janeiro; reservatórios sobem 2,2 p.p. em dezembro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5,
+    41
+   ],
+   "titulo": "Pedidos de compensação: tributação do carvão e reequilíbrio de contratos afetados pelo ECR",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    40
+   ],
+   "titulo": "STF limita efeitos de decisão sobre ICMS na tarifa social",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    21
+   ],
+   "titulo": "Atos de leilão no Pará seguem suspensos",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    8
+   ],
+   "titulo": "Setor elétrico perde R$ 159 bilhões em valor econômico agregado de 2017 a 2025",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    44,
+    49,
+    30
+   ],
+   "titulo": "Projetos verdes movimentam R$ 207,7 bilhões nas ZPEs; biomassa pode multiplicar geração em Goiás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3,
+    24,
+    28,
+    34,
+    45,
+    60,
+    87,
+    104,
+    96
+   ],
+   "titulo": "Empresas do setor: GD, eficiência energética, subestações, financiamentos e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    50,
+    51,
+    52,
+    53,
+    101
+   ],
+   "titulo": "Tecnologia e internacional: perovskita, eletromobilidade, irrigação contra curtailment e baterias",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    43,
+    69
+   ],
+   "titulo": "Setor perde Altino Ventura Filho e Agamenon Dantas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    56,
+    62
+   ],
+   "titulo": "ANP autoriza em caráter especial a venda de bunker com até 30% de biodiesel",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    58
+   ],
+   "titulo": "ANP recusa proposta e volta a cobrar antecipação da adequação de unidade de gás",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    59
+   ],
+   "titulo": "MME se opõe a projeto de lei que proíbe fracking",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    92
+   ],
+   "titulo": "Sergipe assina protocolo para estocar gás natural em cavernas salinas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    57,
+    55
+   ],
+   "titulo": "Gás: nova rota de exportação argentina via Bolívia e GNL para caminhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    25,
+    38
+   ],
+   "titulo": "Campo de Mero supera 800 mil barris por dia",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    26,
+    12,
+    61
+   ],
+   "titulo": "ANP aprova cessão em Peregrino; estatal conclui compra de área em Argonauta",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    29
+   ],
+   "titulo": "Brasil bate recorde de exportação de petróleo em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    33,
+    63
+   ],
+   "titulo": "Combustíveis fecham dezembro em direções opostas; biorrefinaria de etanol duplica capacidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    74,
+    76,
+    77,
+    79,
+    80,
+    84,
+    89,
+    93,
+    91,
+    85
+   ],
+   "titulo": "Petróleo cai com estoques nos EUA e excesso de oferta previsto para 2027; bolsa em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    27,
+    32,
+    39,
+    65,
+    102
+   ],
+   "titulo": "Internacional e empresas: sísmica no Uruguai, contratos, nuclear na Turquia e Venezuela",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    97
+   ],
+   "titulo": "Impasse com a ANM ameaça operação de mineradora de ouro no Pará",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    75
+   ],
+   "titulo": "BNDES libera R$ 11,5 milhões para projetos de fiscalização da mineração",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    81,
+    94
+   ],
+   "titulo": "Minerais críticos: plano paulista e alerta sobre informalidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    70,
+    72,
+    82,
+    73,
+    71,
+    83
+   ],
+   "titulo": "Mineração: decisão de investimento em ouro no TO fica para 2027 e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    99,
+    103,
+    105
+   ],
+   "titulo": "Internacional: M&A na mineração, México e queda do cobre no Chile",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4
+   ],
+   "titulo": "Cade reabre instrução de processo sobre suposto cartel em licitações de vigilância no DF",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {
+  "25": {
+   "titulo": "Produção do campo de Mero passa de 800 mil b/d, com pico previsto para 2027",
+   "resumo": ""
+  },
+  "26": {
+   "titulo": "ANP aprova compra pela Prio dos 20% restantes da Equinor em Peregrino",
+   "resumo": ""
+  },
+  "29": {
+   "titulo": "Brasil bate novo recorde de exportação de petróleo em 2026",
+   "resumo": ""
+  },
+  "44": {
+   "titulo": "Projetos verdes trazem US$ 36 bilhões em investimentos às ZPEs",
+   "resumo": ""
+  },
+  "48": {
+   "titulo": "Erros de medição podem custar US$ 35,6 mil por mês a consumidores do mercado livre",
+   "resumo": ""
+  }
+ }
+}
