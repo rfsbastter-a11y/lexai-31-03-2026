@@ -1,0 +1,14 @@
+MME define governança do novo modelo de formação de preços de energia
+
+Duas portarias do Ministério de Minas e Energia, publicadas em edição extra do DOU em 29/12, estabelecem as regras de governança dos modelos computacionais usados no planejamento da expansão, na operação do sistema e na formação de preços, regulamentando a Resolução CNPE nº 1/2024.
+
+▪️ CCEE, EPE e ONS têm até 28/04/2027 para apresentar ao MME um acordo operacional de desenvolvimento conjunto dos modelos, incluindo o substituto do Newave e do Decomp.
+▪️ O custeio fica prioritariamente com CCEE e ONS; a EPE pode arcar com parte, conforme disponibilidade. As instituições podem compartilhar equipes e infraestrutura.
+▪️ O MME pode rever prioridades e arbitrar divergências.
+▪️ A Aneel segue responsável por regulamentar e supervisionar mudanças nos modelos de operação e preços, e o CMSE aprova alterações no nível de aversão ao risco.
+▪️ O novo modelo deve passar a calcular o PLD a partir de janeiro de 2028, se os testes forem satisfatórios e as aprovações regulatórias forem concluídas.
+
+Fonte: MME; Resolução CNPE nº 1/2024; via MegaWhat e Brasil Energia.
+Vídeos: Mixkit (licença gratuita).
+
+#MarquesESerra #SetorElétrico #MME #PLD #Regulação
