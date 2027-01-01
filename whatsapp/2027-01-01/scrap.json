@@ -1,0 +1,1075 @@
+{
+ "data": "2027-01-01",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 58,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 33,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 10,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 7,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 66,
+   "no_periodo": 9,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CADE",
+   "idioma": "pt",
+   "titulo": "Cade terá ponto facultativo em 5 de janeiro",
+   "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-tera-ponto-facultativo-em-5-de-janeiro",
+   "resumo_original": "",
+   "data": "2026-12-31T12:00:00-03:00",
+   "texto": "A medida está estabelecida na Portaria MGI nº 10.334/2026, publicada em 29/12 pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI). A norma determina ponto facultativo nas unidades administrativas dos órgãos e entidades da administração pública federal localizadas no Distrito Federal.\nA portaria também prevê ponto facultativo no dia 4 de janeiro, restrito às unidades administrativas situadas na Esplanada dos Ministérios, em preparação para a posse presidencial.\nDe acordo com o artigo 42 do Regimento Interno do Cade, as atividades da autarquia são suspensas nos feriados oficiais e nos dias de ponto facultativo estabelecidos pelo Poder Executivo Federal. Quando o início ou o vencimento de um prazo coincidir com essas datas, a contagem será prorrogada para o primeiro dia útil seguinte, conforme o art. 66, § 1º, da Lei nº 9.784/1999, e o art. 224, § 1º, do Código de Processo Civil (CPC).\nAlém disso, os dias de ponto facultativo não serão computados na contagem dos prazos fixados em dias úteis, uma vez que não haverá expediente no órgão."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Motiva incorpora Eixão e Morro dos Cavalos a contrato da BR-101/SC",
+   "link": "https://agenciainfra.com/blog/motiva-incorpora-eixao-e-morro-dos-cavalos-a-contrato-da-br-101-sc/?utm_source=rss&utm_medium=rss&utm_campaign=motiva-incorpora-eixao-e-morro-dos-cavalos-a-contrato-da-br-101-sc",
+   "resumo_original": "da Agência iNFRA A Motiva Costeira, concessionária que administra a BR-101 Sul de Santa Catarina, vai incorporar 66,89 km da BR-101/SC – trechos referentes ao Eixão e ao Morro dos Cavalos – ao seu contrato de concessão, aumentando a extensão da concessão para 287,31 km. A informação foi divulgada em fato relevante na quarta-feira (30) pela […] O post Motiva incorpora Eixão e Morro dos Cavalos a contrato da BR-101/SC apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-31T15:48:32-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina por um mês com benefício menor",
+   "link": "https://agenciainfra.com/blog/governo-prorroga-desoneracao-da-gasolina-por-um-mes-com-beneficio-menor/?utm_source=rss&utm_medium=rss&utm_campaign=governo-prorroga-desoneracao-da-gasolina-por-um-mes-com-beneficio-menor",
+   "resumo_original": "da Agência iNFRA O governo federal prorrogou até o dia 31 de janeiro de 2027 a desoneração dos tributos sobre a gasolina, com exceção da gasolina de aviação. O decreto foi publicado nesta quinta-feira (31), no DOU (Diário Oficial da União). A norma ajusta as alíquotas de cobrança do PIS/Pasep e da Cofins e mantém […] O post Governo prorroga desoneração da gasolina por um mês com benefício menor apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-31T10:50:57-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "ANP publica metas preliminares do RenovaBio 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2x0SVZJdlM2WnRsTWd1TUZKaW1hb1U5M3RFQ0RFR1NhQU9xZndIQVJIX3RNUTZaYjFFNTlaX2VlcVJwbHJLYmY2bExnTXprRDRUdU5jRU5hVW5Fd09UeFFNY3Bwdkt2a1BjWl9MbWx6NjZOWkZkOXl6a1Y3TmkxQWhET29mZmZSek9UOEUzVl9PQThsd3N2UWg2eHhPTFhZWVl0Uk9n?oc=5",
+   "resumo_original": "ANP publica metas preliminares do RenovaBio 2027 Editora Brasil Energia",
+   "data": "2026-12-31T11:02:04-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Light: MPRJ pede bloqueio de R$ 10 bi por apagões",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDhBVkFYQmJSUU1SYUtYOVZ0cXN1MVFwV05wZndGbDV3VkV3TlFIcXpJaWc2NGZ2Ykl1S09ONE44aldGcmFwcWlhVUQtaVN1aGxDN1hIX1d2NnN1ajBOVl93VWJrNzB1ci10Um9nSExsemo1QTFDRXBoWGswTjYxa0VwOU9fQjJEWGx0clhKZ2xFU2tSeXdhYm5zeGljUQ?oc=5",
+   "resumo_original": "Light: MPRJ pede bloqueio de R$ 10 bi por apagões Editora Brasil Energia",
+   "data": "2026-12-31T11:32:03-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Enel Ceará tem concessão renovada",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0MtMFBDWkVsUy1Galo5VW5CU2RNNDRMVkpsblhCV0dwVU81QV9VRGF0MWxRLVQxU1I5bHJJUjhNQ0RZUllHVHAzcFZxQ2dwdHpIMzg4RS11R0hGdUU2SzA3czUyNGVJalQ2eUhnWloyQ192TlI4VHBkVEV0RExfSUxadjVoVjMxQ3BZ?oc=5",
+   "resumo_original": "Enel Ceará tem concessão renovada Editora Brasil Energia",
+   "data": "2026-12-31T11:22:04-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Carports solares podem aumentar rentabilidade da recarga de veículos elétricos por meio de comunidades de energia",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
+   "resumo_original": "Pesquisadores na Itália avaliaram o desempenho econômico e ambiental de estações de recarga de veículos elétricos abastecidas por energia solar e integradas a uma comunidade de energia renovável. Simulações envolvendo 11 estacionamentos em Milão indicam que a combinação de coberturas fotovoltaicas com o compartilhamento de energia pode aumentar as receitas dos projetos, embora persistam desafios relacionados aos custos iniciais de investimento e questionamentos sobre o cálculo da redução de emissões.",
+   "data": "2026-12-31T10:08:00-03:00",
+   "texto": "Pesquisadores da Universidade Politécnica de Milão, da Universidade de Trieste e de outras instituições investigaram se as comunidades de energia renovável (RECs, na sigla em inglês) podem melhorar a viabilidade econômica de carports fotovoltaicos destinados ao abastecimento de infraestruturas de recarga de veículos elétricos.\nO estudo, “ Techno-economic and environmental assessment of a Renewable Energy Community based on PV canopies for electric vehicle charging hubs ” (Avaliação técnico-econômica e ambiental de uma comunidade de energia renovável baseada em coberturas fotovoltaicas para estações de recarga de veículos elétricos), compara três cenários: recarga convencional abastecida pela rede elétrica, recarga associada a coberturas fotovoltaicas e estações de recarga abastecidas por energia solar integrantes de uma comunidade de energia renovável. A análise baseia-se em simulações de 11 estacionamentos existentes em Milão, no norte da Itália, e não em medições operacionais de estações de recarga solar já instaladas.\nOs pesquisadores consideraram sete estacionamentos localizados em bairros, adequados à instalação de coberturas fotovoltaicas, e quatro estacionamentos na região central da cidade, sem espaço suficiente para geração solar. Todos os 11 locais foram modelados como pontos de recarga de veículos elétricos.\nA configuração utiliza o marco regulatório italiano das comunidades de energia renovável, que permite o compartilhamento virtual da eletricidade injetada na rede pública por um participante e consumida simultaneamente por outros participantes conectados na área atendida pela mesma subestação primária. Não há uma rede elétrica privada dedicada interligando os estacionamentos. Os perfis de recarga foram reconstruídos com base em dados sobre veículos totalmente elétricos e híbridos plug-in em circulação na Itália, além dos padrões de chegada e saída dos veículos e dos estados de carga iniciais das baterias.\nOs pesquisadores simularam a demanda por recarga em intervalos de 15 minutos, considerando potências de recarga em corrente alternada de 3,7 kW, 7,4 kW, 11 kW e 22 kW. A capacidade fotovoltaica variou entre configurações dimensionadas prioritariamente para o autoconsumo e instalações que ocupavam a máxima área disponível para coberturas. A recarga rápida em corrente contínua e o armazenamento estacionário em baterias não foram considerados.\nAo longo de um período de avaliação de 20 anos, o valor presente líquido (VPL) estimado variou entre € 4,54 milhões (US$ 4,86 milhões) e € 5 milhões para infraestruturas de recarga sem geração fotovoltaica. A instalação de carports solares elevou o VPL para valores entre € 7,2 milhões e € 14,5 milhões. A integração das instalações a uma comunidade de energia renovável ampliou ainda mais essa faixa, para € 7,47 milhões a € 15,6 milhões.\nNo entanto, os prazos estimados de retorno do investimento foram de três a quatro anos sem geração fotovoltaica, de quatro a sete anos com carports solares e de quatro a seis anos quando os carports integravam uma comunidade de energia renovável. Os resultados, portanto, não indicam que a adição de geração fotovoltaica necessariamente reduza o prazo de retorno do investimento, uma vez que as estruturas de cobertura elevam os custos iniciais.\nOs pesquisadores identificaram a potência de recarga de 7,4 kW como um equilíbrio favorável entre capacidade de recarga, receitas, autoconsumo e custos de investimento. Também constataram que maximizar a capacidade fotovoltaica não necessariamente maximiza a rentabilidade. Instalações maiores geram mais eletricidade para injeção na rede, mas não necessariamente mais energia que possa ser compartilhada dentro da comunidade nos períodos de demanda.\nAs simulações consideraram uma tarifa de recarga de veículos elétricos de € 0,65/kWh, preços de compra de eletricidade da rede de € 0,305/kWh nos horários de ponta e de € 0,285/kWh nos demais períodos, além de uma remuneração de € 0,0406/kWh pela energia injetada na rede. O custo das estruturas de cobertura foi estimado em aproximadamente € 3.783 por vaga coberta, excluindo os equipamentos fotovoltaicos, cujo custo foi estimado em € 1.000/kW.\nEssas premissas são determinantes para os resultados econômicos e podem diferir substancialmente das condições observadas em outros mercados.\nO estudo estimou emissões anuais associadas ao consumo de eletricidade da rede entre 845 e 954 toneladas de CO₂ equivalente sem geração fotovoltaica, ante 485 a 762 toneladas com carports solares. A configuração com uma comunidade de energia renovável proporcionou uma redução adicional nos valores reportados, para 317 a 718 toneladas anuais. No entanto, a redução adicional de emissões atribuída à participação na comunidade requer esclarecimentos.\nNo mecanismo italiano de compartilhamento virtual de energia, a criação de uma comunidade de energia renovável não altera, por si só, os fluxos físicos de eletricidade na rede. A redução reportada parece depender, em parte, da atribuição da intensidade de carbono da geração fotovoltaica à energia virtualmente compartilhada, em vez da intensidade de carbono da matriz elétrica. Essa metodologia de contabilização não demonstra necessariamente uma redução adicional equivalente nas emissões efetivas do sistema elétrico.\nTambém permanecem dúvidas sobre os dados da frota de veículos utilizados para estimar a participação dos veículos eletrificados na região da Lombardia e sobre determinadas premissas que relacionam as áreas dos estacionamentos ao número de vagas cobertas.\nA pv magazine entrou em contato com os pesquisadores para solicitar esclarecimentos, mas não havia recebido resposta até o momento da publicação original.\nOs resultados diferem dos de outro estudo que analisou um estacionamento integrado ao transporte público na região metropolitana de Lisboa, em Portugal, e estimou um prazo de retorno do investimento de aproximadamente 14 anos em condições de mercado e de sete anos com apoio financeiro público.\nNo entanto, as diferenças nas configurações dos projetos, nos preços da eletricidade, nos custos de investimento e nas metodologias impedem que os resultados do estudo português validem ou contradigam diretamente as simulações realizadas em Milão.\nUma instalação de carports fotovoltaicos de 789 kW existente no complexo Forum di Assago, próximo a Milão, também demonstra a viabilidade técnica da implantação de geração solar sobre áreas de estacionamento, mas não confirma, de forma independente, os resultados econômicos das simulações.\nOs resultados indicam que as comunidades de energia renovável podem melhorar a viabilidade econômica das infraestruturas descentralizadas de recarga de veículos elétricos abastecidas por energia solar, ao contabilizar a eletricidade gerada em um estacionamento e consumida em outro.\nNo entanto, os incentivos ao compartilhamento de energia e os requisitos de elegibilidade na Itália são específicos do marco regulatório nacional. Países com diferentes modalidades de autoconsumo coletivo, tarifas de uso da rede ou mecanismos de remuneração podem apresentar resultados substancialmente distintos.\nPara os desenvolvedores, os principais aspectos a serem considerados continuam sendo os horários da demanda por recarga, os perfis de geração fotovoltaica, os custos de infraestrutura e o volume de eletricidade elegível para compartilhamento.\nO estudo de Milão oferece um possível modelo de planejamento para a combinação de carports solares com redes de recarga de veículos elétricos, mas são necessárias validações adicionais com dados operacionais para determinar os benefícios financeiros e as reduções adicionais de emissões que podem ser efetivamente alcançados.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "UFPI identifica 45,2 mil km² aptos para usinas solares no Piauí",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/ufpi-identifica-452-mil-km%c2%b2-aptos-para-usinas-solares-no-piaui/",
+   "resumo_original": "Levantamento desenvolvido por pesquisadores da Universidade Federal do Piauí mapeia áreas equivalentes a 17,94% do território estadual com potencial para implantação de empreendimentos fotovoltaicos.",
+   "data": "2026-12-31T09:23:00-03:00",
+   "texto": "Um estudo desenvolvido por pesquisadores da Universidade Federal do Piauí (UFPI) identificou 45.208,51 km² de áreas com potencial para implantação de usinas solares no estado. O território mapeado corresponde a 17,94% da área total do Piauí e considera critérios técnicos, ambientais e legais para avaliar a aptidão territorial à geração fotovoltaica.\nO levantamento foi desenvolvido no curso de Engenharia Cartográfica e de Agrimensura e resultou na criação de um geoportal que permite visualizar e consultar as áreas identificadas . A ferramenta reúne informações geoespaciais e pode auxiliar no planejamento de novos empreendimentos de geração solar no estado.\nO estudo considerou cinco grupos de variáveis para determinar a aptidão das áreas: índices de radiação solar, características do relevo, uso e ocupação do solo, proximidade de linhas de transmissão e restrições ambientais e legais.\nEntre os municípios com maior extensão de áreas consideradas favoráveis estão Dom Inocêncio, Paulistana e São João do Piauí, todos localizados nas regiões sul e sudeste do estado.\nO levantamento integra o primeiro banco de dados disponibilizado pelo UFPI AcervoMAP, plataforma interativa desenvolvida com tecnologia de código aberto ( open source ). O sistema permite navegar por diferentes camadas cartográficas, consultar informações georreferenciadas, realizar recortes espaciais e baixar arquivos gratuitamente.\nA iniciativa também busca ampliar o acesso à produção científica da universidade e disponibilizar informações que possam subsidiar o planejamento territorial, políticas públicas e decisões de investimento.\nSegundo a professora Elayne da Silva Figueredo, orientadora dos trabalhos, o cruzamento de diferentes informações territoriais permite identificar áreas com condições mais favoráveis à implantação de empreendimentos, considerando aspectos técnicos, ambientais e legais.\nO geoportal é resultado da integração de dois Trabalhos de Conclusão de Curso (TCCs) desenvolvidos em 2026 no bacharelado em Engenharia Cartográfica e de Agrimensura da UFPI.\nA estrutura tecnológica da plataforma foi desenvolvida pelos formandos Kenedy Anderson Gomes da Silva e Samantha Larusy Nunes Siqueira. Já o mapeamento do potencial energético solar do Piauí foi elaborado por Maria Rita Silva de Jesus e Sarah de Oliveira Amaral.\nA universidade destaca que a disponibilização dos dados em formato aberto permite sua reutilização em novas pesquisas e aplicações, contribuindo para aproximar o conhecimento acadêmico das demandas da sociedade.\nO levantamento oferece uma referência geográfica para o planejamento de empreendimentos fotovoltaicos no Piauí. A identificação de áreas aptas, entretanto, não representa autorização para implantação de usinas, que ainda depende de avaliações específicas, estudos de conexão à rede e dos processos de licenciamento aplicáveis.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Retrospectiva 2026: Demanda por sistemas off-grid impulsiona mercado solar na África Subsaariana",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
+   "resumo_original": "O mercado solar da África Subsaariana acelerou em 2026, impulsionado pela rápida expansão das usinas de grande porte na Zâmbia, pelo mercado privado de energia elétrica na África do Sul e pelo crescimento das instalações off-grid na Nigéria, em Angola e em outros mercados emergentes. O armazenamento de energia em baterias, as minirredes e a demanda industrial por eletricidade tornaram-se importantes vetores de crescimento, enquanto novos estudos evidenciaram a dimensão da geração solar distribuída ainda não contabilizada nas estatísticas oficiais.",
+   "data": "2026-12-31T07:08:00-03:00",
+   "texto": "O mercado solar africano entrou em uma nova fase de expansão em 2026, com rápido crescimento dos sistemas fotovoltaicos distribuídos, aumento dos investimentos em projetos de grande porte e aceleração da implantação de sistemas de armazenamento de energia em baterias. Excluindo o Oriente Médio e o Norte da África (MENA, na sigla em inglês), os avanços mais expressivos concentraram-se na África Subsaariana, onde a baixa confiabilidade das redes elétricas, o elevado custo da geração a diesel e a crescente demanda industrial continuaram a impulsionar a adoção da energia solar. A África do Sul permaneceu como o maior mercado consolidado da região, enquanto a Zâmbia emergiu como um dos mercados de usinas de grande porte que mais crescem. Nigéria, Quênia, Angola e diversos países menores demonstraram a crescente importância da energia solar para o acesso à eletricidade, o fornecimento de energia a estabelecimentos comerciais e o desenvolvimento industrial.\nA dimensão da expansão solar na África tornou-se um dos principais acontecimentos do ano. Em dezembro, a Ember estimou que o continente instalaria aproximadamente 17 GW de capacidade fotovoltaica em 2026, um aumento de 45% em relação ao ano anterior, com previsão de que 36 dos 54 países africanos registrassem recordes anuais de instalações. Esses números abrangem todo o continente africano, incluindo os mercados do Norte da África, e não podem ser considerados representativos exclusivamente da África Subsaariana. Ainda assim, evidenciaram uma importante tendência estrutural: as estatísticas oficiais de capacidade instalada frequentemente não contabilizam o número crescente de sistemas em telhados, instalações comerciais e sistemas off-grid financiados com recursos privados. Estudos anteriores da Associação Africana da Indústria Solar (AFSIA, na sigla em inglês) também indicaram que a capacidade efetivamente instalada era consideravelmente superior à registrada nas bases de dados de projetos.\nA África do Sul continuou a transição de um mercado de instalações em telhados, impulsionado pela escassez de eletricidade, para um mercado mais maduro, baseado na contratação privada e na comercialização de energia elétrica. O país iniciou 2026 com mais de 10 GW de capacidade solar acumulada, após adicionar aproximadamente 1,6 GW em 2025. Em fevereiro, o grupo SOLA concluiu a estruturação financeira do projeto Naos-1, de 300 MW, que inclui 660 MWh de armazenamento em baterias e fornecerá energia a consumidores industriais por meio de contratos que utilizam a rede elétrica para transportar a energia entre geradores e consumidores ( wheeling ). O empreendimento ilustrou a crescente importância dos contratos privados de compra e venda de energia (PPAs), paralelamente aos leilões governamentais de energia renovável. No entanto, as restrições de transmissão e os atrasos na conexão de novos projetos permaneceram como importantes obstáculos à continuidade do crescimento.\nA Zâmbia emergiu como um mercado particularmente dinâmico. Em maio, a Copperbelt Energy Corporation colocou em operação o projeto Itimpi II, de 136 MW, então a maior usina solar em operação no país. No mês seguinte, o governo discutiu com investidores sul-coreanos uma proposta de empreendimento de 500 MW. Em julho, foram colocados em operação outros 100 MW no complexo solar de Chisamba e assinados contratos para 312 MW de projetos solares descentralizados. Em dezembro, a Rystad Energy estimou que a Zâmbia havia adicionado 616 MW de capacidade solar em 2026, elevando a capacidade operacional para mais de 1 GW. A carteira de projetos do país ultrapassou 20 GW, considerando empreendimentos em construção e desenvolvimento, impulsionada pela demanda de minas de cobre, comercializadoras de energia elétrica e mercados regionais de exportação.\nA geração distribuída permaneceu central para a expansão da energia solar nas regiões ocidental, central e oriental da África. A Nigéria garantiu financiamento para centenas de minirredes solares híbridas, enquanto Angola colocou em operação um parque fotovoltaico off-grid de 31,85 MW, com 75,26 MWh de armazenamento em baterias, para abastecer comunidades no leste do país. O Quênia atraiu investimentos significativos em equipamentos fotovoltaicos e em atividades comerciais relacionadas à fabricação desses produtos, enquanto países como Libéria e Gâmbia avançaram com novos programas de contratação de projetos solares associados a sistemas de armazenamento. Esses avanços ilustraram uma característica particular da transição energética na África Subsaariana: grande parte do mercado está sendo estruturada em torno da necessidade de fornecer eletricidade confiável a residências, empresas, instalações públicas e minas, e não apenas da competição no mercado atacadista de energia.\nO armazenamento em baterias tornou-se um componente cada vez mais importante dessa transição. A Rystad Energy projetou que a África como um todo adicionaria aproximadamente 1,56 GW de capacidade de armazenamento em baterias em 2026, superando significativamente o recorde anual anterior. A República Democrática do Congo foi um dos principais motores desse crescimento, com empresas de mineração implantando mais de 600 MW de armazenamento para enfrentar a escassez de eletricidade. A África do Sul continuou a desenvolver projetos de baterias contratados tanto pelo setor privado quanto pelo governo, enquanto a Zâmbia passou a associar cada vez mais os novos projetos solares a sistemas de armazenamento. Embora os números continentais incluam os mercados do Norte da África, o destaque da mineração e da demanda descentralizada por eletricidade demonstrou que a África Subsaariana estava se consolidando como um importante mercado de armazenamento por si só.\nA África Subsaariana encerrou, portanto, 2026 com maior ritmo de expansão da energia solar e um mercado mais diversificado do que nos anos anteriores. O crescimento deixou de se restringir à África do Sul ou a um pequeno número de parques solares apoiados por governos. Empreendimentos de grande porte na Zâmbia, a contratação privada de eletricidade na África do Sul, as minirredes na Nigéria e os projetos solares off-grid associados a baterias em todo o continente passaram a oferecer múltiplas vias de crescimento. O desafio para 2027 será converter os projetos anunciados em capacidade operacional, ampliar o acesso a financiamentos a custos acessíveis e fortalecer as redes elétricas, assegurando também que o mercado de geração solar distribuída seja devidamente representado nas estatísticas oficiais.\nConfira, a seguir, uma retrospectiva mensal dos principais acontecimentos na África Subsaariana cobertos pela pv magazine Global ao longo de 2026. O levantamento exclui os mercados do Norte da África e os demais mercados da região MENA.\nJaneiro – Masdar assina PPA para projeto solar de 150 MW em Angola. A Masdar, sediada em Abu Dhabi, assinou seu primeiro contrato de compra e venda de energia em Angola, referente ao projeto Quipungo, de 150 MW. A usina representa a primeira fase de um empreendimento solar de 500 MW previsto para três localidades no sul de Angola, contribuindo para o fortalecimento do fornecimento de eletricidade e a expansão da geração renovável.\nJaneiro – Capacidade fotovoltaica instalada na África é estimada em mais de 63 GW. A AFSIA identificou 23,4 GW de projetos fotovoltaicos em operação na África, mas estimou que a capacidade efetivamente instalada poderia ultrapassar 63 GW ao considerar as exportações chinesas de equipamentos. Os números, que incluem os mercados do Norte da África, revelaram uma importante deficiência nas estatísticas do mercado solar: milhares de instalações de geração distribuída não são contabilizadas de forma sistemática.\nJaneiro – Nigéria contrata seu primeiro projeto solar flutuante. A Agência de Eletrificação Rural da Nigéria adjudicou um contrato para uma instalação fotovoltaica flutuante de 7 MW em uma lagoa próxima à Universidade de Lagos. O projeto fornecerá eletricidade à universidade e representa um passo inicial para o aproveitamento do potencial de geração solar flutuante do país.\nFevereiro – África instala 4,5 GW de energia solar em 2025, segundo o Global Solar Council. O Global Solar Council informou que a África instalou aproximadamente 4,5 GW de capacidade solar em 2025, o melhor resultado anual já registrado, segundo a metodologia da organização. A entidade projetou uma expansão de mais de 31,5 GW até 2029, com crescimento dos sistemas distribuídos e dos empreendimentos de grande porte em um número cada vez maior de países. Os dados abrangem a África como um todo.\nFevereiro – África do Sul adiciona 1,6 GW de energia solar em 2025. A capacidade fotovoltaica acumulada da África do Sul ultrapassou 10 GW após a instalação de aproximadamente 1,6 GW em 2025. Embora as adições anuais tenham permanecido abaixo dos níveis excepcionais registrados durante a crise de abastecimento de eletricidade em 2023, a geração solar comercial e industrial continuou a atrair investimentos.\nFevereiro – Projeto privado de geração solar com 660 MWh de armazenamento garante financiamento na África do Sul. O grupo SOLA concluiu a estruturação financeira do projeto Naos-1, que combina 300 MW de geração fotovoltaica e 660 MWh de armazenamento em baterias. O empreendimento fornecerá energia à Sasol e à Air Liquide por meio de PPAs de 25 anos, utilizando a rede de transmissão sul-africana para atender aos consumidores industriais privados.\nMarço – Mapeando a expansão da energia solar na África. A AFSIA explicou como a ampliação de sua base de dados de projetos está ajudando a revelar a verdadeira dimensão da implantação de sistemas fotovoltaicos no continente africano. A associação destacou que os sistemas em telhados, comerciais e off-grid continuam significativamente subestimados nas estatísticas, tornando os dados de importação de equipamentos um importante indicador complementar do crescimento do mercado.\nMaio – IFC e Norfund financiam 315 minirredes solares híbridas na Nigéria. A Corporação Financeira Internacional (IFC, na sigla em inglês) e o Norfund anunciaram financiamento de até US$ 83,2 milhões para cinco empresas de energia renovável responsáveis pelo desenvolvimento de 315 minirredes solares híbridas. Os projetos deverão viabilizar aproximadamente 494 mil novas conexões elétricas, demonstrando a crescente importância da geração solar distribuída na estratégia de eletrificação da Nigéria.\nMaio – Angola inaugura o maior parque solar off-grid com armazenamento da África. A empresa portuguesa MCA inaugurou o parque fotovoltaico de Luau, de 31,85 MW, equipado com 75,26 MWh de armazenamento em baterias. O empreendimento foi projetado para fornecer eletricidade a mais de 90 mil pessoas no leste de Angola e integra um programa mais amplo de eletrificação rural que contempla redes autônomas alimentadas por energia solar.\nMaio – Maior usina solar da Zâmbia entra em operação. A Copperbelt Energy Corporation colocou em operação a usina fotovoltaica Itimpi II, de 136 MW, em Kitwe, financiada por meio do programa de emissão de títulos verdes da companhia. O projeto tornou-se, na ocasião, a maior usina solar em operação na Zâmbia e demonstrou o potencial do mercado de capitais local para apoiar investimentos em energia renovável.\nMaio – Armazenamento em baterias torna-se fundamental para a financiabilidade de projetos solares na África. Especialistas reunidos em uma conferência da AFSIA afirmaram que o armazenamento em baterias está se tornando cada vez mais importante para o financiamento de projetos solares. A capacidade de fornecer eletricidade fora das horas de incidência solar, reduzir a dependência do diesel e oferecer maior previsibilidade no abastecimento fortalece a atratividade econômica dos sistemas híbridos.\nMaio – Sul-africana Eskom inicia construção de usina solar de 75 MW. A estatal Eskom iniciou a construção de uma usina fotovoltaica de 75 MW próxima à sua termelétrica a carvão de Lethabo, na província de Estado Livre. O projeto representa um passo inicial na integração da geração renovável ao portfólio de usinas existentes da Eskom.\nJunho – Mercado solar africano se diversifica com aceleração da demanda comercial e industrial. A AFSIA destacou o número crescente de países africanos que desenvolvem projetos fotovoltaicos de porte significativo. Tanzânia e Zâmbia estavam entre os mercados que apresentavam avanços, enquanto a demanda comercial e industrial continuava a sustentar as instalações distribuídas. A associação identificou a diversificação para além de um pequeno grupo de mercados consolidados como um importante sinal de amadurecimento do setor.\nJunho – Desenvolvedores sul-coreanos propõem projeto solar de 500 MW na Zâmbia. Investidores da Coreia do Sul apresentaram planos para um empreendimento fotovoltaico de 500 MW, a ser construído em dez fases. O projeto deverá fornecer energia à companhia elétrica nacional da Zâmbia, ZESCO, embora os acordos de financiamento e construção ainda não tenham sido concluídos.\nJulho – Zâmbia assina contratos para 312 MW de geração solar descentralizada. A Zâmbia selecionou cinco empresas para instalar usinas fotovoltaicas de 2 MW em cada um dos seus 156 distritos eleitorais. O programa de 312 MW também prevê 4 MWh de armazenamento em baterias em cada localidade, combinando geração descentralizada de eletricidade com maior confiabilidade no fornecimento.\nJulho – Zâmbia dobra capacidade do projeto solar de Chisamba. A ZESCO colocou em operação uma segunda fase de 100 MW do complexo solar de Chisamba, elevando sua capacidade total para 200 MW. A expansão foi concluída em sete meses, evidenciando a velocidade com que o país vem desenvolvendo novas infraestruturas fotovoltaicas.\nSetembro – Baterias são fundamentais para a eletrificação por minirredes na África Ocidental. Uma pesquisa da Agência Internacional de Energia Renovável (Irena, na sigla em inglês) identificou mais de 397 mil localidades em Burkina Faso, Mali, Nigéria e Senegal que poderiam ser atendidas por minirredes equipadas com baterias. O estudo reforçou a importância da geração solar distribuída e do armazenamento para ampliar o acesso à eletricidade em comunidades com atendimento insuficiente.\nSetembro – Nigéria lança concorrência para projeto solar de 100 MW. A Nigéria lançou uma concorrência para uma usina fotovoltaica de 100 MW no estado de Níger, incluindo a infraestrutura de conexão à rede elétrica. O empreendimento conta com uma proposta de financiamento do Banco Islâmico de Desenvolvimento e representa um esforço para expandir a geração solar de grande porte, paralelamente ao crescimento do segmento off-grid no país.\nSetembro – Capacidade de fabricação de módulos solares na África deve atingir 3,5 GW. Uma pesquisa da Ember e do Africa Tech Futures Lab projetou um aumento significativo da capacidade africana de fabricação de módulos fotovoltaicos em 2026. Grande parte da expansão concentrou-se no Norte da África, mas a nova capacidade na Tanzânia e as atividades já estabelecidas na África do Sul, na Nigéria e no Quênia evidenciaram oportunidades emergentes de fabricação na África Subsaariana.\nSetembro – Primeira usina solar da Namíbia voltada ao mercado de curto prazo entra em operação. A Solarcentury Africa colocou em operação o projeto fotovoltaico Gerus, de 19,3 MW, que comercializará eletricidade por meio do mercado regional Southern African Power Pool (SAPP). A usina tornou-se um dos primeiros projetos solares da região desenvolvidos especificamente para a comercialização de energia sem contratos de longo prazo ( merchant ), demonstrando como o comércio transfronteiriço de eletricidade pode criar novas oportunidades de receita para desenvolvedores independentes.\nSetembro – Zâmbia inaugura projeto solar Maamba, de 100 MW. A Maamba Solar Energy colocou em operação uma usina fotovoltaica de 100 MW no sul da Zâmbia, respaldada por um PPA de 20 anos com a ZESCO, ao preço de US$ 0,078/kWh. O projeto ampliou o crescente portfólio de usinas solares de grande porte em operação no país.\nSetembro – Mercado solar off-grid da África Subsaariana deve crescer 450% até 2035. A Wood Mackenzie projetou que a capacidade fotovoltaica off-grid na África Subsaariana poderá aumentar 450% até 2035. Nigéria, República Democrática do Congo e Quênia foram identificados como os principais mercados de crescimento, embora o financiamento permaneça como a maior barreira à implantação dos projetos.\nOutubro – Botsuana lança concorrência para projetos solares flutuantes. A Water Utilities Corporation, companhia de abastecimento de água de Botsuana, abriu uma concorrência para instalações fotovoltaicas flutuantes em reservatórios sob sua operação. A iniciativa evidenciou o crescente interesse por aplicações alternativas da energia solar, especialmente em países onde a gestão territorial e dos recursos hídricos é um aspecto importante do desenvolvimento.\nNovembro – Gana garante financiamento para projeto solar de 100 MW. Desenvolvedores garantiram um pacote de financiamento de US$ 88,6 milhões para a primeira fase, de 100 MW, de um empreendimento fotovoltaico de 200 MW previsto para Dawa. O projeto fornecerá energia a mais de 95 consumidores industriais por meio de contratos que utilizam a rede elétrica para transportar a energia entre geradores e consumidores, demonstrando a crescente importância da contratação privada de eletricidade na África Ocidental.\nNovembro – Gâmbia assina quatro PPAs solares que somam 232 MW. A estatal NAWEC assinou quatro contratos de compra e venda de energia que abrangem aproximadamente 232 MW de capacidade fotovoltaica e 265 MWh de armazenamento em baterias. Caso sejam concluídos, os projetos ampliarão significativamente o parque solar do país e melhorarão a confiabilidade do fornecimento de eletricidade.\nNovembro – Quênia registra US$ 576 milhões em importações de células solares chinesas. As exportações chinesas de células solares para o Quênia atingiram aproximadamente US$ 576 milhões nos primeiros dez meses de 2026, um forte aumento em relação aos anos anteriores. O crescimento coincidiu com a expansão das exportações quenianas de células fotovoltaicas montadas e não montadas, sugerindo uma participação crescente do país na fabricação de produtos fotovoltaicos e no comércio internacional de equipamentos.\nDezembro – Energia solar dispara na África. Uma análise publicada pela pv magazine examinou a estimativa da Ember de que a África instalaria aproximadamente 17 GW de capacidade solar em 2026, um aumento de 45% em relação ao ano anterior. O relatório destacou a crescente importância da geração distribuída e a significativa discrepância entre a capacidade efetivamente instalada e as estatísticas oficiais. A estimativa inclui os mercados do Norte da África e não deve ser interpretada como um dado exclusivo da África Subsaariana.\nDezembro – Libéria prepara concorrência para 200 MW de geração solar e 200 MWh de armazenamento. A Liberia Electricity Corporation anunciou planos para contratar duas usinas fotovoltaicas de 100 MW, cada uma associada a um sistema de armazenamento em baterias de 25 MW/100 MWh. Os projetos representarão uma importante expansão do segmento solar de grande porte da Libéria, após a entrada em operação da primeira usina solar conectada à rede do país, no início do ano.\nDezembro – Carteira de projetos solares da Zâmbia supera 20 GW. A Rystad Energy estimou que a Zâmbia havia adicionado 616 MW de capacidade solar em 2026, elevando a capacidade operacional para mais de 1 GW. Outros 1,5 GW estavam em construção e aproximadamente 18,7 GW em desenvolvimento. A consultoria projetou cerca de 6,8 GW de novas instalações entre 2027 e 2031, com o crescimento impulsionado pela demanda do setor de mineração e pelas exportações regionais de eletricidade.\nDezembro – África deve adicionar mais de 1,5 GW de armazenamento em baterias em 2026. A Rystad Energy projetou a instalação de aproximadamente 1,56 GW de sistemas de armazename"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Retrospectiva 2026: Queda de 60% no preço da prata não freia transição da indústria solar para o cobre",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
+   "resumo_original": "Os preços recordes da prata levaram os fabricantes de células solares a rever suas estratégias de metalização neste ano, e a posterior queda nas cotações não reverteu esses planos.",
+   "data": "2026-12-31T07:07:00-03:00",
+   "texto": "A prata atingiu uma cotação recorde em janeiro de 2026, antes de cair mais de 60%, para cerca de US$ 41 por onça troy no final de dezembro. A queda não reverteu os esforços da indústria fotovoltaica para eliminar a prata das células solares.\nA pasta de prata representava até 30% dos custos de produção de células em janeiro. Segundo Hanwei Wu, analista da OPIS, a prata havia superado o silício policristalino como o componente individual de maior custo dos módulos, respondendo por cerca de 16% a 17% do total. No início deste ano, Wu afirmou que Aiko, Jinko e Longi haviam lançado ou planejavam lançar células com menor teor de prata.\nA demanda do setor fotovoltaico por prata caiu 6% em 2025, para 186,6 milhões de onças troy, ou cerca de 5,8 mil toneladas. O Silver Institute prevê uma nova queda de 19% em 2026, para aproximadamente 151 milhões de onças troy, segundo o relatório World Silver Survey 2026 , elaborado pela Metals Focus.\nEm comunicados a investidores divulgados em janeiro, a Longi informou que iniciaria a produção em massa de células com metalização à base de metais não nobres no segundo trimestre. Em julho, a empresa anunciou o início da produção em uma linha de 21 GW de células com contatos traseiros, na qual a pasta de prata é substituída por uma liga à base de cobre.\nA Aiko informou que seus mais recentes módulos com todos os contatos na parte traseira (ABC), apresentados na SNEC 2026, em junho, utilizam eletrodeposição de cobre em substituição à prata. A JinkoSolar, que apresentou em outubro uma célula TOPCon com contatos traseiros e eficiência de 28% , apontou os materiais de contato à base de cobre entre as áreas prioritárias para novos desenvolvimentos.\nA maior parte da indústria tem avançado de forma gradual. Quando a cotação da prata superou pela primeira vez os US$ 50 por onça troy, no final de 2025, os fabricantes concentraram esforços em estender às células TOPCon o uso de cobre revestido de prata, já empregado em células de heterojunção, segundo Philip Newman, diretor-geral da Metals Focus. Pesquisadores do Instituto Fraunhofer ISE reduziram o consumo de prata na metalização de células TOPCon para 1,1 mg/Wp por meio de um processo de eletrodeposição, ante os 10 a 12 mg/Wp utilizados atualmente na produção industrial.\nA cotação da prata não conseguiu se sustentar próxima dos US$ 50 em novembro de 2026 e passou a ser negociada abaixo de US$ 42 no final de dezembro.\nA fornecedora de pastas metálicas DK Electronic Materials informou em janeiro que um cliente com capacidade produtiva na escala de gigawatts adotaria sua pasta com alto teor de cobre para produção comercial.\nO preço da prata também influencia a etapa de fim de vida útil dos produtos da indústria fotovoltaica. O metal é determinante para a viabilidade econômica da reciclagem de módulos à medida que cresce o volume de resíduos, e uma linha piloto já conseguiu recuperar prata de alta pureza de painéis solares.\nEste conteúdo está protegido por direitos de autor e não pode ser reutilizado. Se pretende colaborar connosco e reutilizar parte do nosso conteúdo, contacte-nos através do seguinte endereço: [email protected] ."
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Petrobras conclui aquisição de parte do campo de Argonauta, na Bacia de Campos",
+   "link": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/petrobras-conclui-aquisicao-de-parte-do-campo-de-argonauta-na-bacia-de-campos/",
+   "resumo_original": "Transação encerra o processo de negociação para equalização das jazidas com a Shell, ONGC e Brava O post Petrobras conclui aquisição de parte do campo de Argonauta, na Bacia de Campos apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T11:43:25-03:00",
+   "texto": "A Petrobras concluiu a aquisição da parte do campo de Argonauta (Concessão BC-10) que tem uma jazida compartilhada com o campo de Jubarte , na Bacia de Campos.\nA transação encerra o processo de negociação para equalização das jazidas das áreas: a Petrobras opera Jubarte, no Parque das Baleias, mas Argonauta pertence ao consórcio Shell, ONGC e Brava. As concessões, vizinhas, têm parte das jazidas compartilhada.\nO ativo envolvido é uma porção da área do campo de Argonauta, que detém 0,86% da jazida compartilhada do pré-sal de Jubarte no Acordo de Individualização da Produção (AIP) vigente desde 1º de agosto de 2025. Essa porção será anexada ao campo de Jubarte.\nA Petrobras pagou nesta quarta-feira (30/12) a primeira parcela, no valor de R$ 100 milhões, à  Shell, ONGC e Brava pela transação.\nEstatal já recebeu, ao todo, R$ 42,6 bilhões ao longo de 2026 pelas subvenções ao diesel, gasolina e GLP\nANP autoriza Petrobras a vender bunker com até 30% de biodiesel\nCompanhia pretende iniciar a comercialização do produto em janeiro de 2027, nos terminais de Rio Grande e Santos\nOs valores dos próximos vencimentos estão sujeitos a correções, definidos em contrato.\nCom a conclusão da operação, a Petrobras passa a deter 98,11% de participação na Jazida Compartilhada de Jubarte, enquanto a União, representada pela Pré-Sal Petróleo S.A. ( PPSA ), mantém sua participação de 1,89% referente à extensão da jazida para áreas não contratadas.\nSegundo a Petrobras, a aquisição “apresenta condições econômico-financeiras atrativas, simplifica a gestão do ativo”, além de fortalecer a atuação da companhia na Bacia de Campos.\nA Jazida Compartilhada de Jubarte é operada pela Petrobras de forma integrada à infraestrutura de produção da área conhecida como Parque das Baleias: um conjunto de campos localizados na porção norte da Bacia de Campos, em lâmina d’água entre aproximadamente 1220 e 1400 metros, cujo principal campo é Jubarte.\nOs ativos são operados pela Petrobras, por meio das plataformas P-57, P-58, FPSO Cidade de Anchieta e FPSO Maria Quitéria, com produção atual de cerca de 200 mil barris/dia de óleo."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "RenovaBio: ANP divulga metas individuais preliminares para 2027",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/renovabio-anp-divulga-metas-individuais-preliminares-para-2027/",
+   "resumo_original": "Valores foram calculados a partir da meta compulsória nacional, fixada em 56 milhões de CBIOs. Metas individuais definitivas serão publicadas até 31 de março de 2027 O post RenovaBio: ANP divulga metas individuais preliminares para 2027 apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T11:00:18-03:00",
+   "texto": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis ( ANP ) divulgou as metas individuais preliminares do RenovaBio para o ano de 2027, que deverão ser cumpridas pelos distribuidores de combustíveis.\nElas foram calculadas a partir da meta compulsória nacional, fixada em 56 milhões de Créditos de Descarbonização (CBIOs) pelo Ministério de Minas e Energia ( Portaria 937/2026 ), e dos dados de movimentação de combustíveis informados pelos distribuidores entre janeiro e outubro de 2026.\nEntre as empresas com as maiores metas estão a Vibra Energia, que deve adquirir 12,8 milhões de CBIOs; a Ipiranga, 10,3 milhões; e a Raízen, 9,7 milhões. Veja a lista completa ( .xlsx )\nAs metas individuais definitivas serão publicadas até 31 de março de 2027, e contemplarão os abatimentos decorrentes da aquisição de biocombustíveis por meio de contratos de longo prazo.\nMME renova concessão da Enel Distribuição Ceará por mais 30 anos\nPrevisão é que a Enel Distribuição Ceará invista R$ 10,43 bilhões até 2030\nANP autoriza Petrobras a vender bunker com até 30% de biodiesel\nCompanhia pretende iniciar a comercialização do produto em janeiro de 2027, nos terminais de Rio Grande e Santos\nAté a semana passada, as distribuidoras de combustíveis já haviam aposentado 47,8 milhões de CBIOs, cerca de 97% do total das metas individuais estabelecidas para 2026 , de 49 milhões de CBIOs.\nSegundo a ANP, até o dia 22 de dezembro, mais de 110 distribuidores já haviam cumprido integralmente suas metas individuais de 2026. O prazo para comprovação do cumprimento das metas individuais este ano terminou na quarta-feira (30/12)."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Petrobras recebe mais R$ 14,8 bilhões em subsídios ao diesel",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/petrobras-recebe-mais-r-148-bilhoes-em-subsidios-ao-diesel/",
+   "resumo_original": "Estatal já recebeu, ao todo, R$ 42,6 bilhões ao longo de 2026 pelas subvenções ao diesel, gasolina e GLP O post Petrobras recebe mais R$ 14,8 bilhões em subsídios ao diesel apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T10:48:06-03:00",
+   "texto": "A Petrobras recebeu mais R$ 14,8 bilhões referentes a novas parcelas dos programas federais de subvenção econômica ao óleo diesel .\nO valor corresponde ao subsídio ao diesel instituído pela Medida Provisória 1.391/2026, que fixou subsídio de R$ 2,12 por litro a produtores e importadores de diesel.\nA MP cobre o período de 16 de setembro a 12 de novembro de 2026.\nO repasse, comunicado ao mercado pela estatal nesta quinta-feira (31/12), eleva para R$ 42,6 bilhões o montante acumulado recebido pela companhia ao longo de 2026 no âmbito das medidas de contenção dos preços dos combustíveis, incluindo diesel, gasolina e GLP .\nGoverno prorroga desoneração sobre gasolina e etanol até o fim de janeiro\nDecreto reduziu o valor do subsídio da gasolina de R$ 0,89 para R$ 0,79 por litro\nANP autoriza Petrobras a vender bunker com até 30% de biodiesel\nCompanhia pretende iniciar a comercialização do produto em janeiro de 2027, nos terminais de Rio Grande e Santos\nA Petrobras já recebeu outros R$ 21,4 bilhões referentes à MP 1.363/2026, que fixou subsídio de R$ 1,12 por litro de diesel e que cobre o período de 1º de julho a 26 de setembro de 2026."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "MME renova concessão da Enel Distribuição Ceará por mais 30 anos",
+   "link": "https://eixos.com.br/energia-eletrica/mme-renova-contrato-de-concessao-da-enel-distribuicao-ceara-por-mais-30-anos/",
+   "resumo_original": "Previsão é que a Enel Distribuição Ceará invista R$ 10,43 bilhões até 2030 O post MME renova concessão da Enel Distribuição Ceará por mais 30 anos apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T10:05:54-03:00",
+   "texto": "O Ministério de Minas e Energia ( MME ) publicou nesta quinta-feira (31/12), no Diário Oficial da União (DOU), a renovação da concessão da Enel Distribuição Ceará por mais 30 anos, até 13 maio de 2058. A companhia é a 18ª distribuidora a ter sua concessão renovada sob as novas regras do Decreto 12.068/2024.\nA previsão é que a Enel Distribuição Ceará invista R$ 10,43 bilhões até 2030, sendo:\nA Enel Ceará atende 3,7 milhões de unidades consumidoras, das quais mais de 1,4 milhão estão cadastradas na Tarifa Social de Energia Elétrica (TSEE). A área de concessão abrange os 184 municípios cearenses.\nÁrea técnica da ANP também destaca que proposta renuncia a uma pressão de baixa sobre os preços do gás\nSergipe e suas cinco estrelas: uma nova energia para o Brasil\nComplexo termelétrico, terminal de GNL e Fafen deverão influenciar decisivamente o próximo ciclo de desenvolvimento de Sergipe, escreve Márcio Félix\nEm nota, o MME destacou que a renovação segue as diretrizes do Decreto 12.068/2024.\nDentre as novas obrigações das distribuidoras na renovação das concessões, estão o cumprimento de metas para restabelecer o fornecimento de energia após eventos climáticos extremos; o aprimoramento do atendimento às áreas rurais; a digitalização gradual da rede e dos equipamentos de medição; e informar a capacidade disponível na rede para novas conexões, inclusive de micro e minigeração distribuída.\nCaso a concessionária descumpra os indicadores de qualidade ou os critérios econômico-financeiros, a distribuição de dividendos e juros sobre capital próprio ficará limitada a 25% do lucro líquido ajustado. Também haverá restrições a novos negócios com empresas do mesmo grupo econômico.\nSe a distribuidora deixar de atender aos critérios de continuidade do fornecimento ou de eficiência na gestão econômico-financeira por dois anos consecutivos, poderá responder a processo de caducidade, com possibilidade de perda da concessão.\nA Enel Distribuição Ceará já contava desde março com o aval da Agência Nacional de Energia Elétrica ( Aneel ) pela renovação.\nO caminho para renovação foi pavimentado após a Enel apresentar melhoras na qualidade do serviço em 2025.\nA companhia não havia atendido os parâmetro de eficiência em 2020, 2021 e 2022, mas durante o processo na Aneel houve uma mudança no período de referência usado para medir o cumprimento do critério de qualidade.\nComo a votação da Aneel ocorreu em 2026, passou a considerar como novo intervalo de análise passou a ser 2021-2025, excluindo, portanto, o ano de 2020 da referência.\nPelas regras, a concessionária não recebe o sinal verde para renovação se descumprir o critério de continuidade do fornecimento por três anos consecutivos, considerando o intervalo dos cinco anos anteriores à recomendação da renovação do contrato.\nEsta é a segunda concessão de distribuição de energia que a Enel consegue renovar, dentre suas três distribuidoras.\nNo início de dezembro, a companhia já havia assinado a prorrogação do contrato da Enel Distribuição Rio até dezembro de 2056.\nA diretoria da Aneel já formou maioria para recomendar a caducidade do contrato de distribuição da concessionária paulista, mas o futuro da concessão ainda depende de uma sequência de decisões regulatórias e políticas.\nOs votos dos diretores ainda podem ser alterados, então a maioria formada em novembro ainda não representa uma recomendação formal da Aneel ao governo federal."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração sobre gasolina e etanol até o fim de janeiro",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/governo-prorroga-desoneracao-sobre-gasolina-e-etanol-ate-o-fim-de-janeiro/",
+   "resumo_original": "Decreto reduziu o valor do subsídio da gasolina de R$ 0,89 para R$ 0,79 por litro O post Governo prorroga desoneração sobre gasolina e etanol até o fim de janeiro apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T09:07:27-03:00",
+   "texto": "O governo decidiu prorrogar a desoneração dos impostos federais sobre a gasolina e o etanol hidratado, que venceriam nesta quinta-feira (31/12) por mais um mês, até 31 de janeiro de 2027. O valor do subsídio da gasolina, porém, foi reduzido de R$ 0,89 para R$ 0,79 por litro. As medidas constam no Decreto 13.226/2026, publicado no Diário Oficial da União.\nO Ministério da Fazenda calcula que o impacto fiscal da mudança seja de R$ 1,78 bilhão, ante aos R$ 2 bilhões anteriores. No caso do etanol hidratado, não há alterações: o PIS/Cofins continua zerado, e a gasolina de aviação fica de fora.\nGasolina e etanol são tratados juntos para manter a vantagem competitiva do etanol.\nA subvenção ao diesel, no valor de R$ 2,12 por litro, já foi prorrogada até 27 de janeiro de 2027 por meio da Portaria 3.832/2026 , publicada no DOU no dia 24/12. O valor vale para o óleo diesel A de uso rodoviário e é pago a produtores e importadores.\nIncentivos do Redata perdem validade em 31 de dezembro sem regulamentação, e Brasília ainda disputa se o gás natural pode abastecer data centers enquanto o país perde 5 bilhões de dólares em projetos, escreve Rafael Lamastra Jr.\nTrabuco mantém secretaria do mercado de carbono com Cristina Reis\nNovo ministro da Fazenda confirma manutenção da Secretaria Extraordinária do Mercado de Carbono sob liderança de Cristina Reis"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O PETRONOTÍCIAS DESEJA A TODOS OS SEUS LEITORES VOTOS DE FELIZ ANO NOVO COM SAÚDE E ALEGRIA",
+   "link": "https://petronoticias.com.br/o-petronoticias-deseja-a-todos-os-seus-leitores-votos-de-feliz-ano-novo-com-saude-e-alegria-2/",
+   "resumo_original": "Compartilhar: WhatsApp",
+   "data": "2026-12-31T22:00:36-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ULTRAGAZ E A CRI GEO BIOGÁS REALIZARAM A PRIMEIRA TRANSAÇÃO COMERCIAL USANDO OS CERTIFICADOS DE GARANTIA DE ORIGEM DE BIOMETANO",
+   "link": "https://petronoticias.com.br/a-ultragaz-e-a-cri-geo-biogas-realizaram-a-primeira-transacao-comercial-usando-os-certificados-de-garantia-de-origem-de-biometano/",
+   "resumo_original": "A Ultragaz e a CRI GEO Biogás realizaram a primeira transação comercial de Certificados de Garantia de Origem de Biometano (CGOBs) do Brasil. A operação envolveu um lote de 86 certificados, entre eles o de nº 0001, emitido em 11 de dezembro pelo Instituto Totum para a CRI GEO, produtora do biometano. Os 86 certificados […]",
+   "data": "2026-12-31T13:00:10-03:00",
+   "texto": "A Ultragaz e a CRI GEO Biogás realizaram a primeira transação comercial de Certificados de Garantia de Origem de Biometano (CGOBs) do Brasil. A operação envolveu um lote de 86 certificados, entre eles o de nº 0001, emitido em 11 de dezembro pelo Instituto Totum para a CRI GEO, produtora do biometano. Os 86 certificados equivalem a 8,6 mil m³ de biometano produzido na unidade da CRI GEO em Elias Fausto, no interior de São Paulo. Cada CGOB corresponde a 100 m³ do combustível. “Participar da primeira transação comercial de Certificados de Garantia de Origem de Biometano do Brasil é motivo de orgulho para a Ultragaz e reforça nosso pioneirismo na busca por novas soluções energéticas. Estamos participando de um momento importante para a estruturação desse mercado e acreditamos que iniciativas como essa são fundamentais para impulsionar o desenvolvimento do setor e avançar na transição energética do país”, afirma Erik Trench Alcantara Santos, diretor de Gases Renováveis da Ultragaz.\nCriado pela Lei do Combustível do Futuro e regulamentado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), o CGOB é um certificado que comprova os atributos ambientais do biometano e permite rastrear sua origem renovável.  Para produtores e importadores de gás natural, o certificado é um instrumento para comprovar o cumprimento das metas regulatórias de descarbonização. Em 2026, a meta estabelecida para o setor é de 0,5%. Excepcionalmente neste primeiro ano, seu cumprimento será proporcional ao período restante após a emissão do primeiro CGOB, com exigência conjunta à meta de 2027. “ A emissão do certificado nº 0001 representa um avanço importante para a valorização do biometano produzido no Brasil. A certificação permite comprovar a origem do combustível e dar transparência aos seus atributos ambientais”, afirma Alessandro Gardemann, presidente da Geo bio gas&carbon.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ISA ENERGIA BRASIL CONCLUIU A LINHA DE TRANSMISSÃO SÃO JOSÉ DO RIO PRETO-CATANDUVA USANDO 300 KM DE CABOS DE ALUMÍNIO TERMORESISTENTES",
+   "link": "https://petronoticias.com.br/a-isa-energia-brasil-concluiu-a-linha-de-transmissao-sao-jose-do-rio-preto-catanduva-usando-300-km-de-cabos-de-aluminio-termoresistentes/",
+   "resumo_original": "A ISA Energia Brasil, líder em transmissão de energia no País e responsável por cerca de 95% da energia transmitida no Estado de São Paulo, concluiu a modernização da Linha de Transmissão de 138 kV São José do Rio Preto – Catanduva, no noroeste paulista, com investimento de R$ 84 milhões. Considerada a maior linha […]",
+   "data": "2026-12-31T04:00:32-03:00",
+   "texto": "A ISA Energia Brasil, líder em transmissão de energia no País e responsável por cerca de 95% da energia transmitida no Estado de São Paulo, concluiu a modernização da Linha de Transmissão de 138 kV São José do Rio Preto – Catanduva, no noroeste paulista, com investimento de R$ 84 milhões. Considerada a maior linha de transmissão recondutorada pela Companhia, a obra utilizou aproximadamente 300 km de cabos termoresistentes, com tecnologia de alta capacidade fornecida pela Alubar.  Os cabos tipo ACFR ( Aluminum Conductor Fiber Reinforced ) são fabricados com alumínio e fibra de carbono reforçada. Desenvolvida no Brasil pela Alubar em parceria com a japonesa Tokyo Rope , a tecnologia suporta temperaturas de operação mais elevadas que as dos cabos convencionais com alma de aço e possui peso menor ou igual, devido ao seu núcleo de carbono, permitindo ampliar a capacidade de transmissão sem a necessidade de substituir as torres existentes. A solução foi aplicada ao longo de 49,3 quilômetros da linha de transmissão, em circuito duplo, e permitiu ampliar a capacidade de transmissão da instalação de 79 MVA (a 50°C) para 206 MVA em condições normais de operação (a 75 °C) e de 108MVA (a 75°) para 242 MVA em situações de emergência (a 90 °C). A instalação atende os municípios de São José do Rio Preto, Cedral, Uchoa e Catanduva (SP), localizados em uma região estratégica do interior paulista, que reúne importantes polos econômicos e uma população superior a 1 milhão de habitantes distribuída por dezenas de municípios. A linha também contribui para o escoamento da energia gerada por usinas solares e termelétricas a biomassa na região.\n“A tecnologia ACFR amplia as possibilidades de modernização das linhas de transmissão existentes ao combinar maior capacidade de transporte com o aproveitamento da infraestrutura instalada. É uma solução que pode orientar futuros projetos de reforço da nossa rede, com ganhos operacionais e uso mais eficiente dos ativos”, afirma Cairê Padula(esquerda) , Coordenador de Projetos de Reforços e Melhorias de Linhas de Transmissão da ISA ENERGIA BRASIL. Classificado pelo Operador Nacional do Sistema Elétrico (ONS) como Reforço Tipo 1, o empreendimento contemplou a substituição dos cabos para-raios por cabos com fibras ópticas. Também foram modernizados equipamentos nas subestações de São José do Rio Preto e Catanduva, responsáveis pela conexão e proteção da linha de transmissão. “A modernização da infraestrutura de transmissão é essencial para acompanhar as novas demandas do sistema elétrico. Este projeto reforça a capacidade de atendimento no noroeste paulista e amplia as condições para a integração da energia gerada por diferentes fontes na região”, declara Dayron Urrego(direita), Diretor-executivo de Projetos da ISA ENERGIA BRASIL.\nConcluídas em dez meses, as obras geraram cerca de 150 empregos diretos e indiretos, contribuindo para a movimentação econômica da região durante a execução do empreendimento. O projeto também agrega uma Receita Anual Permitida (RAP) de R$ 15,8 milhões. “ O segredo para aumentar a capacidade de transmissão da linha com a mesma estrutura de torres já existente está na tecnologia do condutor ACFR. Ter desenvolvido esse produto de forma pioneira no Brasil, com profissionais do próprio país, é motivo de orgulho para nós. Ao fornecer o cabo ACFR para o projeto da ISA ENERGIA BRASIL, reafirmamos nosso compromisso com a inovação e o desenvolvimento do setor energético brasileiro “, afirma Maurício Corona Machado(esquerda) , Chief Commercial Officer do Grupo Alubar.\nVocê receberá um e-mail com um link para confirmar sua inscrição."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Minera Brasil",
+   "idioma": "pt",
+   "titulo": "Rainbet Casino: Krypto-Casino, Live-Wetten und schnelle Sessions im Überblick",
+   "link": "https://minerabrasil.com.br/rainbet-casino-krypto-casino-live-wetten-und-schnelle-sessions-im-uberblick/2026/12/31/",
+   "resumo_original": "Es gibt Momente, in denen man einfach nur ein paar Minuten abschalten will. Kein stundenlanges Grinden, kein großes Setup, kein Herunterladen von Software. Genau in dieser Nische fühlt sich https://rainbet-deutsch.com/de-de/ für viele Spieler zu Hause an. Die Plattform kombiniert Casino und Sportwetten in einem Konto, und wer mobil unterwegs ist, merkt schnell: Hier ist alles […]",
+   "data": "2026-12-31T13:31:16-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Revestimento híbrido amplia vida útilde moinhos e reduz paradas",
+   "link": "https://revistaminerios.com.br/revestimento-hibrido-amplia-vida-utilde-moinhos-e-reduz-paradas/",
+   "resumo_original": "Um revestimento híbrido que combina metal e borracha tem apresentado aumento da vida útil de grandes moinhos e redução de paradas não programadas em operações de mineração. A tecnologia, apresentada pela Tega na Exposibram 2026, foi desenvolvida para equipamentos submetidos a altos níveis de impacto, especialmente na moagem de minérios mais duros. Gerente de vendas […] O post Revestimento híbrido amplia vida útilde moinhos e reduz paradas apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-31T08:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/senacon-aneel-e-procons-cobram-concessionrias-do-rj-e-rs-pelas-interrupes-no-fornecimento-de-energia.ghtml",
+   "resumo_original": "Equipes da Light trabalhando durante apagão na Zona Sul do Rio",
+   "data": "2026-12-31T20:48:46-03:00",
+   "texto": "As falhas recentes no fornecimento de energia elétrica no Rio de Janeiro e no Rio Grande do Sul fizeram com que a Secretaria Nacional do Consumidor (Senacon), a Agência Nacional de Energia Elétrica (Aneel) e os Programas de Proteção e Defesa do Consumidor (Procons) locais se reunissem com os presidentes da Light e da Equatorial em 29 de dezembro. De acordo com comunicado publicado pela Senacon nesta quinta-feira (31), os órgãos cobraram agilidade no restabelecimento do serviço, previsões de retorno e canais de atendimento mais eficientes para lidar com o aumento de queixas neste fim de ano.\nNo Rio de Janeiro, o volume de reclamações contra a Light subiu 172% entre 23 e 27 de dezembro, com registros que chegaram a 38.509 unidades sem luz na capital e mais de mil ocorrências acima de 48 horas. Os bairros de Copacabana, Ipanema e Leblon concentraram parte expressiva dos afetados.\n“Nas reuniões, foram abordadas não apenas as medidas necessárias ao restabelecimento da energia, mas também a importância de uma comunicação efetiva, transparente e acessível aos consumidores, com informações claras sobre as ocorrências e previsões confiáveis para a normalização do serviço”, disse a nota.\nA reunião ocorreu num momento sensível para moradores e comerciantes, quando a falta de luz compromete a conservação de alimentos e medicamentos, atrapalha o funcionamento de estabelecimentos e expõe falhas de comunicação das distribuidoras.\n“A Senacon cobrou o cumprimento dos prazos informados e pactuados pelas concessionárias, além da disponibilização de canais de atendimento adequados para o registro de reclamações e a solicitação de reparação dos prejuízos decorrentes das falhas no fornecimento”, disse.\nSegundo a nota, também foi destacada a necessidade de garantir atendimento “especializado aos consumidores afetados, em articulação com os Procons locais, para acolhimento das demandas, orientação sobre os direitos previstos na legislação consumerista e encaminhamento das solicitações de ressarcimento”.\nA Senacon e a Secretaria de Estado de Defesa do Consumidor (Sedcon-RJ) enviaram um ofício conjunto exigindo planos de contingência mais robustos e um relatório detalhado, com prazo de 24 horas para resposta, sobre os apagões registrados desde o dia 19.\nNo Rio Grande do Sul, a atenção se volta principalmente para a atuação da Equatorial em Porto Alegre e no litoral. Após relatos de interrupções em Capão da Canoa e conversas diretas com o Procon municipal na noite de 30 de dezembro, a energia foi normalizada em boa parte do município na madrugada do dia 31. Na capital gaúcha, o acompanhamento técnico continua em andamento para avaliar as respostas dadas à população.\nPara além das reuniões e cobranças formais, o episódio reforça o desgaste de duas concessões sob escrutínio recorrente e coloca em teste a coordenação entre agência reguladora, defesa do consumidor e governos estaduais. A cobrança por transparência tende a se prolongar após a virada, especialmente se surgirem novos gargalos na recomposição das redes.\nPara quem enfrentou falta de luz prolongada ou prejuízos materiais, como a queima de eletrodomésticos, a orientação é formalizar o pedido de ressarcimento diretamente na concessionária e guardar os números de protocolo e comprovantes de dano. Caso a empresa não solucione o problema, o consumidor pode registrar a queixa no Procon de sua cidade ou na plataforma Consumid"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Bolsas de NY caem com alta do petróleo e dos juros dos Treasuries; S&P sobe 6,14% no ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-alta-do-petroleo-e-dos-juros-dos-treasuries-sandp-sobe-614percent-no-ano.ghtml",
+   "resumo_original": "As bolsas de Nova York encerraram o último pregão de 2026 em queda, pressionadas pela disparada do petróleo diante da possibilidade de novos ataques dos Estados Unidos ao Irã. A alta dos rendimentos dos títulos do Tesouro americano e as preocupações com o setor de tecnologia também pesaram sobre as negociações, em um ambiente de menor liquidez devido ao feriado de ano novo. O índice Dow Jones recuou 0,88%, aos 49.520,78 pontos, enquanto o S&P 500 caiu 0,90%, aos 7.265,61 pontos. O Nasdaq Composite cedeu 0,96%, aos 24.493,17 pontos. Em dezembro, o S&P 500 recuou 1,08%; o Dow Jones caiu 2,56% e ",
+   "data": "2026-12-31T18:17:26-03:00",
+   "texto": "As bolsas de Nova York encerraram o último pregão de 2026 em queda, pressionadas pela disparada do petróleo diante da possibilidade de novos ataques dos Estados Unidos ao Irã. A alta dos rendimentos dos títulos do Tesouro americano e as preocupações com o setor de tecnologia também pesaram sobre as negociações, em um ambiente de menor liquidez devido ao feriado de ano novo.\nO índice Dow Jones recuou 0,88%, aos 49.520,78 pontos, enquanto o S&P 500 caiu 0,90%, aos 7.265,61 pontos. O Nasdaq Composite cedeu 0,96%, aos 24.493,17 pontos.\nEm dezembro, o S&P 500 recuou 1,08%; o Dow Jones caiu 2,56% e o Nasdaq subiu 0,06%. Já no acumulado do ano de 2026, o S&P registrou ganhos de 6,14%; o Dow Jones subiu 3,03% e o Nasdaq avançou 5,38%. Foi o menor ganho anual dos três índices desde 2022.\n“[A alta do S&P 500 de cerca de 6%] É um resultado razoável por si só, mas significa que o índice já devolveu metade da valorização que havia acumulado no ano até atingir sua máxima histórica, no início de outubro\", aponta a equipe de ações americanas do Citi.\nOs contratos futuros do petróleo fecharam o dia em forte alta, com o Brent encerrando acima dos US$ 90 por barril, após informações de que o presidente americano, Donald Trump, estaria considerando uma nova ofensiva militar contra o Irã. Segundo a agência Reuters, integrantes da equipe de segurança nacional do governo se reuniram ontem para discutir os próximos passos em relação a Teerã. A possibilidade de uma escalada do conflito ampliou os temores de interrupção no fornecimento de petróleo e de novas pressões inflacionárias.\nO movimento também atingiu o mercado de renda fixa. O rendimento do Treasury de dez anos disparou cerca de 12 pontos-base, para cerca de 5,21%, diante da alta dos preços da energia e das perspectivas de novas elevações dos juros pelo Federal Reserve. A ata da reunião de dezembro, divulgada nesta quarta-feira, mostrou que a maioria dos dirigentes ainda considera necessárias novas altas dos juros em 2027, diante da persistência da inflação.\nJá as empresas de tecnologia seguiram sob pressão após três sessões consecutivas de perdas em Wall Street. As dúvidas sobre os retornos dos elevados investimentos em inteligência artificial, os custos de financiamento e as restrições americanas à exportação de chips avançados para a China têm afetado o setor.\n“Tenho a impressão de que as bolsas estão cedendo sob o peso de uma combinação de fatores. É difícil atribuir a queda a um único catalisador. Entre o aumento do risco geopolítico, a alta dos preços do petróleo e dos rendimentos dos Treasuries, um Fed que ainda não encerrou o ciclo de alta dos juros, os riscos crescentes de segurança associados à inteligência artificial (IA), a possibilidade de desaceleração no ritmo de construção de data centers e a fraqueza dos indicadores técnicos, parece haver mais razões para manter a cautela do que para assumir mais risco neste momento\", afirma Nathan Peterson, diretor de estratégia e pesquisa de derivativos da Schwab Center for Financial Research.\nNão há negócios nas bolsas de Nova York nesta sexta-feira, dia 1º."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/petrleo-dispara-com-trump-avaliando-novos-ataques-ao-ir-e-brent-sobe-48-pontos-percentuais-no-ano.ghtml",
+   "resumo_original": "Os preços do petróleo dispararam no último pregão do ano, após o The Wall Street Journal noticiar que o presidente Donald Trump está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T18:13:10-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Morre Maurício Schulman, ex-presidente da Eletrobras",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/31/morre-maurcio-schulman-ex-presidente-da-eletrobras.ghtml",
+   "resumo_original": "Morreu nesta quinta-feira (31) Maurício Schulman, aos 94 anos, em Curitiba. Engenheiro civil, Schulman presidiu a Eletrobras (atual Axia Energia) entre 1979 e 1980. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T17:57:41-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-disparada-do-petroleo-e-temor-de-novos-ataques-dos-eua-ao-ira.ghtml",
+   "resumo_original": "Entrada da Bolsa de Nova York com decoração natalina",
+   "data": "2026-12-31T12:03:38-03:00",
+   "texto": "As bolsas de Nova York abriram em queda nesta quinta-feira (31), último pregão de 2026, pressionadas pela disparada do petróleo diante da possibilidade de novos ataques dos Estados Unidos ao Irã. A alta dos rendimentos dos títulos do Tesouro americano (Treasuries) e as preocupações com o setor de tecnologia também pesam sobre as negociações, em um ambiente de menor liquidez devido ao feriado de ano novo.\nPor volta das 11h40 (horário de Brasília), o índice Dow Jones recuava 0,56%, aos 49.683,00 pontos, enquanto o S&P 500 caía 0,51%, aos 7.294,36 pontos. O Nasdaq Composite perdia 0,61%, aos 24.579,34 pontos.\nOs contratos futuros do petróleo chegaram a subir cerca de 6% nesta manhã, com o Brent se aproximando dos US$ 90 por barril, após informações de que o presidente americano, Donald Trump, estaria considerando uma nova ofensiva militar contra o Irã. Segundo a agência Reuters, integrantes da equipe de segurança nacional do governo se reuniram na quarta-feira (30) para discutir os próximos passos em relação a Teerã. A possibilidade de uma escalada do conflito ampliou os temores de interrupção no fornecimento de petróleo e de novas pressões inflacionárias.\nO movimento também atingiu o mercado de renda fixa. O rendimento do Treasury de dez anos avançava para cerca de 5,15%, diante da alta dos preços da energia e das perspectivas de novas elevações dos juros pelo Federal Reserve (Fed, o banco central americano). A ata da reunião de dezembro, divulgada nesta quarta-feira (30), mostrou que a maioria dos dirigentes ainda considera necessárias novas altas dos juros em 2027, diante da persistência da inflação.\nOs investidores também repercutem a decisão de Trump de impor uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro. O anúncio levou os preços internacionais do metal a saltarem até 9% nesta quinta-feira, embora parte dos ganhos tenha sido devolvida. No pré-mercado americano, as ações das mineradoras Southern Copper e Freeport-McMoRan chegaram a avançar 5,5% e 9,5%, respectivamente, segundo a Reuters.\nJá as empresas de tecnologia continuam sob pressão após três sessões consecutivas de perdas em Wall Street. As dúvidas sobre os retornos dos elevados investimentos em inteligência artificial, os custos de financiamento e as restrições americanas à exportação de chips avançados para a China têm afetado o setor.\nAs ações de empresas como Micron Technology e da Advanced Micro Devices (AMD) recuam, enquanto os principais índices americanos caminhavam para encerrar 2026 com seus menores ganhos anuais desde 2022.\nNa agenda econômica, os pedidos iniciais de seguro-desemprego nos Estados Unidos subiram de 182 mil para 188 mil na última semana, mas ficaram abaixo da expectativa de 190 mil, segundo a Reuters. As bolsas de Nova York permanecerão fechadas nesta sexta-feira (1)."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Minério de ferro cai 0,74% na Bolsa de Dalian",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/31/minrio-de-ferro-cai-074-pontos-percentuais-na-bolsa-de-dalian.ghtml",
+   "resumo_original": "O minério de ferro caiu em seu último dia de negociações no ano de 2026 por conta de preocupações em torno da produção de aço na China em 2027. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T10:59:51-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Rendimentos dos Treasuries têm alta firme com petróleo e aperto monetário no radar",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/rendimentos-dos-treasuries-tm-alta-firme-com-petrleo-e-aperto-monetrio-no-radar.ghtml",
+   "resumo_original": "Os rendimentos dos Treasuries sobem acentuadamente no último dia de 2026, à medida que a alta nos preços do petróleo intensificou as preocupações com pressões inflacionárias, enquanto a liquidez reduzida amplificou os movimentos do mercado. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T09:41:23-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara com possibilidade de os EUA promoverem novos ataques ao Irã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/petroleo-dispara-com-possibilidade-de-os-eua-promoverem-novos-ataques-ao-ira.ghtml",
+   "resumo_original": "Petróleo",
+   "data": "2026-12-31T09:27:32-03:00",
+   "texto": "Os preços do petróleo subiram após o The Wall Street Journal noticiar que o presidente americano, Donald Trump, está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Por volta das 9h20 (de Brasília, o petróleo Brent para entrega em março subia 5,49%, a US$ 88,93 por barril. Já na New York Mercantile Exchange (Nymex), o petróleo WTI para fevereiro ganhava 5,55%, a US$ 80,61."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
+   "resumo_original": "O governo federal decidiu prorrogar até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, mas houve uma redução no desconto, que agora passa a ser R$ 0,79 por litro - antes era de R$ 0,89. O benefício para o álcool também foi estendido, sem alterações. A decisão foi comunicada pelo Ministério da Fazenda nesta quinta-feira (31). Segundo a pasta, é esperado que o impacto fiscal desta mudança em relação à gasolina seja de R$ 1,78 bilhão, ante R$ 2 bilhões anteriores. As alíquotas de PIS/Cofins e da Cide-Combustíveis sobre a gasolina estão zeradas até 31 de dezembro. Na nota, a F",
+   "data": "2026-12-31T09:16:05-03:00",
+   "texto": "O governo federal decidiu prorrogar até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, mas houve uma redução no desconto, que agora passa a ser R$ 0,79 por litro - antes era de R$ 0,89. O benefício para o álcool também foi estendido, sem alterações.\nA decisão foi comunicada pelo Ministério da Fazenda nesta quinta-feira (31). Segundo a pasta, é esperado que o impacto fiscal desta mudança em relação à gasolina seja de R$ 1,78 bilhão, ante R$ 2 bilhões anteriores.\nAs alíquotas de PIS/Cofins e da Cide-Combustíveis sobre a gasolina estão zeradas até 31 de dezembro.\nNa nota, a Fazenda afirmou que gasolina e etanol são tratados juntos para manter a vantagem competitiva do etanol.\nA subvenção ao óleo diesel, de R$ 2,12 por litro, já foi renovada por mais 30 dias em 27 de dezembro.\nAs medidas têm sido adotadas pelo governo para tentar conter o aumento dos preços devido ao choque causado pelo conflito no Oriente Médio."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml",
+   "resumo_original": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, fazendo com que os preços globais do metal disparassem, enquanto a Casa Branca tenta reduzir a dependência do fornecimento estrangeiro e expandir a indústria de refino nacional. O anúncio, na noite de quarta-feira (30), das tarifas, que dobrarão após um ano, pôs fim a especulações de longa data sobre se Trump levaria adiante as medidas. A medida pegou os investidores de surpresa no último dia de negociação do ano. Trump utilizou as tarifas como pilar de suas ",
+   "data": "2026-12-31T07:55:39-03:00",
+   "texto": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, fazendo com que os preços globais do metal disparassem, enquanto a Casa Branca tenta reduzir a dependência do fornecimento estrangeiro e expandir a indústria de refino nacional.\nO anúncio, na noite de quarta-feira (30), das tarifas, que dobrarão após um ano, pôs fim a especulações de longa data sobre se Trump levaria adiante as medidas. A medida pegou os investidores de surpresa no último dia de negociação do ano.\nTrump utilizou as tarifas como pilar de suas políticas externa e comercial, apesar dos reveses judiciais e das preocupações com seu impacto inflacionário.\nA perspectiva de tarifas havia levado o cobre refinado aos EUA por quase dois anos, deixando o fornecimento do metal, essencial para a eletrificação, restrito na China, principal consumidora, e mantendo os preços elevados durante a maior parte deste ano.\n\"A competição global por esse metal de importância estratégica deverá se intensificar após o anúncio das tarifas americanas\", disse Ole Hansen, chefe de estratégia de commodities do Saxo Bank.\n\"Num momento em que a procura por eletrificação está a crescer, a oferta física regional já é limitada, as principais empresas mineiras têm dificuldades em cumprir as metas de produção e os novos projetos mineiros enfrentam longos prazos de desenvolvimento, a introdução de tarifas poderá restringir ainda mais o livre fluxo de metal disponível\", afirmou.\nOs preços do cobre em Londres subiram até 9,02%, e o cobre em Xangai atingiu seu limite máximo diário de 9%, com a perspectiva de tarifas ainda mais altas em 2028 sustentando as expectativas de oferta restrita fora dos EUA.\nEm fevereiro de 2025, Trump lançou uma investigação de segurança nacional sobre as importações de cobre, instruindo o Secretário de Comércio, Howard Lutnick, a apresentar um relatório à Casa Branca sobre a capacidade de refino de cobre e os mercados até 30 de junho deste ano, para determinar se tarifas adicionais deveriam ser impostas.\n\"Determino que seja necessário e apropriado impor uma taxa de importação sobre o cobre refinado de 15% a partir de 1º de janeiro de 2027 e de 30% a partir de 1º de janeiro de 2028\", disse Trump, na proclamação divulgada pela Casa Branca.\nO presidente americano prossegue com as tarifas sobre o cobre, apesar da inflação que muitos eleitores atribuíram, em parte, às suas políticas comerciais, contribuindo para uma derrota esmagadora do Partido Republicano nas eleições de meio de mandato. A inflação continua sendo uma preocupação e espera-se que o banco central dos EUA, o Federal Reserve (Fed), aumente as taxas de juros novamente em janeiro.\nNo entanto, os estoques de cobre refinado dos EUA são amplos por enquanto, totalizando cerca de 1,7 milhão de toneladas métricas, o suficiente para um ano de consumo interno, disse Craig Lang, analista principal da consultoria de commodities CRU.\nO Chile responde por 46% das importações de cobre refinado dos EUA, seguido pelo Canadá, Congo, Peru e México. Lang afirmou que espera que o Chile e outros fornecedores busquem isenções tarifárias.\n\"A decisão de impor uma tarifa de 30% a partir de 2028 provavelmente continuará incentivando o fluxo de cobre refinado para os EUA em 2027, mantendo a disponibilidade relativamente restrita no resto do mundo e pressionando os preços para cima\", disse Lang.\nOs EUA importam aproximadamente metade de suas necessidades de cobre anualmente e possuem apenas duas fundições de cobre em operação, pertencentes à Freeport-McMoRan e à Rio Tinto, respectivamente.\nA tarifa poderia encarecer o cobre importado e melhorar a viabilidade econômica dos projetos de mineração, fundição e refino nos EUA. Também poderia aumentar os custos para os fabricantes que dependem do metal, incluindo produtores de equipamentos elétricos, automóveis e outros bens industriais.\nA expectativa em relação às tarifas havia remodelado o comércio global de cobre, com as importações dos EUA atingindo um recorde anual já nos primeiros 10 meses do ano e a oferta na China tão restrita que os comerciantes haviam começado recentemente a enviar cobre refinado da Costa Oeste dos EUA para a China.\n\"É evidente que a empresa tem como alvo o domínio da China no setor de refino\", afirmou Tim Waterer, analista-chefe de mercado da KCM Trade em Sydney.\n\"Como a diferença de preços entre Nova York e Londres havia se estabilizado nos últimos meses, o mercado ficou bastante complacente, acreditando que o cobre refinado estava seguro\", disse ele."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+   "resumo_original": "Marina Silva no Ministério do Meio Ambiente de Lula 3 não impediu a exploração de petróleo no mar ao norte do Amapá, na bacia da Foz do Amazonas . A autorização final demorou, houve ruído e desgaste político, decerto. Mas o empecilho, digamos, eram os próprios requisitos legais, ainda que instituições possam pender legalmente para lá ou para cá, a depender de seus líderes, contexto político e pressão social. O que Luiz Inácio Lula da Silva pretende fazer no seu quarto mandato que valeria a pena o desgaste de tirar Marina Silva do governo? Leia mais (12/31/2026 - 14h17)",
+   "data": "2026-12-31T14:17:00-03:00",
+   "texto": "Jornalista, foi secretário de Redação da Folha. É mestre em administração pública pela Universidade Harvard (EUA)\nVocê tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nMarina Silva no Ministério do Meio Ambiente de Lula 3 não impediu a exploração de petróleo no mar ao norte do Amapá, na bacia da Foz do Amazonas . A autorização final demorou, houve ruído e desgaste político, decerto. Mas o empecilho, digamos, eram os próprios requisitos legais, ainda que instituições possam pender legalmente para lá ou para cá, a depender de seus líderes, contexto político e pressão social. O que Luiz Inácio Lula da Silva pretende fazer no seu quarto mandato que valeria a pena o desgaste de tirar Marina Silva do governo?\nPessoas próximas da ex-ministra, que é discreta, dizem que ela mesma não listou motivos para a decisão de Lula além daqueles que estão nas especulações vagas e óbvias. Ficou evidente que o presidente não queria um substituto marinista, como João Paulo Capobianco, ministro de saída, ou similar. Não nomeou alguém de peso na cúpula do PT. Não daria o escândalo extremo de nomear alguém de centrões ou mesmo um \"ambientalista de mercado\". Não escolheu alguém que tenha se destacado por inovações na administração pública. Queria outra coisa.\nDavi Alcolumbre , presidente do Senado , do União Brasil do Amapá, de novo aliado-mor de Lula e mestre de mágicas e mumunhas da política, queria ver Marina Silva pelas costas. A ex-ministra também é óbvia desafeta da bancada do agro. Com um Congresso ainda mais direitista, sob risco alto de ver sua popularidade baixar logo e muito no ano difícil de 2027, pode ser que o presidente tenha pensado em limitar atritos. Marina Silva era também raríssima figura do ministério que dizia comedidos \"nãos\" ou críticas a Lula. Ainda parecem motivos parciais.\nAlém do petróleo, houve outros contenciosos ambientais, com o que Lula tem pouca paciência —em 2007, reclamara que o cuidado com \"bagres\" atrasava o licenciamento do leilão das hidrelétricas de Santo Antônio e Jirau, no Madeira, em Rondônia . Então também ministra, Marina Silva tinha atritos frequentes com Dilma Rousseff, ministra da Casa Civil de Lula (2005-2010), por causa de licenciamentos do PAC.\nDurante Lula 3, houve conflitos sobre o projeto da Ferrogrão (ferrovia entre o Mato Grosso e o Pará), do asfaltamento da BR-319 (Manaus-Porto Velho) e de obras de navegação nos rios Paraguai e Tocantins, para citar casos maiores. Em resposta a essas e outras, o Congresso abriu porteiras com a nova Lei de Licenciamento Ambiental em 2025.\nLula 4 quer acelerar obras e investimentos, sabe-se lá com quais dinheiros ou projetos. Criou junto de si a secretaria (nível ministerial) de Projetos Estratégicos para o Desenvolvimento e Soberania para cuidar também de data centers e minerais críticos , um pacote de problemas ambientais, sob a fiel Miriam Belchior. Colocou seu faz-tudo Rui Costa em Minas e Energia.\nComo para tanta gente de esquerda, mineração parece a Lula a oportunidade de um \"ciclo do ouro\" —se der tudo muito certo, projetos de desenvolvimento em terras raras ficariam prontos depois da metade da Presidência de 2031-2034 e olhe lá. Ao menos desde o fim da eleição, o presidente conversa sobre mineração em terras indígenas.\nDados esses planos e conflitos, Lula não quereria saber do poder moderador moral e legal de Marina Silva. Instituições e leis ficam, mas se pode dar um jeitinho. Em vez de fazer reforma institucional para melhorar investimentos e burocracia ambiental, Lula parece apelar outra vez para o deixa que eu chuto, como na área fiscal.\nLINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Empresas de energia eólica em alto-mar ameaçam cancelar ou adiar projetos europeus",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/empresas-de-energia-eolica-offshore-ameacam-cancelar-ou-adiar-projetos-europeus.shtml",
+   "resumo_original": "Alguns dos maiores projetos de energia eólica offshore (com turbinas instaladas em alto-mar) da Europa correm o risco de ser cancelados ou adiados diante da disparada dos custos, o que suscita dúvidas sobre um setor vital para o cumprimento das metas de energia renovável da UE. Leia mais (12/31/2026 - 12h15)",
+   "data": "2026-12-31T12:15:00-03:00",
+   "texto": "Londres | Financial Times Alguns dos maiores projetos de energia eólica offshore (com turbinas instaladas em alto-mar) da Europa correm o risco de ser cancelados ou adiados diante da disparada dos custos, o que suscita dúvidas sobre um setor vital para o cumprimento das metas de energia renovável da UE.\nEmpresas que pagaram bilhões de euros no início desta década para garantir direitos de desenvolvimento de grandes projetos em águas europeias cogitam abandoná-los ou adiá-los, a menos que consigam condições mais favoráveis.\nJuros mais altos, custos crescentes de materiais essenciais, como cobre e aço, e a menor demanda de grandes consumidores de eletricidade pela energia produzida por instalações eólicas offshore ameaçam inviabilizar os projetos. As empresas também enfrentam longos atrasos para conectar os projetos à rede elétrica.\nA joint venture de energia eólica offshore da BP, JERA Nex BP, avalia devolver os direitos de desenvolvimento de projetos ao largo da costa da Alemanha pelos quais a gigante petrolífera britânica concordou, em 2023, em pagar quase 6,8 bilhões de euros (R$ 41 bilhões).\nA francesa TotalEnergies quer ter a possibilidade de participar novamente de licitações de apoio governamental para seus projetos na Alemanha, que teriam capacidade de 4,5 gigawatts —suficiente para gerar eletricidade intermitente capaz de abastecer o equivalente a mais de 4 milhões de residências.\nOutros projetos que obtiveram contratos de subsídios governamentais também estão em risco. A associação setorial WindEurope estima que mais da metade da capacidade que recebeu licenças de desenvolvimento ou garantias de preço para a construção de novos projetos desde 2019 —32 GW de um total de 59 GW— corre risco de cancelamento.\n\"Vemos um obstáculo real na passagem das ambições para projetos efetivamente concretizados\", disse Tinne Van der Straeten, diretora-executiva da WindEurope e ex-ministra da Energia da Bélgica , ao alertar para os riscos à cadeia de suprimentos europeia caso as expectativas de trabalho futuro não se concretizem. \"Estamos subutilizando a cadeia de suprimentos de que dispomos atualmente.\"\nOs problemas são o mais recente revés para um setor crucial à transição para longe dos combustíveis fósseis em muitos países, mas que enfrenta uma série de crises desde 2019, à medida que os custos dispararam e a tecnologia perdeu espaço nos EUA.\nEmpresas do setor também interromperam projetos em águas britânicas em 2023, enquanto vários leilões governamentais realizados nos últimos anos não atraíram nenhuma proposta.\nA UE pretende ter pelo menos 60 GW de energia eólica offshore até 2030, ante cerca de 23 GW atualmente.\nJordan May, analista sênior da empresa de inteligência de mercado TGS 4C, afirmou que muitas companhias buscavam taxas de retorno mais elevadas para compensar também outros riscos, como períodos de preços negativos da eletricidade, quando há excesso de geração renovável dependente das condições meteorológicas, ou atrasos na conexão dos projetos à rede.\nO projeto Oceanbeat East, da JERA Nex BP, planejado para o Mar do Norte, não poderá ser conectado à rede antes de fevereiro de 2034; originalmente, a empresa previa que ele estivesse em operação até o fim da década.\nA britânica SSE e a gestora holandesa de fundos de pensão APG estão atrasadas na aprovação de um projeto ao largo da costa dos Países Baixos. A SSE afirmou que trabalhava com seus parceiros e com o governo holandês para \"avaliar como o projeto pode avançar, levando em conta as mudanças no ambiente regulatório e de mercado desde a concessão da licitação, em 2024\".\nNo entanto, os valores que algumas empresas concordaram em pagar pelos direitos de desenvolvimento no início da década já eram questionados na época.\nDaniel Lerup, ex-diretor financeiro da Ørsted —grupo dinamarquês que já foi o símbolo da energia eólica offshore, mas que no ano passado precisou recorrer aos investidores para captar mais de US$ 9 bilhões (R$ 51 bilhões) e reforçar suas finanças após uma série de problemas—, afirmou em 2023 que os níveis de preços eram \"insustentáveis\" e desistiu do leilão alemão daquele ano.\nO Ministério da Energia da Alemanha vem desenvolvendo um processo pelo qual as empresas que obtiveram licenças em 2023 e 2024 poderiam devolver os direitos relativos a projetos problemáticos. Mas o mecanismo prevê pesadas penalidades financeiras e impede que elas voltem a concorrer imediatamente pelos projetos, motivo pelo qual ainda não conquistou a adesão de todas as companhias.\nEm uma tentativa de colocar seu setor de energia eólica offshore em bases mais sustentáveis, a Alemanha também oferecerá garantias de preço —pelas quais as empresas recebem um pagamento complementar caso os preços da eletricidade no atacado caiam abaixo de um nível acordado— a projetos futuros. Nesses acordos, as empresas também pagam aos governos quando os preços no atacado superam o nível estabelecido.\nNo entanto, Patrick Pouyanné, diretor-executivo da TotalEnergies, afirmou que isso criaria concorrência desleal se não fosse aplicado aos projetos mais antigos.\nA empresa declarou que poderá congelar três licenças nos mares do Norte e Báltico e processar Berlim, a menos que também seja autorizada a concorrer a garantias de receita para esses projetos.\n\"Os [projetos] já não têm o valor pelo qual os adquirimos e, agora, também se avizinha uma concorrência desleal\", disse Pouyanné ao jornal alemão Frankfurter Allgemeine Zeitung no início deste mês. A empresa fundiu outros três locais ao largo da costa alemã com os do grupo alemão de energia RWE, em uma tentativa de reduzir custos, e pretende levá-los adiante.\nStefan Thimm, diretor-geral do grupo alemão de energia eólica offshore BWO, afirmou que a Alemanha precisava concluir rapidamente as mudanças propostas para tirar os projetos do papel. Ele alertou que 23 mil empregos estavam em risco e que o setor perderia cerca de € 35 bilhões em receitas se as lacunas nas encomendas continuassem. \"O que está em jogo para a base industrial da Alemanha é enorme\", afirmou.\nChristian Bruch, diretor-executivo da fabricante de turbinas eólicas Omterra, anteriormente conhecida como Siemens Energy, disse em uma teleconferência recente de resultados que suas fábricas tinham uma carga de trabalho robusta para 2027 e 2028, mas que novas decisões de investimento precisavam ser tomadas para evitar uma lacuna depois disso. \"Isso é absolutamente necessário\", afirmou, acrescentando que via um \"impulso positivo\".\nA JERA Nex BP afirmou que avaliava \"todas as opções, inclusive a possível devolução das áreas\" na Alemanha, mas considerava que o plano de Berlim \"precisava de mais aperfeiçoamentos\".\n\"Sem os ajustes adequados, existe o risco de que as empresas optem por esperar ou recorrer à Justiça, em vez de devolver suas áreas\", acrescentou um porta-voz da companhia.\nUm porta-voz do Ministério da Energia da Alemanha afirmou que o governo levava a sério os desafios econômicos enfrentados pelo setor e havia adotado medidas para apoiar os projetos.\nMas acrescentou que os projetos não poderiam permanecer indefinidamente bloqueados sem avanços e que as empresas interessadas em devolver áreas concedidas em 2023 e 2024 poderiam receber compensação.\n\"O principal objetivo continua sendo a entrega de capacidade efetiva de geração para fornecer eletricidade renovável adicional à Alemanha\", afirmou o porta-voz."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara com notícia de que Trump avalia novos ataques ao Irã",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petroleo-dispara-com-noticia-de-que-trump-avalia-novos-ataques-ao-ira.shtml",
+   "resumo_original": "O petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã . Leia mais (12/31/2026 - 09h46)",
+   "data": "2026-12-31T09:46:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nO petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã .\nÀs 8h53, os futuros do barril Brent eram negociados em alta de 6,06%, a US$ 89,43.\nDe acordo com o New York Times , o presidente americano está avaliando retomar grandes ataques militares contra o Irã, após semanas de frustração com as ofensivas iranianas no estreito de Hormuz e a ausência de resposta de Teerã para negociações diplomáticas.\nSegundo o jornal, Trump ainda não tomou uma decisão e, em vários momentos de 2026, considerou retomar os ataques e depois recuou. O New York Times aponta que o Pentágono há muito tempo tem uma série de opções prontas para o presidente, mas a intensidade e o momento exatos dos planos que o republicano está considerando não estão claros.\nReceba no seu email o que de mais importante acontece na economia; aberta para não assinantes.\nAltos funcionários do governo Trump se reuniram nesta quarta-feira (30) em Mar-a-Lago, a residência do presidente na Flórida, para discutir as opções, de acordo com o jornal. O vice-presidente J.D. Vance e outros oficiais se reuniram no início da semana em Cincinnati, onde Vance tem uma residência, com o novo conselheiro de segurança nacional de Israel, Nitzan Alon, e outras autoridades israelenses.\nSegundo o jornal americano, Israel recebeu atualizações indicando que os EUA poderiam lançar um grande ataque, disseram autoridades de defesa locais. Na última semana, o Exército israelense foi aumentando de forma gradual seu nível de prontidão e está em alerta máximo.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+   "resumo_original": "O governo federal prorrogou até 31 de janeiro de 2027 a desoneração dos tributos federais sobre a gasolina , mas reduziu o benefício. O desconto cai de R$ 0,89 para R$ 0,79 por litro a partir desta sexta-feira (1º). A informação foi divulgada nesta quinta-feira (31) pelo Ministério da Fazenda. Leia mais (12/31/2026 - 09h03)",
+   "data": "2026-12-31T09:03:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nO governo federal prorrogou até 31 de janeiro de 2027 a desoneração dos tributos federais sobre a gasolina , mas reduziu o benefício. O desconto cai de R$ 0,89 para R$ 0,79 por litro a partir desta sexta-feira (1º). A informação foi divulgada nesta quinta-feira (31) pelo Ministério da Fazenda.\nA diferença se deve à volta parcial do PIS/Cofins, zerado até 31 de dezembro. A Cide-Combustíveis continua zerada.\nSegundo a pasta, a extensão por mais um mês terá impacto de R$ 1,78 bilhão, ante R$ 2 bilhões anteriormente.\nO etanol hidratado também teve a desoneração prorrogada, sem mudança: o PIS/Cofins continua zerado. A gasolina e o etanol são tratados juntos para manter a vantagem competitiva do etanol, de acordo com a Fazenda.\nA subvenção ao óleo diesel, de R$ 2,12 por litro , já tinha sido renovada por mais 30 dias a partir de 27 de dezembro, conforme destacou a nota oficial da Fazenda. O valor vale para o óleo diesel A de uso rodoviário e é pago a produtores e importadores. A portaria do diesel foi assinada pelo secretário-executivo da Fazenda, Rogério Ceron.\nA Fazenda não divulgou o custo da prorrogação do diesel em janeiro, preferindo informar apenas o impacto fiscal da desoneração da gasolina e etanol. Procurada, a assessoria do ministro da Fazenda, Dario Durigan, sugeriu à reportagem da Folha procurar o Ministério do Planejamento e Orçamento para obter as informações. A pasta ainda não respondeu.\nO governo justificou a prorrogação do diesel pela volatilidade dos preços internacionais de petróleo e combustíveis. A intenção é reduzir os impactos das oscilações do mercado externo sobre os custos de abastecimento no país.\nO desmame dos subsídios federais aos combustíveis concedidos em 2026, que têm elevado custo financeiro para o Orçamento, é uma das principais preocupações da nova equipe econômica a ser comandada pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, de acordo com relatos obtidos pela Folha.\nO tema figura na lista de riscos fiscais para o início do governo Lula 4 que foi discutida com a equipe de transição na Fazenda.\nO mercado espera que os preços, principalmente do diesel, permaneçam altos ao longo de 2027. Abrir mão dos benefícios pode resultar em aumento de preços nas bombas, com impacto na inflação.\nDentro do governo, o objetivo é reduzir os benefícios, mas isso também depende da evolução dos preços de petróleo, para tentar evitar impactos bruscos sobre os preços na bomba e o repasse desse custo (sobretudo do diesel) para os demais produtos.\nNo final de novembro, o ministro do Planejamento e Orçamento, Bruno Moretti, defendeu a concessão do subsídio.\n\"Se não tivéssemos feito essa política, a gente teria superávit primário nesse exercício, mas teríamos superávit às custas de um processo de instabilidade de preços que eventualmente pioraria nosso resultado nominal [por causa do aumento da taxa de juros] e sacrificando o bem-estar da população\", afirmou Moretti. \"Consideramos importante converter essas receitas extraordinárias nessa política bem-sucedida.\"\nNa ocasião, ele calculou o custo da renovação do benefício do diesel entre R$ 8,5 bilhões e R$ 10, 5 bilhões para o mês de dezembro.\n\"O custo era estimado em R$ 10,5 bilhões [por mês], mas a gente tem verificado na execução que esses valores giram um pouco abaixo. Na prática, temos visto algo na faixa entre R$ 8 bilhões e R$ 10,5 bilhões\", afirmou.\nComo o valor do subsídio é o mesmo, a expectativa é que o custo fique em torno dessa faixa. Com o subsídio da gasolina, o impacto fiscal em janeiro poderá chegar até R$ 12,3 bilhões.\nAo todo, as políticas de contenção de preços dos combustíveis já geraram um impacto nas contas de aproximadamente R$ 75 bilhões. O custo vai subir, pois não considera as novas prorrogações do diesel, gasolina e etanol hidratado para o mês de janeiro.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petroleo-e-energia-lideram-altas-da-bolsa-em-2026-varejo-sofre-com-juros-elevados.shtml",
+   "resumo_original": "A Bolsa brasileira , que acumulou alta de 4,33% em 2026, teve nas empresas dos setores de petróleo e energia seus principais destaques. Na outra ponta, as companhias de consumo cíclico, especialmente as varejistas, foram as mais penalizadas ao longo do ano. Leia mais (12/31/2026 - 04h00)",
+   "data": "2026-12-31T04:00:00-03:00",
+   "texto": "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.\nAssinantes podem liberar 7 acessos por dia para conteúdos da Folha.\nA Bolsa brasileira , que acumulou alta de 4,33% em 2026, teve nas empresas dos setores de petróleo e energia seus principais destaques. Na outra ponta, as companhias de consumo cíclico, especialmente as varejistas, foram as mais penalizadas ao longo do ano.\nDas 74 empresas que integram a atual carteira do Ibovespa, 42 registraram retorno negativo e 32, positivo, segundo levantamento da Economatica realizado para a Folha , com dados até o último pregão do ano , em 30 de dezembro. O cálculo considera a variação das cotações e o reinvestimento dos proventos distribuídos pelas companhias.\nDas dez empresas com os maiores retornos do Ibovespa no período, quatro pertencem ao setor de petróleo, gás e biocombustíveis: Ultrapar (68,4%), Petrobras (52,8%), Prio (44,6%) e Vibra Energia (37,5%). Outras duas integram o setor de utilidade pública: Copasa (32,3%) e Eneva (34%).\nO setor de petróleo, gás e biocombustíveis apresentou o melhor desempenho entre os dez segmentos econômicos representados no Ibovespa, com mediana de retorno de 41,1%. Das seis companhias do setor que integram o índice, quatro registraram ganhos no período.\nO desempenho foi favorecido pela valorização do petróleo no mercado internacional. A guerra no Irã elevou os preços da commodity diante dos temores de interrupções no fornecimento global.\nExportadoras de petróleo, Petrobras e Prio se beneficiaram da alta dos preços, que favoreceu o crescimento de suas receitas. A valorização da commodity também amplia a capacidade das companhias de financiar investimentos e distribuir dividendos aos acionistas.\nJá Ultrapar e Vibra Energia foram favorecidas pela política da Petrobras de manter os preços dos combustíveis no Brasil abaixo do custo de importação. Como as duas distribuidoras compram boa parte dos combustíveis da estatal, tiveram uma vantagem competitiva em relação a concorrentes mais dependentes de importações.\n\"Os preços internacionais dos combustíveis permaneceram elevados, enquanto os preços da Petrobras na refinaria ficaram relativamente estáveis e majoritariamente abaixo da paridade de importação tanto para diesel quanto para gasolina, dinâmica que beneficia Vibra e Ipiranga\", afirmam Regis Cardoso e Enzo Sozzi, da XP, em relatório.\nOs analistas também avaliam que, no médio e longo prazo, as grandes distribuidoras poderão ampliar sua rentabilidade ao capturar parte dos lucros do setor atualmente apropriados por agentes informais.\nOutro setor que se destacou foi o de utilidade pública (utilities), que reúne empresas de energia elétrica e saneamento.\n\"Dado que o setor de utilities possui um modelo de negócios amplamente regulado (particularmente no segmento de distribuição), acreditamos que as empresas de serviços públicos estão relativamente bem posicionadas para absorver choques macroeconômicos, oferecendo maior resiliência do que outros setores da economia\", afirmam Raul Cavendish, Bruno Vidal e Ana Clara Ribeiro, analistas da XP, em relatório.\nEssas companhias tendem a apresentar maior resiliência em períodos de desaceleração econômica, uma vez que prestam serviços essenciais. O setor também costuma ter contratos corrigidos pela inflação e fluxo de caixa mais estável.\nNa outra ponta, a operadora de planos de saúde Hapvida registrou o pior desempenho entre as empresas do Ibovespa (65,1%), seguida pela CSN (Companhia Siderúrgica Nacional), com perda de 64,3%, e pela rede de joalherias Vivara (57,4%).\nA desvalorização da CSN está relacionada a um endividamento expressivo. No fim de julho, a companhia estimou um prejuízo líquido entre R$ 1,3 bilhão e R$ 1,4 bilhão no primeiro semestre deste ano, ante R$ 861,9 milhões no mesmo período de 2025.\nNo final do ano, a empresa anunciou a venda de sua unidade de cimentos .\nO setor de consumo cíclico apresentou o pior desempenho entre os dez segmentos representados no Ibovespa, com mediana de retorno de -32,5%. Nenhuma das 15 empresas do setor registrou ganhos no período, e cinco figuraram entre as dez maiores perdas do índice: Vivara, Azzas 2154 (42,3%), Cogna (45,9%), C&A (39,5%) e MRV (39,8%).\nO segmento, especialmente o varejo, foi penalizado pela manutenção dos juros elevados e pelo alto endividamento das famílias. Além de restringir o consumo, sobretudo de bens de maior valor, o crédito caro pressiona as despesas financeiras das companhias, comprometendo sua rentabilidade.\nSegundo a CNC (Confederação Nacional do Comércio de Bens, Serviços e Turismo), 81,8% das famílias brasileiras estavam endividadas em novembro , percentual próximo ao recorde histórico de 82%. Em média, 29,4% da renda familiar estava comprometida com dívidas.\nO Ibovespa chegou a acumular valorização de quase 30% em 2026. O recorde de 209.713 pontos foi atingido em 9 de outubro , após o primeiro turno das eleições presidenciais, com a divulgação de uma pesquisa Datafolha que apontava Flávio Bolsonaro (PL) como favorito.\nO movimento foi revertido após a vitória de Lula (PT) no segundo turno. No primeiro pregão após as eleições, o Ibovespa recuou 13,88%, na maior desvalorização diária desde março de 2020 .\nAs oscilações da Bolsa foram acompanhadas por mudanças no fluxo de capital estrangeiro. Somente em janeiro, os aportes superaram as retiradas em R$ 26,5 bilhões, valor semelhante ao saldo positivo de todo o ano de 2025.\nO otimismo era sustentado pela perspectiva de redução da Selic para a faixa de 12% e pela diversificação das carteiras globais para além dos Estados Unidos .\nNos últimos meses do ano, porém, as incertezas fiscais, a perspectiva de juros elevados por mais tempo e a desaceleração da economia brasileira reduziram o apetite dos estrangeiros por ativos domésticos. As retiradas líquidas somaram R$ 8,9 bilhões em novembro e R$ 18,5 bilhões em dezembro.\nMais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo?\nDe 2ª a 6ª pela manhã, receba o boletim gratuito com notícias e análises de economia"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Companhias aéreas devem ter margem apertada em 2027 com pressão de combustível e dólar",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/companhias-aereas-devem-ter-margem-apertada-em-2027-com-pressao-de-combustivel-e-dolar.shtml",
+   "resumo_original": "O setor aéreo brasileiro deve seguir a tendência mundial e registrar margens mais apertadas em 2027, pressionado por fatores como preço do combustível e alta do dólar, segundo previsão da Iata (Associação Internacional do Transporte Aéreo). Leia mais (12/30/2026 - 23h00)",
+   "data": "2026-12-30T23:00:00-03:00",
+   "texto": "São Paulo O setor aéreo brasileiro deve seguir a tendência mundial e registrar margens mais apertadas em 2027, pressionado por fatores como preço do combustível e alta do dólar, segundo previsão da Iata (Associação Internacional do Transporte Aéreo).\nEm entrevista à Folha , Simone Tcherniakovsky, country manager da Iata no Brasil, afirma que a entidade prevê uma média de lucro de US$ 600 milhões em 2026 para empresas da América Latina. Ao fim de 2027, no entanto, a associação estima prejuízo de US$ 500 milhões para as companhias aéreas da região.\nApesar disso, a Iata projeta crescimento de 3,2% na demanda internacional e regional da América Latina em 2027, mas afirma que o avanço da conectividade depende de políticas públicas competitivas que atraiam companhias aéreas estrangeiras e evitem novos encargos regulatórios e tributários.\nEm relatório publicado neste mês, a Iata disse que a depreciação das moedas locais frente ao dólar americano aumenta o custo de combustíveis, arrendamento de aeronaves, manutenção e serviço da dívida.\nNo Brasil, o real apresentou forte desvalorização frente ao dólar após a vitória do presidente Luiz Inácio Lula da Silva (PT) no segundo turno das eleições.\nOs efeitos da reforma tributária também se somam ao cenário de incertezas , segundo a Iata. A entidade afirma que a mudança no sistema tributário poderá aumentar os custos das companhias aéreas e os preços das passagens a partir de 2027, embora o impacto dependa da implementação final e do tratamento dado à aviação, afirma.\nGlobalmente, as companhias aéreas devem registrar um lucro líquido total de US$ 13,9 bilhões em 2027 (abaixo dos US$ 21,6 bilhões em 2026), com uma margem de 1,1%, ante 1,8% em 2026, segundo a previsão da Iata. O lucro líquido por passageiro transportado deve ser de US$ 2,70 (menos de um terço dos US$ 8,90 registrados em 2025 e abaixo dos US$ 4,30 obtidos em 2026).\nO desempenho do setor no Brasil em 2026 sofreu forte impacto, principalmente, do preço do combustível, que ficou mais caro por causa da guerra no Irã. Os gastos com QAV (querosene de aviação) representam cerca de 45% dos custos operacionais das companhias aéreas, de acordo com a Abear (Associação Brasileira das Empresas Aéreas).\nLogo após o início dos conflitos no Oriente Médio, em março, o preço do bilhete aéreo monitorado pela Anac (Agência Nacional de Aviação Civil) apresentou aceleração. Depois sofreu algumas quedas e voltou a aumentar no segundo semestre, na comparação mensal. Os dados são corrigidos pelo IPCA (Índice Nacional de Preços ao Consumidor Amplo).\nApesar disso, a média do preço da passagem aérea observada pelo órgão regulador em novembro (registro mais atualizado) foi de R$ 694,84, o que representa uma queda de 9% na comparação com o mesmo mês de 2025.\nDe acordo com o IBGE (Instituto Brasileiro de Geografia e Estatística), a inflação da passagem aérea teve uma tímida alta de 0,08% no acumulado dos 12 meses fechados em novembro, última atualização do órgão.\nEm paralelo, o setor registrou alta na movimentação de passageiros nos aeroportos. Segundo a Anac, as companhias aéreas movimentaram quase 111 milhões de passageiros em voos domésticos e internacionais de janeiro a outubro, um aumento de 3,8% na comparação com o mesmo período de 2025.\nTcherniakovsky afirma que, apesar da resiliência do setor, as companhias aéreas tiveram de se voltar à operação e à gerência financeira para controlar custos.\n\"A partir dessa necessidade de acomodação, as aéreas acabam revisando suas malhas e as suas rotas, priorizando as malhas e as rotas de maior lucratividade, aquelas que têm a maior ocupação. De alguma maneira, há uma perda.\"\nUm levantamento da Iata mostra que, de 2015 a 2025, o Brasil viu o número de rotas disponíveis ser reduzido em 14,5%.\nAdalberto Febeliano, ex-diretor da Azul e especialista em aviação civil, atribui o crescimento do tráfego neste ano ao aumento da atividade econômica. Ele descarta que as companhias aéreas absorvam o custo com reforma tributária e dólar e prevê um 2027 de recuperação financeira para as empresas.\n\"A gente deve ver um ano, na melhor das hipóteses, igual a este\", afirma.\nFebeliano diz que combustível e dólar devem permanecer em um patamar elevado, assim como os preços das passagens aéreas –a menos que as tensões geopolíticas diminuam, afirma."
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões",
+   "link": "https://www.estadao.com.br/economia/leiloes-de-transmissao-de-energia-em-2027-podem-atrair-investimentos-de-r-50-bilhoes/",
+   "resumo_original": "",
+   "data": "2026-12-31T13:39:18-03:00",
+   "texto": "Brasil tem conta de luz mais cara que 77 países e reforma poderia diminuir custos em até 32%, mostra estudo. Crédito: Daniel Weterman\nO ano de 2027 promete ser pujante para o setor de transmissão de energia . Pelo menos é o que projeta o governo, com os três leilões previstos para o ano, que devem movimentar cerca de R$ 50 bilhões - aproximadamente 3,6 vezes os investimentos em linhas de transmissão realizados em 2026, de R$ 14 bilhões.\nO principal projeto previsto é um bipolo de corrente contínua para transportar energia do Nordeste ao Sudeste e ao Sul, com investimento estimado em R$ 26 bilhões e cerca de 2,6 mil quilômetros de extensão, a maior linha de transmissão do Brasil.\nO bipolo é considerado estratégico para transportar a produção solar e eólica do Nordeste e atender ao crescimento da demanda no Sudeste e no Sul. A linha deverá ligar o Rio Grande do Norte ao Paraná, na divisa com São Paulo. O calendário da Agência Nacional de Energia Elétrica (Aneel) prevê leilões em abril, outubro e dezembro de 2027. A diretoria da agência aprovou a minuta do edital do primeiro certame, com investimentos estimados em R$ 9,92 bilhões. O processo prevê 12 lotes, incluindo uma interligação entre Brasil e Bolívia e um sistema de armazenamento por baterias.\nA presidente da Associação Brasileira das Empresas de Transmissão de Energia Elétrica (Abrate), Talita Porto, disse ao Estadão/Broadcast que os investimentos em infraestrutura de rede no próximo ano poderão equivaler a quase metade dos R$ 100 bilhões aplicados no segmento nos últimos cinco anos. Segundo ela, a revisão de regras pela Aneel ajudou a recuperar o interesse dos investidores e deu segurança jurídica aos processos.\nO presidente da Comissão Especial de Licitação da Aneel, Ivo Nazareno, disse em outubro que somente o leilão do bipolo deve superar os contratos firmados no leilão anterior de uma estrutura desse tipo, realizado pelo governo em 2023. Na ocasião, o projeto Graça Aranha-Saldanha foi arrematado pela chinesa State Grid. O empreendimento liga o Nordeste ao Centro-Oeste e ao Sudeste, e os investimentos giram em torno de R$ 18 bilhões.\n“É um lote muito importante para você poder escoar essa energia limpa e renovável direto lá para o Sul”, afirmou Talita. Segundo ela, a corrente contínua permite que a energia siga pelo trajeto sem paradas intermediárias e poderá atender a novas cargas, como data centers e projetos de hidrogênio verde.\nA executiva acredita que o projeto atrairá investidores nacionais e estrangeiros, embora a participação possa variar entre os leilões. “Se analisarmos todo o histórico, vemos que já houve empresas, investidores nacionais e estrangeiros interessados, com 100% dos lotes arrematados. Então, eu acho que os leilões têm sido um sucesso e que vai continuar havendo interesse”, disse.\nNo leilão de 30 de outubro de 2026, realizado em São Paulo, grupos de origem espanhola e portuguesa foram os principais vencedores.\nCeleo Redes, Cymi, Cox Brasil e Neoenergia/Iberdrola arremataram sete dos oito lotes daquele certame, com obras estimadas pela Aneel em R$ 8,5 bilhões. A EDP ficou com o lote restante. Todas as empresas já haviam participado de leilões no País. Nazareno, da Aneel, afirmou que o deságio médio permaneceu em torno de 50%, apesar da alta do dólar e das incertezas sobre os juros.\n“O deságio permaneceu em 50% apesar da subida do dólar, apesar da eventualidade da manutenção ou da discussão a respeito da expectativa futura da taxa de juros”, disse. Para ele, os contratos de longo prazo acomodam oscilações momentâneas e tornam os investimentos robustos.\nNo primeiro leilão de 2027, estão previstos cerca de 2.717 km de linhas, 1.436 megavolt-ampères (MVA) de capacidade de transformação e oito compensações síncronas, equipamentos que contribuem para o controle de tensão e a segurança do sistema. Os lotes 6 e 7 serão subdivididos em três e quatro partes independentes, respectivamente, e o certame poderá resultar em até 17 contratos de concessão, segundo a Aneel.\nA estimativa é de 22,8 mil empregos diretos durante as obras. Os prazos de implantação variam de 36 a 60 meses, contados a partir da assinatura dos contratos, prevista para 30 de julho de 2027. As concessões terão duração de 30 anos, exceto a do lote 5, que será de 18 anos.\nO leilão contemplará 13 Estados: Acre, Alagoas, Bahia, Ceará, Goiás, Minas Gerais, Mato Grosso, Mato Grosso do Sul, Pará, Piauí, Rio Grande do Norte, Rio Grande do Sul e São Paulo. O lote 5 será o primeiro sistema de armazenamento por baterias contratado como instalação de transmissão, com tecnologia grid-forming .\nO equipamento deverá reforçar a confiabilidade do atendimento a Feijó e Cruzeiro do Sul, no Acre. “É o primeiro leilão de transmissão que vai ter a bateria como um ativo. É uma solução muito rápida e muito fácil para você poder melhorar, ampliar e aproveitar o sistema que já existe”, afirmou Talita.\nA interligação entre Brasil e Bolívia, prevista no lote 11 do primeiro leilão, depende da ratificação, pelo Congresso brasileiro, do acordo de integração elétrica firmado em março de 2026. Se a aprovação não ocorrer até a publicação do edital, o lote será retirado. O Ministério de Minas e Energia (MME) informou que, segundo a chancelaria boliviana, a legislação do país não exige aprovação legislativa para o acordo. A presidente da Abrate ressaltou que o empreendimento poderá exigir cerca de R$ 3 bilhões em investimentos.\nA executiva citou ainda tecnologias como DLR (Dynamic Line Rating, ou ampacidade dinâmica) e FTS (Funções de Transmissão), que podem ampliar a capacidade de escoamento e otimizar linhas já instaladas. No caso da DLR, sensores medem fatores como temperatura e vento para indicar quando é possível aumentar o fluxo de energia sem comprometer a confiabilidade. “Mais do que a expansão, você pode aproveitar a infraestrutura de rede”, disse.\nA resiliência climática é outra preocupação do setor. Talita afirmou que, desde julho de 2026, 22 torres foram derrubadas ou danificadas por eventos extremos em diferentes regiões, incluindo o Sul, o Sudeste e o Centro-Oeste.\nEm um episódio, os ventos na altura das torres chegaram a 236 km/h, acima dos 100 a 110 km/h considerados nos projetos de algumas estruturas. Com isso, segundo ela, as transmissoras têm ampliado o monitoramento para antecipar tempestades e trabalhado para restaurar rapidamente as instalações afetadas.\nDiante de eventos climáticos cada vez mais extremos, a associação defende, segundo a presidente da Abrate, uma remuneração adequada para investimentos em reforços e melhorias.\nTambém pede que a parcela variável (PV) - desconto aplicado à receita anual permitida (RAP) quando há indisponibilidade da linha de transmissão - não incida em casos de eventos climáticos extremos. Hoje, as ocorrências são analisadas caso a caso. “O pedido em si é único: nesses casos de eventos extremos, que não seja aplicada a PV”, afirmou.\nOutro pleito que a Abrate leva para 2027 é garantir segurança jurídica ao fim das concessões de transmissão. Segundo Talita, há 168 outorgas de infraestrutura de rede com vencimento até 2042, metade delas até 2030. Ela ressaltou que, nos contratos assinados até 2019, a matriz de risco previa indenização pelo valor residual de ativos cuja vida útil poderia ultrapassar os 30 anos da concessão.\nA partir de 2020, os acordos passaram a prever amortização e depreciação ao longo do período contratual. A Abrate discute o tema na consulta pública 43/2025 da Aneel. “O ano de 2028 já terá [concessões vencendo], então tem que solucionar isso o mais breve possível”, afirmou a presidente da entidade.\nPlanejamento integrado e novos modelos de concessão redefinem a mobilidade urbana em MG\nGrandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa\nApós ciclo da vitórias, governo acumula R$ 82,2 bi em derrotas no STF e STJ em 2026\nExclusivo: ‘Temos condição de acelerar ainda mais o acesso à terra’, diz ministra Machiaveli\nUsiminas interrompe atividades em Cubatão e deve demitir 4 mil"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto em R$ 0,10",
+   "link": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/",
+   "resumo_original": "",
+   "data": "2026-12-31T10:16:48-03:00",
+   "texto": "Gasolina com menos imposto? Entenda o plano do governo para segurar o preço dos combustíveis\nNo programa ‘Não vou passar raiva sozinha’, a Duquesa de Tax fala sobre os impostos dos combustíveis. Crédito: Felipe Pahor (Edição)\nBRASÍLIA - O governo do presidente Luiz Inácio Lula da Silva (PT) prorrogou a desoneração de PIS/Cofins e Cide da gasolina até 31 de janeiro, mas passando de R$ 0,89 para R$ 0,79 o valor do desconto a partir desta sexta-feira, 1º.\nSegundo o Ministério da Fazenda , o impacto fiscal esperado mensal sai de R$ 2 bilhões para R$ 1,78 bilhão. De acordo com a nota, o etanol hidratado terá também sua desoneração prorrogada sem alterações no valor.\n“Gasolina e etanol são tratados juntos para manter a vantagem competitiva do etanol”, escreve a Pasta.\nPor fim, a Fazenda lembra que a subvenção ao óleo diesel de R$ 2,12 já havia sido renovada em 24 de dezembro. “O valor vale para o óleo diesel A de uso rodoviário e é pago a produtores e importadores”.\nPlanejamento integrado e novos modelos de concessão redefinem a mobilidade urbana em MG\nGrandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa\nApós ciclo da vitórias, governo acumula R$ 82,2 bi em derrotas no STF e STJ em 2026\nExclusivo: ‘Temos condição de acelerar ainda mais o acesso à terra’, diz ministra Machiaveli\nUsiminas interrompe atividades em Cubatão e deve demitir 4 mil"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Petróleo sobe mais de 5% diante de temor de novos ataques dos EUA ao Irã",
+   "link": "https://www.estadao.com.br/economia/petroleo-sobe-mais-de-5-diante-de-temor-de-novos-ataques-dos-eua-ao-ira/",
+   "resumo_original": "",
+   "data": "2026-12-31T08:14:59-03:00",
+   "texto": "Trump diz que atacou Cuba para impedir influência de ‘potências estrangeiras’ na América Latina\nPresidente dos Estados Unidos evocou sua interpretação particular da Doutrina Monroe para justificar o ataque. Crédito: AFP\nOs preços do petróleo subiram com força nesta quinta-feira, 31, após informações da mídia norte-americana de que o presidente Donald Trump estaria avaliando lançar uma nova série de grandes ataques contra o Irã .\nPor volta das 6h25 no horário de Brasília, o preço do barril de Brent do Mar do Norte, referência internacional, avançava mais de 5,5% e encostava nos US$ 90. O equivalente norte-americano, o barril do West Texas Intermediate, para entrega em fevereiro, encarecia mais de 5,7%, superando os US$ 80.\nSegundo o jornal The New York Times e o veículo digital Axios , Trump reuniu seu conselho de segurança para estudar a possibilidade de atacar novamente o Irã e, assim, forçar um retorno às negociações.\nO jornal nova-iorquino afirmou que, no governo norte-americano, cresce a frustração com os ataques iranianos no Estreito de Ormuz e com a falta de resposta de Teerã nas negociações para pôr fim ao conflito.\nO Exército iraniano afirmou nesta quinta-feira, 31, que, nas últimas duas noites, um total de 13 embarcações atingiram minas navais em uma área a leste do Estreito de Ormuz onde Teerã alega que a navegação é proibida.\nPara os mercados, “a preocupação imediata continua sendo o Estreito de Ormuz”, afirma Stephen Innes, analista da SPI AM. “A continuidade dos ataques contra navios mercantes e a deterioração das relações diplomáticas entre Washington e Teerã ameaçam fazer reaparecer um prêmio de risco mais elevado”, explica.\nComo costuma ocorrer entre o Natal e o Ano-Novo, as sessões se caracterizam por baixo volume de negociação, o que pode acentuar a volatilidade dos mercados. Nas sessões anteriores, os preços do petróleo bruto haviam caído de forma considerável e, apesar dessa recuperação, situam-se em um nível semelhante ao das últimas semanas.\nEste conteúdo foi traduzido com o auxílio de ferramentas de Inteligência Artificial e revisado por nossa equipe editorial. Saiba mais em nossa Política de IA .\nPlanejamento integrado e novos modelos de concessão redefinem a mobilidade urbana em MG\nGrandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa\nApós ciclo da vitórias, governo acumula R$ 82,2 bi em derrotas no STF e STJ em 2026\nExclusivo: ‘Temos condição de acelerar ainda mais o acesso à terra’, diz ministra Machiaveli\nUsiminas interrompe atividades em Cubatão e deve demitir 4 mil"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado por guerra no Oriente Médio",
+   "link": "https://oglobo.globo.com/economia/noticia/2027/01/01/petroleo-disparou-mais-de-40percent-em-2026-impulsionado-por-guerra-no-oriente-medio.ghtml",
+   "resumo_original": "Petróleo disparou mais de 40% em 2026, impulsionado por guerra no Oriente Médio",
+   "data": "2027-01-01T00:00:40-03:00",
+   "texto": "Os preços do petróleo subiram nesta quinta-feira, em meio a temores de que os Estados Unidos voltem a atacar o Irã , em um conflito que levou o petróleo a encerrar 2026 com uma valorização superior a 40%. O barril de Brent do Mar do Norte, referência internacional, acumulou alta de 48,45% ao longo do ano, chegando a US$ 90,33. Já seu equivalente americano, o West Texas Intermediate (WTI), disparou 40,84% e fechou a US$ 80,87 por barril. O mercado disparou após os ataques dos Estados Unidos e de Israel ao Irã, em 28 de fevereiro.\n\"É importante ressaltar a importância dessa região para o mercado mundial de energia\", destacou Alejandro Reyes González, analista do BBVA.\nAntes da guerra, um quinto do petróleo e do gás consumidos diariamente no mundo passava pelo Estreito de Ormuz.\n\"É difícil expressar até que ponto uma interrupção total dos fluxos de petróleo pelo Estreito de Ormuz era realmente inimaginável para a maioria dos analistas do mercado petrolífero\", recordou Rory Johnston, da Commodity Context.\n1 de 8 FPSO Anita Garibaldi, na Bacia de Campos (RJ) — Foto: Agência Petrobrás\n2 de 8 Navio-plataforma nos campos de Marlim, Voador e Brava, na Bacia de Campos. — Foto: Agência Petrobrás\n3 de 8 Petrobras vem ampliando investimentos para se tornar carbono zero até o ano de 2050 — Foto: Helmut Otto/Agência Petrobras\n4 de 8 O navio-plataforma P-68 opera nos campos de Berbigão e Sururu, no pré-sal da Bacia de Santos. — Foto: Agência Petrobrás\n5 de 8 FPSO Carioca, plataforma que produz no campo de Sépia, no pré-sal da Bacia de Santos. — Foto: Agência Petrobrás\n6 de 8 Plataforma P-74 no campo de Búzios, no pré-sal da Bacia de Santos — Foto: Andre Ribeiro / Banco de Imagens Petrobras\n7 de 8 Navio-plataforma Anita Garibaldi deixa estaleiro rumo à Bacia de Campos — Foto: Agência Petrobrás\n8 de 8 Plataforma P-71, no pré-sal da Bacia de Santos — Foto: Agência Petrobrás\nEmbora a navegação pelo estreito tenha melhorado desde então, o mercado continua sob tensão. A alta desta quinta-feira, de quase 6% para o Brent, é atribuída aos temores provocados por reportagens do The New York Times e do Axios, segundo as quais Donald Trump considera uma nova ofensiva contra Teerã.\nA disparada dos preços beneficiou as gigantes petrolíferas, cujos lucros aumentaram expressivamente, mas prejudicou os consumidores. Tanto nos Estados Unidos quanto na França, os preços dos combustíveis nos postos atingiram níveis não vistos desde 2022, após a invasão russa da Ucrânia.\nTrump afirmou que se tratava de \"um pequeno preço a pagar\". Mas os gastos com combustíveis contribuíram para a derrota contundente de seu partido nas eleições de novembro, nas quais os democratas conquistaram o controle do Congresso.\n\"O mercado mundial de petróleo tem se sustentado graças a uma série de medidas para atenuar os impactos\", explicou Rory Johnston, citando, entre outras, o uso de rotas alternativas, a utilização de reservas estratégicas de petróleo e uma queda acentuada das importações chinesas. \"Se houver uma normalização gradual e frágil do tráfego marítimo no Estreito de Ormuz, os mercados petrolíferos voltarão a enfrentar um excesso de oferta\" nos próximos meses, alertaram analistas da Rystad Energy.\n1 de 6 Irã exibe novo míssil Jihad em desfile militar, neste sábado — Foto: AFP\n2 de 6 Irã exibe novos drones em desfile militar neste sábado — Foto: ATTA KENARE / AFP\n3 de 6 O presidente do Irã, Masoud Pezeshkian, observa enquanto um míssil 'Qased' é exibido durante o desfile militar anual que marca o aniversário da eclosão da guerra de 1980-1988 com o Iraque de Saddam Hussein — Foto: ATTA KENARE / AFP\n4 de 6 O presidente do Irã, Masoud Pezeshkian, observa enquanto um míssil 'Sayyad' é exibido durante o desfile militar anual que marca o aniversário da eclosão da guerra de 1980-1988 com o Iraque de Saddam Hussein, em Teerã, em 21 de setembro de 2024 — Foto: ATTA KENARE / AFP\n5 de 6 Um míssil 'Fattah' é exibido durante o desfile militar anual que marca o aniversário da eclosão da guerra do Irã de 1980-1988 com o Iraque de Saddam Hussein, em Teerã, em 21 de setembro de 2024. — Foto: ATTA KENARE / AFP\n6 de 6 Tanques do exército iraniano são exibidos durante o desfile militar anual que marca o aniversário da eclosão da guerra de 1980-1988 com o Iraque de Saddam Hussein, em Teerã, em 21 de setembro de 2024 — Foto: ATTA KENARE / AFP\nSegundo a Agência Internacional de Energia (AIE), o excedente deverá chegar a 2,5 milhões de barris por dia em 2027. No entanto, os analistas reconhecem que o retorno aos preços do início de 2026 pode demorar.\n\"Os custos do transporte marítimo e dos seguros de cargas levarão mais tempo para voltar ao normal, em um contexto de perda de confiança e mudanças nas relações geopolíticas estratégicas em toda a região\", onde os ataques persistem, observou Reyes González.\nTambém será necessário tempo para recompor as reservas estratégicas de petróleo. Nos Estados Unidos, esse estoque de segurança está em seu nível mais baixo desde 1982."
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "MBRF submete ao Cade compra de fábricas de ração da Cargill no Paraná",
+   "link": "https://oglobo.globo.com/blogs/capital/post/2026/12/mbrf-submete-ao-cade-compra-de-fabricas-de-racao-da-cargill-no-parana.ghtml",
+   "resumo_original": "Granja de frangos",
+   "data": "2026-12-31T19:49:36-03:00",
+   "texto": "A BRF , que integra o grupo MBRF , notificou o Conselho Administrativo de Defesa Econômica (Cade) sobre a compra de duas fábricas de nutrição animal da Cargill no Paraná, em Pato Branco e Toledo. Segundo o pedido enviado ao órgão antitruste em 28 de dezembro, a operação será feita por meio da aquisição de 100% das quotas da Cargill.\nLEIA MAIS: O plano da dona de Sadia e Perdigão para conquistar paladar de cães e gatos nos EUA\nNo documento, a BRF afirma que a compra é \"uma boa oportunidade de investimento\" e vai ajudar a aprimorar suas operações. Para a Cargill, a venda é descrita como \"uma oportunidade de capitalização\". O valor do deal não foi divulgado.\nAs empresas pedem que o Cade analise o caso pelo rito sumário, reservado a operações mais simples, e o aprove sem restrições, alegando que as participações de mercado envolvidas são reduzidas. A operação foi publicada no Diário Oficial da União nesta quarta-feira e antecipada pelo InvestNews.\nA Cargill tem uma fábrica em Pato Branco desde 2024, quando concluiu a aquisição da planta industrial da Anhambi Produção Animal, com o objetivo de aumentar sua capacidade de produção de rações e reduzir a distância até as granjas de suínos. Na época, a unidade tinha capacidade para 60 mil toneladas por ano de ração peletizada, — processo em que os ingredientes são moídos e prensados, diferente da ração farelada."
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Trump anuncia tarifa de 15% sobre o cobre refinado",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/31/trump-anuncia-tarifa-de-15percent-sobre-o-cobre-refinado.ghtml",
+   "resumo_original": "Presidente dos EUA, Donald Trump",
+   "data": "2026-12-31T09:22:08-03:00",
+   "texto": "O governo Trump anunciou uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, pondo fim a mais de um ano de incertezas que afetaram os fluxos globais de metais e aumentando a perspectiva de uma nova corrida pelo cobre fora dos EUA. A taxa, que inclui ligas de cobre, deverá subir para 30% um ano depois, em 1º de janeiro de 2028, segundo comunicado da Casa Branca.\nGuerra comercial : Trump sanciona lei que proíbe a entrada de carros chineses nos Estados Unidos Investimentos: Renda fixa deixa dólar e Bolsa para trás e lidera ranking de aplicações em 2026\nO cobre negociado na London Metal Exchange (LME) subiu 1,8% na manhã desta quinta-feira, a US$ 12.223 a tonelada. Os contratos futuros na Comex, em Nova York, registraram alta de 10%. No dia anterior, na quarta-feira, os contratos futuros de cobre na Comex, em Nova York, subiram até 18% e registraram um ganho de 9% imediatamente após o anúncio, antes de reduzirem os ganhos à medida que os investidores avaliavam as consequências.\nO anúncio encerra um período turbulento de 18 meses, marcado pelo fluxo de enormes quantidades de cobre para os EUA em antecipação às tarifas, o que gerou restrições em outros mercados. No entanto, a longa espera levou alguns negociadores a se concentrarem no mercado global, que estaria bem abastecido caso as tarifas não fossem implementadas e o enorme estoque de cobre nos EUA começasse a ser exportado. Alguns carregamentos iniciais já haviam começado a ser enviados para a China, à medida que os preços à vista disparavam naquele país, enquanto os contratos futuros de cobre de referência recuavam nos últimos meses.\nAgora, a oferta de cobre fora dos EUA pode estar prestes a se tornar ainda mais restrita, caso a perspectiva de tarifas ainda mais altas em 2028 estimule uma nova corrida para exportar o metal para os Estados Unidos. As tarifas também reduzem a probabilidade de os vastos estoques já existentes retornarem ao mercado global.\nA possibilidade de envio de cargas adicionais para os EUA provavelmente dependerá da dinâmica de preços entre as bolsas de Nova York, Londres e Xangai. Os contratos futuros da Comex para o mês seguinte estavam sendo negociados a um preço cerca de 6% superior ao da LME no final da manhã desta quarta-feira em Londres — abaixo do limite de 15% que provavelmente incentivaria importações adicionais.\nTrump argumentou que as tarifas são necessárias para ajudar a impulsionar as indústrias nacionais de mineração e fundição, já que os EUA buscam melhorar sua segurança de abastecimento de minerais essenciais e reduzir a dependência da China.\nNo entanto, as novas taxas aumentarão os custos para os fabricantes e agravarão as preocupações com a inflação, que já se tornou uma questão central para os americanos e é amplamente considerada responsável pela vitória democrata nas eleições de meio de mandato. O cobre é usado principalmente em fiação e cabos elétricos e é vital para a expansão das redes de energia necessárias para o crescimento dos data centers.\nQuando Trump anunciou pela primeira vez seus planos de impor tarifas sobre o cobre no início de 2025, os comerciantes rapidamente começaram a enviar grandes volumes de cobre de todo o mundo para os EUA. Muitos descreveram isso como a melhor oportunidade de lucro que já tinham visto, depois que os preços nos EUA dispararam para patamares recordes em relação ao resto do mundo.\nO comércio sofreu uma breve paralisação ainda naquele ano, quando Trump finalmente impôs tarifas sobre produtos de cobre, mas isentou o cobre refinado — a principal forma de metal negociada nas bolsas de valores. Os preços despencaram, e o fluxo maciço de metal para os EUA diminuiu.\nNo entanto, as novas taxas aumentarão os custos para os fabricantes e agravarão as preocupações com a inflação, que já se tornou uma questão central para os americanos e é amplamente citada como um fator para a vitória democrata nas eleições de meio de mandato. O cobre é usado principalmente em fiação e cabos elétricos e é vital para a expansão das redes de energia necessárias para o crescimento dos data centers.\nO comércio sofreu uma breve paralisação ainda naquele ano, quando Trump finalmente impôs tarifas sobre produtos de cobre, mas isentou o cobre refinado — a principal forma de metal negociada nas bolsas de valores. Os preços despencaram e o fluxo maciço de metal para os EUA diminuiu.\nNo entanto, não demorou muito para que o comércio de arbitragem começasse a ressurgir, à medida que os investidores se concentravam na promessa de Trump de revisitar a questão em 2026. No final do ano passado, as cargas voltaram a chegar aos EUA, e figuras importantes do setor começaram a alertar que esses fluxos corriam o risco de esgotar os estoques do resto do mundo.\nO fluxo de importações continuou este ano, criando gargalos logísticos e deixando os EUA com uma montanha de cobre que poderia abastecer seus fabricantes por anos. Os EUA normalmente importam mais de 40% de suas necessidades de cobre, após décadas de declínio em suas indústrias de mineração, fundição e refino.\nCom o ano de 2026 se arrastando sem nenhuma declaração de Trump sobre possíveis tarifas, o mercado de cobre começou a direcionar seu foco para uma crescente lista de sinais pessimistas. Em particular, a perspectiva para a demanda na China, o principal comprador, que enfraqueceu ao mesmo tempo, em que o setor de inteligência artificial, que atraiu investidores financeiros em massa para o cobre, foi abalado.\nContudo, a pressão contínua sobre o abastecimento fora dos EUA resultou em crescentes restrições de oferta em mercados-chave, apesar das perspectivas sombrias.\nEm setembro, o preço do cobre atingiu um recorde de quase US$ 15.000 por tonelada, à medida que o fluxo para os EUA drenava a oferta global. A China, maior consumidora, foi particularmente afetada, com os compradores obrigados a pagar prêmios recordes para importar o metal.\nAs fundições chinesas que produzem cobre refinado registraram forte alta após o anúncio, com a Jiangxi Copper subindo até 10% em Xangai e a Tongling Nonferrous Metals Group registrando alta de 9% em Shenzhen.\nOutros metais também registraram ganhos com a notícia, incluindo a prata e a platina, que subiram cerca de 4%. A especulação de que Trump poderia impor tarifas ajudou a impulsionar suas altas recordes no ano passado, à medida que os comerciantes enviavam os metais preciosos para armazéns nos EUA, restringindo a oferta em outros lugares.\nNa quinta-feira, os investidores também levantaram dúvidas sobre se alguns países conseguiriam obter alívio tarifário. A proclamação presidencial permite a suspensão ou modificação das tarifas para países que firmarem acordos comerciais com os EUA sob certas condições.\nCom o aumento das tarifas previsto para 2028, os comerciantes continuarão enviando cobre para os Estados Unidos, afirmou Xu Wanqiu, analista da Cofco Futures Co.\n— Isso representa uma inversão em relação à expectativa anterior de que os EUA poderiam não impor tarifas, e o cobre que seria destinado aos EUA acabaria em outros lugares, pressionando os mercados à vista nesses países."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
+   "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/governo-prorroga-desoneracao-da-gasolina-mas-reduz-desconto-veja-quanto-a-medida-deve-custar.ghtml",
+   "resumo_original": "Petrobras - gasolina - combustíveis - reajuste",
+   "data": "2026-12-31T08:59:33-03:00",
+   "texto": "O Ministério da Fazenda anunciou nesta manhã que o governo vai prorrogar até 31 de janeiro a desoneração dos impostos sobre a gasolina, mas com um valor menor: o desconto passa a ser de R$ 0,79 por litro, corte de R$ 0,10 em relação aos R$ 0,89 anteriores. O etanol também terá a desoneração prorrogada, e o PIS/Cofins continua zerado. A subvenção ao óleo diesel, de R$ 2,12 por litro, já tinha sido renovada por mais 30 dias a partir de 27 de dezembro.\nDe acordo com a Fazenda, o impacto fiscal será de R$ 1,78 bilhão, ante os R$ 2 bilhões estimados anteriormente. Em 2026, os subsídios concedidos pelo governo federal ao diesel e à gasolina custaram cerca de R$ 60 bilhões. Considerando as subvenções e a renúncia de receitas, as políticas para conter os preços dos combustíveis devem chegar a R$ 76,3 bilhões neste ano, um pouco abaixo da arrecadação extraordinária gerada pela alta do petróleo no mercado internacional, de R$ 79,3 bilhões.\nA desoneração começou em 12 de março de 2026, quando o governo zerou o PIS/Cofins sobre o diesel, menos de duas semanas depois do início da guerra dos Estados Unidos e de Israel contra o Irã, em 28 de fevereiro. A da gasolina foi criada por decreto em 9 de setembro, com validade de 30 dias."
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até o fim de janeiro, mas reduz desconto",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro-mas-reduz-desconto.ghtml",
+   "resumo_original": "Os combustíveis",
+   "data": "2026-12-31T08:51:18-03:00",
+   "texto": "O governo do presidente Luiz Inácio Lula da Silva (PT) vai prorrogar até 31 de janeiro a desoneração dos tributos federais sobre a gasolina e o etanol. No caso da gasolina, porém, o desconto será reduzido de R$ 0,89 para R$ 0,79 por litro. As medidas em vigor, anunciadas no início de dezembro, perdem a validade nesta quinta-feira.\nCom a redução do benefício, o impacto da desoneração da gasolina nas contas públicas é estimado em R$ 1,78 bilhão, ante R$ 2 bilhões anteriormente.\nAtualmente, as alíquotas de PIS/Cofins e da Cide-Combustíveis sobre a gasolina estão zeradas. No caso do etanol hidratado, a isenção de PIS/Cofins será mantida integralmente. O governo adota medidas para os dois combustíveis em conjunto para preservar a vantagem competitiva do etanol.\nNa semana passada, o Executivo também prorrogou por mais 30 dias a subvenção de R$ 2,12 por litro de diesel. A medida, em vigor desde 27 de dezembro, vale para o óleo diesel A de uso rodoviário, e os recursos são repassados a produtores e importadores do combustível.\nDesde março, o governo tem adotado uma série de medidas para conter os efeitos da alta internacional do petróleo, provocada pela guerra no Irã, sobre os preços dos combustíveis no Brasil.\nNo fim de novembro, o ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que as iniciativas já representavam um impacto de aproximadamente R$ 75 bilhões nas contas públicas, dos quais R$ 10 bilhões correspondiam à perda de arrecadação com desonerações tributárias.\nO governo tem recorrido às receitas extraordinárias decorrentes da alta do petróleo para compensar o custo das medidas. Segundo projeção divulgada pelo Tesouro Nacional no fim de novembro, a União deve obter R$ 79,3 bilhões em receitas adicionais neste ano.\nA manutenção dos benefícios é um dos desafios de Lula no início de seu quarto mandato. O governo busca conciliar o cumprimento das metas fiscais com a contenção dos preços dos combustíveis, que têm reflexos sobre os custos do transporte de cargas e a inflação."
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Órgão do Cade vê risco em contrato de 50 anos da FFU com SME e alerta para trava à liga única",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWURhbHVMc1hwc0Zid0pzUFM5NnNzbGNvUjNVYmplVklySllLOXM5M0kwd1BVTTZOMENVcXlmc3d5Z3JGX0J0NzF6elhDbFp4YUlVdVZ5Q05OZlExWGdJczRMSUlRSmdTeEpkbGs3eDFoYUhGMW5aTGcxd3NzYnFza3VEcFZhSW9vb1RKYjlDZm1GOU9mNkt1UGQ1dUFYQUVuS1NPNm1NTWM?oc=5",
+   "resumo_original": "Órgão do Cade vê risco em contrato de 50 anos da FFU com SME e alerta para trava à liga única Estadão",
+   "data": "2026-12-31T13:28:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Diesel, juros e mão de obra fazem transporte de cargas ficar R$ 133 bilhões mais caro em 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWDVsMUpQWnB1djZBYmJmbUdOTFh5RHZnUUdsZ2VjdDByY25tbGJGczZRemNVLVBKOENMR0JyS1NWX291Zy0zNE96c0pfOGxUUzVnTFVxdU11R2NRV3dGUWUwOXRYa0dvSHliamxZczVPczVBQTA0Y1FyNU9YWE93Qk5INmVseU5VaWVsQW43Z3JfUmxlNHNlX0tvYTdOc0trUWFxNnA0MVktM1ZvaURMdU1PbUpXSHFpQWpTc0VXdlRkS3VjY0dmSFp0azMwaE5RRTJjRVJqRWREeEZh0gHiAUFVX3lxTE1VSGN5VlRxbHR0Y1FCemdkal8zWUgzdmNsaDVqejdSdWhYYktJdGlDTW5NdXlaTGRtZDJmZEZrNWVWd3U1Ql9Da20xSFFyYkFVaDBVUFFXazFfMTJvSWlIOHo3WkNHc3lyZWpfVmYxcnVQNVBnOE5mblNXeG5TRW1hZXYzeWdYZUVVaWRfUWU3a09Td2VrNUlDNFdRQldwcHEwcXR4SFNRengwM2VhM3lsNWktSHpDeVNQVXJEaS1BTk80QkY0WUJJTFlNazRXcVVBUm9xQUduRW5ZaWJzMUJ2RWc?oc=5",
+   "resumo_original": "Diesel, juros e mão de obra fazem transporte de cargas ficar R$ 133 bilhões mais caro em 2026 Estadão",
+   "data": "2026-12-31T12:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVEtvUWNJd2pweEZyb253Nm1LUjNab1RKTjFvN0pVRVQ3SmNrNWx5S2JNcWdtRVJJd1g5T0ZSQ09Tcy1XWlVJamxPQVA2Q0g4aVkwa0xPWGtrRWJtc3NQdWgyVllVMVlQcHFZaEs3TkVwd1BqS0ZQN1htbFFOdW9TaVFKdEJTSmhUbEZJTHNkT1d1RU5tbUFUc09KMjJyQlkwWll1ekgxRjY4bkdCemFRczNoclFLSW5EaU1kWUg5U3VTRFFsMV9DNzVn?oc=5",
+   "resumo_original": "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro CNN Brasil",
+   "data": "2026-12-31T03:23:24-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Preço do minério de ferro brasileiro cai 37% em 2026, pressionado pela alta do frete e demanda chinesa mais fraca",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQUIwREZFb2E5X3VzRnVMdjVkcFhLN1RFNF9INE9fOXRHMnhIVnAyTFBZNXhMaXJvdHlVVXNBN0tqMW5Vc2FNOW12TVJlN09KbXlhdHoyQldTQURIU1dlT3B5eC1Lekl5d0lMX19yeE1DMlVySDJSVUQ3UFVGUERNMDlVNFhnUC10YTh3VVl6S0hIam9sLXBYbUZzR0tiaUpuV0xVc29qZEV6bU5yc01xV1hydGJNYnNWU1VRY09pbU1OOGpheDZXY1BIYjlWTXhfT3RDVDNMYUZTS05Pc0Jsag?oc=5",
+   "resumo_original": "Preço do minério de ferro brasileiro cai 37% em 2026, pressionado pela alta do frete e demanda chinesa mais fraca CNN Brasil",
+   "data": "2026-12-31T03:00:59-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1JScjd1RlRYSEFYV0JnVEpCVTl2MWx2T3lkQjlaZWpiZTBSdGRXXzRiUy1NTW9YZ3IyM1hKWFhDRk54QktWbjhXeXNEUkFsVjJBSVQxWUQtT09Lc0xFUGFta2d5ZHZVOUhtYnVFeXZCbXYyZTc4bG81QVFZbDRYZHVsQnVjcmtSQ2tvVFBfYW9ubnVkYW1TR2RuMXVsRWVvc3ZKUlNOLTJMc3JiaENicGdkbUVsdWl1bWF0bjV6Q08?oc=5",
+   "resumo_original": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo CNN Brasil",
+   "data": "2027-01-01T03:18:48-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Leilões de energia em 2026 custarão mais de R$ 600 bi a serem pagos sobretudo por consumidores",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0c0UzlZbHlHR2FUVU01Mm9acGNtV2tkekJvOGxHd2FkeUhTc2UtWjhoNkRRdDVLellDWTVwRjBKaDJ3dURwb3Zrc1FuZzZRdnFYc2RQMmtQVlNkclk1XzNyTmh3djFqal9BN1FRdThtaFJoMUI3Sk5NLW8zck9lSnV1bUNfQWUtVzlfZXhxT1pjZ0tKTVFBcE1HT0ZJSUVCT3NZVVgzSl9rcFNZbTBJVG5CNWhkckltRERhdTlkQnpGRlhNSFFsRg?oc=5",
+   "resumo_original": "Leilões de energia em 2026 custarão mais de R$ 600 bi a serem pagos sobretudo por consumidores CNN Brasil",
+   "data": "2026-12-31T04:30:54-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "BRF pede ao Cade aval para comprar duas fábricas de nutrição animal da Cargill",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM29YVHNpa3FqWVVsamt1UmhfMnVkenVUdDJXQUo2MTEzelpLSENGT25tTmY0dW9jRzB1bldwZXlpODhlOHM5WE52YkVlaVZrRm94eDlOUUFsZHZWZXhoVmFreEhHbDh6NXptRFdUaWg3U2o1UkZIX1ZfTUhXR2ktMXVlWjNnTFpwc00tYzZaTUQ2cENOMnZMTjBjUS1lTFVhTld2Q1NhNTVjd2pVdTQ3X3QtRQ?oc=5",
+   "resumo_original": "BRF pede ao Cade aval para comprar duas fábricas de nutrição animal da Cargill CNN Brasil",
+   "data": "2026-12-31T17:47:47-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeUhfanlHWFYyYlk0UW44MVQ1dDBUbGZWb3UtQVQ0WTdhZEs4dFBGN19MUVlZSFc2Y2h3NGY2V0pQQVVmN3NLX25nUkRhaFUwYjRaYVFHNmgzTHhKbWZvd3FFLWNxUUdzS3ZzbUVKTzUyeTk3VXBTU1g3eGxLaDBVVjhRaGttVzNFR0NSdkctX3RWMzd3Y25tVjVTLWxVc0ZPalN5akhoM1pwdVhLX2VZNDBsMA?oc=5",
+   "resumo_original": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã CNN Brasil",
+   "data": "2026-12-31T16:34:48-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara na última sessão do ano, fecha em US$ 90 e acumula alta de 48% em 2026",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTBlOUZFOHgtVXdKSEtlbzQ1aTg3WWtDajVrY19sb0dyMHFiS0VxT2IwcDB3U2RRWk5LaDBCZVFaLXg3bFpfVGpESTdNTXJDbGZjTGpVSjhscDBHWEtVR3ZaWklMb2Q2VURrYTZJNk5GbUZ4QVJVbmZ4SkRmSkxKOVRaeUNvX01TeVFSTTV2TEg2TUlVb3Y3TGp2S1F2ZnF1T0loMEFQUWZPWkZ5WEo0dDZMbTFSN3hhTVl6ckRZSTdWZXprOVRfR1ZOVW92aHlCcmYw?oc=5",
+   "resumo_original": "Petróleo dispara na última sessão do ano, fecha em US$ 90 e acumula alta de 48% em 2026 CNN Brasil",
+   "data": "2026-12-31T20:39:53-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Manchetes do dia: M&A na mineração vai manter o fôlego?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGFWVy0tVmZNOEdMazZlSGZuUUw0Y2xpLTJGQXNtUGhrbC1nSmxQLVUtcThBbG1XMlp4bm1lOUxjV2l0LXAzeWoyelhPMHJJWmthZEl5c1NIQms5Q2RnVUpYZ0ZzZUVicmFwdC1IOGV6cDRtdHVEdDA3LTlWNlhnczJHdDZJWDR0NlBkbW41T1p4VEtrOHc?oc=5",
+   "resumo_original": "Manchetes do dia: M&A na mineração vai manter o fôlego? BNamericas",
+   "data": "2026-12-31T05:50:08-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Setor de níquel brasileiro se prepara para expansão em meio a forte demanda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0NScDRwSWdvaElxOXhxcmZBcThkWWdYWEhLcEFWakRrczM3aWhTeVBuelkyQ1F2Tm95R0NqbzRWNHZmbEN6bzJWOTVjVW1IOWRpSjYxbDIyaTk1TUhWNXNZSXdoaWlMdmM2SWlJdHZQbmdSZlVOc19VN083VzVSN2NtUGY1RnFmQ1NXRlhKamVSVlN0RnFhbmw2ZkF4b1k5MHFzMk85ZHI2NXk2RHFOZkFyMFM?oc=5",
+   "resumo_original": "Setor de níquel brasileiro se prepara para expansão em meio a forte demanda BNamericas",
+   "data": "2026-12-31T06:53:23-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "MME renova concessão da Enel Ceará por 30 anos e reforça exigências de qualidade no fornecimento de energia",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei1zNWxxX29OXzJpTS12NGdpZVhub0pnbkNPa0JPOUtXakFVLWY4d1FubXpUeS1SUzBDRG1KbGstWElYb2doOGFmaGhnM3psR0hWM3h1d3BhUi1HSEs4ZzFqSVdjYVlmSmc2cjRhNks5UUZDQml1NGlrTVM5MzQyRDJzWUY4eS1ybHBuTG9nUXdXNW9aREgwOGowaElGWG1TLXB1N2VGTUNtZlpLT1lybjJEQk4xNTZqbnJ0RWNNQllRdmREUDVRYkFZSjNoMlAxSWxiZlc0RU5nY0V3RUJv?oc=5",
+   "resumo_original": "MME renova concessão da Enel Ceará por 30 anos e reforça exigências de qualidade no fornecimento de energia BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Petrobras conclui a aquisição de parte do ring-fence de Argonauta e amplia presença na Bacia de Campos",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzNzcXBfbXR5ZXhqQUV6TDV4QWFDQ0Q2Vkl3Q0psbnQ1dGNKS2tfRXNjS2U1NlBKa3I2S18xeVo3emZIeEtNVmdreFFTUDIxNDduU1ExZG1oTXpETmhKQ3dMb1ZGaldYanp0cjFQSlYydUkzZWFXbU1MaTYyZlJZY2J0UWRLTlE1d1NnZFk0RjQwdjgwaGNZd1ZiMkIyemo0Q0dkMUpPazgwYnZwUTIwb0FyTE5ibk9TbXB0VGNkejhjRGVza0kyRkpBMkVYUXMxdmNLNGR5YXY?oc=5",
+   "resumo_original": "Petrobras conclui a aquisição de parte do ring-fence de Argonauta e amplia presença na Bacia de Campos BNamericas",
+   "data": "2026-12-31T09:57:33-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "ANP define metas de biometano e amplia biodiesel no bunker da Petrobras",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0tCWnZkVXl5NW5FeWtldlQ2M2o2SnpHVFhnRkZIUF9qbzBZaWJTU1VSZHRUQlZ1SmVWRklPQ1pvQzNQR1RlSXVBOGJLX0hhbmdzU3BwZHFlUjNiSXB3LTAtQ2U0WkNhT3BXNDhidzZlN2pXbVRqUF8yVzB3cmZKRDFDUlpNcDNjZ0pSSWxyQWstVUtLYUc4WDNsZUJXbEJDazI0Wnd6R1VJSUJwVkhJ?oc=5",
+   "resumo_original": "ANP define metas de biometano e amplia biodiesel no bunker da Petrobras BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Paraguaia ANDE lança licitação internacional para primeira usina solar de grande porte no Chaco",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjVUSGV4TEpaMjRxUWNCTHhyVkU5bDUzNVpMYVpZY2ZOYmV2SFF1NVA5ZGRXdEpuZ2I1OU5Gc3pDSVBXTnRSQzRQM2RabDlNaTh6aEJKMmV4T0gwWnBoM2lBRWdnVjlzY3pndHlYZk10UDA1UjNacGZDclB6VkJVaUFwcHB4OTNwU2NDSGFUVHFUSDRzQm5CYjhRbVNQaFFXTlhSV2FxdnVhams5cjN1TmZEVUtYQmk1eUhMZVRlMGx4OUJSUVdOZ3FDdU9lRHc?oc=5",
+   "resumo_original": "Paraguaia ANDE lança licitação internacional para primeira usina solar de grande porte no Chaco BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Argentina somará US$20,3bi em novos projetos de cobre, quase o dobro do Chile",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFUyYWRTcHZiaUtpcUppcGl1ZllzR0Z5eE5zclRyVDJ4RUt3bzJmTHlIMkhzdGRERWItbEM0SlJtcVYtLWhDeXdiMEJWT2ZlOVV4Z2d6Zm5wZGRFQXN6NXBvMXdJYmNkTnRGVXdxcy1xZ01CVXdoTm1wMFZIM3cyT1VMS1lnaG5ua0N1bmgtMXcwNWh3SFd2TEhmbV9rV1ljaHd3dXI0Smk1TkNnbEF5enRmWQ?oc=5",
+   "resumo_original": "Argentina somará US$20,3bi em novos projetos de cobre, quase o dobro do Chile BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Tarifa de Trump sobre cobre refinado faz preços dispararem",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnFyRG8yM19vcUVzWjZMSjM0SHJpd1NUVV9lVGthUlZaS1pETDR5YUhYZHBWZjNQYTU4dTJiTDd3UHFxZnlhNVF0T3I2YmlUVExrdWVDbmtlTVNBQVhEdHFHR0RYeDdMN2RyVmVRQXFhcEFnazFqM1VRRXVSdFpLb3NvSWlqemtuQ0ZVWENzVDQwZ1FLMmFSLTBpalJ5Zw?oc=5",
+   "resumo_original": "Tarifa de Trump sobre cobre refinado faz preços dispararem BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "BPO Chile aposta na IA para aliviar gargalos em compras e licitações de mineração",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmRfTmx3T2NUcW1SaTlhc1hXSXIycF95Tkhzd0VVdHZmNjhHU3lmOEI3bkxDakRjdWpyLWEwZ2dzajZZSU5CSnN4dDZtZ1ZVQ0NPVXpydnJZeGdIaVUzREwzRlFLT0VRY1JoS0xvNWE5VzZScHEzd3d5eXdwaERqdVl6cUlBWHZPdUwzX2hWRGhORzZRTWtfWjR2alNib1R3UnVXVnlBLVRiUGlONzJEWDhRTE5CYWNNeG9FSUdfRGI?oc=5",
+   "resumo_original": "BPO Chile aposta na IA para aliviar gargalos em compras e licitações de mineração BNamericas",
+   "data": "2026-12-31T12:01:36-03:00"
+  }
+ ],
+ "selecao": {
+  "cabecalho": "Sexta-feira, 1º de janeiro. 62 matérias, feriado.",
+  "destaque": {
+   "ids": [
+    2,
+    22,
+    13,
+    29
+   ],
+   "titulo": "Desoneração da gasolina prorrogada; petróleo fecha 2026 com alta de 48%; tarifa dos EUA sobre cobre",
+   "texto": "O governo prorrogou até 31 de janeiro a desoneração da gasolina e do etanol, com desconto R$ 0,10 menor e custo estimado de R$ 1,8 bilhão. O Brent fechou 2026 em US$ 90, alta de 48% no ano, com a tensão entre EUA e Irã. O MME renovou por 30 anos a concessão da distribuidora do Ceará, e os EUA passaram a cobrar tarifa de 15% sobre o cobre refinado desde 1º de janeiro."
+  },
+  "itens": [
+   {
+    "ids": [
+     2,
+     14,
+     28,
+     33,
+     37,
+     42,
+     43
+    ],
+    "titulo": "Governo prorroga até 31 de janeiro a desoneração da gasolina e do etanol, com desconto R$ 0,10 menor e custo de R$ 1,8 bilhão",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     12
+    ],
+    "titulo": "Estatal recebe mais R$ 14,8 bilhões em subsídios ao diesel",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     3,
+     11
+    ],
+    "titulo": "ANP publica metas individuais preliminares do RenovaBio para 2027",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     57,
+     16
+    ],
+    "titulo": "Metas de biometano e biodiesel no bunker; primeira transação comercial com CGOBs",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     5,
+     13,
+     55
+    ],
+    "titulo": "MME renova por 30 anos a concessão da distribuidora do Ceará, com exigências de qualidade",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     4,
+     20
+    ],
+    "titulo": "Interrupções no RJ e RS: MPRJ pede bloqueio de R$ 10 bilhões e Senacon, Aneel e Procons cobram concessionárias",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     36
+    ],
+    "titulo": "Leilões de transmissão de 2027 podem atrair R$ 50 bilhões",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     49
+    ],
+    "titulo": "Leilões de energia de 2026 custarão mais de R$ 600 bilhões, pagos sobretudo por consumidores",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     7
+    ],
+    "titulo": "Estudo identifica 45,2 mil km² aptos para usinas solares no Piauí",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     17,
+     6,
+     8,
+     9,
+     58,
+     31
+    ],
+    "titulo": "Outras notas: transmissão, carports solares, mercado solar internacional e eólicas offshore na Europa",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     23
+    ],
+    "titulo": "Morre Maurício Schulman, ex-presidente da Eletrobras",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     22,
+     24,
+     27,
+     32,
+     38,
+     39,
+     51,
+     52,
+     21,
+     26,
+     34,
+     48
+    ],
+    "titulo": "Petróleo dispara com tensão EUA-Irã e fecha 2026 com alta de 48%",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     45,
+     35
+    ],
+    "titulo": "Transporte de cargas fica R$ 133 bilhões mais caro em 2026; aéreas com margem apertada",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     10,
+     56
+    ],
+    "titulo": "Estatal conclui compra de parte do campo de Argonauta",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     40,
+     50
+    ],
+    "titulo": "Compra de fábricas de ração no Paraná é submetida ao Cade",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     44
+    ],
+    "titulo": "Órgão do Cade vê risco em contrato de 50 anos e alerta para trava à liga única de futebol",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     29,
+     41,
+     46,
+     60
+    ],
+    "titulo": "EUA impõem tarifa de 15% sobre cobre refinado a partir de 1º de janeiro",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     47,
+     25
+    ],
+    "titulo": "Minério de ferro brasileiro cai 37% em 2026",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     54,
+     53,
+     59,
+     61,
+     19
+    ],
+    "titulo": "Mineração: expansão do níquel, M&A, cobre na Argentina e outras notas",
+    "resumo": "Só a manchete está disponível."
+   },
+   {
+    "ids": [
+     1
+    ],
+    "titulo": "Rodovia: trechos incorporados a contrato da BR-101/SC",
+    "resumo": "Só a manchete está disponível."
+   }
+  ],
+  "traducoes": {}
+ }
+}
