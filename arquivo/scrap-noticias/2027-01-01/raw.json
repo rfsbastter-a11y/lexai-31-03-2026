@@ -1,0 +1,849 @@
+{
+ "data": "2027-01-01",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 58,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 33,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 10,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 7,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 66,
+   "no_periodo": 9,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 2,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CADE",
+   "idioma": "pt",
+   "titulo": "Cade terá ponto facultativo em 5 de janeiro",
+   "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-tera-ponto-facultativo-em-5-de-janeiro",
+   "resumo_original": "",
+   "data": "2026-12-31T12:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Motiva incorpora Eixão e Morro dos Cavalos a contrato da BR-101/SC",
+   "link": "https://agenciainfra.com/blog/motiva-incorpora-eixao-e-morro-dos-cavalos-a-contrato-da-br-101-sc/?utm_source=rss&utm_medium=rss&utm_campaign=motiva-incorpora-eixao-e-morro-dos-cavalos-a-contrato-da-br-101-sc",
+   "resumo_original": "da Agência iNFRA A Motiva Costeira, concessionária que administra a BR-101 Sul de Santa Catarina, vai incorporar 66,89 km da BR-101/SC – trechos referentes ao Eixão e ao Morro dos Cavalos – ao seu contrato de concessão, aumentando a extensão da concessão para 287,31 km. A informação foi divulgada em fato relevante na quarta-feira (30) pela […] O post Motiva incorpora Eixão e Morro dos Cavalos a contrato da BR-101/SC apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-31T15:48:32-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Agência iNFRA",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina por um mês com benefício menor",
+   "link": "https://agenciainfra.com/blog/governo-prorroga-desoneracao-da-gasolina-por-um-mes-com-beneficio-menor/?utm_source=rss&utm_medium=rss&utm_campaign=governo-prorroga-desoneracao-da-gasolina-por-um-mes-com-beneficio-menor",
+   "resumo_original": "da Agência iNFRA O governo federal prorrogou até o dia 31 de janeiro de 2027 a desoneração dos tributos sobre a gasolina, com exceção da gasolina de aviação. O decreto foi publicado nesta quinta-feira (31), no DOU (Diário Oficial da União). A norma ajusta as alíquotas de cobrança do PIS/Pasep e da Cofins e mantém […] O post Governo prorroga desoneração da gasolina por um mês com benefício menor apareceu primeiro em Agência iNFRA .",
+   "data": "2026-12-31T10:50:57-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "ANP publica metas preliminares do RenovaBio 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2x0SVZJdlM2WnRsTWd1TUZKaW1hb1U5M3RFQ0RFR1NhQU9xZndIQVJIX3RNUTZaYjFFNTlaX2VlcVJwbHJLYmY2bExnTXprRDRUdU5jRU5hVW5Fd09UeFFNY3Bwdkt2a1BjWl9MbWx6NjZOWkZkOXl6a1Y3TmkxQWhET29mZmZSek9UOEUzVl9PQThsd3N2UWg2eHhPTFhZWVl0Uk9n?oc=5",
+   "resumo_original": "ANP publica metas preliminares do RenovaBio 2027 Editora Brasil Energia",
+   "data": "2026-12-31T11:02:04-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Light: MPRJ pede bloqueio de R$ 10 bi por apagões",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDhBVkFYQmJSUU1SYUtYOVZ0cXN1MVFwV05wZndGbDV3VkV3TlFIcXpJaWc2NGZ2Ykl1S09ONE44aldGcmFwcWlhVUQtaVN1aGxDN1hIX1d2NnN1ajBOVl93VWJrNzB1ci10Um9nSExsemo1QTFDRXBoWGswTjYxa0VwOU9fQjJEWGx0clhKZ2xFU2tSeXdhYm5zeGljUQ?oc=5",
+   "resumo_original": "Light: MPRJ pede bloqueio de R$ 10 bi por apagões Editora Brasil Energia",
+   "data": "2026-12-31T11:32:03-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Enel Ceará tem concessão renovada",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0MtMFBDWkVsUy1Galo5VW5CU2RNNDRMVkpsblhCV0dwVU81QV9VRGF0MWxRLVQxU1I5bHJJUjhNQ0RZUllHVHAzcFZxQ2dwdHpIMzg4RS11R0hGdUU2SzA3czUyNGVJalQ2eUhnWloyQ192TlI4VHBkVEV0RExfSUxadjVoVjMxQ3BZ?oc=5",
+   "resumo_original": "Enel Ceará tem concessão renovada Editora Brasil Energia",
+   "data": "2026-12-31T11:22:04-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Carports solares podem aumentar rentabilidade da recarga de veículos elétricos por meio de comunidades de energia",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
+   "resumo_original": "Pesquisadores na Itália avaliaram o desempenho econômico e ambiental de estações de recarga de veículos elétricos abastecidas por energia solar e integradas a uma comunidade de energia renovável. Simulações envolvendo 11 estacionamentos em Milão indicam que a combinação de coberturas fotovoltaicas com o compartilhamento de energia pode aumentar as receitas dos projetos, embora persistam desafios relacionados aos custos iniciais de investimento e questionamentos sobre o cálculo da redução de emissões.",
+   "data": "2026-12-31T10:08:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "UFPI identifica 45,2 mil km² aptos para usinas solares no Piauí",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/ufpi-identifica-452-mil-km%c2%b2-aptos-para-usinas-solares-no-piaui/",
+   "resumo_original": "Levantamento desenvolvido por pesquisadores da Universidade Federal do Piauí mapeia áreas equivalentes a 17,94% do território estadual com potencial para implantação de empreendimentos fotovoltaicos.",
+   "data": "2026-12-31T09:23:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Retrospectiva 2026: Demanda por sistemas off-grid impulsiona mercado solar na África Subsaariana",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
+   "resumo_original": "O mercado solar da África Subsaariana acelerou em 2026, impulsionado pela rápida expansão das usinas de grande porte na Zâmbia, pelo mercado privado de energia elétrica na África do Sul e pelo crescimento das instalações off-grid na Nigéria, em Angola e em outros mercados emergentes. O armazenamento de energia em baterias, as minirredes e a demanda industrial por eletricidade tornaram-se importantes vetores de crescimento, enquanto novos estudos evidenciaram a dimensão da geração solar distribuída ainda não contabilizada nas estatísticas oficiais.",
+   "data": "2026-12-31T07:08:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "PV Magazine Brasil",
+   "idioma": "pt",
+   "titulo": "Retrospectiva 2026: Queda de 60% no preço da prata não freia transição da indústria solar para o cobre",
+   "link": "https://www.pv-magazine-brasil.com/2026/12/31/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
+   "resumo_original": "Os preços recordes da prata levaram os fabricantes de células solares a rever suas estratégias de metalização neste ano, e a posterior queda nas cotações não reverteu esses planos.",
+   "data": "2026-12-31T07:07:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Petrobras conclui aquisição de parte do campo de Argonauta, na Bacia de Campos",
+   "link": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/petrobras-conclui-aquisicao-de-parte-do-campo-de-argonauta-na-bacia-de-campos/",
+   "resumo_original": "Transação encerra o processo de negociação para equalização das jazidas com a Shell, ONGC e Brava O post Petrobras conclui aquisição de parte do campo de Argonauta, na Bacia de Campos apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T11:43:25-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "RenovaBio: ANP divulga metas individuais preliminares para 2027",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/renovabio-anp-divulga-metas-individuais-preliminares-para-2027/",
+   "resumo_original": "Valores foram calculados a partir da meta compulsória nacional, fixada em 56 milhões de CBIOs. Metas individuais definitivas serão publicadas até 31 de março de 2027 O post RenovaBio: ANP divulga metas individuais preliminares para 2027 apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T11:00:18-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Petrobras recebe mais R$ 14,8 bilhões em subsídios ao diesel",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/petrobras-recebe-mais-r-148-bilhoes-em-subsidios-ao-diesel/",
+   "resumo_original": "Estatal já recebeu, ao todo, R$ 42,6 bilhões ao longo de 2026 pelas subvenções ao diesel, gasolina e GLP O post Petrobras recebe mais R$ 14,8 bilhões em subsídios ao diesel apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T10:48:06-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "MME renova concessão da Enel Distribuição Ceará por mais 30 anos",
+   "link": "https://eixos.com.br/energia-eletrica/mme-renova-contrato-de-concessao-da-enel-distribuicao-ceara-por-mais-30-anos/",
+   "resumo_original": "Previsão é que a Enel Distribuição Ceará invista R$ 10,43 bilhões até 2030 O post MME renova concessão da Enel Distribuição Ceará por mais 30 anos apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T10:05:54-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "eixos",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração sobre gasolina e etanol até o fim de janeiro",
+   "link": "https://eixos.com.br/combustiveis-e-bioenergia/governo-prorroga-desoneracao-sobre-gasolina-e-etanol-ate-o-fim-de-janeiro/",
+   "resumo_original": "Decreto reduziu o valor do subsídio da gasolina de R$ 0,89 para R$ 0,79 por litro O post Governo prorroga desoneração sobre gasolina e etanol até o fim de janeiro apareceu primeiro em agência eixos .",
+   "data": "2026-12-31T09:07:27-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "O PETRONOTÍCIAS DESEJA A TODOS OS SEUS LEITORES VOTOS DE FELIZ ANO NOVO COM SAÚDE E ALEGRIA",
+   "link": "https://petronoticias.com.br/o-petronoticias-deseja-a-todos-os-seus-leitores-votos-de-feliz-ano-novo-com-saude-e-alegria-2/",
+   "resumo_original": "Compartilhar: WhatsApp",
+   "data": "2026-12-31T22:00:36-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ULTRAGAZ E A CRI GEO BIOGÁS REALIZARAM A PRIMEIRA TRANSAÇÃO COMERCIAL USANDO OS CERTIFICADOS DE GARANTIA DE ORIGEM DE BIOMETANO",
+   "link": "https://petronoticias.com.br/a-ultragaz-e-a-cri-geo-biogas-realizaram-a-primeira-transacao-comercial-usando-os-certificados-de-garantia-de-origem-de-biometano/",
+   "resumo_original": "A Ultragaz e a CRI GEO Biogás realizaram a primeira transação comercial de Certificados de Garantia de Origem de Biometano (CGOBs) do Brasil. A operação envolveu um lote de 86 certificados, entre eles o de nº 0001, emitido em 11 de dezembro pelo Instituto Totum para a CRI GEO, produtora do biometano. Os 86 certificados […]",
+   "data": "2026-12-31T13:00:10-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "A ISA ENERGIA BRASIL CONCLUIU A LINHA DE TRANSMISSÃO SÃO JOSÉ DO RIO PRETO-CATANDUVA USANDO 300 KM DE CABOS DE ALUMÍNIO TERMORESISTENTES",
+   "link": "https://petronoticias.com.br/a-isa-energia-brasil-concluiu-a-linha-de-transmissao-sao-jose-do-rio-preto-catanduva-usando-300-km-de-cabos-de-aluminio-termoresistentes/",
+   "resumo_original": "A ISA Energia Brasil, líder em transmissão de energia no País e responsável por cerca de 95% da energia transmitida no Estado de São Paulo, concluiu a modernização da Linha de Transmissão de 138 kV São José do Rio Preto – Catanduva, no noroeste paulista, com investimento de R$ 84 milhões. Considerada a maior linha […]",
+   "data": "2026-12-31T04:00:32-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Minera Brasil",
+   "idioma": "pt",
+   "titulo": "Rainbet Casino: Krypto-Casino, Live-Wetten und schnelle Sessions im Überblick",
+   "link": "https://minerabrasil.com.br/rainbet-casino-krypto-casino-live-wetten-und-schnelle-sessions-im-uberblick/2026/12/31/",
+   "resumo_original": "Es gibt Momente, in denen man einfach nur ein paar Minuten abschalten will. Kein stundenlanges Grinden, kein großes Setup, kein Herunterladen von Software. Genau in dieser Nische fühlt sich https://rainbet-deutsch.com/de-de/ für viele Spieler zu Hause an. Die Plattform kombiniert Casino und Sportwetten in einem Konto, und wer mobil unterwegs ist, merkt schnell: Hier ist alles […]",
+   "data": "2026-12-31T13:31:16-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Revestimento híbrido amplia vida útilde moinhos e reduz paradas",
+   "link": "https://revistaminerios.com.br/revestimento-hibrido-amplia-vida-utilde-moinhos-e-reduz-paradas/",
+   "resumo_original": "Um revestimento híbrido que combina metal e borracha tem apresentado aumento da vida útil de grandes moinhos e redução de paradas não programadas em operações de mineração. A tecnologia, apresentada pela Tega na Exposibram 2026, foi desenvolvida para equipamentos submetidos a altos níveis de impacto, especialmente na moagem de minérios mais duros. Gerente de vendas […] O post Revestimento híbrido amplia vida útilde moinhos e reduz paradas apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2026-12-31T08:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/senacon-aneel-e-procons-cobram-concessionrias-do-rj-e-rs-pelas-interrupes-no-fornecimento-de-energia.ghtml",
+   "resumo_original": "Equipes da Light trabalhando durante apagão na Zona Sul do Rio",
+   "data": "2026-12-31T20:48:46-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Bolsas de NY caem com alta do petróleo e dos juros dos Treasuries; S&P sobe 6,14% no ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-alta-do-petroleo-e-dos-juros-dos-treasuries-sandp-sobe-614percent-no-ano.ghtml",
+   "resumo_original": "As bolsas de Nova York encerraram o último pregão de 2026 em queda, pressionadas pela disparada do petróleo diante da possibilidade de novos ataques dos Estados Unidos ao Irã. A alta dos rendimentos dos títulos do Tesouro americano e as preocupações com o setor de tecnologia também pesaram sobre as negociações, em um ambiente de menor liquidez devido ao feriado de ano novo. O índice Dow Jones recuou 0,88%, aos 49.520,78 pontos, enquanto o S&P 500 caiu 0,90%, aos 7.265,61 pontos. O Nasdaq Composite cedeu 0,96%, aos 24.493,17 pontos. Em dezembro, o S&P 500 recuou 1,08%; o Dow Jones caiu 2,56% e ",
+   "data": "2026-12-31T18:17:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/petrleo-dispara-com-trump-avaliando-novos-ataques-ao-ir-e-brent-sobe-48-pontos-percentuais-no-ano.ghtml",
+   "resumo_original": "Os preços do petróleo dispararam no último pregão do ano, após o The Wall Street Journal noticiar que o presidente Donald Trump está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T18:13:10-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Morre Maurício Schulman, ex-presidente da Eletrobras",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/31/morre-maurcio-schulman-ex-presidente-da-eletrobras.ghtml",
+   "resumo_original": "Morreu nesta quinta-feira (31) Maurício Schulman, aos 94 anos, em Curitiba. Engenheiro civil, Schulman presidiu a Eletrobras (atual Axia Energia) entre 1979 e 1980. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T17:57:41-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-disparada-do-petroleo-e-temor-de-novos-ataques-dos-eua-ao-ira.ghtml",
+   "resumo_original": "Entrada da Bolsa de Nova York com decoração natalina",
+   "data": "2026-12-31T12:03:38-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Minério de ferro cai 0,74% na Bolsa de Dalian",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/31/minrio-de-ferro-cai-074-pontos-percentuais-na-bolsa-de-dalian.ghtml",
+   "resumo_original": "O minério de ferro caiu em seu último dia de negociações no ano de 2026 por conta de preocupações em torno da produção de aço na China em 2027. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T10:59:51-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Rendimentos dos Treasuries têm alta firme com petróleo e aperto monetário no radar",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/rendimentos-dos-treasuries-tm-alta-firme-com-petrleo-e-aperto-monetrio-no-radar.ghtml",
+   "resumo_original": "Os rendimentos dos Treasuries sobem acentuadamente no último dia de 2026, à medida que a alta nos preços do petróleo intensificou as preocupações com pressões inflacionárias, enquanto a liquidez reduzida amplificou os movimentos do mercado. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "data": "2026-12-31T09:41:23-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara com possibilidade de os EUA promoverem novos ataques ao Irã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/petroleo-dispara-com-possibilidade-de-os-eua-promoverem-novos-ataques-ao-ira.ghtml",
+   "resumo_original": "Petróleo",
+   "data": "2026-12-31T09:27:32-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
+   "resumo_original": "O governo federal decidiu prorrogar até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, mas houve uma redução no desconto, que agora passa a ser R$ 0,79 por litro - antes era de R$ 0,89. O benefício para o álcool também foi estendido, sem alterações. A decisão foi comunicada pelo Ministério da Fazenda nesta quinta-feira (31). Segundo a pasta, é esperado que o impacto fiscal desta mudança em relação à gasolina seja de R$ 1,78 bilhão, ante R$ 2 bilhões anteriores. As alíquotas de PIS/Cofins e da Cide-Combustíveis sobre a gasolina estão zeradas até 31 de dezembro. Na nota, a F",
+   "data": "2026-12-31T09:16:05-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml",
+   "resumo_original": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, fazendo com que os preços globais do metal disparassem, enquanto a Casa Branca tenta reduzir a dependência do fornecimento estrangeiro e expandir a indústria de refino nacional. O anúncio, na noite de quarta-feira (30), das tarifas, que dobrarão após um ano, pôs fim a especulações de longa data sobre se Trump levaria adiante as medidas. A medida pegou os investidores de surpresa no último dia de negociação do ano. Trump utilizou as tarifas como pilar de suas ",
+   "data": "2026-12-31T07:55:39-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+   "resumo_original": "Marina Silva no Ministério do Meio Ambiente de Lula 3 não impediu a exploração de petróleo no mar ao norte do Amapá, na bacia da Foz do Amazonas . A autorização final demorou, houve ruído e desgaste político, decerto. Mas o empecilho, digamos, eram os próprios requisitos legais, ainda que instituições possam pender legalmente para lá ou para cá, a depender de seus líderes, contexto político e pressão social. O que Luiz Inácio Lula da Silva pretende fazer no seu quarto mandato que valeria a pena o desgaste de tirar Marina Silva do governo? Leia mais (12/31/2026 - 14h17)",
+   "data": "2026-12-31T14:17:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Empresas de energia eólica em alto-mar ameaçam cancelar ou adiar projetos europeus",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/empresas-de-energia-eolica-offshore-ameacam-cancelar-ou-adiar-projetos-europeus.shtml",
+   "resumo_original": "Alguns dos maiores projetos de energia eólica offshore (com turbinas instaladas em alto-mar) da Europa correm o risco de ser cancelados ou adiados diante da disparada dos custos, o que suscita dúvidas sobre um setor vital para o cumprimento das metas de energia renovável da UE. Leia mais (12/31/2026 - 12h15)",
+   "data": "2026-12-31T12:15:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara com notícia de que Trump avalia novos ataques ao Irã",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petroleo-dispara-com-noticia-de-que-trump-avalia-novos-ataques-ao-ira.shtml",
+   "resumo_original": "O petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã . Leia mais (12/31/2026 - 09h46)",
+   "data": "2026-12-31T09:46:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+   "resumo_original": "O governo federal prorrogou até 31 de janeiro de 2027 a desoneração dos tributos federais sobre a gasolina , mas reduziu o benefício. O desconto cai de R$ 0,89 para R$ 0,79 por litro a partir desta sexta-feira (1º). A informação foi divulgada nesta quinta-feira (31) pelo Ministério da Fazenda. Leia mais (12/31/2026 - 09h03)",
+   "data": "2026-12-31T09:03:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petroleo-e-energia-lideram-altas-da-bolsa-em-2026-varejo-sofre-com-juros-elevados.shtml",
+   "resumo_original": "A Bolsa brasileira , que acumulou alta de 4,33% em 2026, teve nas empresas dos setores de petróleo e energia seus principais destaques. Na outra ponta, as companhias de consumo cíclico, especialmente as varejistas, foram as mais penalizadas ao longo do ano. Leia mais (12/31/2026 - 04h00)",
+   "data": "2026-12-31T04:00:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Companhias aéreas devem ter margem apertada em 2027 com pressão de combustível e dólar",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/companhias-aereas-devem-ter-margem-apertada-em-2027-com-pressao-de-combustivel-e-dolar.shtml",
+   "resumo_original": "O setor aéreo brasileiro deve seguir a tendência mundial e registrar margens mais apertadas em 2027, pressionado por fatores como preço do combustível e alta do dólar, segundo previsão da Iata (Associação Internacional do Transporte Aéreo). Leia mais (12/30/2026 - 23h00)",
+   "data": "2026-12-30T23:00:00-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões",
+   "link": "https://www.estadao.com.br/economia/leiloes-de-transmissao-de-energia-em-2027-podem-atrair-investimentos-de-r-50-bilhoes/",
+   "resumo_original": "",
+   "data": "2026-12-31T13:39:18-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto em R$ 0,10",
+   "link": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/",
+   "resumo_original": "",
+   "data": "2026-12-31T10:16:48-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Petróleo sobe mais de 5% diante de temor de novos ataques dos EUA ao Irã",
+   "link": "https://www.estadao.com.br/economia/petroleo-sobe-mais-de-5-diante-de-temor-de-novos-ataques-dos-eua-ao-ira/",
+   "resumo_original": "",
+   "data": "2026-12-31T08:14:59-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado por guerra no Oriente Médio",
+   "link": "https://oglobo.globo.com/economia/noticia/2027/01/01/petroleo-disparou-mais-de-40percent-em-2026-impulsionado-por-guerra-no-oriente-medio.ghtml",
+   "resumo_original": "Petróleo disparou mais de 40% em 2026, impulsionado por guerra no Oriente Médio",
+   "data": "2027-01-01T00:00:40-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "MBRF submete ao Cade compra de fábricas de ração da Cargill no Paraná",
+   "link": "https://oglobo.globo.com/blogs/capital/post/2026/12/mbrf-submete-ao-cade-compra-de-fabricas-de-racao-da-cargill-no-parana.ghtml",
+   "resumo_original": "Granja de frangos",
+   "data": "2026-12-31T19:49:36-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Trump anuncia tarifa de 15% sobre o cobre refinado",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/31/trump-anuncia-tarifa-de-15percent-sobre-o-cobre-refinado.ghtml",
+   "resumo_original": "Presidente dos EUA, Donald Trump",
+   "data": "2026-12-31T09:22:08-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
+   "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/governo-prorroga-desoneracao-da-gasolina-mas-reduz-desconto-veja-quanto-a-medida-deve-custar.ghtml",
+   "resumo_original": "Petrobras - gasolina - combustíveis - reajuste",
+   "data": "2026-12-31T08:59:33-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até o fim de janeiro, mas reduz desconto",
+   "link": "https://oglobo.globo.com/economia/noticia/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro-mas-reduz-desconto.ghtml",
+   "resumo_original": "Os combustíveis",
+   "data": "2026-12-31T08:51:18-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Órgão do Cade vê risco em contrato de 50 anos da FFU com SME e alerta para trava à liga única",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWURhbHVMc1hwc0Zid0pzUFM5NnNzbGNvUjNVYmplVklySllLOXM5M0kwd1BVTTZOMENVcXlmc3d5Z3JGX0J0NzF6elhDbFp4YUlVdVZ5Q05OZlExWGdJczRMSUlRSmdTeEpkbGs3eDFoYUhGMW5aTGcxd3NzYnFza3VEcFZhSW9vb1RKYjlDZm1GOU9mNkt1UGQ1dUFYQUVuS1NPNm1NTWM?oc=5",
+   "resumo_original": "Órgão do Cade vê risco em contrato de 50 anos da FFU com SME e alerta para trava à liga única Estadão",
+   "data": "2026-12-31T13:28:26-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Diesel, juros e mão de obra fazem transporte de cargas ficar R$ 133 bilhões mais caro em 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWDVsMUpQWnB1djZBYmJmbUdOTFh5RHZnUUdsZ2VjdDByY25tbGJGczZRemNVLVBKOENMR0JyS1NWX291Zy0zNE96c0pfOGxUUzVnTFVxdU11R2NRV3dGUWUwOXRYa0dvSHliamxZczVPczVBQTA0Y1FyNU9YWE93Qk5INmVseU5VaWVsQW43Z3JfUmxlNHNlX0tvYTdOc0trUWFxNnA0MVktM1ZvaURMdU1PbUpXSHFpQWpTc0VXdlRkS3VjY0dmSFp0azMwaE5RRTJjRVJqRWREeEZh0gHiAUFVX3lxTE1VSGN5VlRxbHR0Y1FCemdkal8zWUgzdmNsaDVqejdSdWhYYktJdGlDTW5NdXlaTGRtZDJmZEZrNWVWd3U1Ql9Da20xSFFyYkFVaDBVUFFXazFfMTJvSWlIOHo3WkNHc3lyZWpfVmYxcnVQNVBnOE5mblNXeG5TRW1hZXYzeWdYZUVVaWRfUWU3a09Td2VrNUlDNFdRQldwcHEwcXR4SFNRengwM2VhM3lsNWktSHpDeVNQVXJEaS1BTk80QkY0WUJJTFlNazRXcVVBUm9xQUduRW5ZaWJzMUJ2RWc?oc=5",
+   "resumo_original": "Diesel, juros e mão de obra fazem transporte de cargas ficar R$ 133 bilhões mais caro em 2026 Estadão",
+   "data": "2026-12-31T12:00:00-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVEtvUWNJd2pweEZyb253Nm1LUjNab1RKTjFvN0pVRVQ3SmNrNWx5S2JNcWdtRVJJd1g5T0ZSQ09Tcy1XWlVJamxPQVA2Q0g4aVkwa0xPWGtrRWJtc3NQdWgyVllVMVlQcHFZaEs3TkVwd1BqS0ZQN1htbFFOdW9TaVFKdEJTSmhUbEZJTHNkT1d1RU5tbUFUc09KMjJyQlkwWll1ekgxRjY4bkdCemFRczNoclFLSW5EaU1kWUg5U3VTRFFsMV9DNzVn?oc=5",
+   "resumo_original": "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro CNN Brasil",
+   "data": "2026-12-31T03:23:24-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Preço do minério de ferro brasileiro cai 37% em 2026, pressionado pela alta do frete e demanda chinesa mais fraca",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQUIwREZFb2E5X3VzRnVMdjVkcFhLN1RFNF9INE9fOXRHMnhIVnAyTFBZNXhMaXJvdHlVVXNBN0tqMW5Vc2FNOW12TVJlN09KbXlhdHoyQldTQURIU1dlT3B5eC1Lekl5d0lMX19yeE1DMlVySDJSVUQ3UFVGUERNMDlVNFhnUC10YTh3VVl6S0hIam9sLXBYbUZzR0tiaUpuV0xVc29qZEV6bU5yc01xV1hydGJNYnNWU1VRY09pbU1OOGpheDZXY1BIYjlWTXhfT3RDVDNMYUZTS05Pc0Jsag?oc=5",
+   "resumo_original": "Preço do minério de ferro brasileiro cai 37% em 2026, pressionado pela alta do frete e demanda chinesa mais fraca CNN Brasil",
+   "data": "2026-12-31T03:00:59-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1JScjd1RlRYSEFYV0JnVEpCVTl2MWx2T3lkQjlaZWpiZTBSdGRXXzRiUy1NTW9YZ3IyM1hKWFhDRk54QktWbjhXeXNEUkFsVjJBSVQxWUQtT09Lc0xFUGFta2d5ZHZVOUhtYnVFeXZCbXYyZTc4bG81QVFZbDRYZHVsQnVjcmtSQ2tvVFBfYW9ubnVkYW1TR2RuMXVsRWVvc3ZKUlNOLTJMc3JiaENicGdkbUVsdWl1bWF0bjV6Q08?oc=5",
+   "resumo_original": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo CNN Brasil",
+   "data": "2027-01-01T03:18:48-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Leilões de energia em 2026 custarão mais de R$ 600 bi a serem pagos sobretudo por consumidores",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0c0UzlZbHlHR2FUVU01Mm9acGNtV2tkekJvOGxHd2FkeUhTc2UtWjhoNkRRdDVLellDWTVwRjBKaDJ3dURwb3Zrc1FuZzZRdnFYc2RQMmtQVlNkclk1XzNyTmh3djFqal9BN1FRdThtaFJoMUI3Sk5NLW8zck9lSnV1bUNfQWUtVzlfZXhxT1pjZ0tKTVFBcE1HT0ZJSUVCT3NZVVgzSl9rcFNZbTBJVG5CNWhkckltRERhdTlkQnpGRlhNSFFsRg?oc=5",
+   "resumo_original": "Leilões de energia em 2026 custarão mais de R$ 600 bi a serem pagos sobretudo por consumidores CNN Brasil",
+   "data": "2026-12-31T04:30:54-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "BRF pede ao Cade aval para comprar duas fábricas de nutrição animal da Cargill",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM29YVHNpa3FqWVVsamt1UmhfMnVkenVUdDJXQUo2MTEzelpLSENGT25tTmY0dW9jRzB1bldwZXlpODhlOHM5WE52YkVlaVZrRm94eDlOUUFsZHZWZXhoVmFreEhHbDh6NXptRFdUaWg3U2o1UkZIX1ZfTUhXR2ktMXVlWjNnTFpwc00tYzZaTUQ2cENOMnZMTjBjUS1lTFVhTld2Q1NhNTVjd2pVdTQ3X3QtRQ?oc=5",
+   "resumo_original": "BRF pede ao Cade aval para comprar duas fábricas de nutrição animal da Cargill CNN Brasil",
+   "data": "2026-12-31T17:47:47-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeUhfanlHWFYyYlk0UW44MVQ1dDBUbGZWb3UtQVQ0WTdhZEs4dFBGN19MUVlZSFc2Y2h3NGY2V0pQQVVmN3NLX25nUkRhaFUwYjRaYVFHNmgzTHhKbWZvd3FFLWNxUUdzS3ZzbUVKTzUyeTk3VXBTU1g3eGxLaDBVVjhRaGttVzNFR0NSdkctX3RWMzd3Y25tVjVTLWxVc0ZPalN5akhoM1pwdVhLX2VZNDBsMA?oc=5",
+   "resumo_original": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã CNN Brasil",
+   "data": "2026-12-31T16:34:48-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Petróleo dispara na última sessão do ano, fecha em US$ 90 e acumula alta de 48% em 2026",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTBlOUZFOHgtVXdKSEtlbzQ1aTg3WWtDajVrY19sb0dyMHFiS0VxT2IwcDB3U2RRWk5LaDBCZVFaLXg3bFpfVGpESTdNTXJDbGZjTGpVSjhscDBHWEtVR3ZaWklMb2Q2VURrYTZJNk5GbUZ4QVJVbmZ4SkRmSkxKOVRaeUNvX01TeVFSTTV2TEg2TUlVb3Y3TGp2S1F2ZnF1T0loMEFQUWZPWkZ5WEo0dDZMbTFSN3hhTVl6ckRZSTdWZXprOVRfR1ZOVW92aHlCcmYw?oc=5",
+   "resumo_original": "Petróleo dispara na última sessão do ano, fecha em US$ 90 e acumula alta de 48% em 2026 CNN Brasil",
+   "data": "2026-12-31T20:39:53-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Manchetes do dia: M&A na mineração vai manter o fôlego?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGFWVy0tVmZNOEdMazZlSGZuUUw0Y2xpLTJGQXNtUGhrbC1nSmxQLVUtcThBbG1XMlp4bm1lOUxjV2l0LXAzeWoyelhPMHJJWmthZEl5c1NIQms5Q2RnVUpYZ0ZzZUVicmFwdC1IOGV6cDRtdHVEdDA3LTlWNlhnczJHdDZJWDR0NlBkbW41T1p4VEtrOHc?oc=5",
+   "resumo_original": "Manchetes do dia: M&A na mineração vai manter o fôlego? BNamericas",
+   "data": "2026-12-31T05:50:08-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Setor de níquel brasileiro se prepara para expansão em meio a forte demanda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0NScDRwSWdvaElxOXhxcmZBcThkWWdYWEhLcEFWakRrczM3aWhTeVBuelkyQ1F2Tm95R0NqbzRWNHZmbEN6bzJWOTVjVW1IOWRpSjYxbDIyaTk1TUhWNXNZSXdoaWlMdmM2SWlJdHZQbmdSZlVOc19VN083VzVSN2NtUGY1RnFmQ1NXRlhKamVSVlN0RnFhbmw2ZkF4b1k5MHFzMk85ZHI2NXk2RHFOZkFyMFM?oc=5",
+   "resumo_original": "Setor de níquel brasileiro se prepara para expansão em meio a forte demanda BNamericas",
+   "data": "2026-12-31T06:53:23-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "MME renova concessão da Enel Ceará por 30 anos e reforça exigências de qualidade no fornecimento de energia",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei1zNWxxX29OXzJpTS12NGdpZVhub0pnbkNPa0JPOUtXakFVLWY4d1FubXpUeS1SUzBDRG1KbGstWElYb2doOGFmaGhnM3psR0hWM3h1d3BhUi1HSEs4ZzFqSVdjYVlmSmc2cjRhNks5UUZDQml1NGlrTVM5MzQyRDJzWUY4eS1ybHBuTG9nUXdXNW9aREgwOGowaElGWG1TLXB1N2VGTUNtZlpLT1lybjJEQk4xNTZqbnJ0RWNNQllRdmREUDVRYkFZSjNoMlAxSWxiZlc0RU5nY0V3RUJv?oc=5",
+   "resumo_original": "MME renova concessão da Enel Ceará por 30 anos e reforça exigências de qualidade no fornecimento de energia BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [
+    "Petróleo & Gás"
+   ],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Petrobras conclui a aquisição de parte do ring-fence de Argonauta e amplia presença na Bacia de Campos",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzNzcXBfbXR5ZXhqQUV6TDV4QWFDQ0Q2Vkl3Q0psbnQ1dGNKS2tfRXNjS2U1NlBKa3I2S18xeVo3emZIeEtNVmdreFFTUDIxNDduU1ExZG1oTXpETmhKQ3dMb1ZGaldYanp0cjFQSlYydUkzZWFXbU1MaTYyZlJZY2J0UWRLTlE1d1NnZFk0RjQwdjgwaGNZd1ZiMkIyemo0Q0dkMUpPazgwYnZwUTIwb0FyTE5ibk9TbXB0VGNkejhjRGVza0kyRkpBMkVYUXMxdmNLNGR5YXY?oc=5",
+   "resumo_original": "Petrobras conclui a aquisição de parte do ring-fence de Argonauta e amplia presença na Bacia de Campos BNamericas",
+   "data": "2026-12-31T09:57:33-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "ANP define metas de biometano e amplia biodiesel no bunker da Petrobras",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0tCWnZkVXl5NW5FeWtldlQ2M2o2SnpHVFhnRkZIUF9qbzBZaWJTU1VSZHRUQlZ1SmVWRklPQ1pvQzNQR1RlSXVBOGJLX0hhbmdzU3BwZHFlUjNiSXB3LTAtQ2U0WkNhT3BXNDhidzZlN2pXbVRqUF8yVzB3cmZKRDFDUlpNcDNjZ0pSSWxyQWstVUtLYUc4WDNsZUJXbEJDazI0Wnd6R1VJSUJwVkhJ?oc=5",
+   "resumo_original": "ANP define metas de biometano e amplia biodiesel no bunker da Petrobras BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Paraguaia ANDE lança licitação internacional para primeira usina solar de grande porte no Chaco",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjVUSGV4TEpaMjRxUWNCTHhyVkU5bDUzNVpMYVpZY2ZOYmV2SFF1NVA5ZGRXdEpuZ2I1OU5Gc3pDSVBXTnRSQzRQM2RabDlNaTh6aEJKMmV4T0gwWnBoM2lBRWdnVjlzY3pndHlYZk10UDA1UjNacGZDclB6VkJVaUFwcHB4OTNwU2NDSGFUVHFUSDRzQm5CYjhRbVNQaFFXTlhSV2FxdnVhams5cjN1TmZEVUtYQmk1eUhMZVRlMGx4OUJSUVdOZ3FDdU9lRHc?oc=5",
+   "resumo_original": "Paraguaia ANDE lança licitação internacional para primeira usina solar de grande porte no Chaco BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Argentina somará US$20,3bi em novos projetos de cobre, quase o dobro do Chile",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFUyYWRTcHZiaUtpcUppcGl1ZllzR0Z5eE5zclRyVDJ4RUt3bzJmTHlIMkhzdGRERWItbEM0SlJtcVYtLWhDeXdiMEJWT2ZlOVV4Z2d6Zm5wZGRFQXN6NXBvMXdJYmNkTnRGVXdxcy1xZ01CVXdoTm1wMFZIM3cyT1VMS1lnaG5ua0N1bmgtMXcwNWh3SFd2TEhmbV9rV1ljaHd3dXI0Smk1TkNnbEF5enRmWQ?oc=5",
+   "resumo_original": "Argentina somará US$20,3bi em novos projetos de cobre, quase o dobro do Chile BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "Tarifa de Trump sobre cobre refinado faz preços dispararem",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnFyRG8yM19vcUVzWjZMSjM0SHJpd1NUVV9lVGthUlZaS1pETDR5YUhYZHBWZjNQYTU4dTJiTDd3UHFxZnlhNVF0T3I2YmlUVExrdWVDbmtlTVNBQVhEdHFHR0RYeDdMN2RyVmVRQXFhcEFnazFqM1VRRXVSdFpLb3NvSWlqemtuQ0ZVWENzVDQwZ1FLMmFSLTBpalJ5Zw?oc=5",
+   "resumo_original": "Tarifa de Trump sobre cobre refinado faz preços dispararem BNamericas",
+   "data": "2026-12-31T10:59:14-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "BNamericas",
+   "idioma": "pt",
+   "titulo": "BPO Chile aposta na IA para aliviar gargalos em compras e licitações de mineração",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmRfTmx3T2NUcW1SaTlhc1hXSXIycF95Tkhzd0VVdHZmNjhHU3lmOEI3bkxDakRjdWpyLWEwZ2dzajZZSU5CSnN4dDZtZ1ZVQ0NPVXpydnJZeGdIaVUzREwzRlFLT0VRY1JoS0xvNWE5VzZScHEzd3d5eXdwaERqdVl6cUlBWHZPdUwzX2hWRGhORzZRTWtfWjR2alNib1R3UnVXVnlBLVRiUGlONzJEWDhRTE5CYWNNeG9FSUdfRGI?oc=5",
+   "resumo_original": "BPO Chile aposta na IA para aliviar gargalos em compras e licitações de mineração BNamericas",
+   "data": "2026-12-31T12:01:36-03:00"
+  }
+ ]
+}

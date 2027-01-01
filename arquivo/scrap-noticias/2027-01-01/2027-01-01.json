@@ -1,0 +1,194 @@
+{
+ "cabecalho": "Sexta-feira, 1º de janeiro. 62 matérias, feriado.",
+ "destaque": {
+  "ids": [
+   2,
+   22,
+   13,
+   29
+  ],
+  "titulo": "Desoneração da gasolina prorrogada; petróleo fecha 2026 com alta de 48%; tarifa dos EUA sobre cobre",
+  "texto": "O governo prorrogou até 31 de janeiro a desoneração da gasolina e do etanol, com desconto R$ 0,10 menor e custo estimado de R$ 1,8 bilhão. O Brent fechou 2026 em US$ 90, alta de 48% no ano, com a tensão entre EUA e Irã. O MME renovou por 30 anos a concessão da distribuidora do Ceará, e os EUA passaram a cobrar tarifa de 15% sobre o cobre refinado desde 1º de janeiro."
+ },
+ "itens": [
+  {
+   "ids": [
+    2,
+    14,
+    28,
+    33,
+    37,
+    42,
+    43
+   ],
+   "titulo": "Governo prorroga até 31 de janeiro a desoneração da gasolina e do etanol, com desconto R$ 0,10 menor e custo de R$ 1,8 bilhão",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    12
+   ],
+   "titulo": "Estatal recebe mais R$ 14,8 bilhões em subsídios ao diesel",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    3,
+    11
+   ],
+   "titulo": "ANP publica metas individuais preliminares do RenovaBio para 2027",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    57,
+    16
+   ],
+   "titulo": "Metas de biometano e biodiesel no bunker; primeira transação comercial com CGOBs",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    5,
+    13,
+    55
+   ],
+   "titulo": "MME renova por 30 anos a concessão da distribuidora do Ceará, com exigências de qualidade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    4,
+    20
+   ],
+   "titulo": "Interrupções no RJ e RS: MPRJ pede bloqueio de R$ 10 bilhões e Senacon, Aneel e Procons cobram concessionárias",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    36
+   ],
+   "titulo": "Leilões de transmissão de 2027 podem atrair R$ 50 bilhões",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    49
+   ],
+   "titulo": "Leilões de energia de 2026 custarão mais de R$ 600 bilhões, pagos sobretudo por consumidores",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    7
+   ],
+   "titulo": "Estudo identifica 45,2 mil km² aptos para usinas solares no Piauí",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    17,
+    6,
+    8,
+    9,
+    58,
+    31
+   ],
+   "titulo": "Outras notas: transmissão, carports solares, mercado solar internacional e eólicas offshore na Europa",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    23
+   ],
+   "titulo": "Morre Maurício Schulman, ex-presidente da Eletrobras",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    22,
+    24,
+    27,
+    32,
+    38,
+    39,
+    51,
+    52,
+    21,
+    26,
+    34,
+    48
+   ],
+   "titulo": "Petróleo dispara com tensão EUA-Irã e fecha 2026 com alta de 48%",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    45,
+    35
+   ],
+   "titulo": "Transporte de cargas fica R$ 133 bilhões mais caro em 2026; aéreas com margem apertada",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    10,
+    56
+   ],
+   "titulo": "Estatal conclui compra de parte do campo de Argonauta",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    40,
+    50
+   ],
+   "titulo": "Compra de fábricas de ração no Paraná é submetida ao Cade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    44
+   ],
+   "titulo": "Órgão do Cade vê risco em contrato de 50 anos e alerta para trava à liga única de futebol",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    29,
+    41,
+    46,
+    60
+   ],
+   "titulo": "EUA impõem tarifa de 15% sobre cobre refinado a partir de 1º de janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    47,
+    25
+   ],
+   "titulo": "Minério de ferro brasileiro cai 37% em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    54,
+    53,
+    59,
+    61,
+    19
+   ],
+   "titulo": "Mineração: expansão do níquel, M&A, cobre na Argentina e outras notas",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    1
+   ],
+   "titulo": "Rodovia: trechos incorporados a contrato da BR-101/SC",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {}
+}
