@@ -1,0 +1,675 @@
+{
+ "data": "2027-01-02",
+ "janela_horas": 30,
+ "status_fontes": [
+  {
+   "fonte": "CADE",
+   "url": "cade-html",
+   "itens_lidos": 30,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Law360 Competition",
+   "url": "https://www.law360.com/competition/rss",
+   "itens_lidos": 20,
+   "no_periodo": 20,
+   "erro": null
+  },
+  {
+   "fonte": "Global Competition Review",
+   "url": "https://globalcompetitionreview.com/rss",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Poder360 (CADE)",
+   "url": "https://www.poder360.com.br/tag/cade/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.energy/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=2",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "MegaWhat",
+   "url": "https://megawhat.uol.com.br/feed/?paged=3",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência iNFRA",
+   "url": "https://www.agenciainfra.com/blog/feed/",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Cenário Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Acenarioenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CanalEnergia",
+   "url": "https://news.google.com/rss/search?q=site%3Acanalenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 32,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Energia",
+   "url": "https://news.google.com/rss/search?q=site%3Abrasilenergia.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 6,
+   "no_periodo": 3,
+   "erro": null
+  },
+  {
+   "fonte": "PV Magazine Brasil",
+   "url": "https://www.pv-magazine-brasil.com/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Agência Dominium",
+   "url": "https://news.google.com/rss/search?q=%22Ag%C3%AAncia%20Dominium%22%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/feed/",
+   "itens_lidos": 20,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Petronotícias",
+   "url": "https://petronoticias.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Brasil Mineral",
+   "url": "https://www.brasilmineral.com.br/feed",
+   "itens_lidos": 40,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Minera Brasil",
+   "url": "https://minerabrasil.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios",
+   "url": "https://revistaminerios.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "Mineração & Sustentabilidade",
+   "url": "https://revistamineracao.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Mining.com.br",
+   "url": "https://news.google.com/rss/search?q=site%3Amining.com.br%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 0,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://pox.globo.com/rss/valor/",
+   "itens_lidos": 100,
+   "no_periodo": 6,
+   "erro": null
+  },
+  {
+   "fonte": "Valor Econômico",
+   "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28CADE%20OR%20ANEEL%20OR%20ANP%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20energia%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Folha de S.Paulo",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "itens_lidos": 100,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+   "itens_lidos": 20,
+   "no_periodo": 1,
+   "erro": null
+  },
+  {
+   "fonte": "O Globo",
+   "url": "https://oglobo.globo.com/rss/oglobo/economia/",
+   "itens_lidos": 100,
+   "no_periodo": 2,
+   "erro": null
+  },
+  {
+   "fonte": "Estadão | Broadcast",
+   "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br%20%28energia%20OR%20ANEEL%20OR%20MME%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20leil%C3%A3o%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 4,
+   "erro": null
+  },
+  {
+   "fonte": "Movimento Econômico",
+   "url": "https://movimentoeconomico.com.br/feed/",
+   "itens_lidos": 10,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/search?q=site%3Acnnbrasil.com.br%20%28energia%20OR%20ANEEL%20OR%20petr%C3%B3leo%20OR%20CADE%20OR%20minera%C3%A7%C3%A3o%20OR%20baterias%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 100,
+   "no_periodo": 5,
+   "erro": null
+  },
+  {
+   "fonte": "BNamericas",
+   "url": "https://news.google.com/rss/search?q=site%3Abnamericas.com%20Brasil%20%28energia%20OR%20petr%C3%B3leo%20OR%20minera%C3%A7%C3%A3o%20OR%20e%C3%B3lica%20OR%20solar%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "itens_lidos": 26,
+   "no_periodo": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20intitle%3ABrazil%20%28energy%20OR%20power%20OR%20oil%20OR%20mining%20OR%20antitrust%20OR%20Petrobras%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "itens_lidos": 1,
+   "no_periodo": 0,
+   "erro": null
+  }
+ ],
+ "materias": [
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Top 10 Employer Resolutions For 2027",
+   "link": "https://www.law360.com/competition/articles/2570129?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "As employers face diverging federal and state enforcement priorities, emerging artificial intelligence regulation, and evolving standards governing worker classification and accommodations, it is important to prioritize execution and ensure that workplace practices reflect written policies, say attorneys at Krevolin Horst.",
+   "data": "2027-01-01T18:29:30-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Native American Cases And Policy To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2570944?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Native American law attorneys say 2027 is expected to be the year when the fate of prediction market platforms' legality over tribal and states' gaming laws will be decided, even as the Commodity Futures Trading Commission issued a final rule that's set to take effect in February.",
+   "data": "2027-01-01T09:00:54-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Bellwethers And Blockbusters: The Trials To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2570301?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The year to come is expected to bring bellwethers in tech and health device MDLs, a possible trial date for James Comey over a seashell photo, and government price-fixing enforcement actions against Amazon and pharma companies.",
+   "data": "2027-01-01T09:00:53-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Noncompetes, Superfund: Conn. Legislation To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2570565?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "After the 2026 general election, Democrats in Connecticut maintained their governing trifecta but expanded their majorities in both chambers of the state legislature. In the Senate, 33 of 36 seats are now held by Democrats — a historic margin — while the party holds 116 of 151 House seats.",
+   "data": "2027-01-01T09:00:53-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "What To Watch In Massachusetts In 2027",
+   "link": "https://www.law360.com/competition/articles/2569562?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Attorneys say Massachusetts will be an epicenter of high-stakes employment litigation, booming artificial intelligence investment and aggressive anti-fraud enforcement this year, plus the last remnants of the nearly decade-old college admissions scandal.",
+   "data": "2027-01-01T09:00:47-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "AI, Hallucinations And The Courts: What To Expect In 2027",
+   "link": "https://www.law360.com/competition/articles/2569447?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "A look back at nearly 1,000 combined local rules, standing orders and opinions addressing artificial intelligence misuse in the courtroom in 2026 reveals remarkable missteps and consequences for attorneys, as well as notable trends that portend what litigators can expect this year, say attorneys at Ropes & Gray.",
+   "data": "2027-01-01T09:00:46-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Trademark Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2569325?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The U.S. Supreme Court is set to determine whether judges or juries decide a trademark's strength, while brands will continue testing the intellectual property protections available for nonbranded products, better known as dupes. Here are Law360's picks for the trademark cases to watch in 2027.",
+   "data": "2027-01-01T09:00:45-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Copyright, Trademark & Trade Secret Policy To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2568905?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Intellectual property attorneys are waiting with bated breath to see if Congress takes action on artificial intelligence, and they are also monitoring the implementation of new counterfeiting legislation and the U.S. Patent and Trademark Office's anti-fraud efforts. Here are Law360's picks for the copyright, trademark and trade secret policies to watch this year.",
+   "data": "2027-01-01T09:00:44-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "DC Circuit Cases To Watch In January",
+   "link": "https://www.law360.com/competition/articles/2568816?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The D.C. Circuit will kick off 2027 with oral arguments on two of the biggest tech antitrust cases in years, with panels weighing whether the government's suits against Google and Meta should be revived or tossed. The appeals court will also once again consider how far presidential immunity for \"official acts\" extends and what power the executive has over agency heads.",
+   "data": "2027-01-01T09:00:42-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Tech Co. Cases Lead Antitrust Docket In 2027",
+   "link": "https://www.law360.com/competition/articles/2568827?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Federal enforcers are entering 2027 with a full slate of antitrust cases targeting Amazon, Google and Meta; the U.S. Supreme Court is set to hear a case involving Apple; and state attorneys general are expected to continue ramping up their enforcement efforts. Here, Law360 looks at some of the cases to pay attention to in the new year.",
+   "data": "2027-01-01T09:00:42-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Trade Secret Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2568708?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Apple and OpenAI are exchanging accusations of trade secret theft amid fierce competition for engineering talent, while software rivals Appian and Pegasystems are headed back to trial after Virginia's top court overturned a $2 billion verdict in Appian's favor. Here are four trade secret cases to watch in 2027.",
+   "data": "2027-01-01T09:00:40-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Top Texas Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2568160?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The Lone Star State has seen its fair share of contentious litigation this year, from a state lawsuit against OpenAI accusing the company of exposing children to harmful content to a $604 million verdict against freight broker heavyweight C.H. Robinson.",
+   "data": "2027-01-01T09:00:35-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Outlook For FTC Merger Review In A Divided Government",
+   "link": "https://www.law360.com/competition/articles/2567593?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The Federal Trade Commission is likely to remain open to merger settlements in 2027, but merging parties will need to navigate increased congressional oversight and greater government focus on areas that motivated midterm voters, say attorneys at Wilson Sonsini.",
+   "data": "2027-01-01T09:00:32-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "5 Supreme Court Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2567277?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "The U.S. Supreme Court will reconvene Jan. 11 to start hearing at least 25 cases granted this term, including disputes over appointments of high-ranking federal prosecutors, the Trump administration's break with 30 years of immigrant detention practices and whether parties can be held in contempt for violating \"the spirit of an injunction.\"",
+   "data": "2027-01-01T09:00:28-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "The Top Sports & Betting Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2567300?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Courts will wrestle with a slew of closely watched litigation that is likely to keep sports and betting attorneys busy in 2027, with prediction markets, NCAA antitrust claims and an NBA betting scandal all anticipated to draw considerable attention.",
+   "data": "2027-01-01T09:00:28-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Food & Beverage Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2566837?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Food and beverage attorneys will be closely watching a host of issues and cases in 2027, from the federal government's efforts to define \"ultra-processed food\" and how that might affect litigation challenging the marketing of such products, to antitrust litigation over McDonald's alleged algorithmic pricing practices.",
+   "data": "2027-01-01T09:00:26-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Washington Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2566983?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Attorneys in Washington state and beyond in 2027 will be closely following landmark antitrust cases against Amazon heading toward trial, efforts to invalidate a new state income tax and Kalshi's defense against the state attorney general's prediction market challenge.",
+   "data": "2027-01-01T09:00:26-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "California Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2566753?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Legal experts following California courts in 2027 are tracking high-stakes litigation over AI, securities, insurance, environmental regulation and appellate procedure, with rulings poised to reshape the risk exposure of Golden State businesses and the rights of employees and others across industries.",
+   "data": "2027-01-01T09:00:25-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "The Top Telecom Developments To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2566056?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "Even after a year that saw Democrats sweep Congress and usher in a new era of Federal Communications Commission oversight, telecommunications law experts expect the FCC to stay the course on its Trump-aligned agenda by further deregulating the media landscape and contesting broadcast licenses tied to companies disfavored by the White House.",
+   "data": "2027-01-01T09:00:23-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Law360 Competition",
+   "idioma": "en",
+   "titulo": "Copyright Cases To Watch In 2027",
+   "link": "https://www.law360.com/competition/articles/2566170?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "resumo_original": "A sprawling copyright battle over OpenAI's artificial intelligence development and a potential overhaul of the Ninth Circuit's substantial similarity test are among the developments likely to reshape copyright law this year. Here is Law360's selection of copyright cases to watch in 2027.",
+   "data": "2027-01-01T09:00:23-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Procura por geradores dispara no Rio",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2hRNWx0OG8tWVdEdU03cUNTNlhKWVJQRm1IT0hmZ0p4UjU1ZzBnNnBZcDB2NXVpWW5kbXdheGZGWm56VzA1cUhQT0tHeGhCQ0FQMHFMdno1VmFmdnN1R3pxN24ya0FRRHVWeU1Bei1FRUw4eXhmX1M2VTlpZUlRNW1GTnBaSk1KYWc?oc=5",
+   "resumo_original": "Procura por geradores dispara no Rio Editora Brasil Energia",
+   "data": "2027-01-01T14:22:49-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Governo prorroga desoneração da gasolina até janeiro",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxsdGs0b2ctNUMzUjVVVV9lSS1iWWJMNVp1NTIzakRqbTNrVkMxT2tJTFRZdjVYZENUODBiTm9KT1cySmpUeEFtdW5KMmVqZ3RDSXYzZTlqcmZYTW5JYVVHNEZwMFJJWVVxa210WnFlUko0NXBObTBIVXZlWTBEWndpRTY2MXI2eHYwNWU3ektJeDVBYlBxWU1yeWVHdF8tX2lNNg?oc=5",
+   "resumo_original": "Governo prorroga desoneração da gasolina até janeiro Editora Brasil Energia",
+   "data": "2027-01-01T13:52:52-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Brasil Energia",
+   "idioma": "pt",
+   "titulo": "Crise no Rio leva Aneel a fiscalizar Light",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWxXSGRjVGxhXzBmcm9LelZSaWVRSUN5YXlaMDV3TjZ5SV96LWQ5R2lEOUhuaC15Q0pEazhmSDBPUG41NTNmVEdJUXEtZ1JQUDZhQm9IZ0lkaUNERFIycHlBVk4tMUtBcXdrSWlYNkhlQjN4SlZtcmZlQ3dSV21lTWtnX0tOMml2Mk43N21rd19jN3JQSkFyUjMyUDhLQzJnVmFUODdn?oc=5",
+   "resumo_original": "Crise no Rio leva Aneel a fiscalizar Light Editora Brasil Energia",
+   "data": "2027-01-01T13:52:56-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Petronotícias",
+   "idioma": "pt",
+   "titulo": "DITADURA CUBANA COMEÇA UMA ONDA DE VIOLÊNCIA NO PAÍS COM PRISÕES, TORTURAS E PRESOS DESAPARECIDOS",
+   "link": "https://petronoticias.com.br/ditadura-cubana-comeca-uma-onda-de-violencia-no-pais-com-prisoes-torturas-e-presos-desaparecidos/",
+   "resumo_original": "Uma onda de violência da ditadura cubana está varrendo asa cidades, prendendo e torturando manifestantes que, em busca de alimento e liberdade, foram às ruas para comemorar o movimento de mudança de governo exposto depois do ataque às instalações militares cubanas no porto de Havana. A repressão atingiu membros da oposição, jornalistas, líderes religiosos e […]",
+   "data": "2027-01-02T04:00:30-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Revista Minérios",
+   "idioma": "pt",
+   "titulo": "Adaptador permite modernizar sistemade fixação de telas em peneiras",
+   "link": "https://revistaminerios.com.br/adaptador-permite-modernizar-sistemade-fixacao-de-telas-em-peneiras/",
+   "resumo_original": "Um adaptador para sistemas de fixação de telas em peneiras foi um dos destaques apresentados pela Polydeck durante a Exposibram 2026. O equipamento permite que mineradoras que ainda utilizam o sistema tradicional façam a transição para o modelo pinado sem precisar realizar uma mudança completa de imediato. Segundo Dario Abelha, gerente técnico de vendas da […] O post Adaptador permite modernizar sistemade fixação de telas em peneiras apareceu primeiro em Revista Minérios | Notícias sobre mineração .",
+   "data": "2027-01-01T08:00:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Colômbia bombardeia reduto de cartel de drogas e deixa 29 mortos, anuncia presidente",
+   "link": "https://valor.globo.com/mundo/noticia/2027/01/01/colmbia-bombardeia-reduto-de-cartel-de-drogas-e-deixa-29-mortos-anuncia-presidente.ghtml",
+   "resumo_original": "Pelo menos 29 membros do grupo armado ilegal “Conquistadores de la Sierra Nevada” morreram nesta sexta-feira em um bombardeio das forças militares em uma região do nordeste da Colômbia, informou o presidente Abelardo De La Espriella. Trata-se do maior número de baixas sofridas por um grupo armado em 16 bombardeios ordenados pelo presidente desde que ele assumiu a Presidência em agosto. “O bombardeio que autorizei no departamento [Estado] de La Guajira contra a estrutura narcoterrorista dos Conquistadores de la Sierra Nevada deixou, segundo o balanço preliminar, aproximadamente 29 baixas”, diss",
+   "data": "2027-01-01T18:31:53-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "ANP define metas preliminares redução de emissões para distribuidoras de combustíveis em 2027",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/anp-define-metas-preliminares-reduo-de-emisses-para-distribuidoras-de-combustveis-em-2027.ghtml",
+   "resumo_original": "Liza Sigareva/Pexels A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) definiu as metas preliminares de redução de gases de efeito estufa para distribuidoras de combustíveis válidas para 2027. Segundo a agência, a redução de emissões será realizada em 2027 com base na emissão de 56 milhões de créditos de descarbonização (CBIOs). De acordo com a ANP, as metas individuais definitivas serão publicadas pela ANP até 31 de março. Segundo a agência, o cálculo das metas de cada distribuidora foi feito a partir dos dados que cada empresa apresentou ao sistema da agência sobre a movime",
+   "data": "2027-01-01T17:01:42-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/avaliacao-de-ministerios-permite-oferta-de-29-blocos-maritimos-de-petroleo-no-nordeste.ghtml",
+   "resumo_original": "Uma avaliação ambiental feita em conjunto pelos ministérios de Minas e Energia (MME) e do Meio Ambiente e Mudança do Clima (MMA) aprovou a oferta de 29 blocos de petróleo e gás nas bacias marítimas de Sergipe-Alagoas e Jacuípe, na Bahia. É a primeira avaliação conjunta das duas pastas para as bacias desde a criação do instrumento, em 2012. A Avaliação Ambiental de Área Sedimentar (AAAS) é uma avaliação prévia da viabilidade ambiental da exploração e produção de petróleo e gás em áreas de petróleo, e se houver sinal verde, autoriza a inclusão desses blocos em rodadas de leilão da oferta permane",
+   "data": "2027-01-01T16:11:44-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Light superou limite da Aneel para duração de apagões em seis de dez meses durante 2026",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/light-superou-limite-da-aneel-para-durao-de-apages-em-seis-de-dez-meses-durante-2026.ghtml",
+   "resumo_original": "Um dos principais indicadores de qualidade da Light, a duração dos cortes de energia, ficou acima dos limites estabelecidos pela Agência Nacional de Energia Elétrica (Aneel), que regula o serviço de distribuição de energia elétrica. Dados da Aneel apontam que, nos últimos meses, a duração dos cortes de energia (DEC), um dos principais indicadores de qualidade, tem ficado acima do limite estabelecido pela Aneel, que em 2026 foi de 6,76 horas. De acordo com o \"Painel de Indicadores de Qualidade\", disponível no site da Aneel, entre janeiro e outubro de 2026, mês mais recente com dados disponíveis",
+   "data": "2027-01-01T14:32:53-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/petrobras-reduz-precos-medios-do-querosene-de-aviacao-em-209percent-a-partir-desta-sexta.ghtml",
+   "resumo_original": "A Petrobras anunciou uma redução média de 20,9% nos preços do querosene de aviação (QAV), o que corresponde a uma queda de R$ 1,41 por litro em relação aos valores praticados em dezembro. Os novos preços praticados para o combustível em cada uma de 13 refinarias da empresa passam a valer a partir desta sexta-feira (1º). É a primeira vez desde julho que os preços do QAV têm queda: naquele mês, a Petrobras, divulgou uma diminuição média de 14,5%. A partir de agosto, a estatal promoveu reajustes sucessivos. Em nota, a estatal disse que a precificação do QAV segue uma fórmula paramétrica prevista ",
+   "data": "2027-01-01T11:22:45-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Valor Econômico",
+   "idioma": "pt",
+   "titulo": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/aneel-marca-fiscalizao-presencial-no-rio-de-janeiro-aps-quedas-de-energia.ghtml",
+   "resumo_original": "A Agência Nacional de Energia Elétrica (Aneel) informou que realizará fiscalização presencial no Rio de Janeiro entre 5 e 7 de janeiro. A decisão foi tomada depois de problemas no fornecimento na área de concessão da Light no fim de dezembro de 2026, que afetaram dezenas de milhares de pessoas durante a onda de calor que atingiu parte do país. Segundo a Aneel, a inspeção terá início na terça-feira (5) com uma reunião com a equipe da Light. Estão previstas ainda visitas ao Centro de Operação da distribuidora, aos locais onde estão sendo instalados geradores emergenciais e aos locais das ocorrên",
+   "data": "2027-01-01T10:37:36-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.shtml",
+   "resumo_original": "O querosene de aviação (QAV) comercializado pela Petrobras começa o novo ano 20,9% mais barato, informou a empresa nesta sexta-feira (1º). Leia mais (01/01/2027 - 13h29)",
+   "data": "2027-01-01T13:29:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Folha de S.Paulo",
+   "idioma": "pt",
+   "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.shtml",
+   "resumo_original": "Os preços do petróleo subiram nesta quinta-feira (31), em meio a temores de que os Estados Unidos voltem a atacar o Irã , em um conflito que levou o petróleo a encerrar 2026 com uma valorização superior a 40%. Leia mais (01/01/2027 - 09h33)",
+   "data": "2027-01-01T09:33:00-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "Estadão",
+   "idioma": "pt",
+   "titulo": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
+   "link": "https://www.estadao.com.br/economia/negocios/petrobras-reducao-preco-querosene-de-aviacao/",
+   "resumo_original": "",
+   "data": "2027-01-01T10:30:58-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Novos ataques dos EUA ao Irã renovam incerteza sobre abastecimento global de petróleo e preços de combustíveis",
+   "link": "https://oglobo.globo.com/economia/noticia/2027/01/01/novos-ataques-dos-eua-ao-ira-renovam-incerteza-sobre-o-abastecimento-global-de-petroleo-e-os-precos-dos-combustiveis.ghtml",
+   "resumo_original": "Em 18 de dezembro, o Irã afirmou que quatro navios explodiram após colidir com minas em Ormuz",
+   "data": "2027-01-01T22:29:15-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "O Globo",
+   "idioma": "pt",
+   "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado por guerra no Oriente Médio",
+   "link": "https://oglobo.globo.com/economia/noticia/2027/01/01/petroleo-disparou-mais-de-40percent-em-2026-impulsionado-por-guerra-no-oriente-medio.ghtml",
+   "resumo_original": "Petróleo disparou mais de 40% em 2026, impulsionado por guerra no Oriente Médio",
+   "data": "2027-01-01T00:00:40-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "MBRF pede ao Cade aprovação para comprar duas fábricas de ração da Cargill no Paraná",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaUVObktFSWZ2R2x2SjR2T2FZWlZmRDJ2TlpfQ05QeVRxMnhjTEpVNGhkOXJKVllhbzJZbHR5ajh1V0E5Q3hFWUFzWWVTOXA5ZUJadWpOSWdMZ2hTUUZUQzZjejFSQ2VtYnQ5Qk1seXA4Z2N4OHVWbmUxS1JwM2RmTzZZcFZFNUdaSFZMNVdMcVlPR2c0cWNEUExIUVR3Tm5XRXZHVk5QUkxTM3VoR2xaeHVwX1JUUlAzOGRmeldzMXg2NjFubzViQWdSYw?oc=5",
+   "resumo_original": "MBRF pede ao Cade aprovação para comprar duas fábricas de ração da Cargill no Paraná Estadão",
+   "data": "2027-01-01T14:54:56-03:00"
+  },
+  {
+   "setor": "Setor Elétrico",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "No primeiro dia do ano, cidade do Rio tem 41 mil imóveis sem energia elétrica",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFRqNlNpbFkxdDZZWWRfWTl2VjlYUU9uWEFZQzNNNWhxLTZXMUduSEdLZlgwZ0ZwM1FjTS1lclctbzdSb3hKcVQ3OWp0U3lXb3V2WE5WLW5WclNYb25GM1ZjNFVmcGRvVG1xMXdHVVk3eVdtMUc0WmsxZWlnemdidTJWdDlRZF9STmVXY2xPTzJoR0t1ZFBoNDlCUzcydExLTFdCcUR0RFdpYklkT3hvWdIBtgFBVV95cUxNbjBnUUk5Z1pLdVM5d096djk2cEtvUTJxMlhPMXVfUmh6RGtlanM3b2VCSTlDSnE2MTdpUkdha1Q0dTRWVlNpUjJXUXpCc2JPcFVSWWVnMWR0dVVEaVhnRjctSUhETm1jTjBmaWQ1anpjSkZYYV93UUNmd2NsMkhscDFZcnpSUTNwMHl4eC1WNXVMcDhLYnZFUm5LYUhHSEVCclcwTlgxRVkwVHk4VFlXUU90eWMwZw?oc=5",
+   "resumo_original": "No primeiro dia do ano, cidade do Rio tem 41 mil imóveis sem energia elétrica Estadão",
+   "data": "2027-01-01T16:21:00-03:00"
+  },
+  {
+   "setor": "Concorrencial",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Órgão do Cade vê risco em contrato de 50 anos da FFU com SME e alerta para trava à liga única",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWURhbHVMc1hwc0Zid0pzUFM5NnNzbGNvUjNVYmplVklySllLOXM5M0kwd1BVTTZOMENVcXlmc3d5Z3JGX0J0NzF6elhDbFp4YUlVdVZ5Q05OZlExWGdJczRMSUlRSmdTeEpkbGs3eDFoYUhGMW5aTGcxd3NzYnFza3VEcFZhSW9vb1RKYjlDZm1GOU9mNkt1UGQ1dUFYQUVuS1NPNm1NTWM?oc=5",
+   "resumo_original": "Órgão do Cade vê risco em contrato de 50 anos da FFU com SME e alerta para trava à liga única Estadão",
+   "data": "2027-01-01T15:48:06-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "Estadão | Broadcast",
+   "idioma": "pt",
+   "titulo": "Casal acha ‘Moby Dick’ raro ao limpar uma casa nos EUA e descobre uma história sórdida de roubo",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWG1UMUU5Y2NCQWF0aDNKZ29yNmhZVExVSGxDcm93b0JZSGw3eHpaNjZvRzNvOUhFS1hYMmNieEdRZkZ0amNPMThoZ0piMEE4QmFEQW1lRDRUVVlCQnhtV2FER2RTNWJEaXBFQ1F4Nm5sR2dvVWxHSTBQX2F1MGR4UTI1ZzNvcllNV1l2bnRvbE5NNUJpVk9pWmlhaXVXQ0xYSE0xUkQ2bE1YdzJ5eWJjX3NVX2ZSMWRvTkZkaWR2MnNWVFRNNmNCWjhBT2pRTkNpTXAtQVpGeWt1MXE50gHiAUFVX3lxTE54SE5fRTVqNjR2U2Y1YXM5LWt2MWxvM1kzZWxfc0hTeC1hM2tKN24tUjZsNFp6WllGTkhORzROR3NRWmlSQng4TUM1TmtQQ2x4T2J5YzI5bExReVVNSWRZd1ZHM19OSjlTVGhoSm9IY2NIN2NMUmRrOVBiNVNvLXREOGNwSjhraHlmRXBlaTZ6VHlZTmF4amF5MlBka1A3NjJHWWgtY3VJVDhGckFYdGltMzNDd0YwUk9RZWhjdXV2VjVlbjQxcWkyZEtNMzVsNXZWaVBUcFQ5dTZUMGRTdU94ZUE?oc=5",
+   "resumo_original": "Casal acha ‘Moby Dick’ raro ao limpar uma casa nos EUA e descobre uma história sórdida de roubo Estadão",
+   "data": "2027-01-01T05:31:34-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1JScjd1RlRYSEFYV0JnVEpCVTl2MWx2T3lkQjlaZWpiZTBSdGRXXzRiUy1NTW9YZ3IyM1hKWFhDRk54QktWbjhXeXNEUkFsVjJBSVQxWUQtT09Lc0xFUGFta2d5ZHZVOUhtYnVFeXZCbXYyZTc4bG81QVFZbDRYZHVsQnVjcmtSQ2tvVFBfYW9ubnVkYW1TR2RuMXVsRWVvc3ZKUlNOLTJMc3JiaENicGdkbUVsdWl1bWF0bjV6Q08?oc=5",
+   "resumo_original": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo CNN Brasil",
+   "data": "2027-01-01T03:18:48-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Ações de mineradoras com projetos de terras raras no Brasil encerram 2026 com altas de até 157%",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaTBFOEhSOTVtUXQ2aS14NDZGVXV3dHNDZ0ZPeHk3TFpxWWpkeFhCcWl0UG41S0FUMUxTbUtYMUVVOE5fTGM2Y1l3U1NEQXVvMVJfUTlPSmVZZE9pWjFCeVdHYzlGR3lTejFfRXVFazFOdEswX3dtbnNraXdaRkdyYi10VE5Pb3BNRnZ6X0RIV2VpRl9QRlVwblZrT25GWWNkTGpEZnFUY3E4T25WLW1rai01MFBZS2Z0cXpSWkplaEZWMzh6cm83emVB?oc=5",
+   "resumo_original": "Ações de mineradoras com projetos de terras raras no Brasil encerram 2026 com altas de até 157% CNN Brasil",
+   "data": "2027-01-01T06:00:21-03:00"
+  },
+  {
+   "setor": "Mineração",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Casa Civil mantém PAC e novo ministério cuidará de minerais críticos e transição energética",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHYtdTFDMkJvLWFpcTZsQTdtYlRUVjUtSnp4MG5LY0d4SnJHZWd5RDd4NS01N3hKSmVaR3pOWUc4SWhCOXhla2tIdG1XcHMwcHRwQ0taRWEtQXFxd0lNNGxiYklraER6aFIyZDZFNDBxNm1IS0h5amRfT1ZrSkZ4WTB5ZXVSall4aHRQbHFodWUxQ0U5ajB6bFBDRDgzTXltT1BaTnRxZWhzb1RvNUdaMjhtUG14NjQ3M1VFZmdWalVWQy1FUEE?oc=5",
+   "resumo_original": "Casa Civil mantém PAC e novo ministério cuidará de minerais críticos e transição energética CNN Brasil",
+   "data": "2027-01-01T06:05:55-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVmhrOU1tbS1kczUzbVBabnpsaEdYNjZ1c19WTUUtdnppLXNsN2I2TkFOTk96OVR4NmpKMmJsNkJzcEFmTDhXaFZHdFNlNlZ4UjNYNm1DN1ZXRi1Zc2FlbG9pNnNXampQYUd5U3NWRzRYNm0ycG1aUTdqY09sclVBOWJ2OVlXdWVZY183NGF2TUgzRm1IN0dCT2wzU3Q1WVpmeU9GbTY0NUxSX3dubl9WNGszZHRzX29jN1JUS2lWRDB4NXF1bHJ1R3Z0ODE2N1FQYUZpVTZVeVZiYjhMbzBwdklZUlp5ZllUWmVkNy1ZbVVtNWppem1Bc1pXd2NCUG1uX3U4aEh6MjBNSGs?oc=5",
+   "resumo_original": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas CNN Brasil",
+   "data": "2027-01-01T20:26:38-03:00"
+  },
+  {
+   "setor": "Petróleo & Gás",
+   "outros_setores": [],
+   "fonte": "CNN Brasil",
+   "idioma": "pt",
+   "titulo": "Após 12 anos, governo aprova avaliação ambiental que abre caminho para leilão de 29 blocos de petróleo e gás no Nordeste",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNclBXS3BBX1VqQ3hHd1l1NzV0ZzJzZ041U3N2RWxzRHc2MWtDUUc5czZQZ3d6VkQzbFlDRUducXM2Y2NfUWhEVzJCN1hPc0dPWFF4UlFUbUJrMWZjTVN3dmN1RHAtVWxXQWZ1VEF5VWNPSFZVR0ZpeUVwUFlYekJlZFM4NmEyZVdwOG9USGMwVnFEQjNoZC10V2NScGRxNk4xTHlNQWlJVWxjeFA3aFRTNk80Sm8wNWhSZFNCUTQyWWxUT3lOcEJCWDVHQVpQZ04zM0RiaGFFNXZta2J4NUlmZ1BrcXZXcXFqWE9j?oc=5",
+   "resumo_original": "Após 12 anos, governo aprova avaliação ambiental que abre caminho para leilão de 29 blocos de petróleo e gás no Nordeste CNN Brasil",
+   "data": "2027-01-01T14:07:13-03:00"
+  }
+ ]
+}

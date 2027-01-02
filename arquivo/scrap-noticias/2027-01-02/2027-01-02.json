@@ -1,0 +1,199 @@
+{
+ "cabecalho": "Sábado, 2 de janeiro. 45 matérias.",
+ "destaque": {
+  "ids": [
+   27,
+   30,
+   29
+  ],
+  "titulo": "29 blocos de petróleo no Nordeste liberados para oferta; Aneel fiscaliza o Rio",
+  "texto": "Após 12 anos, a avaliação ambiental aprovada pelos ministérios permite ofertar 29 blocos marítimos de petróleo no Nordeste. A Aneel marcou fiscalização presencial no Rio após as quedas de energia: no primeiro dia do ano, 41 mil imóveis ficaram sem luz na cidade. O querosene de aviação fica 20,9% mais barato para as distribuidoras a partir de sexta."
+ },
+ "itens": [
+  {
+   "ids": [
+    27,
+    44
+   ],
+   "titulo": "Avaliação ambiental aprovada após 12 anos permite ofertar 29 blocos marítimos de petróleo no Nordeste",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    26
+   ],
+   "titulo": "ANP define metas preliminares de redução de emissões das distribuidoras para 2027",
+   "resumo": "Meta nacional de 56 milhões de CBIOs; metas definitivas até 31 de março."
+  },
+  {
+   "ids": [
+    21
+   ],
+   "titulo": "Governo prorroga desoneração da gasolina até o fim de janeiro",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    29,
+    31,
+    33
+   ],
+   "titulo": "Estatal reduz em 20,9% o preço médio do querosene de aviação às distribuidoras",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    34,
+    43,
+    40,
+    32,
+    35
+   ],
+   "titulo": "Novos ataques dos EUA ao Irã renovam incerteza sobre oferta e preços do petróleo, que subiu mais de 40% em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    30,
+    22,
+    28,
+    37,
+    20
+   ],
+   "titulo": "Aneel marca fiscalização presencial no Rio após quedas de energia; distribuidora superou limite de duração de apagões em seis meses de 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    36
+   ],
+   "titulo": "Compra de fábricas de ração no Paraná é submetida ao Cade",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    38
+   ],
+   "titulo": "Órgão do Cade vê risco em contrato de 50 anos e alerta para trava à liga única de futebol",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    12
+   ],
+   "titulo": "Perspectivas para a análise de fusões da FTC em um governo dividido",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    9,
+    18
+   ],
+   "titulo": "EUA: casos de tecnologia lideram a pauta antitruste de 2027; desdobramentos em telecom",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    42
+   ],
+   "titulo": "Novo ministério cuidará de minerais críticos e transição energética",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    41
+   ],
+   "titulo": "Ações de mineradoras com projetos de terras raras no Brasil sobem até 157% em 2026",
+   "resumo": "Só a manchete está disponível."
+  },
+  {
+   "ids": [
+    24
+   ],
+   "titulo": "Adaptador moderniza fixação de telas em peneiras de mineração",
+   "resumo": "Só a manchete está disponível."
+  }
+ ],
+ "traducoes": {
+  "0": {
+   "titulo": "As 10 principais resoluções para empregadores em 2027",
+   "resumo": ""
+  },
+  "1": {
+   "titulo": "Casos e políticas sobre povos nativos americanos para acompanhar em 2027",
+   "resumo": ""
+  },
+  "2": {
+   "titulo": "Processos-modelo e julgamentos de peso para acompanhar em 2027",
+   "resumo": ""
+  },
+  "3": {
+   "titulo": "Cláusulas de não concorrência e Superfund: a legislação de Connecticut para acompanhar em 2027",
+   "resumo": ""
+  },
+  "4": {
+   "titulo": "O que acompanhar em Massachusetts em 2027",
+   "resumo": ""
+  },
+  "5": {
+   "titulo": "IA, alucinações e os tribunais: o que esperar em 2027",
+   "resumo": ""
+  },
+  "6": {
+   "titulo": "Casos de marcas para acompanhar em 2027",
+   "resumo": ""
+  },
+  "7": {
+   "titulo": "Políticas de direitos autorais, marcas e segredos comerciais para acompanhar em 2027",
+   "resumo": ""
+  },
+  "8": {
+   "titulo": "Casos do Circuito de DC para acompanhar em janeiro",
+   "resumo": ""
+  },
+  "9": {
+   "titulo": "Casos de empresas de tecnologia lideram a pauta antitruste em 2027",
+   "resumo": ""
+  },
+  "10": {
+   "titulo": "Casos de segredo comercial para acompanhar em 2027",
+   "resumo": ""
+  },
+  "11": {
+   "titulo": "Principais casos do Texas para acompanhar em 2027",
+   "resumo": ""
+  },
+  "12": {
+   "titulo": "Perspectivas para a análise de fusões da FTC em um governo dividido",
+   "resumo": ""
+  },
+  "13": {
+   "titulo": "5 casos da Suprema Corte para acompanhar em 2027",
+   "resumo": ""
+  },
+  "14": {
+   "titulo": "Principais casos de esportes e apostas para acompanhar em 2027",
+   "resumo": ""
+  },
+  "15": {
+   "titulo": "Casos de alimentos e bebidas para acompanhar em 2027",
+   "resumo": ""
+  },
+  "16": {
+   "titulo": "Casos de Washington para acompanhar em 2027",
+   "resumo": ""
+  },
+  "17": {
+   "titulo": "Casos da Califórnia para acompanhar em 2027",
+   "resumo": ""
+  },
+  "18": {
+   "titulo": "Principais desdobramentos em telecomunicações para acompanhar em 2027",
+   "resumo": ""
+  },
+  "19": {
+   "titulo": "Casos de direitos autorais para acompanhar em 2027",
+   "resumo": ""
+  }
+ }
+}
